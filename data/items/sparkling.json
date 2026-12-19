@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T14:05:49.668349+09:00",
+ "updated": "2026-12-20T05:50:39.061459+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 146,
+ "pool_size": 147,
  "items": [
   {
    "code": "rd-lohaco_wkr9164",
@@ -13,7 +13,7 @@
    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9164/",
    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9164",
    "review_avg": 4.22,
-   "review_count": 209,
+   "review_count": 210,
    "point_rate": 1
   },
   {
@@ -25,8 +25,8 @@
    "unit_price": 78.0,
    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wxj9078/",
    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wxj9078",
-   "review_avg": 4.05,
-   "review_count": 37,
+   "review_avg": 4.08,
+   "review_count": 38,
    "point_rate": 1
   },
   {
@@ -91,7 +91,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fzaosoda-500-48.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_zaosoda-500-48",
    "review_avg": 4.74,
-   "review_count": 36260,
+   "review_count": 36268,
    "point_rate": 1
   },
   {
@@ -105,19 +105,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1922004-cp",
    "review_avg": 4.5,
    "review_count": 652,
-   "point_rate": 1
-  },
-  {
-   "code": "sakemakino_ldctansan-lemon-500-2",
-   "name": "［飲料］送料無料※２ケースセット　ＬＤＣ　強炭酸水　レモン（２４本＋２４本）５００ｍｌＰＥＴセット（４８本）（500ml）株ライフドリンクカンパニー",
-   "shop": "リカー問屋マキノ",
-   "price": 2499,
-   "total": 24000.0,
-   "unit_price": 104.1,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakemakino%2Fldctansan-lemon-500-2.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/sakemakino_ldctansan-lemon-500-2",
-   "review_avg": 0.0,
-   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -143,7 +130,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
    "review_avg": 4.68,
-   "review_count": 602,
+   "review_count": 604,
    "point_rate": 1
   },
   {
@@ -351,7 +338,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fozasoda-silica-48.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ozasoda-silica-48",
    "review_avg": 4.71,
-   "review_count": 711,
+   "review_count": 712,
    "point_rate": 1
   },
   {
@@ -390,7 +377,20 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fcq-4580360133410.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_cq-4580360133410",
    "review_avg": 4.8,
-   "review_count": 326,
+   "review_count": 325,
+   "point_rate": 1
+  },
+  {
+   "code": "sukoyaka-fuku-marche_643280-02",
+   "name": "日本サンガリア 伊賀の天然水 強炭酸水 レモン 炭酸水 1000ml 12本×2ケース (24本) ペットボトル 炭酸 1L 飲料 ドリンク 爆買",
+   "shop": "すこやか福マルシェYahoo!店",
+   "price": 2915,
+   "total": 24000.0,
+   "unit_price": 121.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukoyaka-fuku-marche%2F643280-02.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sukoyaka-fuku-marche_643280-02",
+   "review_avg": 0.0,
+   "review_count": 0,
    "point_rate": 1
   }
  ],
@@ -403,7 +403,6 @@
   100.0,
   102.0,
   102.0,
-  104.1,
   104.2,
   106.7,
   107.5,
@@ -487,6 +486,7 @@
   158.2,
   158.2,
   158.2,
+  158.2,
   162.2,
   164.2,
   164.2,
@@ -508,7 +508,6 @@
   183.3,
   185.4,
   185.4,
-  185.4,
   187.1,
   187.5,
   189.9,
@@ -522,9 +521,11 @@
   203.3,
   203.3,
   203.4,
+  203.4,
   208.3,
   214.5,
   220.9,
+  223.3,
   227.9,
   227.9,
   231.2,
@@ -554,7 +555,7 @@
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9164/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9164",
     "review_avg": 4.22,
-    "review_count": 209,
+    "review_count": 210,
     "point_rate": 1
    },
    {
@@ -566,8 +567,8 @@
     "unit_price": 78.0,
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wxj9078/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wxj9078",
-    "review_avg": 4.05,
-    "review_count": 37,
+    "review_avg": 4.08,
+    "review_count": 38,
     "point_rate": 1
    },
    {
@@ -632,7 +633,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fzaosoda-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_zaosoda-500-48",
     "review_avg": 4.74,
-    "review_count": 36260,
+    "review_count": 36268,
     "point_rate": 1
    },
    {
@@ -646,19 +647,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1922004-cp",
     "review_avg": 4.5,
     "review_count": 652,
-    "point_rate": 1
-   },
-   {
-    "code": "sakemakino_ldctansan-lemon-500-2",
-    "name": "［飲料］送料無料※２ケースセット　ＬＤＣ　強炭酸水　レモン（２４本＋２４本）５００ｍｌＰＥＴセット（４８本）（500ml）株ライフドリンクカンパニー",
-    "shop": "リカー問屋マキノ",
-    "price": 2499,
-    "total": 24000.0,
-    "unit_price": 104.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakemakino%2Fldctansan-lemon-500-2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sakemakino_ldctansan-lemon-500-2",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -684,7 +672,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
     "review_avg": 4.68,
-    "review_count": 602,
+    "review_count": 604,
     "point_rate": 1
    },
    {
@@ -723,7 +711,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fozasoda-silica-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ozasoda-silica-48",
     "review_avg": 4.71,
-    "review_count": 711,
+    "review_count": 712,
     "point_rate": 1
    },
    {
@@ -853,7 +841,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F1055-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_1055-c1",
     "review_avg": 4.61,
-    "review_count": 1439,
+    "review_count": 1438,
     "point_rate": 2
    },
    {
@@ -879,7 +867,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvs2-4964621201702.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vs2-4964621201702",
     "review_avg": 4.7,
-    "review_count": 264,
+    "review_count": 265,
     "point_rate": 1
    },
    {
@@ -905,7 +893,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvs-4964621201702.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vs-4964621201702",
     "review_avg": 4.65,
-    "review_count": 496,
+    "review_count": 498,
     "point_rate": 1
    },
    {
@@ -932,6 +920,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_668852-02",
     "review_avg": 4.46,
     "review_count": 57,
+    "point_rate": 1
+   },
+   {
+    "code": "kameyamastore_cos-46053",
+    "name": "LDC 強炭酸水レモン500ML x 24本　ラベルレス",
+    "shop": "亀山商店",
+    "price": 1644,
+    "total": 12000.0,
+    "unit_price": 137.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkameyamastore%2Fcos-46053.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kameyamastore_cos-46053",
+    "review_avg": 4.41,
+    "review_count": 22,
     "point_rate": 1
    }
   ],
@@ -1364,7 +1365,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fzaosoda-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_zaosoda-500-48",
     "review_avg": 4.74,
-    "review_count": 36260,
+    "review_count": 36268,
     "point_rate": 1
    },
    {
@@ -1378,19 +1379,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1922004-cp",
     "review_avg": 4.5,
     "review_count": 652,
-    "point_rate": 1
-   },
-   {
-    "code": "sakemakino_ldctansan-lemon-500-2",
-    "name": "［飲料］送料無料※２ケースセット　ＬＤＣ　強炭酸水　レモン（２４本＋２４本）５００ｍｌＰＥＴセット（４８本）（500ml）株ライフドリンクカンパニー",
-    "shop": "リカー問屋マキノ",
-    "price": 2499,
-    "total": 24000.0,
-    "unit_price": 104.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakemakino%2Fldctansan-lemon-500-2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sakemakino_ldctansan-lemon-500-2",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1416,7 +1404,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
     "review_avg": 4.68,
-    "review_count": 602,
+    "review_count": 604,
     "point_rate": 1
    },
    {
@@ -1572,7 +1560,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fozasoda-silica-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ozasoda-silica-48",
     "review_avg": 4.71,
-    "review_count": 711,
+    "review_count": 712,
     "point_rate": 1
    },
    {
@@ -1717,6 +1705,19 @@
     "review_avg": 4.89,
     "review_count": 9,
     "point_rate": 5
+   },
+   {
+    "code": "insdenki-y_310791-cp",
+    "name": "炭酸水 500ml 24本 最安値 強炭酸水 炭酸 強炭酸 ラベルレス プレーン 国産 アイリスオーヤマ炭酸水 (代引き不可)",
+    "shop": "ウエノ電器 Yahoo!店",
+    "price": 1520,
+    "total": 12000.0,
+    "unit_price": 126.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsdenki-y%2F310791-cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/insdenki-y_310791-cp",
+    "review_avg": 4.29,
+    "review_count": 7,
+    "point_rate": 1
    }
   ],
   "labelless": [
@@ -1730,7 +1731,7 @@
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9164/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9164",
     "review_avg": 4.22,
-    "review_count": 209,
+    "review_count": 210,
     "point_rate": 1
    },
    {
@@ -1742,8 +1743,8 @@
     "unit_price": 78.0,
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wxj9078/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wxj9078",
-    "review_avg": 4.05,
-    "review_count": 37,
+    "review_avg": 4.08,
+    "review_count": 38,
     "point_rate": 1
    },
    {
@@ -1769,7 +1770,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
     "review_avg": 4.68,
-    "review_count": 602,
+    "review_count": 604,
     "point_rate": 1
    },
    {
@@ -1912,7 +1913,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fcq-4580360133410.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_cq-4580360133410",
     "review_avg": 4.8,
-    "review_count": 326,
+    "review_count": 325,
     "point_rate": 1
    },
    {
@@ -2122,7 +2123,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fzaosoda-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_zaosoda-500-48",
     "review_avg": 4.74,
-    "review_count": 36260,
+    "review_count": 36268,
     "point_rate": 1
    },
    {
@@ -2265,7 +2266,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F1055-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_1055-c1",
     "review_avg": 4.61,
-    "review_count": 1439,
+    "review_count": 1438,
     "point_rate": 2
    },
    {
@@ -2421,7 +2422,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fozasoda-silica-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ozasoda-silica-48",
     "review_avg": 4.71,
-    "review_count": 711,
+    "review_count": 712,
     "point_rate": 1
    },
    {
@@ -2473,7 +2474,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
     "review_avg": 4.68,
-    "review_count": 602,
+    "review_count": 604,
     "point_rate": 1
    },
    {
@@ -2514,7 +2515,7 @@
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9164/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9164",
     "review_avg": 4.22,
-    "review_count": 209,
+    "review_count": 210,
     "point_rate": 1
    },
    {
@@ -2553,7 +2554,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fzaosoda-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_zaosoda-500-48",
     "review_avg": 4.74,
-    "review_count": 36260,
+    "review_count": 36268,
     "point_rate": 1
    },
    {
@@ -2592,7 +2593,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
     "review_avg": 4.68,
-    "review_count": 602,
+    "review_count": 604,
     "point_rate": 1
    },
    {
@@ -2748,7 +2749,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fozasoda-silica-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ozasoda-silica-48",
     "review_avg": 4.71,
-    "review_count": 711,
+    "review_count": 712,
     "point_rate": 1
    },
    {
@@ -2787,7 +2788,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fcq-4580360133410.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_cq-4580360133410",
     "review_avg": 4.8,
-    "review_count": 326,
+    "review_count": 325,
     "point_rate": 1
    },
    {
@@ -2852,7 +2853,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F1055-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_1055-c1",
     "review_avg": 4.61,
-    "review_count": 1439,
+    "review_count": 1438,
     "point_rate": 2
    },
    {
@@ -2865,7 +2866,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvs2-4964621201702.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vs2-4964621201702",
     "review_avg": 4.7,
-    "review_count": 264,
+    "review_count": 265,
     "point_rate": 1
    },
    {
@@ -2891,7 +2892,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvs-4964621201702.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vs-4964621201702",
     "review_avg": 4.65,
-    "review_count": 496,
+    "review_count": 498,
     "point_rate": 1
    }
   ]
