@@ -52,7 +52,7 @@ def fmt_total(total: float, unit: str) -> str:
 def stars(avg: float, count: int) -> str:
     if count == 0:
         return '<span class="muted">レビューなし</span>'
-    return f'★{avg:.2f} <span class="muted">({count:,}件)</span>'
+    return f'評価{avg:.2f}（{count:,}件）'
 
 
 def sparkline(series: dict[str, float]) -> str:
@@ -75,7 +75,7 @@ def sparkline(series: dict[str, float]) -> str:
         f'aria-label="最安単価の推移 {e(pts[0][0])}〜{e(pts[-1][0])}">'
         f'<path d="{path}" fill="none" stroke="currentColor" stroke-width="2"/>'
         f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="4" fill="currentColor"/>'
-        f'<text x="{pad}" y="14" class="ax">最高 {hi:,.0f}円</text>'
+        f'<text x="{pad}" y="20" class="ax">最高 {hi:,.0f}円</text>'
         f'<text x="{pad}" y="{h - 4}" class="ax">最安 {lo:,.0f}円</text>'
         f'<text x="{w - pad}" y="{h - 4}" text-anchor="end" class="ax">{e(pts[-1][0])}</text>'
         "</svg>"
@@ -98,7 +98,8 @@ def trend_sentence(series: dict[str, float], u: str) -> str:
     return f"最安単価は{len(week)}日前と比べて{abs(diff):,.0f}円/{u}（{abs(diff) / ref * 100:.1f}%）{word}しています。"
 
 
-def layout(site: dict, title: str, body: str, path: str, description: str, jsonld: list | None = None) -> str:
+def layout(site: dict, title: str, body: str, path: str, description: str, jsonld: list | None = None,
+           theme: str = "") -> str:
     base = site["base_url"].rstrip("/")
     depth = path.strip("/").count("/") + 1 if path.strip("/") else 0
     rel = "../" * depth
@@ -124,19 +125,20 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 {canonical}
 {verify}
 {og}
+<link rel="preload" href="{rel}fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{rel}style.css">
 {ld}
 </head>
-<body>
-<header class="site-header">
+<body{f' class="cat-{theme}"' if theme else ""}>
+<header class="bar"><div class="wrap">
   <a class="logo" href="{rel or './'}">{e(site['name'])}</a>
-  <span class="tagline">{e(site['tagline'])}</span>
-</header>
-<p class="pr-note">【PR】当サイトは{M['affiliate']}を利用しており、リンク経由で商品が購入されると運営者に報酬が支払われます。</p>
-<main>
+  <span class="tagline">送料無料の商品を、1kg・1Lあたりの値段で毎日比較</span>
+</div></header>
+<p class="pr-note wrap">【PR】当サイトは{M['affiliate']}を利用しており、リンク経由で商品が購入されると運営者に報酬が支払われます。</p>
+<main class="wrap">
 {body}
 </main>
-<footer class="site-footer">
+<footer class="site-footer wrap">
   <p>価格・在庫・ポイント倍率は更新時点のものです。購入前に必ず販売ページでご確認ください。</p>
   <nav class="foot-cats" aria-label="カテゴリ">{"".join(f'<a href="{rel}{slug}/">{e(name)}</a>' for name, slug in NAV)}</nav>
   <p><a href="{rel}sitemap/">サイトマップ</a> ／ <a href="{rel}about/">運営者情報・免責事項</a> ／ <a href="{rel}privacy/">プライバシーポリシー</a></p>
@@ -148,30 +150,31 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 
 
 def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
-    u, _ = UNIT_LABEL[unit]
+    u, per = UNIT_LABEL[unit]
     rows = []
     for i, it in enumerate(items, 1):
+        url = e(it["url"])
         img = (
-            f'<img src="{e(it["image"])}" alt="{e(it["name"][:40])}" loading="lazy" width="100" height="100">'
+            f'<img src="{e(it["image"])}" alt="" loading="{"eager" if i <= 2 else "lazy"}" width="76" height="76">'
             if it["image"]
             else ""
         )
+        meta = [e(it["shop"][:24]), stars(it["review_avg"], it["review_count"])]
+        if it["point_rate"] > 1:
+            meta.append(f'ポイント{it["point_rate"]}倍')
         rows.append(
             f"""<li class="item">
-  <div class="rank">{i}</div>
-  <div class="thumb">{img}</div>
-  <div class="info">
-    <a class="name" href="{e(it['url'])}" target="_blank" rel="nofollow sponsored noopener">{e(it['name'][:90])}</a>
-    <div class="shop muted">{e(it['shop'])}</div>
-    <div class="meta">{stars(it['review_avg'], it['review_count'])}
-      {'<span class="pt">ポイント' + str(it['point_rate']) + '倍</span>' if it['point_rate'] > 1 else ''}</div>
+  <span class="rank">{i}</span>
+  <a class="thumb" href="{url}" target="_blank" rel="nofollow sponsored noopener" tabindex="-1" aria-hidden="true">{img}</a>
+  <div class="body">
+    <a class="name" href="{url}" target="_blank" rel="nofollow sponsored noopener">{e(it['name'][:90])}</a>
+    <p class="meta">{' ・ '.join(meta)}</p>
   </div>
-  <div class="price">
-    <div class="unit"><strong>{it['unit_price']:,.0f}円</strong><span>/{u}</span></div>
-    {badge(it['unit_price'], median)}
-    <div class="muted">{it['price']:,}円 ・ {fmt_total(it['total'], unit)}</div>
-    <a class="btn" href="{e(it['url'])}" target="_blank" rel="nofollow sponsored noopener">{M['button']}</a>
+  <div class="deal">
+    <p class="slot"><span class="slot-label">{per}</span><span class="slot-num">{it['unit_price']:,.0f}<small>円</small></span></p>
+    <p class="total">{fmt_total(it['total'], unit)}　{it['price']:,}円{badge(it['unit_price'], median)}</p>
   </div>
+  <a class="btn" href="{url}" target="_blank" rel="nofollow sponsored noopener">{M['button']}</a>
 </li>"""
         )
     return "\n".join(rows)
@@ -181,7 +184,7 @@ def badge(price: float, median: float | None) -> str:
     """カテゴリ全体の単価の中央値と比べた割合（データから計算した事実だけを表示）。"""
     if not median or price >= median:
         return ""
-    return f'<div class="off">中央値より{(1 - price / median) * 100:.0f}%安い</div>'
+    return f'<span class="off">中央値より{(1 - price / median) * 100:.0f}%安い</span>'
 
 
 def summary_sentence(label: str, items: list[dict], prices: list[float], unit: str) -> str:
@@ -250,6 +253,7 @@ def main() -> None:
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copy(ROOT / "static/style.css", OUT / "style.css")
+    shutil.copytree(ROOT / "static/fonts", OUT / "fonts")
     (OUT / ".nojekyll").write_text("")
 
     def write(path: str, html_text: str) -> None:
@@ -268,37 +272,56 @@ def main() -> None:
         data = load(ROOT / f"data/items/{cat['slug']}.json", {"updated": None, "items": [], "sub": {}})
         items = data["items"]
         u, per = UNIT_LABEL[cat["unit"]]
-        updated = fmt_updated(data["updated"])
-        updated_html = f'<p class="updated">最終更新: {updated}（毎日自動更新）</p>' if updated else ""
         cat_path = f"/{cat['slug']}/"
+        theme = cat["slug"]
+        all_prices = data.get("all_unit_prices", [])
+        median = statistics.median(all_prices) if len(all_prices) >= 5 else None
 
         # 条件別ページ（十分な商品数があるものだけ）
-        median = statistics.median(data["all_unit_prices"]) if len(data.get("all_unit_prices", [])) >= 5 else None
         live_subs = [
             s for s in site.get("rankings", []) + cat.get("subpages", [])
             if len(data.get("sub", {}).get(s["slug"], [])) >= MIN_ITEMS_FOR_PAGE
         ]
-        others = "".join(
-            f'<a class="chip" href="{{up}}{c["slug"]}/">{e(c["name"])}</a>' for c in config["categories"] if c is not cat
-        )
-        related = f'<nav class="chips related" aria-label="ほかのカテゴリ"><span class="muted small">ほかのカテゴリ:</span>{others}</nav>' 
 
-        def sub_nav(current: str | None) -> str:
+        def related(up: str) -> str:
+            links = "".join(
+                f'<li class="cat-{c["slug"]}"><a href="{up}{c["slug"]}/">{e(c["name"])}</a></li>'
+                for c in config["categories"] if c is not cat
+            )
+            return f'<nav class="others" aria-label="ほかのカテゴリ"><h2>ほかのカテゴリ</h2><ul>{links}</ul></nav>'
+
+        def tabs(current: str | None) -> str:
             if not live_subs:
                 return ""
-            links = []
+            up = "../" if current else ""
+            out = [f'<a href="{up}"{" aria-current=page" if current is None else ""}>すべて</a>' if current
+                   else '<a href="./" aria-current="page">すべて</a>']
             for s in live_subs:
-                label = f"{cat['name']} {s['name']}"
-                href = f"{'../' if current else ''}{s['slug']}/"
-                if s["slug"] == current:
-                    links.append(f'<span class="chip on">{e(label)}</span>')
-                else:
-                    links.append(f'<a class="chip" href="{href}">{e(label)}</a>')
-            all_link = (
-                f'<a class="chip" href="../">{e(cat["name"])}すべて</a>' if current else
-                f'<span class="chip on">{e(cat["name"])}すべて</span>'
-            )
-            return f'<nav class="chips" aria-label="条件で絞り込む">{all_link}{"".join(links)}</nav>'
+                cur = ' aria-current="page"' if s["slug"] == current else ""
+                out.append(f'<a href="{up}{s["slug"]}/"{cur}>{e(s["name"])}</a>')
+            return f'<nav class="tabs" aria-label="条件で絞り込む">{"".join(out)}</nav>'
+
+        def band(crumb: str, h1: str, rows: list[dict], count: int) -> str:
+            facts = []
+            if rows:
+                low = min(x["unit_price"] for x in rows)
+                facts.append(f'<div><dt>最安</dt><dd>{low:,.0f}<small>円/{u}</small></dd></div>')
+            if median:
+                facts.append(f'<div><dt>中央値</dt><dd>{median:,.0f}<small>円/{u}</small></dd></div>')
+            if count:
+                facts.append(f'<div><dt>比較</dt><dd>{count:,}<small>商品</small></dd></div>')
+            if data["updated"]:
+                t = dt.datetime.fromisoformat(data["updated"]).astimezone(JST)
+                facts.append(f'<div><dt>更新</dt><dd>{t.month}/{t.day}<small> {t:%H:%M}</small></dd></div>')
+            return (f'<section class="band"><nav class="crumb">{crumb}</nav><h1>{e(h1)}</h1>'
+                    f'<dl class="facts">{"".join(facts)}</dl></section>')
+
+        def notes(label: str, rows: list[dict], prices: list[float], hist: dict, extra: str = "") -> str:
+            trend = trend_sentence(hist, u)
+            return f"""<section class="trend"><h2>最安単価の推移</h2>{f'<p>{trend}</p>' if trend else ''}{sparkline(hist)}</section>
+<details class="fold"><summary>{e(cat['name'])}の選び方</summary><p>{e(cat['guide'])}</p></details>
+<details class="fold"><summary>このランキングについて</summary>{summary_sentence(label, rows, prices, cat['unit'])}{extra}
+<p>{M['name']}で販売中の送料無料の商品だけを対象に、商品名から容量を読み取って{per}の価格を計算しています。容量が読み取れない商品や「選べる」商品は除外しています。「中央値より○%安い」は、{e(cat['name'])}全体で比較した商品の単価の中央値との比較です。</p></details>"""
 
         for s in live_subs:
             sitems = data["sub"][s["slug"]]
@@ -318,24 +341,20 @@ def main() -> None:
                 f"送料無料の商品だけを毎日自動更新しています。"
             )
             note = f'<p>{e(s["note"])}</p>' if s.get("note") else ""
+            crumb = f'<a href="../../">トップ</a><a href="../">{e(cat["name"])}</a><span>{e(s["name"])}</span>'
             body = f"""
-<nav class="crumb"><a href="../../">トップ</a> › <a href="../">{e(cat['name'])}</a> › {e(s['name'])}</nav>
-<h1>{e(h1)}</h1>
-{updated_html}
-{summary_sentence(label, sitems, [x['unit_price'] for x in sitems], cat['unit'])}
-{note}
-{sub_nav(s['slug'])}
-<section><h2>{e(label)} {e(heading)}</h2><ol class="items">{item_rows(sitems, cat['unit'], median)}</ol></section>
-<section class="trend"><h2>{e(label)}の最安単価の推移</h2><p>{trend_sentence(hist, u)}</p>{sparkline(hist)}</section>
-<section class="guide"><h2>{e(cat['name'])}の選び方</h2><p>{e(cat['guide'])}</p></section>
-<p class="method">※ 送料無料の商品のみを対象に、商品名から容量を読み取って{per}の価格を計算しています。容量が読み取れない商品や「選べる」商品は除外しています。「中央値より○%安い」は、{e(cat['name'])}全体で比較した商品の単価の中央値との比較です。</p>
-{related.replace("{up}", "../../")}
+{band(crumb, h1, sitems, len(sitems))}
+{tabs(s['slug'])}
+<h2 class="list-head">{e(heading)}</h2>
+<ol class="items">{item_rows(sitems, cat['unit'], median)}</ol>
+{notes(label, sitems, [x['unit_price'] for x in sitems], hist, note)}
+{related("../../")}
 """
             jsonld = [
                 ld_breadcrumb([("トップ", "/"), (cat["name"], cat_path), (s["name"], path)], base),
                 ld_itemlist(sitems, base, path),
             ]
-            write(path, layout(site, title, body, path, desc, jsonld))
+            write(path, layout(site, title, body, path, desc, jsonld, theme))
 
         title = f"{cat['name']}の{per}価格ランキング【毎日更新】｜{site['name']}"
         hist = history.get(cat["slug"], {})
@@ -343,57 +362,52 @@ def main() -> None:
             listing = f'<ol class="items">{item_rows(items, cat["unit"], median)}</ol>'
         else:
             listing = '<p class="empty">データを準備中です。次回の自動更新をお待ちください。</p>'
+        crumb = f'<a href="../">トップ</a><span>{e(cat["name"])}</span>'
         body = f"""
-<nav class="crumb"><a href="../">トップ</a> › {e(cat['name'])}</nav>
-<h1>{e(cat['name'])}の{per}価格ランキング</h1>
-{updated_html}
-{summary_sentence(cat['name'], items, data.get('all_unit_prices', []), cat['unit'])}
-{sub_nav(None)}
-<section><h2>ランキング</h2>{listing}</section>
-<section class="trend"><h2>最安単価の推移</h2><p>{trend_sentence(hist, u)}</p>{sparkline(hist)}</section>
-<section class="guide"><h2>{e(cat['name'])}の選び方</h2><p>{e(cat['guide'])}</p></section>
-<p class="method">{M['name']}で販売中の{e(cat['name'])}を、送料無料の商品に絞って{per}の価格が安い順に並べています。</p>
-<p class="method">※ 商品名から容量を自動で読み取って計算しているため、容量を判別できない商品や「選べる」タイプの商品は対象外です。「中央値より○%安い」は、比較した全商品の単価の中央値との比較です。</p>
-{related.replace("{up}", "../")}
+{band(crumb, f"{cat['name']}の{per}価格ランキング", items, len(all_prices))}
+{tabs(None)}
+<h2 class="list-head">単価の安い順</h2>
+{listing}
+{notes(cat['name'], items, all_prices, hist)}
+{related("../")}
 """
         desc = f"{M['name']}の{cat['name']}を{per}の価格で比較。送料無料の商品を単価の安い順に毎日自動更新。"
         jsonld = [ld_breadcrumb([("トップ", "/"), (cat["name"], cat_path)], base)]
         if items:
             jsonld.append(ld_itemlist(items, base, cat_path))
-        write(cat_path, layout(site, title, body, cat_path, desc, jsonld))
+        write(cat_path, layout(site, title, body, cat_path, desc, jsonld, theme))
 
         pool_total += data.get("pool_size", 0)
         sitemap_groups.append(
-            f'<h2><a href="../{cat["slug"]}/">{e(cat["name"])}</a></h2><ul class="sitemap">'
-            + "".join(f'<li><a href="../{cat["slug"]}/{x["slug"]}/">{e(cat["name"])} {e(x["name"])}</a></li>' for x in live_subs)
-            + "</ul>"
+            f'<section class="cat-{cat["slug"]}"><h2><a href="../{cat["slug"]}/">{e(cat["name"])}</a></h2><ul class="sitemap">'
+            + "".join(f'<li><a href="../{cat["slug"]}/{x["slug"]}/">{e(x["name"])}</a></li>' for x in live_subs)
+            + "</ul></section>"
         )
         top = items[0] if items else None
-        best = (
-            f'<a class="card-img" href="{cat["slug"]}/">'
-            + (f'<img src="{e(top["image"])}" alt="" loading="lazy" width="96" height="96">' if top["image"] else "")
-            + f'<span><span class="muted small">本日の単価No.1</span><br><strong class="best">{top["unit_price"]:,.0f}円</strong>/{u}'
-            + (f'<br>{badge(top["unit_price"], median)}' if median else "")
-            + f'</span></a><p class="muted small clamp">{e(top["name"][:60])}</p>'
-            if top
-            else '<p class="muted">準備中</p>'
-        )
-        sublinks = "".join(f'<li><a href="{cat["slug"]}/{s["slug"]}/">{e(s["name"])}</a></li>' for s in live_subs)
-        cards.append(
-            f'<div class="card"><h2><a href="{cat["slug"]}/">{e(cat["name"])}</a></h2>{best}'
-            f'{"<ul class=sublinks>" + sublinks + "</ul>" if sublinks else ""}'
-            f'<a class="more" href="{cat["slug"]}/">ランキングを見る →</a></div>'
-        )
+        if top:
+            img = f'<img src="{e(top["image"])}" alt="" loading="lazy" width="120" height="120">' if top["image"] else ""
+            cards.append(
+                f'<li class="cell cat-{cat["slug"]}"><a href="{cat["slug"]}/">'
+                f'<span class="cell-name">{e(cat["name"])}</span>'
+                f'<span class="cell-img">{img}</span>'
+                f'<span class="slot on"><span class="slot-label">最安 {per}</span>'
+                f'<span class="slot-num">{top["unit_price"]:,.0f}<small>円</small></span></span>'
+                f'<span class="cell-note">{e(top["name"][:40])}</span>'
+                f'{badge(top["unit_price"], median)}'
+                f'</a></li>'
+            )
+        else:
+            cards.append(f'<li class="cell cat-{cat["slug"]}"><a href="{cat["slug"]}/"><span class="cell-name">{e(cat["name"])}</span>'
+                         f'<span class="cell-note">データを準備中です</span></a></li>')
 
+    stat = f'<p class="lede-facts">{len(cards)}カテゴリ・{pool_total:,}商品を毎朝更新</p>' if pool_total else ""
     index_body = f"""
-<section class="hero">
-  <h1>{e(site['name'])}</h1>
-  <p>同じ商品でも、容量やセット数が違うと本当に安いのはどれか分かりにくいもの。
-  {e(site['name'])}は{M['name']}の商品を<strong>1kgあたり・1Lあたりの価格</strong>に換算し、送料無料の商品だけで毎日ランキングにしています。</p>
+<section class="lede">
+  <h1>送料無料の商品を、<br>1kg・1Lあたりの値段で比べる。</h1>
+  {stat}
 </section>
-{f'<p class="stat">{len(cards)}カテゴリ・送料無料の{pool_total:,}商品を毎日比較しています。</p>' if pool_total else ""}
-<div class="cards">{''.join(cards)}</div>
-<p class="more-links"><a href="sitemap/">すべてのランキング一覧（サイトマップ）→</a></p>
+<ul class="catalog">{''.join(cards)}</ul>
+<p class="to-sitemap"><a href="sitemap/">すべてのランキング一覧</a></p>
 """
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"], **({"url": base + "/"} if base else {})}
     write("/", layout(site, f"{site['name']}｜{site['tagline']}", index_body, "/", site["tagline"], [web]))

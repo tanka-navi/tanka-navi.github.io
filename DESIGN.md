@@ -1,0 +1,89 @@
+---
+name: 単価ナビ
+description: 送料無料の商品を1kg・1Lあたりの値段で比べる、注文カタログ風の比較サイト
+colors:
+  ink: "#17201c"
+  muted: "#545e59"
+  line: "#d5dbd6"
+  paper: "#ffffff"
+  ground: "#eef2ee"
+  shell-green: "#0f5a43"
+  action-press: "#0a4433"
+  good-green: "#0b6b3f"
+  good-soft: "#e1f2e8"
+  focus-amber: "#e8a317"
+  cat-rice: "#8a580c"
+  cat-water: "#1c60a3"
+  cat-sparkling: "#0a7471"
+  cat-pasta: "#b0380d"
+  cat-coffee: "#5c3920"
+  cat-protein: "#6a3aa8"
+typography:
+  body:
+    fontFamily: "Hiragino Sans, Noto Sans JP, Yu Gothic, Meiryo, sans-serif"
+    fontSize: 16px
+    lineHeight: 1.65
+  number:
+    fontFamily: "Barlow Condensed"
+    fontWeight: 800
+  small:
+    fontSize: 12px
+rounded:
+  none: 0px
+spacing:
+  gutter: 16px
+  content: 960px
+components:
+  button-primary:
+    backgroundColor: "{colors.shell-green}"
+    textColor: "{colors.paper}"
+    height: 46px
+  slot-first:
+    backgroundColor: "{colors.cat-rice}"
+    textColor: "{colors.paper}"
+---
+
+# Design System: 単価ナビ
+
+## Overview
+生協の注文カタログが手本。白い紙面に、深緑のサイト帯とカテゴリごとの色帯を置く。単価は注文書の「記入欄」（枠で囲んだ箱）に入れ、1位だけ箱を塗りつぶす。Operate モード：一目で比べて購入ボタンを押せることを最優先にし、装飾はしない。
+
+## Colors
+### Primary
+- **shell-green** はサイトヘッダーと購入ボタンの色。ボタンはこの1色に固定する。
+### Tertiary（カテゴリ色）
+- 各カテゴリの帯（band）、1位の記入欄、順位数字、ほかのカテゴリの四角マーカーに使う。`body.cat-*` で `--cat` / `--cat-soft` を切り替える。
+### Neutral
+- ground（背景）、paper（行カード）、line（罫線）、muted（補足文字）。
+### Named Rules
+- **購入ボタンは常に緑**：カテゴリ色はボタンに使わない。
+- **安さの印は good-green だけ**：「中央値より○%安い」のバッジ専用。
+
+## Typography
+- 本文は日本語ゴシックのシステムフォント（外部CDNなし）。数字だけ Barlow Condensed（latin のみ自前配信）。
+### Hierarchy
+- h1：帯の中で 1.45–1.75rem。単価の数字は記入欄内で最大。補足文字は 12px 以上（.75rem 以下は使わない）。
+- 見出しと商品名は `word-break: auto-phrase` で文節改行。
+
+## Layout
+- 最大幅 960px、左右 16px。商品行はモバイルで「順位｜画像｜名前」→「記入欄＋合計」→「ボタン」の3段、760px 以上で5列（48/96/1fr/168/236px）。
+- スマホの最初の画面に1位の行とボタンが見えること。
+
+## Elevation & Depth
+- 影は使わない。区切りは 1px の罫線と背景色の差だけ。
+
+## Shapes
+- 角丸なし（カタログの罫線表）。
+
+## Components
+- **band**：カテゴリ色の帯。パンくず・h1・facts（最安／中央値／比較／更新）。
+- **tabs**：サブランキングへのタブ。現在地は aria-current と下線。
+- **item**：順位・画像・名前・メタ・記入欄（slot）・合計とバッジ・ボタン。
+- **fold**：選び方とランキング説明は details で畳む（文字を減らす）。
+- **catalog**：トップのカテゴリカード。2列、デスクトップは3列。
+
+## Do's and Don'ts
+- Do：PR表記、rel="nofollow sponsored noopener"、Yahoo!クレジットは必ずそのまま残す。
+- Do：押下時 scale(.97)、prefers-reduced-motion を尊重。
+- Don't：根拠のない数字や「おすすめNo.1」などの表現を足さない。
+- Don't：外部CDN・重いWebフォント・ダークモード切替を足さない。
