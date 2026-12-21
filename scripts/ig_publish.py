@@ -20,13 +20,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 POSTED = ROOT / "data/ig_posted.json"
-API = "https://graph.instagram.com/" + os.environ.get("IG_API_VERSION", "v23.0")
+VER = os.environ.get("IG_API_VERSION", "v23.0")
+
+
+def _api() -> str:
+    """トークンの形式でホストを選ぶ。IG… は Instagramログイン、EAA… は Facebookログイン（Graph API）。"""
+    t = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+    host = "graph.facebook.com" if t.startswith("EAA") else "graph.instagram.com"
+    return f"https://{host}/{VER}"
 
 
 def _call(method: str, path: str, params: dict) -> dict:
     token = os.environ["IG_ACCESS_TOKEN"].strip()
     data = urllib.parse.urlencode({**params, "access_token": token}).encode()
-    url = f"{API}/{path}"
+    url = f"{_api()}/{path}"
     if method == "GET":
         req = urllib.request.Request(url + "?" + data.decode())
     else:
@@ -56,6 +63,16 @@ def check() -> int:
     kind = ("Instagramログイン用（IG…）" if t.startswith("IG") else
             "Facebookログイン用（EAA…）" if t.startswith("EAA") else "どちらでもない形式")
     print(f"instagram check: トークンの形式 = {kind} / 長さ {len(t)} 文字 / 前後の空白・改行 {'あり' if t != os.environ['IG_ACCESS_TOKEN'] else 'なし'}")
+    if t.startswith("EAA"):
+        perms = _call("GET", "me/permissions", {}).get("data", [])
+        granted = sorted(p["permission"] for p in perms if p.get("status") == "granted")
+        print(f"instagram check: 許可されている権限 = {', '.join(granted)}")
+        need = {"instagram_basic", "instagram_content_publish"}
+        if not need <= set(granted):
+            print(f"::warning::投稿に必要な権限が足りない可能性があります: {', '.join(sorted(need - set(granted)))}")
+        acct = _call("GET", os.environ["IG_USER_ID"].strip(), {"fields": "username"})
+        print(f"instagram check: IG_USER_ID のアカウント = @{acct.get('username')}（これが投稿先です）")
+        return 0
     me = _call("GET", "me", {"fields": "user_id,username,account_type"})
     ids = {str(me.get("user_id", "")), str(me.get("id", ""))} - {""}
     ok = os.environ["IG_USER_ID"].strip() in ids
