@@ -43,7 +43,9 @@ img { max-width: 100%; }
 .bar .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding-top: 12px; padding-bottom: 12px; }
 .logo { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.2rem; letter-spacing: .04em; }
 .tagline { color: var(--shell-soft); font-size: .78rem; }
-.pr-note { margin: 8px auto 10px; font-size: .78rem; line-height: 1.55; color: var(--muted); }
+.pr-mark { margin-left: auto; padding: 1px 9px; border: 1px solid #fff; color: #fff; font-size: .8rem; font-weight: 700; line-height: 1.6; }
+.pr-note { margin: 0 0 8px; color: var(--ink); }
+@media (min-width: 760px) { .bar .tagline { order: 1; } .pr-mark { order: 2; } .band { margin-top: 20px; } }
 
 /* カテゴリの色帯 */
 .band { background: var(--cat); color: #fff; margin: 0 -16px; padding: 14px 16px 16px; }

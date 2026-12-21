@@ -29,3 +29,4 @@
 | D22 | 2026-12-18 | バリューコマースのYahoo!ショッピング提携が完了。API の affiliate_id は `//ck.jp.ap.valuecommerce.com/servlet/referral?sid=…&pid=…&vc_url=` 形式で渡す（sid だけ、pid だけ、`sid=…&pid=…` は無効だったことを実際の実行で確認）。sid と pid は config に置く | 有効 | config/categories.json, scripts/fetch.py |
 | D23 | 2026-12-19 | Instagramは、毎日のデータから自動生成するカルーセル（5枚・数字と文字だけ）を毎日19:07に自動投稿することから始める。商品画像はSNSへの転載の可否を確認するまで使わない。AI音声のリールは第2段階（音声ソフトの規約を確認してから） | 有効 | scripts/ig_build.py, scripts/ig_publish.py, reference-scripts.md |
 | D24 | 2026-12-20 | デザイン用スキル（Emil Kowalski の skills、Impeccable、Taste Skill）を環境の起動時に自動で入れ（確認済みの版に固定）、週次PDCAのデザイン改善で使う。リポジトリのルール（クレジット表記・PR表記・根拠のない数値の禁止）を優先する | 有効 | .claude/skills/tanka-pdca/SKILL.md |
+| D25 | 2026-12-22 | 運営者の希望で、PR表記の文章を短くしてフッターに移した。ステマ規制（消費者庁Q&A: 広告だと明瞭に分かることが必要）のため、上部の帯に「PR・広告」の印を必ず残す。両方あることを check_site.mjs で確認する |

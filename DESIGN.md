@@ -83,7 +83,7 @@ components:
 - **catalog**：トップのカテゴリカード。2列、デスクトップは3列。
 
 ## Do's and Don'ts
-- Do：PR表記、rel="nofollow sponsored noopener"、Yahoo!クレジットは必ずそのまま残す。
+- Do：PR表記（上部の帯の中の「PR・広告」の印と、フッターの1文の両方）、rel="nofollow sponsored noopener"、Yahoo!クレジットは必ずそのまま残す。
 - Do：押下時 scale(.97)、prefers-reduced-motion を尊重。
 - Don't：根拠のない数字や「おすすめNo.1」などの表現を足さない。
 - Don't：外部CDN・重いWebフォント・ダークモード切替を足さない。

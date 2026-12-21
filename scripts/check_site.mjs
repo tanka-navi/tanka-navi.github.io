@@ -47,7 +47,10 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
 
     const info = await page.evaluate(() => ({
       title: document.title,
-      pr: !!document.querySelector(".pr-note") && document.querySelector(".pr-note").textContent.includes("PR"),
+      pr: [".bar .pr-mark", ".site-footer .pr-note"].every((s) => {
+        const el = document.querySelector(s);
+        return el && el.textContent.includes("PR") && el.getClientRects().length > 0;
+      }),
       credit: !!document.querySelector(".credit a[href]"),
       overflow: document.documentElement.scrollWidth > window.innerWidth + 1,
       internal: [...document.querySelectorAll("a[href]")]
@@ -57,7 +60,7 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
         .map((a) => ({ href: a.href, rel: a.rel })),
     }));
     if (!info.title) problems.push(`${path}: title がありません`);
-    if (!info.pr) problems.push(`${path}: PR表記がありません`);
+    if (!info.pr) problems.push(`${path}: PR表記（上部の印とフッターの文）がありません`);
     if (!info.credit) problems.push(`${path}: APIのクレジット表記がありません`);
     if (info.overflow) problems.push(`[${vp.name}] ${path}: 横にはみ出しています`);
     for (const x of info.external) {

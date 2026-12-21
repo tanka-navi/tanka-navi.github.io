@@ -132,13 +132,14 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 <body{f' class="cat-{theme}"' if theme else ""}>
 <header class="bar"><div class="wrap">
   <a class="logo" href="{rel or './'}">{e(site['name'])}</a>
+  <span class="pr-mark">PR・広告</span>
   <span class="tagline">送料無料の商品を、1kg・1Lあたりの値段で毎日比較</span>
 </div></header>
-<p class="pr-note wrap">【PR】当サイトは{M['affiliate']}を利用しており、リンク経由で商品が購入されると運営者に報酬が支払われます。</p>
 <main class="wrap">
 {body}
 </main>
 <footer class="site-footer wrap">
+  <p class="pr-note">【PR】このサイトはアフィリエイト広告を利用しています。</p>
   <p>価格・在庫・ポイント倍率は更新時点のものです。購入前に必ず販売ページでご確認ください。</p>
   <nav class="foot-cats" aria-label="カテゴリ">{"".join(f'<a href="{rel}{slug}/">{e(name)}</a>' for name, slug in NAV)}</nav>
   <p><a href="{rel}sitemap/">サイトマップ</a> ／ <a href="{rel}about/">運営者情報・免責事項</a> ／ <a href="{rel}privacy/">プライバシーポリシー</a></p>
