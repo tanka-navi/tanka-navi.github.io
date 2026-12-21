@@ -9,7 +9,6 @@
 """
 from __future__ import annotations
 
-import hashlib
 import json
 import os
 import sys
@@ -61,6 +60,20 @@ def _upload(uri: str, body: bytes) -> None:
         raise RuntimeError(f"動画のアップロード {e.code}: {e.read().decode('utf-8', 'replace').replace(token, '***')[:500]}") from None
 
 
+def _fetch(url: str) -> bytes:
+    """公開サイトから取得する。一時的な 5xx や通信エラーは少し待って取り直す。"""
+    for wait in (5, 15, 30, 60, None):
+        try:
+            with urllib.request.urlopen(f"{url}?t={int(time.time())}", timeout=60) as r:
+                return r.read()
+        except urllib.error.URLError as e:
+            code = getattr(e, "code", 599)
+            if code < 500 or wait is None:
+                raise RuntimeError(f"公開サイトから取得できません（{code}）: {url}") from None
+            print(f"instagram: 公開サイトが一時的に応答しないため、{wait}秒待ちます（{code}）")
+            time.sleep(wait)
+
+
 def _wait_finished(container_id: str) -> None:
     for _ in range(30):
         info = _call("GET", container_id, {"fields": "status_code,status"})
@@ -109,8 +122,7 @@ def check() -> int:
 def post_reel() -> int:
     """site/ig/reel.json の動画をリールとして投稿する。今日の動画がなければ失敗にして気づけるようにする。"""
     base = os.environ.get("SITE_URL", "").rstrip("/")
-    with urllib.request.urlopen(f"{base}/ig/reel.json?t={int(time.time())}", timeout=30) as r:
-        meta = json.load(r)
+    meta = json.loads(_fetch(f"{base}/ig/reel.json"))
     today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 9 * 3600))
     key = f"{meta['date']}-reel"
     posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
@@ -121,9 +133,8 @@ def post_reel() -> int:
         raise RuntimeError(f"今日（{today}）の動画がありません。最後に作られたのは {meta['date']} です")
     user = os.environ["IG_USER_ID"].strip()
     # 動画はURLで渡さず直接送る（URL渡しは 2207076 で失敗した。公開サイト側の一時保存の影響も受けない）
-    with urllib.request.urlopen(f"{meta['video']}?t={int(time.time())}", timeout=60) as r:
-        video = r.read()
-        print(f"instagram: 動画 {len(video):,} バイト / {r.headers.get('Content-Type')} / sha256 {hashlib.sha256(video).hexdigest()[:12]}")
+    video = _fetch(meta["video"])
+    print(f"instagram: 動画 {len(video):,} バイト")
     made = _call("POST", f"{user}/media", {"media_type": "REELS", "upload_type": "resumable",
                                            "caption": meta["caption"], "share_to_feed": "true"})
     box = made["id"]
@@ -149,8 +160,7 @@ def main() -> int:
     if "--reel" in sys.argv:
         return post_reel()
     base = os.environ.get("SITE_URL", "").rstrip("/")
-    with urllib.request.urlopen(f"{base}/ig/latest.json?t={int(time.time())}", timeout=30) as r:
-        meta = json.load(r)
+    meta = json.loads(_fetch(f"{base}/ig/latest.json"))
     posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
     if meta["date"] in posted:
         print(f"instagram: {meta['date']} は投稿済みのためスキップ")
