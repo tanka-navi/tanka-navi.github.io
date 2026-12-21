@@ -34,3 +34,20 @@ def test_rotation_changes_daily():
     cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
     d = dt.date(2026, 12, 19)
     assert pick_category(cats, d) != pick_category(cats, d + dt.timedelta(days=1))
+
+
+def test_reel_script_uses_only_real_numbers():
+    import importlib.util
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location("reel_build", Path(__file__).resolve().parents[1] / "scripts/reel/build.py")
+    reel = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(reel)
+    items = [{"unit_price": p, "total": 10000, "price": p * 10, "shop": "店"} for p in (200, 300, 350)]
+    cat = {"slug": "rice", "name": "お米", "unit": "weight"}
+    data = {"items": items, "all_unit_prices": [200, 300, 350, 400, 500, 600, 700], "updated": "2026-12-22T05:00:00+09:00"}
+    r = reel.make_script(cat, data)
+    assert (r["count"], r["median"], r["off"]) == (7, 400, 50)
+    assert [t["price"] for t in r["top"]] == [200, 300, 350]
+    assert r["credit"].startswith("VOICEVOX:")
+    assert "おこめ" in r["lines"][0]["say"]
+    assert reel.make_script(cat, {**data, "items": items[:2]}) is None

@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
+@font-face{font-family:Num;font-weight:800;src:url("../../static/fonts/barlow-condensed-800-latin.woff2")}
+*{box-sizing:border-box;margin:0}
+:root{--cat:#8a580c;--shell:#0f5a43;--ink:#17201c;--muted:#545e59;--line:#d5dbd6;--ground:#eef2ee;--good:#0b6b3f}
+.water{--cat:#1c60a3}.sparkling{--cat:#0a7471}.pasta{--cat:#b0380d}.coffee{--cat:#5c3920}.protein{--cat:#6a3aa8}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--ground);color:var(--ink);font-family:"Noto Sans CJK JP","Noto Sans JP",sans-serif;font-weight:700;position:relative}
+/* Instagramの操作ボタンが重なる上220px・下400px・右110pxには大事なものを置かない */
+.n{font-family:Num;font-weight:800;line-height:.9;font-variant-numeric:tabular-nums}
+.head{position:absolute;inset:0 0 auto;height:330px;background:var(--shell);color:#fff;padding:226px 90px 0;display:flex;justify-content:space-between;align-items:flex-start;font-size:46px;line-height:60px}
+.head .pr{font-size:34px;border:3px solid #fff;padding:0 18px;line-height:52px;margin-right:30px}
+.scene{position:absolute;left:0;right:0;top:330px;height:900px;opacity:0}
+.sub{position:absolute;left:90px;right:120px;top:1262px;height:190px;display:flex;align-items:center;justify-content:center;text-align:center;white-space:pre-line;font-size:50px;line-height:1.45}
+.foot{position:absolute;left:90px;right:120px;top:1472px;font-size:27px;line-height:1.5;color:var(--muted);font-weight:400;text-align:center}
+#hook{height:1590px;background:var(--cat);color:#fff;padding:220px 90px}
+#hook h1{font-size:150px;line-height:1.28;letter-spacing:-2px}
+.slot{background:#fff;color:var(--cat);display:inline-flex;align-items:baseline;justify-content:center;gap:12px;overflow:hidden}
+#hook .slot{margin-top:60px;width:840px;height:330px;align-items:center;font-size:90px}
+#hook .slot .n{font-size:300px;color:var(--cat)}
+#count{padding:120px 90px;text-align:center}
+#count p{font-size:64px}#count .n{font-size:430px;color:var(--cat);margin:50px 0 20px}
+#rank{padding:56px 90px 0}
+#rank h2{font-size:50px;margin-bottom:28px;color:var(--muted)}
+.row{background:#fff;border:3px solid var(--line);display:grid;grid-template-columns:120px 1fr 380px;align-items:center;height:206px;margin-bottom:22px;padding:0 0 0 34px}
+.row .r{font-size:130px;color:var(--ink)}.row .m{font-size:42px;line-height:1.4}.row .m small{display:block;font-size:28px;font-weight:400;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:350px}
+.row .slot{height:100%;width:380px;border-left:3px solid var(--line);font-size:52px;color:var(--ink);align-items:center}.row .slot .n{font-size:150px}
+.row.first{height:270px}.row.first .r{color:var(--cat);font-size:170px}.row.first .slot{background:var(--cat);color:#fff}.row.first .slot .n{font-size:176px}
+#bar{padding:80px 90px}
+.b{margin-bottom:56px}.b p{font-size:44px;margin-bottom:16px}.b .t{height:170px;display:flex;align-items:center;gap:26px}
+.b .f{height:100%;transform-origin:left;background:#a9b3ad}.b.lo .f{background:var(--cat)}
+.b .v{font-size:46px;white-space:nowrap;position:absolute}.b .v .n{font-size:130px}
+.off{display:inline-block;background:var(--good);color:#fff;font-size:76px;padding:14px 40px}.off .n{font-size:150px;margin:0 6px}
+#cta{height:1590px;background:var(--shell);color:#fff;padding:150px 90px;text-align:center}
+#cta h1{font-size:170px;line-height:1.2}#cta p{font-size:56px;margin-top:40px;line-height:1.5}
+#cta .slot{color:var(--shell);font-size:62px;width:840px;height:200px;align-items:center;margin-top:60px}
+#cta small{display:block;margin-top:70px;font-size:32px;line-height:1.7;font-weight:400}
+</style></head><body>
+<div class="scene" id="count"><p>送料無料の</p><div class="n" id="cn"></div><p id="cp"></p></div>
+<div class="scene" id="rank"><h2 id="rh"></h2><div id="rows"></div></div>
+<div class="scene" id="bar"><div class="b"><p>真ん中の値段（中央値）</p><div class="t"><div class="f" id="fm"></div><div class="v" id="vm"></div></div></div>
+<div class="b lo"><p>いちばん安い値段</p><div class="t"><div class="f" id="fl"></div><div class="v" id="vl"></div></div></div><div style="text-align:center"><div class="off" id="off"></div></div></div>
+<div class="scene" id="hook"><h1 id="ht"></h1><div class="slot"><span class="n" id="hq">?</span>円</div></div>
+<div class="scene" id="cta"><h1>単価ナビ</h1><p>毎朝更新の<br>単価ランキング</p><div class="slot">プロフィールのリンクから</div><small id="cs"></small></div>
+<div class="head" id="head"><span>単価ナビ</span><span class="pr">PR</span></div>
+<div class="sub" id="sub"></div><div class="foot" id="foot"></div>
+<script>
+const $=i=>document.getElementById(i),c01=x=>Math.max(0,Math.min(1,x)),out=x=>1-Math.pow(1-c01(x),4);
+const yen=n=>n.toLocaleString('ja-JP');let R,S={};
+function init(r){R=r;document.body.className=r.category;r.lines.forEach(l=>S[l.scene]=l);
+ const nm=r.name.replace('豆・粉','');
+ $('ht').innerHTML=`${nm}、<br>1${r.unit}いくらで<br>買ってる？`;if(nm.length>5)$('ht').style.fontSize='118px';
+ $('cp').textContent=`商品を${r.per}で比較`;$('rh').textContent=`${nm}・${r.per}の安い順`;
+ r.top.forEach((x,i)=>{const d=document.createElement('div');d.className='row'+(i?'':' first');d.id='row'+(i+1);
+  d.innerHTML=`<span class="n r">${i+1}</span><span class="m">${x.total}で${yen(x.pay)}円<small></small></span><span class="slot"><span class="n" id="p${i+1}"></span>円</span>`;d.querySelector('small').textContent=x.shop;$('rows').append(d)});
+ const w=870;$('fm').style.width=w+'px';$('fl').style.width=w*r.top[0].price/r.median+'px';
+ $('off').innerHTML=`<span class="n">${r.off}</span>%安い`;
+ $('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品で計算<br>音声：${r.credit}`;
+ $('cs').innerHTML=`${r.date}時点の価格です。<br>購入前に販売ページで確認してください。<br>リンク先で購入されると、<br>運営者に報酬が支払われることがあります。<br>音声：${r.credit}`;}
+function show(id,a,y=0){$(id).style.opacity=a;$(id).style.transform=`translateY(${y}px)`}
+function render(t){
+ const at=k=>t-S[k].start+.12, g=(a,b)=>t>=S[a].start-.12&&(!b||t<S[b].start-.12)?1:0;
+ show('hook',t<S.count.start-.12?1:0);show('count',g('count','r3'));show('rank',g('r3','bar'));show('bar',g('bar','cta'));show('cta',g('cta'));
+ // 1枚目は最初のコマから読める状態にする（表紙になるため）。「?」だけが動く
+ $('hq').style.transform=`translateY(${Math.sin(t*5)*10}px)`;
+ $('cn').textContent=yen(Math.round(R.count*out(at('count')/.9)));
+ [3,2,1].forEach(i=>{const p=out(at('r'+i)/.35),el=$('row'+i);el.style.opacity=p;el.style.transform=`translateX(${(1-p)*90}px)`;
+  const delay=i==1?.75:.3;$('p'+i).textContent=yen(Math.round(R.top[i-1].price*(1+(1-out((at('r'+i)-delay*.3)/ (i==1?1.1:.6)))*.6)))});
+ const b=at('bar');$('fm').style.transform=`scaleX(${out(b/.6)})`;$('fl').style.transform=`scaleX(${out((b-.35)/.6)})`;
+ $('vm').innerHTML=`<span class="n">${yen(R.median)}</span>円`;$('vl').innerHTML=`<span class="n">${yen(R.top[0].price)}</span>円`;
+ $('vm').style.cssText=`left:120px;opacity:${out((b-.2)/.4)}`;$('vl').style.cssText=`left:120px;color:#fff;opacity:${out((b-.55)/.4)}`;
+ const o=out((b-1.0)/.3);$('off').style.opacity=o;$('off').style.transform=`scale(${.9+.1*o})`;
+ const l=[...R.lines].reverse().find(l=>t>=l.start-.12)||R.lines[0],big=l.scene=='hook'||l.scene=='cta';
+ $('sub').textContent=big?'':l.sub;$('foot').style.opacity=big?0:1;}
+</script></body></html>

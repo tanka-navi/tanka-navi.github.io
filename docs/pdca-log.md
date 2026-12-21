@@ -84,3 +84,7 @@
 - 残り: バリューコマースのURL変更審査、Search Console への新URL登録、旧URL（masapi0813.github.io/tanka-navi/）からの転送ページ。
 - 運営者の報告（2026-12-22）: バリューコマースにURL変更を申請済み（審査待ち）。Search Console に新URLを登録済み。旧URLの転送ページは作らない（まだ訪問者がいないため）。
 - Do: Instagram のアイコンとプロフィール文を作成（docs/brand/）。変更は運営者がアプリで行う。
+
+## 2026-12-22 リール動画の見本
+- Do: scripts/reel/（台本＋AI音声 → 映像 → mp4）を作成し、お米で見本を1本作成（約23秒、1080x1920）。自動投稿にはまだ組み込んでいない（運営者の確認待ち）。
+- 音声: VOICEVOX 春日部つむぎ。VOICEVOX 公式GitHubの利用規約で「クレジット表記すれば商用可」を確認。キャラクター側の詳細規約（tsumugi-official.studio.site/rule）は [要確認]（この環境から開けない）。
