@@ -51,3 +51,5 @@ def test_reel_script_uses_only_real_numbers():
     assert r["credit"].startswith("VOICEVOX:")
     assert "おこめ" in r["lines"][0]["say"]
     assert reel.make_script(cat, {**data, "items": items[:2]}) is None
+    tie = [{"unit_price": p, "total": 10000, "price": 1000, "shop": "店"} for p in (75.6, 75.6, 76.4, 80, 90)]
+    assert [t["price"] for t in reel.make_script(cat, {**data, "items": tie})["top"]] == [76, 80, 90]

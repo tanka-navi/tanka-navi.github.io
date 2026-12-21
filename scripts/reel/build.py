@@ -4,7 +4,7 @@
   続けて node scripts/reel/render.mjs <出力フォルダ> で動画（reel.mp4）になる。
 環境変数 VV_DIR: VOICEVOX CORE の置き場所（ort/, dic/, vvm/0.vvm）。voicevox_core が必要。
 ルール: 数値はすべて data/ の実データ（D08）。PR表記を常に表示。商品画像は使わない。
-音声のクレジット「VOICEVOX:春日部つむぎ」を、動画とキャプションの両方に必ず書く（音声モデル利用規約）。
+音声のクレジット「VOICEVOX:ずんだもん」を、動画とキャプションの両方に必ず書く（音声モデル利用規約）。
 """
 from __future__ import annotations
 
@@ -22,8 +22,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from build import JST, ROOT, UNIT_LABEL, fmt_total  # noqa: E402
 
-STYLE_ID = 8
-CREDIT = "VOICEVOX:春日部つむぎ"
+STYLE_ID = 3
+CREDIT = "VOICEVOX:ずんだもん"
 RATE = 48000
 READING = {"お米": "おこめ", "コーヒー豆・粉": "コーヒー"}  # 音声ソフトが読み間違える名前（お米→オベエ）
 SPOKEN = {"weight": "いちキロ", "volume": "いちリットル"}
@@ -32,6 +32,10 @@ SPOKEN = {"weight": "いちキロ", "volume": "いちリットル"}
 def make_script(cat: dict, data: dict) -> dict | None:
     """台本と画面に出す数値。比較にならない日は None（作らない）。"""
     items, prices = data.get("items") or [], data.get("all_unit_prices") or []
+    best: dict[int, dict] = {}  # 同じ値段の店が並ぶ日があるため、値段ごとに1件にして「安い値段の上位3つ」を出す
+    for i in items:
+        best.setdefault(round(i["unit_price"]), i)
+    items = [best[p] for p in sorted(best)[:3]]
     if len(items) < 3 or len(prices) < 5:
         return None
     unit, per = UNIT_LABEL[cat["unit"]]
@@ -51,8 +55,8 @@ def make_script(cat: dict, data: dict) -> dict | None:
         ("r3", f"3位、{top[2]['price']}円。", f"3位は {top[2]['price']:,}円"),
         ("r2", f"2位、{top[1]['price']}円。", f"2位は {top[1]['price']:,}円"),
         ("r1", f"いちばん安かったのは、{top[0]['price']}円！", f"いちばん安かったのは {top[0]['price']:,}円"),
-        ("bar", f"真ん中の値段より、{off}パーセント安い計算です。", f"真ん中の値段 {med:,}円より\n{off}%安い計算です"),
-        ("cta", "続きは、プロフィールのリンクから見てね。", "続きはプロフィールの\nリンクから"),
+        ("bar", f"真ん中の値段より、{off}パーセント安い計算なのだ。", f"真ん中の値段 {med:,}円より\n{off}%安い計算です"),
+        ("cta", "続きは、プロフィールのリンクから見てほしいのだ。", "続きはプロフィールの\nリンクから"),
     ]
     return {"category": cat["slug"], "name": name, "unit": unit, "per": per, "count": n, "median": med, "off": off,
             "top": top, "date": f"{updated.month}月{updated.day}日", "credit": CREDIT,
@@ -99,7 +103,7 @@ def main() -> int:
     marks = []
     for ln in reel["lines"]:
         q = syn.create_audio_query(ln["say"], STYLE_ID)
-        q.speed_scale, q.intonation_scale = 1.2, 1.15
+        q.speed_scale, q.intonation_scale = 1.38, 1.15
         q.output_sampling_rate, q.output_stereo = RATE, False
         q.pre_phoneme_length = q.post_phoneme_length = 0.05
         ln["start"] = round(len(track) / RATE, 3)
