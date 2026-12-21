@@ -18,7 +18,7 @@ description: 単価ナビ（楽天アフィリエイトの単価比較サイト�
 - `python -m pytest -q`、`python scripts/build.py`、`node scripts/check_site.mjs` がすべて通らない変更は push しない。
 
 ## 1. Check（現状を測る）
-1. `gh run list -R masapi0813/tanka-navi --limit 14` で直近の自動実行を確認する。失敗があれば `gh run view <id> --log-failed` で原因を調べる。
+1. `gh run list -R tanka-navi/tanka-navi.github.io --limit 14` で直近の自動実行を確認する。失敗があれば `gh run view <id> --log-failed` で原因を調べる。
 2. `data/stats.json` の直近7日分を読み、カテゴリごとに次の値を表にまとめる。
    - 取得数（fetched）、ランキング掲載数（ranked）
    - 読み取り失敗率（unparsed / fetched）、送料別による除外数（postage）、NGワードによる除外数（ng）

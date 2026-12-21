@@ -78,3 +78,7 @@
 - SNSからの集客：運営者がバリューコマースで確認し「認められている」との報告（2026-12-22、該当箇所の原文は未確認）。
 - URL変更：運営者がGitHubの無料組織を作成。バリューコマースは「変更申請URL」に新URLを入れるとサイト審査が行われ、結果はメールで届く（運営者が画面の説明を転記）。
 - Do: SITE_URL をリポジトリ名から自動で決めるようにした（<組織名>.github.io にも対応）。
+
+## 2026-12-22 サイトの引っ越し
+- Do: リポジトリを `tanka-navi/tanka-navi.github.io` に移動。公開URLは https://tanka-navi.github.io/ 。Instagram の接続は移動後も有効（--check で確認）。
+- 残り: バリューコマースのURL変更審査、Search Console への新URL登録、旧URL（masapi0813.github.io/tanka-navi/）からの転送ページ。

@@ -28,7 +28,7 @@ GitHub Actions が毎日、販売先の公式APIで商品を取得し、GitHub P
    - 任意: `YAHOO_VC_AFFILIATE_ID` を登録すると、設定ファイルの値より優先される（形式は `//ck.jp.ap.valuecommerce.com/servlet/referral?sid=…&pid=…&vc_url=`）。
 4. **Actions** タブで「毎日更新して公開」を **Run workflow** で実行する。
 
-公開URL: https://masapi0813.github.io/tanka-navi/
+公開URL: https://tanka-navi.github.io/
 
 ## 開発
 
@@ -44,7 +44,7 @@ npm install && node scripts/check_site.mjs --screenshots shots   # 表示チェ�
 毎日19:07（日本時間）に「Instagramに投稿」ワークフローが、これを Instagram に投稿します。
 
 運営者の準備（1回だけ）:
-1. Instagram のアカウントをプロアカウント（クリエイターまたはビジネス）にする。プロフィールのリンクに `https://masapi0813.github.io/tanka-navi/` を入れる。
+1. Instagram のアカウントをプロアカウント（クリエイターまたはビジネス）にする。プロフィールのリンクに `https://tanka-navi.github.io/` を入れる。
 2. [Meta for Developers](https://developers.facebook.com/) でアプリを作り、Instagram API（Instagramログイン）の設定画面で自分のアカウントを追加して、アクセストークンを発行する。
 3. GitHub の Secrets に `IG_USER_ID`（InstagramのユーザーID）と `IG_ACCESS_TOKEN`（アクセストークン）を登録する。
 
