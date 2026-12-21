@@ -68,3 +68,8 @@
 - Do: Impeccable（PRODUCT.md → 方向決め → 実装 → detect → DESIGN.md）で全ページを刷新。カテゴリ色の帯、単価の「記入欄」、購入ボタンを常時表示、説明文は折りたたみ、数字用フォントを自前配信。
 - Check: detect の指摘（小さすぎる文字・コントラスト不足）を修正し、残りはグラフSVGの誤検知1件のみ。pytest 39件・Playwright 47ページ OK。
 - Act: 次回はボタンのクリック数（ValueCommerceのクリック数）を刷新前と比べる。数値は未確認。
+
+## 2026-12-21 Instagram 初投稿
+- Do: IG_USER_ID / IG_ACCESS_TOKEN を登録してもらい、接続確認（--check）→ 試し投稿。投稿先 @tanka_navi、2026-12-22 分（コーヒー、5枚）を投稿。
+- Check: トークンは Facebookログイン用（EAA…）だったため、graph.facebook.com 経由にも対応させた。有効期限は API から取得できず未確認。
+- Act: 運営者にトークンの有効期限を確認してもらい、短期なら長期トークン（約60日）に延長して Secrets を差し替える。
