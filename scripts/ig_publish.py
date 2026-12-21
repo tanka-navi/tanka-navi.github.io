@@ -24,7 +24,7 @@ API = "https://graph.instagram.com/" + os.environ.get("IG_API_VERSION", "v23.0")
 
 
 def _call(method: str, path: str, params: dict) -> dict:
-    token = os.environ["IG_ACCESS_TOKEN"]
+    token = os.environ["IG_ACCESS_TOKEN"].strip()
     data = urllib.parse.urlencode({**params, "access_token": token}).encode()
     url = f"{API}/{path}"
     if method == "GET":
@@ -52,6 +52,10 @@ def _wait_finished(container_id: str) -> None:
 
 def check() -> int:
     """投稿せず、トークンが有効か・IG_USER_ID がトークンのアカウントと一致するかだけ確かめる。ID の値は表示しない。"""
+    t = os.environ["IG_ACCESS_TOKEN"].strip()
+    kind = ("Instagramログイン用（IG…）" if t.startswith("IG") else
+            "Facebookログイン用（EAA…）" if t.startswith("EAA") else "どちらでもない形式")
+    print(f"instagram check: トークンの形式 = {kind} / 長さ {len(t)} 文字 / 前後の空白・改行 {'あり' if t != os.environ['IG_ACCESS_TOKEN'] else 'なし'}")
     me = _call("GET", "me", {"fields": "user_id,username,account_type"})
     ids = {str(me.get("user_id", "")), str(me.get("id", ""))} - {""}
     ok = os.environ["IG_USER_ID"].strip() in ids
