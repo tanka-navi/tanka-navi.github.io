@@ -48,11 +48,12 @@ def _call(method: str, path: str, params: dict) -> dict:
 
 def _wait_finished(container_id: str) -> None:
     for _ in range(30):
-        status = _call("GET", container_id, {"fields": "status_code"}).get("status_code")
+        info = _call("GET", container_id, {"fields": "status_code,status"})
+        status = info.get("status_code")
         if status == "FINISHED":
             return
         if status in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"コンテナの処理に失敗しました: {status}")
+            raise RuntimeError(f"コンテナの処理に失敗しました: {status} / {info.get('status')}")
         time.sleep(10)
     raise RuntimeError("コンテナの処理が時間内に終わりませんでした")
 
