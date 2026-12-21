@@ -86,6 +86,8 @@ jobs:
       - name: リール動画を作る（火・木・土）
         continue-on-error: true  # 動画に失敗しても、サイトの更新は止めない
         timeout-minutes: 10
+        env:
+          SITE_URL: ${{ github.event.repository.name == format('{0}.github.io', github.repository_owner) && format('https://{0}.github.io', github.repository_owner) || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
         run: bash scripts/reel/daily.sh
 
       - uses: actions/configure-pages@v5

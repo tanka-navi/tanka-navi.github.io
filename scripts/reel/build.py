@@ -104,7 +104,9 @@ def publish(work: Path) -> int:
     d = OUT / "ig" / r["day"]
     d.mkdir(parents=True, exist_ok=True)
     shutil.copy(work / "reel.mp4", d / "reel.mp4")
-    base = os.environ.get("SITE_URL", "").rstrip("/")
+    base = os.environ["SITE_URL"].rstrip("/")  # 空だと動画のURLが壊れるので必須にする
+    if not base.startswith("https://"):
+        raise SystemExit("reel: SITE_URL が正しくありません")
     meta = {"date": r["day"], "category": r["category"], "caption": make_caption(r),
             "video": f"{base}/ig/{r['day']}/reel.mp4"}
     (OUT / "ig/reel.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
