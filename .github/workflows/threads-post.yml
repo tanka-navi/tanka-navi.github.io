@@ -1,0 +1,43 @@
+name: Threadsに投稿
+
+on:
+  schedule:
+    - cron: "13 3 * * *"  # 毎日 12:13（日本時間）
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "post=投稿する / check=投稿せず接続だけ確認"
+        default: post
+        type: choice
+        options: [post, check]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: threads-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 投稿する
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          SITE_URL: ${{ github.event.repository.name == format('{0}.github.io', github.repository_owner) && format('https://{0}.github.io', github.repository_owner) || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+        run: python scripts/threads_publish.py ${{ inputs.mode == 'check' && '--check' || '' }}
+      - name: 投稿記録をコミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/threads_posted.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Threads 投稿記録を更新"
+            git pull --rebase origin main
+            git push
+          fi

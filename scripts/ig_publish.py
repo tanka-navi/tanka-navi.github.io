@@ -9,6 +9,7 @@
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import sys
@@ -44,6 +45,20 @@ def _call(method: str, path: str, params: dict) -> dict:
     except urllib.error.HTTPError as e:
         detail = e.read().decode("utf-8", "replace").replace(token, "***")[:500]
         raise RuntimeError(f"Instagram API {e.code} ({path.split('/')[-1]}): {detail}") from None
+
+
+def _upload(uri: str, body: bytes) -> None:
+    if urllib.parse.urlparse(uri).hostname != "rupload.facebook.com":  # トークンを送る先を限定する
+        raise RuntimeError("想定外のアップロード先です")
+    token = os.environ["IG_ACCESS_TOKEN"].strip()
+    req = urllib.request.Request(uri, data=body, method="POST", headers={
+        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(body)),
+        "Content-Type": "application/octet-stream"})
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            print("instagram: アップロード結果", r.read().decode("utf-8", "replace").replace(token, "***")[:300])
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"動画のアップロード {e.code}: {e.read().decode('utf-8', 'replace').replace(token, '***')[:500]}") from None
 
 
 def _wait_finished(container_id: str) -> None:
@@ -105,8 +120,14 @@ def post_reel() -> int:
     if meta["date"] != today:
         raise RuntimeError(f"今日（{today}）の動画がありません。最後に作られたのは {meta['date']} です")
     user = os.environ["IG_USER_ID"].strip()
-    box = _call("POST", f"{user}/media", {"media_type": "REELS", "video_url": meta["video"],
-                                          "caption": meta["caption"], "share_to_feed": "true", "thumb_offset": "0"})["id"]
+    # 動画はURLで渡さず直接送る（URL渡しは 2207076 で失敗した。公開サイト側の一時保存の影響も受けない）
+    with urllib.request.urlopen(f"{meta['video']}?t={int(time.time())}", timeout=60) as r:
+        video = r.read()
+        print(f"instagram: 動画 {len(video):,} バイト / {r.headers.get('Content-Type')} / sha256 {hashlib.sha256(video).hexdigest()[:12]}")
+    made = _call("POST", f"{user}/media", {"media_type": "REELS", "upload_type": "resumable",
+                                           "caption": meta["caption"], "share_to_feed": "true"})
+    box = made["id"]
+    _upload(made.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{box}", video)
     _wait_finished(box)
     media_id = _call("POST", f"{user}/media_publish", {"creation_id": box})["id"]
     posted[key] = {"category": meta["category"], "media_id": media_id}
