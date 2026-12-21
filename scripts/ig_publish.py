@@ -90,12 +90,42 @@ def check() -> int:
     return 0
 
 
+def post_reel() -> int:
+    """site/ig/reel.json の動画をリールとして投稿する。今日の動画がなければ失敗にして気づけるようにする。"""
+    base = os.environ.get("SITE_URL", "").rstrip("/")
+    with urllib.request.urlopen(f"{base}/ig/reel.json?t={int(time.time())}", timeout=30) as r:
+        meta = json.load(r)
+    today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 9 * 3600))
+    key = f"{meta['date']}-reel"
+    posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
+    if key in posted:
+        print(f"instagram: {key} は投稿済みのためスキップ")
+        return 0
+    if meta["date"] != today:
+        raise RuntimeError(f"今日（{today}）の動画がありません。最後に作られたのは {meta['date']} です")
+    user = os.environ["IG_USER_ID"].strip()
+    box = _call("POST", f"{user}/media", {"media_type": "REELS", "video_url": meta["video"],
+                                          "caption": meta["caption"], "share_to_feed": "true", "thumb_offset": "0"})["id"]
+    _wait_finished(box)
+    media_id = _call("POST", f"{user}/media_publish", {"creation_id": box})["id"]
+    posted[key] = {"category": meta["category"], "media_id": media_id}
+    POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"instagram: {key} {meta['category']} のリールを投稿しました")
+    try:
+        print("instagram: " + _call("GET", media_id, {"fields": "permalink"}).get("permalink", ""))
+    except RuntimeError as e:
+        print(f"::warning::投稿はできましたが、URLを取得できませんでした（{str(e)[:120]}）")
+    return 0
+
+
 def main() -> int:
     if not (os.environ.get("IG_USER_ID") and os.environ.get("IG_ACCESS_TOKEN")):
         print("::warning::IG_USER_ID / IG_ACCESS_TOKEN が未設定のため、Instagramへの投稿をスキップしました")
         return 0
     if "--check" in sys.argv:
         return check()
+    if "--reel" in sys.argv:
+        return post_reel()
     base = os.environ.get("SITE_URL", "").rstrip("/")
     with urllib.request.urlopen(f"{base}/ig/latest.json?t={int(time.time())}", timeout=30) as r:
         meta = json.load(r)

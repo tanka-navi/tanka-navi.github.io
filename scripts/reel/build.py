@@ -1,7 +1,9 @@
 """リール動画（縦 1080x1920・AI音声つき）の台本・音声・時間割を、その日のデータから作る。
 
-使い方: python scripts/reel/build.py <カテゴリslug> <出力フォルダ>
-  続けて node scripts/reel/render.mjs <出力フォルダ> で動画（reel.mp4）になる。
+使い方: python scripts/reel/build.py <カテゴリslug|--daily> <作業フォルダ>
+  続けて node scripts/reel/render.mjs <作業フォルダ> で動画（reel.mp4）になる。
+  --daily は投稿日（火・木・土）だけ、その日の順番のカテゴリで作る。
+  最後に python scripts/reel/build.py --publish <作業フォルダ> で site/ig/ に置く（投稿は scripts/ig_publish.py --reel）。
 環境変数 VV_DIR: VOICEVOX CORE の置き場所（ort/, dic/, vvm/0.vvm）。voicevox_core が必要。
 ルール: 数値はすべて data/ の実データ（D08）。PR表記を常に表示。商品画像は使わない。
 音声のクレジット「VOICEVOX:ずんだもん」を、動画とキャプションの両方に必ず書く（音声モデル利用規約）。
@@ -13,6 +15,7 @@ import io
 import json
 import math
 import os
+import shutil
 import statistics
 import struct
 import sys
@@ -20,11 +23,14 @@ import wave
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from build import JST, ROOT, UNIT_LABEL, fmt_total  # noqa: E402
+from ig_build import pick_category  # noqa: E402
+from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total  # noqa: E402
 
 STYLE_ID = 3
 CREDIT = "VOICEVOX:ずんだもん"
 RATE = 48000
+REEL_DAYS = {1: 0, 3: 1, 5: 2}  # 火・木・土
+SKIP = {"protein"}  # 大豆とホエイが混ざり「○%安い」が大きく出すぎるため、種類別に比べられるまで動画にしない
 READING = {"お米": "おこめ", "コーヒー豆・粉": "コーヒー"}  # 音声ソフトが読み間違える名前（お米→オベエ）
 SPOKEN = {"weight": "いちキロ", "volume": "いちリットル"}
 
@@ -63,6 +69,49 @@ def make_script(cat: dict, data: dict) -> dict | None:
             "lines": [{"scene": s, "say": a, "sub": b} for s, a, b in lines]}
 
 
+def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
+    """火・木・土だけ投稿。カテゴリは順番に回し、同じ日の画像投稿と重なったら次に送る。"""
+    slot = REEL_DAYS.get(day.weekday())
+    if slot is None:
+        return None
+    usable = [c for c in cats if c["slug"] not in SKIP]
+    weeks = (day - dt.date(2026, 12, 21)).days // 7  # 開始週の月曜
+    k = weeks * 3 + slot
+    cat = usable[k % len(usable)]
+    if cat["slug"] == pick_category(cats, day)["slug"]:
+        cat = usable[(k + 1) % len(usable)]
+    return cat
+
+
+def make_caption(r: dict) -> str:
+    u, top = r["unit"], r["top"][0]
+    tag = r["name"].replace("豆・粉", "")
+    return (
+        f"【PR】{tag}、1{u}いくらで買ってる？\n\n"
+        f"Yahoo!ショッピングの送料無料の{r['count']}商品を{r['per']}の値段で比べると、{r['date']}時点の最安は"
+        f"{top['price']:,}円/{u}（{top['total']}・{top['pay']:,}円）。真ん中の値段（中央値）{r['median']:,}円/{u}より{r['off']}%安い計算です。\n\n"
+        "最新のランキングは、プロフィールのリンク（単価ナビ）から見られます。\n"
+        "価格は変わるので、購入前に販売ページで確認してください。\n"
+        "※リンク先の商品を購入すると、運営者に報酬が支払われることがあります。\n\n"
+        f"音声：{r['credit']}\n\n"
+        f"#{tag} #{tag}比較 #Yahooショッピング #節約 #まとめ買い"
+    )
+
+
+def publish(work: Path) -> int:
+    """できた動画を公開用フォルダに置き、投稿用のメタ情報を書く。"""
+    r = json.loads((work / "reel.json").read_text(encoding="utf-8"))
+    d = OUT / "ig" / r["day"]
+    d.mkdir(parents=True, exist_ok=True)
+    shutil.copy(work / "reel.mp4", d / "reel.mp4")
+    base = os.environ.get("SITE_URL", "").rstrip("/")
+    meta = {"date": r["day"], "category": r["category"], "caption": make_caption(r),
+            "video": f"{base}/ig/{r['day']}/reel.mp4"}
+    (OUT / "ig/reel.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"reel: {r['day']} {r['category']} を公開用に置きました")
+    return 0
+
+
 def _samples(wav: bytes) -> list[int]:
     with wave.open(io.BytesIO(wav)) as w:
         assert (w.getnchannels(), w.getsampwidth(), w.getframerate()) == (1, 2, RATE), w.getparams()
@@ -82,16 +131,24 @@ def _pop(freqs: list[float], gain: float) -> list[int]:
 
 
 def main() -> int:
-    from voicevox_core.blocking import Onnxruntime, OpenJtalk, Synthesizer, VoiceModelFile
-
     slug, out = sys.argv[1], Path(sys.argv[2])
-    out.mkdir(parents=True, exist_ok=True)
+    if slug == "--publish":
+        return publish(out)
+    day = dt.datetime.now(JST).date()
     cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
-    cat = next(c for c in cats if c["slug"] == slug)
+    cat = pick_reel_category(cats, day) if slug == "--daily" else next(c for c in cats if c["slug"] == slug)
+    if not cat:
+        print("reel: 今日は投稿日ではありません")
+        return 0
+    slug = cat["slug"]
     reel = make_script(cat, json.loads((ROOT / f"data/items/{slug}.json").read_text(encoding="utf-8")))
     if not reel:
         print("::warning::リール用のデータが足りないため作りませんでした")
         return 0
+    from voicevox_core.blocking import Onnxruntime, OpenJtalk, Synthesizer, VoiceModelFile
+
+    reel["day"] = day.isoformat()
+    out.mkdir(parents=True, exist_ok=True)
     vv = Path(os.environ["VV_DIR"])
     ort = Onnxruntime.load_once(filename=str(next(vv.glob("ort/**/libvoicevox_onnxruntime.so*"))))
     syn = Synthesizer(ort, OpenJtalk(str(next(vv.glob("dic/open_jtalk_dic*")))))

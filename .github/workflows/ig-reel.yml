@@ -1,0 +1,38 @@
+name: Instagramにリールを投稿
+
+on:
+  schedule:
+    - cron: "37 11 * * 2,4,6"  # 火・木・土 20:37（日本時間）。動画は朝5時台の更新で公開済み
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ig-post  # 画像投稿と同時に動かさない（投稿記録の衝突を防ぐ）
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 投稿する
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          SITE_URL: ${{ github.event.repository.name == format('{0}.github.io', github.repository_owner) && format('https://{0}.github.io', github.repository_owner) || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+        run: python scripts/ig_publish.py --reel
+      - name: 投稿記録をコミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ig_posted.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Instagram 投稿記録を更新（リール）"
+            git pull --rebase origin main
+            git push
+          fi

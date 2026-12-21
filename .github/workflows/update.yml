@@ -75,6 +75,19 @@ jobs:
           sudo apt-get install -y -q fonts-noto-cjk >/dev/null
           node scripts/ig_render.mjs
 
+      - name: リール用の音声ソフトを取り出す
+        id: vv
+        continue-on-error: true
+        uses: actions/cache@v4
+        with:
+          path: ~/voicevox
+          key: voicevox-0.16.0-1
+
+      - name: リール動画を作る（火・木・土）
+        continue-on-error: true  # 動画に失敗しても、サイトの更新は止めない
+        timeout-minutes: 10
+        run: bash scripts/reel/daily.sh
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
