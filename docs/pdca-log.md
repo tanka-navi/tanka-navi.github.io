@@ -82,3 +82,5 @@
 ## 2026-12-22 サイトの引っ越し
 - Do: リポジトリを `tanka-navi/tanka-navi.github.io` に移動。公開URLは https://tanka-navi.github.io/ 。Instagram の接続は移動後も有効（--check で確認）。
 - 残り: バリューコマースのURL変更審査、Search Console への新URL登録、旧URL（masapi0813.github.io/tanka-navi/）からの転送ページ。
+- 運営者の報告（2026-12-22）: バリューコマースにURL変更を申請済み（審査待ち）。Search Console に新URLを登録済み。旧URLの転送ページは作らない（まだ訪問者がいないため）。
+- Do: Instagram のアイコンとプロフィール文を作成（docs/brand/）。変更は運営者がアプリで行う。
