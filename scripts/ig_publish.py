@@ -50,10 +50,24 @@ def _wait_finished(container_id: str) -> None:
     raise RuntimeError("コンテナの処理が時間内に終わりませんでした")
 
 
+def check() -> int:
+    """投稿せず、トークンが有効か・IG_USER_ID がトークンのアカウントと一致するかだけ確かめる。ID の値は表示しない。"""
+    me = _call("GET", "me", {"fields": "user_id,username,account_type"})
+    ids = {str(me.get("user_id", "")), str(me.get("id", ""))} - {""}
+    ok = os.environ["IG_USER_ID"].strip() in ids
+    print(f"instagram check: トークン有効 / アカウント @{me.get('username')} / 種類 {me.get('account_type')} / IG_USER_ID 一致: {'はい' if ok else 'いいえ'}")
+    if not ok:
+        print("::error::IG_USER_ID がトークンのアカウントと一致しません")
+        return 1
+    return 0
+
+
 def main() -> int:
     if not (os.environ.get("IG_USER_ID") and os.environ.get("IG_ACCESS_TOKEN")):
         print("::warning::IG_USER_ID / IG_ACCESS_TOKEN が未設定のため、Instagramへの投稿をスキップしました")
         return 0
+    if "--check" in sys.argv:
+        return check()
     base = os.environ.get("SITE_URL", "").rstrip("/")
     with urllib.request.urlopen(f"{base}/ig/latest.json?t={int(time.time())}", timeout=30) as r:
         meta = json.load(r)

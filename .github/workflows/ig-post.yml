@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "7 10 * * *"  # 毎日 19:07（日本時間）。画像は朝5時台の更新で公開済み
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "post=投稿する / check=投稿せず接続だけ確認"
+        default: post
+        type: choice
+        options: [post, check]
 
 permissions:
   contents: write
@@ -25,7 +31,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           SITE_URL: https://masapi0813.github.io/tanka-navi
-        run: python scripts/ig_publish.py
+        run: python scripts/ig_publish.py ${{ inputs.mode == 'check' && '--check' || '' }}
       - name: 投稿記録をコミット
         run: |
           git config user.name "github-actions[bot]"
