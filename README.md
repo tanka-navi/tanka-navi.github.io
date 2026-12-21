@@ -49,3 +49,8 @@ npm install && node scripts/check_site.mjs --screenshots shots   # 表示チェ�
 3. GitHub の Secrets に `IG_USER_ID`（InstagramのユーザーID）と `IG_ACCESS_TOKEN`（アクセストークン）を登録する。
 
 アクセストークンには有効期限（長期トークンで約60日）があります。[要確認] 期限が切れたら投稿が失敗するので、発行し直して Secrets を更新してください。
+
+## Threads の自動投稿
+毎日 12:13 に、その日のデータから作った文章を投稿します（`scripts/threads_publish.py`、`.github/workflows/threads-post.yml`）。
+Secrets に `THREADS_ACCESS_TOKEN`（権限: threads_basic, threads_content_publish）が必要です。なければ何もしません。
+投稿せずに確認: Actions の「Threadsに投稿」を mode=check で実行。文章だけ見る: `python scripts/threads_publish.py --preview`
