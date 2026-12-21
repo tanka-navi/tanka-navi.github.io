@@ -72,4 +72,4 @@
 ## 2026-12-21 Instagram 初投稿
 - Do: IG_USER_ID / IG_ACCESS_TOKEN を登録してもらい、接続確認（--check）→ 試し投稿。投稿先 @tanka_navi、2026-12-22 分（コーヒー、5枚）を投稿。
 - Check: トークンは Facebookログイン用（EAA…）だったため、graph.facebook.com 経由にも対応させた。有効期限は API から取得できず未確認。
-- Act: 運営者にトークンの有効期限を確認してもらい、短期なら長期トークン（約60日）に延長して Secrets を差し替える。
+- Act: 運営者が Access Token Debugger で確認し、有効期限は「なし」（2026-12-21 運営者の報告）。データアクセスの期限は未確認。
