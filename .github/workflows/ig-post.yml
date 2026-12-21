@@ -30,7 +30,7 @@ jobs:
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          SITE_URL: https://masapi0813.github.io/tanka-navi
+          SITE_URL: ${{ github.event.repository.name == format('{0}.github.io', github.repository_owner) && format('https://{0}.github.io', github.repository_owner) || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
         run: python scripts/ig_publish.py ${{ inputs.mode == 'check' && '--check' || '' }}
       - name: 投稿記録をコミット
         run: |
