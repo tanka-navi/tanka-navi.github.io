@@ -70,6 +70,13 @@ def check() -> int:
         need = {"instagram_basic", "instagram_content_publish"}
         if not need <= set(granted):
             print(f"::warning::投稿に必要な権限が足りない可能性があります: {', '.join(sorted(need - set(granted)))}")
+        try:
+            info = _call("GET", "debug_token", {"input_token": t}).get("data", {})
+            exp = info.get("expires_at")
+            when = "無期限" if exp == 0 else time.strftime("%Y-%m-%d %H:%M JST", time.gmtime(exp + 9 * 3600)) if exp else "不明"
+            print(f"instagram check: トークンの有効期限 = {when}")
+        except RuntimeError as e:
+            print(f"instagram check: 有効期限は取得できませんでした（{str(e)[:120]}）")
         acct = _call("GET", os.environ["IG_USER_ID"].strip(), {"fields": "username"})
         print(f"instagram check: IG_USER_ID のアカウント = @{acct.get('username')}（これが投稿先です）")
         return 0
