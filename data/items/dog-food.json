@@ -1,8 +1,47 @@
 {
- "updated": "2026-12-22T16:18:51.061491+09:00",
+ "updated": "2026-12-22T16:28:44.426112+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 246,
+ "pool_size": 249,
  "items": [
+  {
+   "code": "kohnan-eshop_452283178091402",
+   "name": "ドッグフード ドッグタイムス 10kg チキン＆野菜味 シニア用 大容量 大袋 ×2個セット",
+   "shop": "コーナンeショップ Yahoo!ショッピング店",
+   "price": 4890,
+   "total": 20000.0,
+   "unit_price": 244.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkohnan-eshop%2F452283178091402.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kohnan-eshop_452283178091402",
+   "review_avg": 4.4,
+   "review_count": 5,
+   "point_rate": 1
+  },
+  {
+   "code": "uchinokoshop_81289-series",
+   "name": "デリシャスミックス とまらないおいしさ 8kg×2袋セット ドッグフード 総合栄養食 ドライフード 大容量 まとめ買い 多頭飼い",
+   "shop": "ウチノコSHOP",
+   "price": 4380,
+   "total": 16000.0,
+   "unit_price": 273.8,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fuchinokoshop%2F81289-series.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/uchinokoshop_81289-series",
+   "review_avg": 5.0,
+   "review_count": 4,
+   "point_rate": 1
+  },
+  {
+   "code": "kohnan-eshop_4522831780914",
+   "name": "ドッグフード 全犬種用 ドライフード ドッグタイムス チキン＆野菜味 10kg 大容量 大袋 成犬用 栄養バランスフード シニア用総合栄養食",
+   "shop": "コーナンeショップ Yahoo!ショッピング店",
+   "price": 2790,
+   "total": 10000.0,
+   "unit_price": 279.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkohnan-eshop%2F4522831780914.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kohnan-eshop_4522831780914",
+   "review_avg": 3.86,
+   "review_count": 35,
+   "point_rate": 1
+  },
   {
    "code": "kohnan-eshop_4902418021102",
    "name": "ドッグフード ドッグビット フィールド 犬 成犬用 10kg 大容量 総合栄養食 活力増進 高たんぱく 高タンパク 中型犬 大型犬 スタミナ維持",
@@ -353,48 +392,12 @@
    "review_avg": 4.91,
    "review_count": 76,
    "point_rate": 1
-  },
-  {
-   "code": "chanet_230312",
-   "name": "ドッグフード　サイエンスダイエット　アダルト　１歳〜６歳　小粒　成犬用　チキン　１２ｋｇ　ヒルズ　犬",
-   "shop": "チャーム charm ヤフー店",
-   "price": 11952,
-   "total": 12000.0,
-   "unit_price": 996.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F230312.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/chanet_230312",
-   "review_avg": 4.77,
-   "review_count": 657,
-   "point_rate": 1
-  },
-  {
-   "code": "irisplaza_7103613",
-   "name": "ドッグフード 犬 フード ヒルズ サイエンスダイエット シニア ライト 小粒 肥満 高齢犬用 12kg チキン ドライフード ドライ 犬用",
-   "shop": "アイリスプラザ Yahoo!店",
-   "price": 11980,
-   "total": 12000.0,
-   "unit_price": 998.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7103613.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7103613",
-   "review_avg": 4.88,
-   "review_count": 8,
-   "point_rate": 1
-  },
-  {
-   "code": "chanet_269790",
-   "name": "ドッグフード　ホリスティックレセピー　ライス＆チキン　シニア　６．４ｋｇ（４００ｇ×１６袋）",
-   "shop": "チャーム charm ヤフー店",
-   "price": 6476,
-   "total": 6400.0,
-   "unit_price": 1011.9,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F269790.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/chanet_269790",
-   "review_avg": 5.0,
-   "review_count": 9,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
+  244.5,
+  273.8,
+  279.0,
   369.0,
   465.3,
   584.8,
@@ -1037,6 +1040,32 @@
   ],
   "senior": [
    {
+    "code": "kohnan-eshop_452283178091402",
+    "name": "ドッグフード ドッグタイムス 10kg チキン＆野菜味 シニア用 大容量 大袋 ×2個セット",
+    "shop": "コーナンeショップ Yahoo!ショッピング店",
+    "price": 4890,
+    "total": 20000.0,
+    "unit_price": 244.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkohnan-eshop%2F452283178091402.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kohnan-eshop_452283178091402",
+    "review_avg": 4.4,
+    "review_count": 5,
+    "point_rate": 1
+   },
+   {
+    "code": "kohnan-eshop_4522831780914",
+    "name": "ドッグフード 全犬種用 ドライフード ドッグタイムス チキン＆野菜味 10kg 大容量 大袋 成犬用 栄養バランスフード シニア用総合栄養食",
+    "shop": "コーナンeショップ Yahoo!ショッピング店",
+    "price": 2790,
+    "total": 10000.0,
+    "unit_price": 279.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkohnan-eshop%2F4522831780914.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kohnan-eshop_4522831780914",
+    "review_avg": 3.86,
+    "review_count": 35,
+    "point_rate": 1
+   },
+   {
     "code": "net-ryohin_inu-011",
     "name": "INUMESHI　バリュー　15kg　ブリーダーパック　成犬・高齢犬用　全犬種用",
     "shop": "INUMESHI ヤフーショッピング店",
@@ -1398,32 +1427,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/perromartjp_4582677440113",
     "review_avg": 4.73,
     "review_count": 15,
-    "point_rate": 1
-   },
-   {
-    "code": "petoukoku_6002",
-    "name": "アーテミス アガリクスI/S ヘルシーウェイト 小粒 6.8kg 成犬 シニア 減量 体重管理 ダイエット 乳酸菌 正規品 ドッグフード",
-    "shop": "pet oukoku premium",
-    "price": 9900,
-    "total": 6800.0,
-    "unit_price": 1455.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetoukoku%2F6002.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/petoukoku_6002",
-    "review_avg": 4.84,
-    "review_count": 67,
-    "point_rate": 6
-   },
-   {
-    "code": "chanet_210548",
-    "name": "ドッグフード　サイエンスダイエット　シニアプラス　１０歳以上　小粒　高齢犬用　チキン　３．３ｋｇ×２袋　ヒルズ　犬",
-    "shop": "チャーム charm ヤフー店",
-    "price": 9620,
-    "total": 6600.0,
-    "unit_price": 1457.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F210548.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_210548",
-    "review_avg": 4.73,
-    "review_count": 30,
     "point_rate": 1
    }
   ],

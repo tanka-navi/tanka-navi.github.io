@@ -1,8 +1,34 @@
 {
- "updated": "2026-12-22T16:18:51.061491+09:00",
+ "updated": "2026-12-22T16:28:44.426112+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 214,
+ "pool_size": 216,
  "items": [
+  {
+   "code": "kohnan-eshop_452283103893003",
+   "name": "まんぷくドライ お魚ミックス味 8kg ×3個セット キャットフード 猫用 猫フード 大容量 ドライフード 野菜入り 8kg×3個セット コーナン オリジナル",
+   "shop": "コーナンeショップ Yahoo!ショッピング店",
+   "price": 7190,
+   "total": 24000.0,
+   "unit_price": 299.6,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkohnan-eshop%2F452283103893003.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kohnan-eshop_452283103893003",
+   "review_avg": 0.0,
+   "review_count": 2,
+   "point_rate": 1
+  },
+  {
+   "code": "chanet_303903",
+   "name": "キャットフード　カリカリ　国産　多頭飼い　チャームオリジナル　毛玉対応　１０ｋｇ×２袋",
+   "shop": "チャーム charm ヤフー店",
+   "price": 6708,
+   "total": 20000.0,
+   "unit_price": 335.4,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F303903.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/chanet_303903",
+   "review_avg": 4.52,
+   "review_count": 27,
+   "point_rate": 1
+  },
   {
    "code": "beisia_4970022023638-4",
    "name": "スマック にゃんズ満足お魚ミックス6.5kg ×4個 ペット | キャットフード 大容量 お魚ミックス 猫 えさ ドライ まとめ買い 多頭飼い ペットフード カリカリ 国産",
@@ -366,35 +392,11 @@
    "review_avg": 4.0,
    "review_count": 5,
    "point_rate": 1
-  },
-  {
-   "code": "lgo-2023_4902201211994-1",
-   "name": "ピュリナワン キャットフード ドライ 避妊・去勢した猫の体重ケア 子ねこから全ての年齢に ターキー 4.4kg",
-   "shop": "angel-feather",
-   "price": 4580,
-   "total": 4400.0,
-   "unit_price": 1040.9,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flgo-2023%2F4902201211994-1.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/lgo-2023_4902201211994-1",
-   "review_avg": 5.0,
-   "review_count": 3,
-   "point_rate": 1
-  },
-  {
-   "code": "sundrugec_4904879015737",
-   "name": "ピュアボウル グレインフリー 1歳以上成猫用 大容量 4kg",
-   "shop": "サンドラッグe-shop",
-   "price": 4180,
-   "total": 4000.0,
-   "unit_price": 1045.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4904879015737.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/sundrugec_4904879015737",
-   "review_avg": 4.67,
-   "review_count": 27,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
+  299.6,
+  335.4,
   396.9,
   396.9,
   431.6,
