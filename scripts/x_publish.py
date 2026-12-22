@@ -1,0 +1,109 @@
+"""その日のデータの文章を、Buffer（予約投稿サービス）の公式API経由で X に投稿する（1日1回・0円）。
+
+X の公式APIは有料、ブラウザの自動操作は X の規約違反のため、どちらも使わない（D28）。
+環境変数: BUFFER_API_KEY（GitHub Secrets。値は表示しない）, SITE_URL
+未設定なら何もしない。同じ日付は二度投稿しない（data/x_posted.json に記録）。
+  --preview  投稿せず文章だけ表示
+  --check    投稿せず、つながっている X アカウント名だけ確認
+仕様: https://developers.buffer.com/guides/your-first-post.html（2026-12-22 確認）
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build import JST, ROOT  # noqa: E402
+from x_page import make_texts, pick  # noqa: E402
+
+POSTED = ROOT / "data/x_posted.json"
+API = "https://api.buffer.com"
+
+
+def _gql(query: str, variables: dict | None = None) -> dict:
+    key = os.environ["BUFFER_API_KEY"].strip()
+    req = urllib.request.Request(
+        API, data=json.dumps({"query": query, "variables": variables or {}}).encode(), method="POST",
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}", "User-Agent": "tanka-navi"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            res = json.load(r)
+    except urllib.error.HTTPError as err:
+        detail = err.read().decode("utf-8", "replace").replace(key, "***")[:500]
+        raise RuntimeError(f"Buffer API {err.code}: {detail}") from None
+    if res.get("errors"):
+        raise RuntimeError(f"Buffer API: {json.dumps(res['errors'], ensure_ascii=False).replace(key, '***')[:500]}")
+    return res["data"]
+
+
+def x_channel() -> dict:
+    """つながっている X アカウントを返す。誤投稿を防ぐため、1つに決まらなければ止める。"""
+    found = []
+    for org in _gql("query { account { organizations { id } } }")["account"]["organizations"]:
+        q = "query($id: OrganizationId!) { channels(input: { organizationId: $id }) { id name service } }"
+        found += [c for c in _gql(q, {"id": org["id"]})["channels"] if c["service"] == "twitter"]
+    if len(found) != 1:
+        names = "、".join(c["name"] for c in found) or "なし"
+        raise RuntimeError(f"Buffer につなぐ X アカウントは1つだけにしてください（今: {names}）")
+    return found[0]
+
+
+def today_text(day: dt.date) -> tuple[str, str | None]:
+    cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
+    cat = pick(cats, day)
+    texts = make_texts(cat, json.loads((ROOT / f"data/items/{cat['slug']}.json").read_text(encoding="utf-8")), day)
+    url = f"{os.environ.get('SITE_URL', '').rstrip('/')}/{cat['slug']}/"
+    return cat["slug"], f"{texts[0]}\n{url}" if texts else None
+
+
+def main() -> int:
+    day = dt.datetime.now(JST).date()
+    slug, text = today_text(day)
+    if "--preview" in sys.argv:
+        print(text)
+        return 0
+    if not os.environ.get("BUFFER_API_KEY"):
+        print("::warning::BUFFER_API_KEY が未設定のため、Xへの投稿をスキップしました")
+        return 0
+    channel = x_channel()
+    if "--check" in sys.argv:
+        print(f"x: Buffer につながりました。投稿先のXアカウント: {channel['name']}")
+        return 0
+    posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
+    if day.isoformat() in posted:
+        print(f"x: {day} は投稿済みのためスキップ")
+        return 0
+    if not text or not os.environ.get("SITE_URL", "").startswith("https://"):
+        print("::warning::X用のデータかサイトのURLが足りないため投稿しませんでした")
+        return 0
+    res = _gql("""mutation($input: CreatePostInput!) { createPost(input: $input) {
+        ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""",
+               {"input": {"text": text, "channelId": channel["id"], "schedulingType": "automatic", "mode": "shareNow"}})
+    post = res["createPost"].get("post")
+    if not post:
+        raise RuntimeError(f"Buffer が投稿を受け付けませんでした: {res['createPost'].get('message')}")
+    # 受け付けられた時点で記録する（この後の確認に失敗しても、二重に投稿しないため）
+    posted[day.isoformat()] = {"category": slug, "buffer_post_id": post["id"]}
+    POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"x: {day} {slug} を {channel['name']} あてに受け付けました")
+    state: dict = {}
+    for _ in range(12):
+        time.sleep(5)
+        state = _gql("query($id: PostId!) { post(input: { id: $id }) { status externalLink } }", {"id": post["id"]})["post"]
+        if state["status"] == "sent":
+            print(f"x: 投稿できました {state.get('externalLink') or ''}")
+            return 0
+        if state["status"] == "error":
+            raise RuntimeError("X への送信に失敗しました。Buffer の画面で理由を確認してください")
+    print(f"::warning::X への送信完了を確認できませんでした（状態: {state.get('status')}）")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

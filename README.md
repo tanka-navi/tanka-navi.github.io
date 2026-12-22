@@ -55,5 +55,8 @@ npm install && node scripts/check_site.mjs --screenshots shots   # 表示チェ�
 Secrets に `THREADS_ACCESS_TOKEN`（権限: threads_basic, threads_content_publish）が必要です。なければ何もしません。
 投稿せずに確認: Actions の「Threadsに投稿」を mode=check で実行。文章だけ見る: `python scripts/threads_publish.py --preview`
 
-## X の手動投稿
-公式APIが有料のため自動投稿はしません。毎朝の更新で `scripts/x_page.py` が運営者用ページ（`/x-post/`）を作り、ボタンから文章入りの投稿画面を開けます。
+## X の自動投稿
+毎日 8:11 に、Buffer（無料プラン）の公式API経由で投稿します（`scripts/x_publish.py`、`.github/workflows/x-post.yml`）。
+Secrets に `BUFFER_API_KEY` が必要です。なければ何もしません。Buffer につなぐ X アカウントは1つだけにします（複数あると誤投稿を防ぐため止まります）。
+投稿せずに確認: Actions の「Xに投稿」を mode=check で実行。
+予備の手動投稿ページ: `/x-post/`（`scripts/x_page.py` が毎朝作る。自動投稿と同じ文章なので、両方は使わない）。
