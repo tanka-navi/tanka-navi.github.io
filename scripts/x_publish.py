@@ -28,6 +28,8 @@ API = "https://api.buffer.com"
 
 def _gql(query: str, variables: dict | None = None) -> dict:
     key = os.environ["BUFFER_API_KEY"].strip()
+    if not key.isascii() or " " in key:  # 伏せ字（•••）や説明文をコピーした場合
+        raise RuntimeError("BUFFER_API_KEY がキーの形ではありません（伏せ字や日本語が入っています）。作り直して登録してください")
     req = urllib.request.Request(
         API, data=json.dumps({"query": query, "variables": variables or {}}).encode(), method="POST",
         headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}", "User-Agent": "tanka-navi"})

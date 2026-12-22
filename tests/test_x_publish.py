@@ -58,3 +58,9 @@ def test_rejected_post_is_not_recorded(env):
     with pytest.raises(RuntimeError):
         x.main()
     assert not x.POSTED.exists()
+
+
+def test_masked_key_is_explained(monkeypatch):
+    monkeypatch.setenv("BUFFER_API_KEY", "•" * 39)
+    with pytest.raises(RuntimeError, match="キーの形ではありません"):
+        x._gql("query { account { id } }")
