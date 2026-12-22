@@ -5,6 +5,7 @@ import datetime as dt
 import html
 import json
 import os
+import re
 import shutil
 import statistics
 from pathlib import Path
@@ -50,7 +51,7 @@ def fmt_total(total: float, unit: str) -> str:
 
 
 def stars(avg: float, count: int) -> str:
-    if count == 0:
+    if not count or not avg:
         return '<span class="muted">レビューなし</span>'
     return f'評価{avg:.2f}（{count:,}件）'
 
@@ -129,16 +130,18 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 {og}
 <link rel="preload" href="{rel}fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="{rel}icon.png" type="image/png"><link rel="apple-touch-icon" href="{rel}icon.png">
+<link rel="preconnect" href="https://item-shopping.c.yimg.jp">
 <link rel="stylesheet" href="{rel}style.css">
 {ld}
 </head>
 <body{f' class="cat-{theme}"' if theme else ""}>
+<a class="skip" href="#main">本文へ移動</a>
 <header class="bar"><div class="wrap">
   <a class="logo" href="{rel or './'}">{e(site['name'])}</a>
   <span class="pr-mark">PR・広告</span>
   <span class="tagline">送料無料の商品を、1kg・1Lあたりの値段で毎日比較</span>
 </div></header>
-<main class="wrap">
+<main class="wrap" id="main">
 {body}
 </main>
 <footer class="site-footer wrap">
@@ -155,6 +158,8 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 
 def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
     u, per = UNIT_LABEL[unit]
+    # 棒の右端は中央値（一覧の中にもっと高い商品があれば、その値段）
+    highest = max([it["unit_price"] for it in items] + [median or 0, 1])
     rows = []
     for i, it in enumerate(items, 1):
         url = e(it["url"])
@@ -175,13 +180,56 @@ def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
     <p class="meta">{' ・ '.join(meta)}</p>
   </div>
   <div class="deal">
-    <p class="slot"><span class="slot-label">{per}</span><span class="slot-num">{it['unit_price']:,.0f}<small>円</small></span></p>
+    <p class="slot"><span class="slot-label">{per}</span><span class="slot-num">{it['unit_price']:,.0f}<small>円</small></span><span class="meter" style="--w:{it['unit_price'] / highest:.3f}" aria-hidden="true"></span></p>
     <p class="total">{fmt_total(it['total'], unit)}　{it['price']:,}円{badge(it['unit_price'], median)}</p>
   </div>
   <a class="btn" href="{url}" target="_blank" rel="nofollow sponsored noopener">{M['button']}</a>
 </li>"""
         )
     return "\n".join(rows)
+
+
+CLEARANCE = re.compile("訳あり|訳アリ|見切り|賞味期限|アウトレット|処分")
+
+
+def pick_pair(data: dict) -> tuple[dict, dict] | None:
+    """値札は安いのに単価は高い商品（a）と、単価がいちばん安い商品（b）の組。トップの実例に使う。
+
+    極端な例を選ばないよう、a は単価が中央値にいちばん近いものにする。訳あり品などは条件が違うので使わない。
+    """
+    prices = data.get("all_unit_prices", [])
+    pool = [it for rows in [data.get("items", []), *data.get("sub", {}).values()] for it in rows
+            if not CLEARANCE.search(it["name"])]
+    if len(prices) < 5 or not pool:
+        return None
+    median = statistics.median(prices)
+    b = min(pool, key=lambda x: x["unit_price"])
+    cheaper_tag = [x for x in pool if x["price"] < b["price"] and x["total"] < b["total"]
+                   and x["unit_price"] >= b["unit_price"] * 1.25]
+    if not cheaper_tag:
+        return None
+    return min(cheaper_tag, key=lambda x: (abs(x["unit_price"] - median), x["price"])), b
+
+
+def versus(cat: dict, pair: tuple[dict, dict]) -> str:
+    a, b = pair
+    _, per = UNIT_LABEL[cat["unit"]]
+
+    def row(it: dict, mark: str, cls: str) -> str:
+        return (f'<div class="vs-row {cls}"><p class="vs-tag">{fmt_total(it["total"], cat["unit"])}<b>{it["price"]:,}円</b></p>'
+                f'<p class="vs-bar" style="--w:{it["unit_price"] / a["unit_price"]:.3f}"><span class="vs-num">{it["unit_price"]:,.0f}<small>円</small></span></p>'
+                f'<p class="vs-mark">{mark}</p></div>')
+
+    return (f'<a class="versus cat-{cat["slug"]}" href="{cat["slug"]}/"><p class="vs-head"><b>{e(cat["name"])}で見くらべ</b><span>棒は{per}の値段</span></p>'
+            + row(a, "値札が安い", "vs-a") + row(b, f"{per}が安い", "vs-b")
+            + f'<p class="vs-go">{e(cat["name"])}のランキングを見る</p></a>')
+
+
+def shelf_columns(n: int) -> int:
+    """パソコンでの列数。最後の段がなるべく空かないようにする。"""
+    if n <= 5:
+        return n
+    return min((4, 5), key=lambda c: (-n % c, c))
 
 
 def badge(price: float, median: float | None) -> str:
@@ -274,6 +322,7 @@ def main() -> None:
     NAV = [(c["name"], c["slug"]) for c in config["categories"]]
     sitemap_groups = []
     pool_total = 0
+    pairs = []
     for cat in config["categories"]:
         data = load(ROOT / f"data/items/{cat['slug']}.json", {"updated": None, "items": [], "sub": {}})
         items = data["items"]
@@ -355,7 +404,7 @@ def main() -> None:
             body = f"""
 {band(crumb, h1, sitems, len(sitems))}
 {tabs(s['slug'])}
-<h2 class="list-head">{e(heading)}</h2>
+<h2 class="list-head">{e(heading)}<span>棒が短いほど安い</span></h2>
 <ol class="items">{item_rows(sitems, cat['unit'], badge_median)}</ol>
 {notes(label, sitems, [x['unit_price'] for x in sitems], hist, note)}
 {related("../../")}
@@ -376,7 +425,7 @@ def main() -> None:
         body = f"""
 {band(crumb, f"{cat['name']}の{per}価格ランキング", items, len(all_prices))}
 {tabs(None)}
-<h2 class="list-head">単価の安い順</h2>
+<h2 class="list-head">単価の安い順<span>棒が短いほど安い</span></h2>
 {listing}
 {notes(cat['name'], items, all_prices, hist)}
 {related("../")}
@@ -393,9 +442,11 @@ def main() -> None:
             + "".join(f'<li><a href="../{cat["slug"]}/{x["slug"]}/">{e(x["name"])}</a></li>' for x in live_subs)
             + "</ul></section>"
         )
+        if not cat.get("mixed") and (pair := pick_pair(data)):
+            pairs.append((cat, pair))
         top = items[0] if items else None
         if top:
-            img = f'<img src="{e(top["image"])}" alt="" loading="lazy" width="120" height="120">' if top["image"] else ""
+            img = f'<img src="{e(top["image"])}" alt="" loading="{"lazy" if cards else "eager"}" width="120" height="120">' if top["image"] else ""
             cards.setdefault(cat.get("group", ""), []).append(
                 f'<li class="cell cat-{cat["slug"]}"><a href="{cat["slug"]}/">'
                 f'<span class="cell-name">{e(cat["name"])}</span>'
@@ -414,16 +465,20 @@ def main() -> None:
     groups = [g for g in site.get("groups", []) if cards.get(g["slug"])]
     jump = "".join(f'<a href="#{g["slug"]}">{e(g["name"])}</a>' for g in groups)
     shelves = "".join(
-        f'<section class="shelf" id="{g["slug"]}"><h2>{e(g["name"])}</h2><ul class="catalog">{"".join(cards[g["slug"]])}</ul></section>'
+        f'<section class="shelf{" part" if len(cards[g["slug"]]) < 4 else ""}" id="{g["slug"]}" '
+        f'style="--cols:{shelf_columns(len(cards[g["slug"]]))}"><h2>{e(g["name"])}</h2><ul class="catalog">{"".join(cards[g["slug"]])}</ul></section>'
         for g in groups
     )
+    # 実例は日替わり（同じ日なら何度作っても同じ）
+    hero = versus(*pairs[dt.datetime.now(JST).toordinal() % len(pairs)]) if pairs else ""
     index_body = f"""
 <section class="lede">
-  <h1>送料無料の商品を、<br>1kg・1Lあたりの値段で比べる。</h1>
-  {stat}
+  <div><h1>送料無料の商品を、<br>1kg・1Lあたりの値段で比べる。</h1>
+  {stat}</div>
+  {hero}
 </section>
 <nav class="jump" aria-label="売り場へ移動">{jump}</nav>
-{shelves}
+<div class="shelves">{shelves}</div>
 <p class="to-sitemap"><a href="sitemap/">すべてのランキング一覧</a></p>
 """
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"], **({"url": base + "/"} if base else {})}
