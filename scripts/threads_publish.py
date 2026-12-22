@@ -22,7 +22,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build import JST, ROOT, UNIT_LABEL, fmt_total  # noqa: E402
+from build import JST, ROOT, UNIT_LABEL, fmt_total, quiz  # noqa: E402
 from ig_build import pick_category  # noqa: E402
 
 POSTED = ROOT / "data/threads_posted.json"
@@ -56,6 +56,13 @@ def make_text(cat: dict, data: dict, day: dt.date) -> str | None:
         f"{low}と{mid}。\n\nどちらも{name}1{u}の値段です。前がいちばん安い商品、後ろが送料無料の{n}商品の真ん中。\n\nいつもの{name}がどちらに近いか、値段を容量で割ると分かります。",
         f"{name}を1{u}{mid}より安く買えていたら、送料無料の{n}商品の中で安いほうの半分です。\n\nいちばん安い商品は{low}（{size}）でした。\n\nふだんどのサイズを買っていますか？",
     ]
+    if q := quiz(data, day):  # 意外性・共感・問いかけの型（team/rules/sns-principles.md）
+        a, b, ok, ng = q["A"], q["B"], q[q["answer"]], q[q["tag"]]
+        size_of = lambda x: f"{fmt_total(x['total'], cat['unit'])} {x['price']:,}円"  # noqa: E731
+        bodies += [
+            f"{name}、{per}で安いのはどっち？\n\nA　{size_of(a)}\nB　{size_of(b)}\n\n値札だけ見ると{q['tag']}。\nでも答えは{q['answer']}でした。\n\n{per}にすると、{q['tag']}は{ng['unit_price']:,.0f}円、{q['answer']}は{ok['unit_price']:,.0f}円です。\n\n少しずつ買う派ですか？まとめ買い派ですか？",
+            f"安いと思って選んだ{name}、1{u}で割ると高いほうだった。そういうこと、ありませんか？\n\n・{size_of(ng)} → 1{u} {ng['unit_price']:,.0f}円\n・{size_of(ok)} → 1{u} {ok['unit_price']:,.0f}円\n\n値札が安いのは上、{per}で安いのは下です。\n\n買う前に「値段÷容量」。これだけで比べられます。",
+        ]
     text = f"【PR】{bodies[day.toordinal() % len(bodies)]}\n\n（{when}。価格は変わります）"
     return text if len(text) <= LIMIT else None
 
@@ -105,7 +112,7 @@ def main() -> int:
         if st.get("status") in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"Threadsの処理に失敗しました: {st.get('error_message')}")
     media = _call("POST", "me/threads_publish", {"creation_id": box})["id"]
-    posted[day.isoformat()] = {"category": cat["slug"], "media_id": media}
+    posted[day.isoformat()] = {"category": cat["slug"], "media_id": media, "format": text.split("\n")[0][:40]}
     POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"threads: {day} {cat['slug']} を投稿しました")
     return 0

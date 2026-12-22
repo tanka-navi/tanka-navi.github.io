@@ -60,5 +60,15 @@ def test_reel_script_uses_only_real_numbers():
     assert {d.weekday() for d, c in picks if c} == {1, 3, 5}
     assert {c["slug"] for _, c in picks if c} == {"rice", "water", "sparkling", "pasta", "coffee"}
     assert all(c["slug"] != reel.pick_category(cats, d)["slug"] for d, c in picks if c)
+    qdata = {**data, "items": [{**items[0], "total": 20000, "price": 4000, "name": "米 20kg"}, *items[1:]],
+             "sub": {"s": [{"unit_price": 400, "total": 5000, "price": 2000, "shop": "店", "name": "米 5kg"}]}}
+    for i in (0, 1):  # A と B は日ごとに入れ替わり、答えは必ず単価の安いほう
+        q = reel.make_quiz(cat, qdata, dt.date(2026, 12, 24) + dt.timedelta(days=i))
+        assert q["side"][q["answer"]]["price"] == 200 and q["side"][q["tag"]]["price"] == 400
+        assert q["side"][q["tag"]]["pay"] < q["side"][q["answer"]]["pay"]
+        qc = reel.make_caption(q)
+        assert qc.startswith("【PR】") and "VOICEVOX:" in qc and "200円/kg" in qc
+    assert reel.make_quiz(cat, data, dt.date(2026, 12, 24)) is None
+    assert reel.reel_index(dt.date(2026, 12, 24)) == 1 and reel.reel_index(dt.date(2026, 12, 29)) == 3
     cap = reel.make_caption(r)
     assert cap.startswith("【PR】") and "VOICEVOX:" in cap

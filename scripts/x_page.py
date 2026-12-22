@@ -15,7 +15,7 @@ import urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total  # noqa: E402
+from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, quiz  # noqa: E402
 from ig_build import pick_category  # noqa: E402
 from threads_publish import pick as pick_threads  # noqa: E402
 
@@ -56,6 +56,11 @@ def make_texts(cat: dict, data: dict, day: dt.date) -> list[str]:
     ]
     if top[0] < statistics.median(prices) * 0.95:  # 差が小さい日は使わない
         texts.append(f"【PR】{top[0]:,}円と{mid}。\n\nどちらも{name}1{u}の値段です。\n前が最安、後ろが送料無料の{n}商品の真ん中。\n\nいつもの{name}はどちらに近いですか？\n{src}")
+    if q := quiz(data, day):
+        a, b = q["A"], q["B"]
+        texts.append(
+            f"【PR】{name}、{per}で安いのはどっち？\n\nA {fmt_total(a['total'], cat['unit'])} {a['price']:,}円\nB {fmt_total(b['total'], cat['unit'])} {b['price']:,}円\n\n"
+            f"値札は{q['tag']}、答えは{q['answer']}。\nAは{a['unit_price']:,.0f}円、Bは{b['unit_price']:,.0f}円です。\n少しずつ派？まとめ買い派？\n{src}")
     k = day.toordinal() % len(texts)  # 毎日ちがう案を先頭に出す
     texts = texts[k:] + texts[:k]
     return [t for t in texts if weight(t) + 1 + URL_WEIGHT <= LIMIT]

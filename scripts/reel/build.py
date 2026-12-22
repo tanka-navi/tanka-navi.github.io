@@ -24,7 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ig_build import pick_category  # noqa: E402
-from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total  # noqa: E402
+from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, quiz  # noqa: E402
 
 STYLE_ID = 3
 CREDIT = "VOICEVOX:ずんだもん"
@@ -69,21 +69,72 @@ def make_script(cat: dict, data: dict) -> dict | None:
             "lines": [{"scene": s, "say": a, "sub": b} for s, a, b in lines]}
 
 
+def _spoken_size(size: str) -> str:
+    for a, b in (("kg", "キロ"), ("ml", "ミリリットル"), ("mL", "ミリリットル"), ("L", "リットル"), ("g", "グラム")):
+        if size.endswith(a):
+            return size[: -len(a)].replace(",", "") + b
+    return size
+
+
+def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
+    """「どっちが安い？」の台本。冒頭＝意外性、中盤＝共感と問いかけ、最後＝役立つ計算（team/rules/sns-principles.md）。"""
+    base, q = make_script(cat, data), quiz(data, day)
+    if not base or not q:
+        return None
+    unit, per, name, say = base["unit"], base["per"], base["name"], SPOKEN[cat["unit"]]
+    kana = {"A": "エー", "B": "ビー"}
+    side = {k: {"price": round(q[k]["unit_price"]), "total": fmt_total(q[k]["total"], cat["unit"]),
+                "pay": q[k]["price"], "shop": q[k]["shop"]} for k in "AB"}
+    ok, ng = q["answer"], q["tag"]
+    lines = [
+        ("hook", f"{READING.get(name, name)}、値札が安いほうが、実は高いかも？", ""),
+        ("qa", f"エー、{_spoken_size(side['A']['total'])}、{side['A']['pay']}円。", f"Aは {side['A']['total']}で{side['A']['pay']:,}円"),
+        ("qb", f"ビー、{_spoken_size(side['B']['total'])}、{side['B']['pay']}円。", f"Bは {side['B']['total']}で{side['B']['pay']:,}円"),
+        ("think", f"値札なら、{kana[ng]}。でも、{say}だと、どっち？", f"値札だけ見ると{ng}を選びそう\n{per}で安いのはどっち？"),
+        ("ans", f"正解は、{kana[ok]}！{say}、{side[ok]['price']}円なのだ。", f"正解は{ok}！\n{per}{side[ok]['price']:,}円"),
+        ("tip", "値段わる容量。これで比べられるのだ。", "買う前に「値段÷容量」\nこれだけで比べられます"),
+        ("cta", "少しずつ派？まとめ買い派？コメントで教えてなのだ。", ""),
+    ]
+    return {**base, "format": "quiz", "side": side, "answer": ok, "tag": ng,
+            "lines": [{"scene": s, "say": a, "sub": b} for s, a, b in lines]}
+
+
+def reel_index(day: dt.date) -> int | None:
+    """投稿の通し番号。投稿日でなければ None。"""
+    slot = REEL_DAYS.get(day.weekday())
+    return None if slot is None else (day - dt.date(2026, 12, 21)).days // 7 * 3 + slot
+
+
 def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
     """火・木・土だけ投稿。カテゴリは順番に回し、同じ日の画像投稿と重なったら次に送る。"""
-    slot = REEL_DAYS.get(day.weekday())
-    if slot is None:
+    k = reel_index(day)
+    if k is None:
         return None
     usable = [c for c in cats if not c.get("mixed")]
-    weeks = (day - dt.date(2026, 12, 21)).days // 7  # 開始週の月曜
-    k = weeks * 3 + slot
     cat = usable[k % len(usable)]
     if cat["slug"] == pick_category(cats, day)["slug"]:
         cat = usable[(k + 1) % len(usable)]
     return cat
 
 
+def make_quiz_caption(r: dict) -> str:
+    tag, u, s, ok, ng = r["name"].replace("豆・粉", ""), r["unit"], r["side"], r["answer"], r["tag"]
+    return (
+        f"【PR】{tag}、{r['per']}で安いのはどっち？\n\n"
+        f"A　{s['A']['total']} {s['A']['pay']:,}円\nB　{s['B']['total']} {s['B']['pay']:,}円\n\n"
+        f"値札が安いのは{ng}、{r['per']}で安いのは{ok}でした。\nA {s['A']['price']:,}円/{u}、B {s['B']['price']:,}円/{u}（{r['date']}時点）\n\n"
+        "買う前に「値段÷容量」。覚えておくと、お店でもそのまま使えます。あとで見返せるように保存しておくと便利です。\n\n"
+        "少しずつ買う派ですか？まとめ買い派ですか？コメントで教えてください。\n\n"
+        "ほかの商品の値段は、プロフィールのリンク（単価ナビ）から見られます。\n"
+        "Yahoo!ショッピングの送料無料商品で計算しています。価格は変わるので、購入前に販売ページで確認してください。\n"
+        "※リンク先の商品を購入すると、運営者に報酬が支払われることがあります。\n\n"
+        f"音声：{r['credit']}\n\n#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #Yahooショッピング #節約 #まとめ買い"
+    )
+
+
 def make_caption(r: dict) -> str:
+    if r.get("format") == "quiz":
+        return make_quiz_caption(r)
     u, top = r["unit"], r["top"][0]
     tag = r["name"].replace("豆・粉", "")
     return (
@@ -94,7 +145,7 @@ def make_caption(r: dict) -> str:
         "価格は変わるので、購入前に販売ページで確認してください。\n"
         "※リンク先の商品を購入すると、運営者に報酬が支払われることがあります。\n\n"
         f"音声：{r['credit']}\n\n"
-        f"#{tag} #{tag}比較 #Yahooショッピング #節約 #まとめ買い"
+        f"#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #Yahooショッピング #節約 #まとめ買い"
     )
 
 
@@ -107,7 +158,7 @@ def publish(work: Path) -> int:
     base = os.environ["SITE_URL"].rstrip("/")  # 空だと動画のURLが壊れるので必須にする
     if not base.startswith("https://"):
         raise SystemExit("reel: SITE_URL が正しくありません")
-    meta = {"date": r["day"], "category": r["category"], "caption": make_caption(r),
+    meta = {"date": r["day"], "category": r["category"], "format": r.get("format", "ranking"), "caption": make_caption(r),
             "video": f"{base}/ig/{r['day']}/reel.mp4"}
     (OUT / "ig/reel.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"reel: {r['day']} {r['category']} を公開用に置きました")
@@ -143,7 +194,10 @@ def main() -> int:
         print("reel: 今日は投稿日ではありません")
         return 0
     slug = cat["slug"]
-    reel = make_script(cat, json.loads((ROOT / f"data/items/{slug}.json").read_text(encoding="utf-8")))
+    data = json.loads((ROOT / f"data/items/{slug}.json").read_text(encoding="utf-8"))
+    # 「どっちが安い？」と「順位発表」を交互に出し、反応を比べる。--quiz / --ranking で指定もできる
+    want = "--quiz" in sys.argv or ("--ranking" not in sys.argv and (reel_index(day) or 0) % 2 == 1)
+    reel = (make_quiz(cat, data, day) if want else None) or make_script(cat, data)
     if not reel:
         print("::warning::リール用のデータが足りないため作りませんでした")
         return 0
@@ -157,12 +211,13 @@ def main() -> int:
     with VoiceModelFile.open(str(vv / "vvm/0.vvm")) as m:
         syn.load_voice_model(m)
 
-    gap = {"hook": .35, "count": .3, "r3": .35, "r2": .45, "r1": .7, "bar": .5, "cta": 1.4}
+    gap = {"hook": .35, "count": .3, "r3": .35, "r2": .45, "r1": .7, "bar": .5, "cta": 1.4,
+           "qa": .2, "qb": .25, "think": 1.2, "ans": .9, "tip": .5}
     track: list[int] = [0] * int(RATE * .15)
     marks = []
     for ln in reel["lines"]:
         q = syn.create_audio_query(ln["say"], STYLE_ID)
-        q.speed_scale, q.intonation_scale = 1.38, 1.15
+        q.speed_scale, q.intonation_scale = 1.48 if reel.get("format") == "quiz" else 1.38, 1.15
         q.output_sampling_rate, q.output_stereo = RATE, False
         q.pre_phoneme_length = q.post_phoneme_length = 0.05
         ln["start"] = round(len(track) / RATE, 3)
@@ -172,7 +227,8 @@ def main() -> int:
         track += [0] * int(RATE * gap[ln["scene"]])
         marks.append((ln["scene"], ln["start"]))
     for scene, start in marks:
-        fx = {"r3": _pop([523], .10), "r2": _pop([659], .10), "r1": _pop([784, 1047, 1319], .10)}.get(scene)
+        fx = {"r3": _pop([523], .10), "r2": _pop([659], .10), "r1": _pop([784, 1047, 1319], .10),
+              "qa": _pop([523], .10), "qb": _pop([659], .10), "ans": _pop([784, 1047, 1319], .10)}.get(scene)
         for i, v in enumerate(fx or []):
             p = int(start * RATE) + i
             if p < len(track):

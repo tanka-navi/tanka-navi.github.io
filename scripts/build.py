@@ -199,16 +199,27 @@ def pick_pair(data: dict) -> tuple[dict, dict] | None:
     """
     prices = data.get("all_unit_prices", [])
     pool = [it for rows in [data.get("items", []), *data.get("sub", {}).values()] for it in rows
-            if not CLEARANCE.search(it["name"])]
+            if not CLEARANCE.search(it.get("name", ""))]
     if len(prices) < 5 or not pool:
         return None
     median = statistics.median(prices)
     b = min(pool, key=lambda x: x["unit_price"])
-    cheaper_tag = [x for x in pool if x["price"] < b["price"] and x["total"] < b["total"]
+    cheaper_tag = [x for x in pool if x["price"] < b["price"] and x["total"] < b["total"] and x["total"] != 1000  # 1kg・1Lちょうどは値札＝単価になり例にならない
                    and x["unit_price"] >= b["unit_price"] * 1.25]
     if not cheaper_tag:
         return None
     return min(cheaper_tag, key=lambda x: (abs(x["unit_price"] - median), x["price"])), b
+
+
+def quiz(data: dict, day: dt.date) -> dict | None:
+    """「どっちが安い？」の問題。答えがいつも同じ側にならないよう、日ごとに A と B を入れ替える。"""
+    pair = pick_pair(data)
+    if not pair:
+        return None
+    small, big = pair
+    ab = {"A": small, "B": big} if day.toordinal() % 2 else {"A": big, "B": small}
+    answer = next(k for k, v in ab.items() if v is big)
+    return {**ab, "answer": answer, "tag": "A" if answer == "B" else "B"}
 
 
 def versus(cat: dict, pair: tuple[dict, dict]) -> str:
