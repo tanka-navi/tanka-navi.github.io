@@ -1,0 +1,97 @@
+"""X に手動で投稿するための、運営者用ページ（site/x-post/）を作る。
+
+X の公式APIは有料のため使わない（D27）。毎朝その日のデータで文章を3案作り、
+ボタンを押すと文章入りの X の投稿画面が開く。検索には出さず（noindex）、サイト内からもリンクしない。
+"""
+from __future__ import annotations
+
+import datetime as dt
+import html
+import json
+import os
+import statistics
+import sys
+import urllib.parse
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total  # noqa: E402
+from ig_build import pick_category  # noqa: E402
+from threads_publish import SKIP, pick as pick_threads  # noqa: E402
+
+e = html.escape
+LIMIT = 280  # X の数え方：日本語は1文字2、英数字は1、URLは一律23
+URL_WEIGHT = 23
+
+
+def weight(text: str) -> int:
+    return sum(1 if ord(c) < 0x1100 else 2 for c in text)
+
+
+def pick(cats: list[dict], day: dt.date) -> dict:
+    """同じ日の Instagram・Threads と違うカテゴリを順番に選ぶ。"""
+    used = SKIP | {pick_category(cats, day)["slug"], pick_threads(cats, day)["slug"]}
+    usable = [c for c in cats if c["slug"] not in used]
+    return usable[day.toordinal() % len(usable)]
+
+
+def make_texts(cat: dict, data: dict, day: dt.date) -> list[str]:
+    items, prices = data.get("items") or [], data.get("all_unit_prices") or []
+    best: dict[int, dict] = {}
+    for i in items:
+        best.setdefault(round(i["unit_price"]), i)
+    top = sorted(best)[:3]
+    if len(top) < 3 or len(prices) < 5:
+        return []
+    u, per = UNIT_LABEL[cat["unit"]]
+    name = cat["name"].replace("豆・粉", "")
+    up = dt.datetime.fromisoformat(data["updated"]).astimezone(JST)
+    src = f"（{up.month}/{up.day}時点・Yahoo!ショッピング）"
+    mid, n = f"{statistics.median(prices):,.0f}円", len(prices)
+    ranks = "\n".join(f"{k}位 {p:,}円（{fmt_total(best[p]['total'], cat['unit'])}入り）" for k, p in enumerate(top, 1))
+    texts = [
+        f"【PR】{name}、1{u}いくらで買ってますか？\n\n送料無料の{n}商品を比べたら\n最安 {top[0]:,}円\n真ん中 {mid}\nでした。\n{src}",
+        f"【PR】{name}の{per}、安い順。\n\n{ranks}\n\n真ん中は{mid}です。\n{src}",
+        f"【PR】{name}の値段の目安。\n\n1{u}で{mid}より安ければ、送料無料の{n}商品の中で安いほうの半分に入ります。\n最安は{top[0]:,}円でした。\n{src}",
+    ]
+    k = day.toordinal() % 3  # 毎日ちがう案を先頭に出す
+    texts = texts[k:] + texts[:k]
+    return [t for t in texts if weight(t) + 1 + URL_WEIGHT <= LIMIT]
+
+
+def make_page(texts: list[str], url: str, day: dt.date) -> str:
+    cards = "".join(
+        f'<section><h2>{"今日のおすすめ" if i == 0 else f"別の案 {i}"}</h2><p class="t">{e(t)}</p>'
+        f'<p class="u">{e(url)}</p><a class="btn" href="{e("https://x.com/intent/post?" + urllib.parse.urlencode({"text": t, "url": url}, quote_via=urllib.parse.quote))}">Xで投稿する</a></section>'
+        for i, t in enumerate(texts)
+    ) or "<section><p>今日はデータが足りないため、文章がありません。</p></section>"
+    return f"""<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>X投稿ボタン | 単価ナビ</title>
+<link rel="icon" href="data:,"><style>
+*{{box-sizing:border-box}}body{{margin:0;background:#eef2ee;color:#17201c;font:16px/1.65 "Hiragino Sans","Noto Sans JP",sans-serif}}
+header{{background:#0f5a43;color:#fff;padding:14px 16px;font-weight:700}}main{{max-width:560px;margin:0 auto;padding:16px}}
+section{{background:#fff;border:1px solid #d5dbd6;padding:16px;margin:0 0 16px}}h1{{font-size:1.25rem;margin:0 0 4px}}h2{{font-size:1rem;margin:0 0 8px}}
+.t{{white-space:pre-line;margin:0 0 8px}}.u{{color:#1c60a3;font-size:.85rem;word-break:break-all;margin:0 0 14px}}.lead{{margin:0 0 16px;color:#545e59}}
+.btn{{display:flex;align-items:center;justify-content:center;min-height:52px;background:#17201c;color:#fff;font-weight:700;text-decoration:none}}
+</style></head><body><header>単価ナビ（運営者用）</header><main>
+<h1>{day.month}月{day.day}日のX投稿</h1><p class="lead">1つ選んでボタンを押し、開いた画面で「ポストする」を押してください。1日1回で十分です。</p>
+{cards}</main></body></html>
+"""
+
+
+def main() -> int:
+    day = dt.datetime.now(JST).date()
+    cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
+    cat = pick(cats, day)
+    texts = make_texts(cat, json.loads((ROOT / f"data/items/{cat['slug']}.json").read_text(encoding="utf-8")), day)
+    base = os.environ.get("SITE_URL", "").rstrip("/")
+    d = OUT / "x-post"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text(make_page(texts, f"{base}/{cat['slug']}/", day), encoding="utf-8")
+    print(f"x-post: {cat['slug']} {len(texts)}案")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

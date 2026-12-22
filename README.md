@@ -54,3 +54,6 @@ npm install && node scripts/check_site.mjs --screenshots shots   # 表示チェ�
 毎日 12:13 に、その日のデータから作った文章を投稿します（`scripts/threads_publish.py`、`.github/workflows/threads-post.yml`）。
 Secrets に `THREADS_ACCESS_TOKEN`（権限: threads_basic, threads_content_publish）が必要です。なければ何もしません。
 投稿せずに確認: Actions の「Threadsに投稿」を mode=check で実行。文章だけ見る: `python scripts/threads_publish.py --preview`
+
+## X の手動投稿
+公式APIが有料のため自動投稿はしません。毎朝の更新で `scripts/x_page.py` が運営者用ページ（`/x-post/`）を作り、ボタンから文章入りの投稿画面を開けます。
