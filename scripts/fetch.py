@@ -154,7 +154,8 @@ def main() -> int:
             time.sleep(provider.interval)
         return got
 
-    for cat in config["categories"]:
+    # drafts は公開前の下書き。データだけ集め、中身を確かめてから categories に移す（サイトとSNSには出ない）
+    for cat in config["categories"] + config.get("drafts", []):
         items: list[dict] = []
         for kw in cat["keywords"]:
             items += search(kw, provider.main_combos)
