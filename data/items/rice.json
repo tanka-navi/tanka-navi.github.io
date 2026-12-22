@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T05:57:57.747380+09:00",
+ "updated": "2026-12-22T16:18:51.061491+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 311,
+ "pool_size": 314,
  "items": [
   {
    "code": "ko-mura_hantenmai20kg",
@@ -12,8 +12,8 @@
    "unit_price": 264.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fko-mura%2Fhantenmai20kg.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/ko-mura_hantenmai20kg",
-   "review_avg": 4.43,
-   "review_count": 102,
+   "review_avg": 4.4,
+   "review_count": 103,
    "point_rate": 1
   },
   {
@@ -77,8 +77,8 @@
    "unit_price": 312.7,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10001001.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10001001",
-   "review_avg": 4.4,
-   "review_count": 124,
+   "review_avg": 4.41,
+   "review_count": 125,
    "point_rate": 1
   },
   {
@@ -169,7 +169,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fohnoshokuryou-shop%2Fbrend-30.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/ohnoshokuryou-shop_brend-30",
    "review_avg": 4.41,
-   "review_count": 1494,
+   "review_count": 1495,
    "point_rate": 1
   },
   {
@@ -194,8 +194,8 @@
    "unit_price": 324.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10000020.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10000020",
-   "review_avg": 4.51,
-   "review_count": 76,
+   "review_avg": 4.52,
+   "review_count": 77,
    "point_rate": 1
   },
   {
@@ -273,7 +273,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoukadou-aomori%2Fkotubu16.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/koukadou-aomori_kotubu16",
    "review_avg": 4.55,
-   "review_count": 474,
+   "review_count": 478,
    "point_rate": 1
   },
   {
@@ -364,7 +364,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffukuikomeya%2F602-5-3.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/fukuikomeya_602-5-3",
    "review_avg": 4.33,
-   "review_count": 314,
+   "review_count": 315,
    "point_rate": 1
   },
   {
@@ -473,6 +473,7 @@
   444.2,
   446.0,
   446.6,
+  448.0,
   449.9,
   450.0,
   450.0,
@@ -500,7 +501,6 @@
   476.0,
   476.0,
   478.0,
-  478.0,
   479.0,
   479.0,
   479.8,
@@ -510,6 +510,7 @@
   480.0,
   483.6,
   484.4,
+  485.3,
   485.3,
   488.0,
   488.0,
@@ -521,6 +522,7 @@
   494.0,
   495.0,
   496.0,
+  498.0,
   498.0,
   498.0,
   498.0,
@@ -584,7 +586,6 @@
   546.0,
   547.0,
   548.0,
-  548.0,
   549.0,
   550.0,
   550.0,
@@ -618,6 +619,7 @@
   578.0,
   578.0,
   579.9,
+  580.0,
   580.0,
   580.0,
   585.0,
@@ -668,6 +670,7 @@
   658.0,
   659.0,
   659.0,
+  659.8,
   660.0,
   660.0,
   660.0,
@@ -689,9 +692,9 @@
   720.0,
   728.0,
   728.0,
-  750.0,
   756.0,
   778.0,
+  796.0,
   796.0,
   798.0,
   798.0,
@@ -758,7 +761,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoukadou-aomori%2Fkotubu16.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/koukadou-aomori_kotubu16",
     "review_avg": 4.55,
-    "review_count": 474,
+    "review_count": 478,
     "point_rate": 1
    },
    {
@@ -835,13 +838,13 @@
     "unit_price": 348.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10000019.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10000019",
-    "review_avg": 4.48,
-    "review_count": 323,
+    "review_avg": 4.47,
+    "review_count": 325,
     "point_rate": 1
    },
    {
     "code": "ohnoshokuryou-shop_brend-10",
-    "name": "新米を中心としたお米 10kg(5kg×2袋) 国産 白米 最短12/22(火)発送 送料無料 安い ブレンド米 たべよまい 訳あり うまい米ショップ",
+    "name": "新米を中心としたお米 10kg(5kg×2袋) 国産 白米 最短12/23(水)発送 送料無料 安い ブレンド米 たべよまい 訳あり うまい米ショップ",
     "shop": "うまい米ショップ",
     "price": 3550,
     "total": 10000.0,
@@ -862,7 +865,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffukuikomeya%2F602-10k-1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fukuikomeya_602-10k-1",
     "review_avg": 4.12,
-    "review_count": 7338,
+    "review_count": 7349,
     "point_rate": 1
    },
    {
@@ -900,8 +903,8 @@
     "unit_price": 358.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkome-toukoku%2Fsinbichiku10.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kome-toukoku_sinbichiku10",
-    "review_avg": 4.16,
-    "review_count": 714,
+    "review_avg": 4.17,
+    "review_count": 718,
     "point_rate": 1
    },
    {
@@ -913,8 +916,8 @@
     "unit_price": 358.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamanorice%2Fmirukigai1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/yamanorice_mirukigai1",
-    "review_avg": 4.24,
-    "review_count": 33,
+    "review_avg": 4.26,
+    "review_count": 34,
     "point_rate": 1
    },
    {
@@ -939,8 +942,8 @@
     "unit_price": 378.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkometa%2Fr-005.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kometa_r-005",
-    "review_avg": 4.38,
-    "review_count": 874,
+    "review_avg": 4.39,
+    "review_count": 875,
     "point_rate": 1
    },
    {
@@ -953,7 +956,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyahagishouten%2F1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/yahagishouten_1",
     "review_avg": 4.61,
-    "review_count": 1066,
+    "review_count": 1067,
     "point_rate": 1
    },
    {
@@ -1017,8 +1020,8 @@
     "unit_price": 399.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhseason%2Fy-mnhb005-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hseason_y-mnhb005-2",
-    "review_avg": 4.44,
-    "review_count": 182,
+    "review_avg": 4.45,
+    "review_count": 184,
     "point_rate": 1
    },
    {
@@ -1057,7 +1060,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faizu-crops%2F4562129938344.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aizu-crops_4562129938344",
     "review_avg": 4.66,
-    "review_count": 3176,
+    "review_count": 3180,
     "point_rate": 5
    },
    {
@@ -1095,8 +1098,8 @@
     "unit_price": 428.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftendofoods%2Fhn10-26.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tendofoods_hn10-26",
-    "review_avg": 4.54,
-    "review_count": 757,
+    "review_avg": 4.53,
+    "review_count": 758,
     "point_rate": 1
    }
   ],
@@ -1162,8 +1165,8 @@
     "unit_price": 439.8,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbokuzou-shop%2Fsef5.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bokuzou-shop_sef5",
-    "review_avg": 4.92,
-    "review_count": 25,
+    "review_avg": 4.88,
+    "review_count": 26,
     "point_rate": 1
    },
    {
@@ -1214,8 +1217,8 @@
     "unit_price": 466.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhseason%2Fy-mnhb005.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hseason_y-mnhb005",
-    "review_avg": 4.55,
-    "review_count": 51,
+    "review_avg": 4.56,
+    "review_count": 52,
     "point_rate": 1
    },
    {
@@ -1371,7 +1374,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fokaman%2Fmusen-ake5.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/okaman_musen-ake5",
     "review_avg": 4.52,
-    "review_count": 860,
+    "review_count": 862,
     "point_rate": 1
    },
    {
@@ -1488,7 +1491,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fokaman%2Fmusena5.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/okaman_musena5",
     "review_avg": 4.6,
-    "review_count": 212,
+    "review_count": 213,
     "point_rate": 1
    }
   ],
@@ -1593,8 +1596,8 @@
     "unit_price": 399.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhseason%2Fy-mnhb005-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hseason_y-mnhb005-2",
-    "review_avg": 4.44,
-    "review_count": 182,
+    "review_avg": 4.45,
+    "review_count": 184,
     "point_rate": 1
    },
    {
@@ -1710,8 +1713,8 @@
     "unit_price": 466.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhseason%2Fy-mnhb005.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hseason_y-mnhb005",
-    "review_avg": 4.55,
-    "review_count": 51,
+    "review_avg": 4.56,
+    "review_count": 52,
     "point_rate": 1
    },
    {
@@ -1802,7 +1805,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftendofoods%2Fh27-hamu10kg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tendofoods_h27-hamu10kg",
     "review_avg": 4.36,
-    "review_count": 521,
+    "review_count": 522,
     "point_rate": 1
    },
    {
@@ -1845,6 +1848,19 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_7342093",
+    "name": "米 15kg 令和8年産100％ 白米 無洗米 和の輝き ブレンド米 国産 5kg 3袋 15キロ 密封新鮮パック 低温製法米 アイリスオーヤマ *",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 7280,
+    "total": 15000.0,
+    "unit_price": 485.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7342093.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7342093",
+    "review_avg": 4.71,
+    "review_count": 199,
+    "point_rate": 1
+   },
+   {
     "code": "fuchigami_omakase-m10",
     "name": "【令和8年産 新米入荷！】 新米 米 お米 10kg おまかせ福袋米 国内産 令和8年産 無洗米 通常包装 5kg×2袋 送料無料 こめたつ 暮らし応援価格",
     "shop": "こめたつ",
@@ -1868,19 +1884,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/rc-kaneko_001-29",
     "review_avg": 4.33,
     "review_count": 1667,
-    "point_rate": 1
-   },
-   {
-    "code": "fuchigami_kumasan-20-4",
-    "name": "【令和8年産 新米入荷！】 新米 米 お米 20kg 森のくまさん 熊本県産 令和8年産 無洗米 極パック 5kg×4袋 送料無料",
-    "shop": "こめたつ",
-    "price": 9780,
-    "total": 20000.0,
-    "unit_price": 489.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuchigami%2Fkumasan-20-4.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_kumasan-20-4",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    }
   ],
@@ -1920,8 +1923,8 @@
     "unit_price": 460.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fokaman%2Fkoshihikari20.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/okaman_koshihikari20",
-    "review_avg": 4.62,
-    "review_count": 149,
+    "review_avg": 4.63,
+    "review_count": 150,
     "point_rate": 1
    },
    {
@@ -2051,7 +2054,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faizu-crops%2F4562129938979-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aizu-crops_4562129938979-2",
     "review_avg": 4.66,
-    "review_count": 4953,
+    "review_count": 4954,
     "point_rate": 5
    },
    {
@@ -2330,19 +2333,6 @@
     "point_rate": 1
    },
    {
-    "code": "yamamotoyasuosaketen_akitakomachi10",
-    "name": "お米 新米 令和8年 岡山県産 あきたこまち 10kg (5kg×2袋)  アキタコマチ 送料無料 安い",
-    "shop": "山本靖雄酒店",
-    "price": 4780,
-    "total": 10000.0,
-    "unit_price": 478.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamamotoyasuosaketen%2Fakitakomachi10.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/yamamotoyasuosaketen_akitakomachi10",
-    "review_avg": 4.34,
-    "review_count": 41,
-    "point_rate": 1
-   },
-   {
     "code": "kometa_r-009",
     "name": "【新米】令和8年 岡山県産 あきたこまち 10kg (5kg×2個) お米 こめた監修 お一人様1点限り",
     "shop": "こめた Yahoo!ショップ",
@@ -2547,7 +2537,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fokaman%2Fmusena5.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/okaman_musena5",
     "review_avg": 4.6,
-    "review_count": 212,
+    "review_count": 213,
     "point_rate": 1
    },
    {
@@ -2574,6 +2564,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/komatiline_10000018",
     "review_avg": 4.64,
     "review_count": 22,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_7300010",
+    "name": "米 10kg 令和 8年産 国産 あきたこまち 白米 お米 10キロ 和の輝き 密封新鮮パック おいしさ長持ち 低温製法米 アイリスオーヤマ アイリスフーズ *",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 5780,
+    "total": 10000.0,
+    "unit_price": 578.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7300010.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7300010",
+    "review_avg": 4.74,
+    "review_count": 46,
     "point_rate": 1
    },
    {
@@ -2704,8 +2707,8 @@
     "unit_price": 312.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10001001.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10001001",
-    "review_avg": 4.4,
-    "review_count": 124,
+    "review_avg": 4.41,
+    "review_count": 125,
     "point_rate": 1
    },
    {
@@ -2770,7 +2773,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fohnoshokuryou-shop%2Fbrend-30.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/ohnoshokuryou-shop_brend-30",
     "review_avg": 4.41,
-    "review_count": 1494,
+    "review_count": 1495,
     "point_rate": 1
    },
    {
@@ -2782,8 +2785,8 @@
     "unit_price": 324.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10000020.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10000020",
-    "review_avg": 4.51,
-    "review_count": 76,
+    "review_avg": 4.52,
+    "review_count": 77,
     "point_rate": 1
    },
    {
@@ -2926,7 +2929,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffukuikomeya%2F602-5-3.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fukuikomeya_602-5-3",
     "review_avg": 4.33,
-    "review_count": 314,
+    "review_count": 315,
     "point_rate": 1
    },
    {
@@ -2964,13 +2967,13 @@
     "unit_price": 348.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10000019.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10000019",
-    "review_avg": 4.48,
-    "review_count": 323,
+    "review_avg": 4.47,
+    "review_count": 325,
     "point_rate": 1
    },
    {
     "code": "ohnoshokuryou-shop_brend-10",
-    "name": "新米を中心としたお米 10kg(5kg×2袋) 国産 白米 最短12/22(火)発送 送料無料 安い ブレンド米 たべよまい 訳あり うまい米ショップ",
+    "name": "新米を中心としたお米 10kg(5kg×2袋) 国産 白米 最短12/23(水)発送 送料無料 安い ブレンド米 たべよまい 訳あり うまい米ショップ",
     "shop": "うまい米ショップ",
     "price": 3550,
     "total": 10000.0,
@@ -2991,7 +2994,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffukuikomeya%2F602-10k-1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fukuikomeya_602-10k-1",
     "review_avg": 4.12,
-    "review_count": 7338,
+    "review_count": 7349,
     "point_rate": 1
    },
    {
@@ -3029,8 +3032,8 @@
     "unit_price": 358.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkome-toukoku%2Fsinbichiku10.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kome-toukoku_sinbichiku10",
-    "review_avg": 4.16,
-    "review_count": 714,
+    "review_avg": 4.17,
+    "review_count": 718,
     "point_rate": 1
    },
    {
@@ -3070,8 +3073,8 @@
     "unit_price": 264.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fko-mura%2Fhantenmai20kg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/ko-mura_hantenmai20kg",
-    "review_avg": 4.43,
-    "review_count": 102,
+    "review_avg": 4.4,
+    "review_count": 103,
     "point_rate": 1
    },
    {
@@ -3122,8 +3125,8 @@
     "unit_price": 312.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10001001.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10001001",
-    "review_avg": 4.4,
-    "review_count": 124,
+    "review_avg": 4.41,
+    "review_count": 125,
     "point_rate": 1
    },
    {
@@ -3188,7 +3191,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fohnoshokuryou-shop%2Fbrend-30.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/ohnoshokuryou-shop_brend-30",
     "review_avg": 4.41,
-    "review_count": 1494,
+    "review_count": 1495,
     "point_rate": 1
    },
    {
@@ -3213,8 +3216,8 @@
     "unit_price": 324.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10000020.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10000020",
-    "review_avg": 4.51,
-    "review_count": 76,
+    "review_avg": 4.52,
+    "review_count": 77,
     "point_rate": 1
    },
    {
@@ -3457,13 +3460,13 @@
     "code": "irisplaza_1928032",
     "name": "米 10kg 令和8年産100％使用 白米 和の輝き ブレンド米 令和8年産 国産 5kg 2袋 10キロ 低温製法米 送料無料 アイリスオーヤマ",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 5480,
+    "price": 4480,
     "total": 10000.0,
-    "unit_price": 548.0,
+    "unit_price": 448.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1928032.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1928032",
     "review_avg": 4.72,
-    "review_count": 11222,
+    "review_count": 11223,
     "point_rate": 1
    },
    {
@@ -3481,7 +3484,7 @@
    },
    {
     "code": "ohnoshokuryou-shop_brend-10",
-    "name": "新米を中心としたお米 10kg(5kg×2袋) 国産 白米 最短12/22(火)発送 送料無料 安い ブレンド米 たべよまい 訳あり うまい米ショップ",
+    "name": "新米を中心としたお米 10kg(5kg×2袋) 国産 白米 最短12/23(水)発送 送料無料 安い ブレンド米 たべよまい 訳あり うまい米ショップ",
     "shop": "うまい米ショップ",
     "price": 3550,
     "total": 10000.0,
@@ -3502,7 +3505,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffukuikomeya%2F602-10k-1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fukuikomeya_602-10k-1",
     "review_avg": 4.12,
-    "review_count": 7338,
+    "review_count": 7349,
     "point_rate": 1
    },
    {
@@ -3567,7 +3570,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fginsyariya%2F006116.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/ginsyariya_006116",
     "review_avg": 4.77,
-    "review_count": 5510,
+    "review_count": 5511,
     "point_rate": 1
    },
    {
@@ -3580,7 +3583,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faizu-crops%2F4562129938979-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aizu-crops_4562129938979-2",
     "review_avg": 4.66,
-    "review_count": 4953,
+    "review_count": 4954,
     "point_rate": 5
    },
    {
@@ -3593,7 +3596,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7342092.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7342092",
     "review_avg": 4.74,
-    "review_count": 4626,
+    "review_count": 4628,
     "point_rate": 1
    },
    {
@@ -3606,7 +3609,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faizu-crops%2F4562129938740-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aizu-crops_4562129938740-2",
     "review_avg": 4.7,
-    "review_count": 4240,
+    "review_count": 4242,
     "point_rate": 5
    },
    {
@@ -3671,7 +3674,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faizu-crops%2F4562129938344.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aizu-crops_4562129938344",
     "review_avg": 4.66,
-    "review_count": 3176,
+    "review_count": 3180,
     "point_rate": 5
    },
    {
@@ -3736,7 +3739,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyokogoshi%2Fkome-10kg-006.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/yokogoshi_kome-10kg-006",
     "review_avg": 4.77,
-    "review_count": 2860,
+    "review_count": 2861,
     "point_rate": 1
    },
    {
@@ -3854,8 +3857,8 @@
     "unit_price": 264.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fko-mura%2Fhantenmai20kg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/ko-mura_hantenmai20kg",
-    "review_avg": 4.43,
-    "review_count": 102,
+    "review_avg": 4.4,
+    "review_count": 103,
     "point_rate": 1
    },
    {
@@ -3893,8 +3896,8 @@
     "unit_price": 312.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10001001.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10001001",
-    "review_avg": 4.4,
-    "review_count": 124,
+    "review_avg": 4.41,
+    "review_count": 125,
     "point_rate": 1
    },
    {
@@ -3959,7 +3962,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fohnoshokuryou-shop%2Fbrend-30.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/ohnoshokuryou-shop_brend-30",
     "review_avg": 4.41,
-    "review_count": 1494,
+    "review_count": 1495,
     "point_rate": 1
    },
    {
@@ -3984,8 +3987,8 @@
     "unit_price": 324.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10000020.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10000020",
-    "review_avg": 4.51,
-    "review_count": 76,
+    "review_avg": 4.52,
+    "review_count": 77,
     "point_rate": 1
    },
    {
@@ -4050,7 +4053,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoukadou-aomori%2Fkotubu16.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/koukadou-aomori_kotubu16",
     "review_avg": 4.55,
-    "review_count": 474,
+    "review_count": 478,
     "point_rate": 1
    },
    {
@@ -4128,7 +4131,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffukuikomeya%2F602-5-3.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fukuikomeya_602-5-3",
     "review_avg": 4.33,
-    "review_count": 314,
+    "review_count": 315,
     "point_rate": 1
    },
    {
@@ -4166,13 +4169,13 @@
     "unit_price": 348.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10000019.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10000019",
-    "review_avg": 4.48,
-    "review_count": 323,
+    "review_avg": 4.47,
+    "review_count": 325,
     "point_rate": 1
    },
    {
     "code": "ohnoshokuryou-shop_brend-10",
-    "name": "新米を中心としたお米 10kg(5kg×2袋) 国産 白米 最短12/22(火)発送 送料無料 安い ブレンド米 たべよまい 訳あり うまい米ショップ",
+    "name": "新米を中心としたお米 10kg(5kg×2袋) 国産 白米 最短12/23(水)発送 送料無料 安い ブレンド米 たべよまい 訳あり うまい米ショップ",
     "shop": "うまい米ショップ",
     "price": 3550,
     "total": 10000.0,
@@ -4205,8 +4208,8 @@
     "unit_price": 358.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamanorice%2Fmirukigai1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/yamanorice_mirukigai1",
-    "review_avg": 4.24,
-    "review_count": 33,
+    "review_avg": 4.26,
+    "review_count": 34,
     "point_rate": 1
    },
    {
