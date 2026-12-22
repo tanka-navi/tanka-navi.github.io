@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T16:45:38.095148+09:00",
+ "updated": "2026-12-23T05:58:48.417837+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 154,
+ "pool_size": 157,
  "items": [
   {
    "code": "kilat_s06733",
@@ -426,6 +426,7 @@
   1598.0,
   1598.0,
   1598.7,
+  1600.0,
   1627.0,
   1627.0,
   1640.0,
@@ -443,6 +444,7 @@
   1900.0,
   1900.0,
   1900.0,
+  1908.0,
   1922.0,
   1922.0,
   1940.0,
@@ -460,7 +462,7 @@
   2090.0,
   2120.4,
   2195.0,
-  2244.8,
+  2280.0,
   2290.0,
   2320.2,
   2380.0,
@@ -485,19 +487,17 @@
   3380.0,
   3386.0,
   3402.5,
-  3462.0,
   3516.0,
+  3545.6,
   3587.5,
   3600.0,
   3600.0,
-  3640.0,
   3680.0,
   3774.5,
   3780.0,
   3780.0,
   3840.0,
   3847.5,
-  3888.0,
   3916.0,
   3940.0,
   3960.0,
@@ -507,6 +507,7 @@
   4040.0,
   4080.0,
   4104.0,
+  4219.0,
   4219.0,
   4237.0,
   4320.0,
@@ -521,13 +522,14 @@
   4968.0,
   5186.7,
   5240.0,
-  5800.0,
   5850.0,
   5900.0,
+  6106.7,
+  6480.0,
   6480.0,
   6533.3,
   6710.0,
-  6800.0,
+  7160.0,
   7344.0,
   7460.0,
   7484.0,
@@ -542,13 +544,14 @@
   8760.0,
   8923.3,
   9720.0,
-  9836.0,
   9960.0,
   10080.0,
+  10518.0,
   10584.0,
   10584.0,
   10660.0,
-  10940.0
+  10940.0,
+  17712.0
  ],
  "sub": {
   "extra-virgin": [
@@ -917,6 +920,19 @@
     "point_rate": 1
    },
    {
+    "code": "sakeichi_952988-3",
+    "name": "(1L換算1,600円) コールドプレス製法 スペイン産 オリーブオイル エキストラバージン 5L×3本 ペットボトル ブエンエスパシオ 長S",
+    "shop": "焼酎専門店酒鮮市場Yahoo!店",
+    "price": 24000,
+    "total": 15000.0,
+    "unit_price": 1600.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakeichi%2F952988-3.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sakeichi_952988-3",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "felicity-y_22-delcs-exl-2",
     "name": "ポイント3倍 オリーブオイル デリシオーソ エキストラバージン オリーブオイル 1000ml (1L) ペットボトル PET 2本セット 送料無料 包装不可",
     "shop": "FELICITY Beer&Water",
@@ -927,19 +943,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-y_22-delcs-exl-2",
     "review_avg": 4.33,
     "review_count": 3,
-    "point_rate": 3
-   },
-   {
-    "code": "e-felicity_22-delcs-exl-2",
-    "name": "ポイント3倍 オリーブオイル デリシオーソ エキストラバージン オリーブオイル 1000ml (1L) ペットボトル PET 2本セット 送料無料 包装不可",
-    "shop": "酒類の総合専門店 フェリシティー",
-    "price": 3254,
-    "total": 2000.0,
-    "unit_price": 1627.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-felicity%2F22-delcs-exl-2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/e-felicity_22-delcs-exl-2",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 3
    }
   ],
@@ -956,6 +959,19 @@
     "review_avg": 4.69,
     "review_count": 32,
     "point_rate": 1
+   },
+   {
+    "code": "e-felicity_22-delcs-orexl-6",
+    "name": "ポイント3倍 オリーブオイル デリシオーソ 有機 エキストラバージン オリーブオイル 500ml 瓶 6本セット 送料無料 包装不可",
+    "shop": "酒類の総合専門店 フェリシティー",
+    "price": 5724,
+    "total": 3000.0,
+    "unit_price": 1908.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-felicity%2F22-delcs-orexl-6.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/e-felicity_22-delcs-orexl-6",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 3
    },
    {
     "code": "felicity-y_22-delcs-orexl-3",
@@ -1036,6 +1052,19 @@
     "point_rate": 1
    },
    {
+    "code": "hiryu-online_ali-oliveoil-5l",
+    "name": "チュニジア産 有機EXVオリーブオイル 5L アリサン（ALISHAN）",
+    "shop": "HIRYUオンラインストア",
+    "price": 17728,
+    "total": 5000.0,
+    "unit_price": 3545.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhiryu-online%2Fali-oliveoil-5l.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/hiryu-online_ali-oliveoil-5l",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "kenkousupport_0123-00-h87x",
     "name": "業務用有機オリーブオイル 5L（チュニジア産）※キャンセル不可※送料無料（一部地域を除く）",
     "shop": "健康サポート専門店",
@@ -1059,19 +1088,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kirarasizen_0123-00-h87x",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "kitchen-garden_10013249",
-    "name": "ヴィラブランカ 有機エキストラヴァージンオリーブオイル １０００ｍｌ（９１６ｇ） ＰＥＴボトル入り ２本セット オーガニック 輸入食品",
-    "shop": "Kitchen Garden Yahoo店",
-    "price": 7280,
-    "total": 2000.0,
-    "unit_price": 3640.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkitchen-garden%2F10013249.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kitchen-garden_10013249",
-    "review_avg": 4.77,
-    "review_count": 13,
     "point_rate": 1
    },
    {
@@ -1205,6 +1221,19 @@
     "point_rate": 1
    },
    {
+    "code": "soukai_24127",
+    "name": "ヴィラブランカ オーガニック エクストラバージン オリーブオイル ( 500ml×2本セット )/ ヴィラブランカ",
+    "shop": "爽快ドラッグ",
+    "price": 4219,
+    "total": 1000.0,
+    "unit_price": 4219.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F24127.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/soukai_24127",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "tsutsu-uraura_villa-blanca1000-2s",
     "name": "オリーブオイル エキストラバージンオリーブオイル 有機 1l ヴィラブランカ オーガニック エクストラバージンオリーブオイル 1000ml×2本 有機JAS",
     "shop": "にっぽん津々浦々",
@@ -1306,32 +1335,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/heartlandfukuoka_torelli-005",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "ryukyufront_8009004906723-3",
-    "name": "アルチェネロ 有機 エキストラヴァージン オリーブオイル ドルチェ 250ml ×3本セット 送料無料 オーガニック （※賞味27年11月〜）",
-    "shop": "琉球フロントWORLD SHOP ヤフー店",
-    "price": 4350,
-    "total": 750.0,
-    "unit_price": 5800.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fryukyufront%2F8009004906723-3.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/ryukyufront_8009004906723-3",
-    "review_avg": 4.73,
-    "review_count": 60,
-    "point_rate": 1
-   },
-   {
-    "code": "creatable_exim291a",
-    "name": "JAS認証 オーガニック オリーブオイル エコロヒコ 有機 エキストラバージン オリーブオイル 500ml オレオエステパ スペイン 業務用 当店限定販売",
-    "shop": "オリーブオイル専門店 crea table",
-    "price": 3240,
-    "total": 500.0,
-    "unit_price": 6480.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcreatable%2Fexim291a.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/creatable_exim291a",
-    "review_avg": 0.0,
-    "review_count": 1,
     "point_rate": 1
    }
   ],
@@ -1701,6 +1704,19 @@
     "point_rate": 1
    },
    {
+    "code": "sakeichi_952988-3",
+    "name": "(1L換算1,600円) コールドプレス製法 スペイン産 オリーブオイル エキストラバージン 5L×3本 ペットボトル ブエンエスパシオ 長S",
+    "shop": "焼酎専門店酒鮮市場Yahoo!店",
+    "price": 24000,
+    "total": 15000.0,
+    "unit_price": 1600.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakeichi%2F952988-3.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sakeichi_952988-3",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "felicity-y_22-delcs-exl-2",
     "name": "ポイント3倍 オリーブオイル デリシオーソ エキストラバージン オリーブオイル 1000ml (1L) ペットボトル PET 2本セット 送料無料 包装不可",
     "shop": "FELICITY Beer&Water",
@@ -1711,19 +1727,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-y_22-delcs-exl-2",
     "review_avg": 4.33,
     "review_count": 3,
-    "point_rate": 3
-   },
-   {
-    "code": "e-felicity_22-delcs-exl-2",
-    "name": "ポイント3倍 オリーブオイル デリシオーソ エキストラバージン オリーブオイル 1000ml (1L) ペットボトル PET 2本セット 送料無料 包装不可",
-    "shop": "酒類の総合専門店 フェリシティー",
-    "price": 3254,
-    "total": 2000.0,
-    "unit_price": 1627.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-felicity%2F22-delcs-exl-2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/e-felicity_22-delcs-exl-2",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 3
    }
   ],
@@ -1743,7 +1746,7 @@
    },
    {
     "code": "rd-lohaco_4295710",
-    "name": "ガルシア エクストラバージンオリーブオイル 1L（1000ml） 1セット（1本×2） 調味料 食用油 オリーブ油 富永貿易",
+    "name": "（セール）オリーブオイル エキストラバージン 1L（1000ml）1セット（1本×2）大容量 ガルシア 富永貿易",
     "shop": "LOHACO by アスクル",
     "price": 3998,
     "total": 1000.0,
@@ -1823,9 +1826,9 @@
     "code": "ryukyufront_8009004906723-3",
     "name": "アルチェネロ 有機 エキストラヴァージン オリーブオイル ドルチェ 250ml ×3本セット 送料無料 オーガニック （※賞味27年11月〜）",
     "shop": "琉球フロントWORLD SHOP ヤフー店",
-    "price": 4350,
+    "price": 4580,
     "total": 750.0,
-    "unit_price": 5800.0,
+    "unit_price": 6106.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fryukyufront%2F8009004906723-3.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/ryukyufront_8009004906723-3",
     "review_avg": 4.73,
@@ -2239,7 +2242,7 @@
    },
    {
     "code": "rd-lohaco_4295710",
-    "name": "ガルシア エクストラバージンオリーブオイル 1L（1000ml） 1セット（1本×2） 調味料 食用油 オリーブ油 富永貿易",
+    "name": "（セール）オリーブオイル エキストラバージン 1L（1000ml）1セット（1本×2）大容量 ガルシア 富永貿易",
     "shop": "LOHACO by アスクル",
     "price": 3998,
     "total": 1000.0,
@@ -2267,9 +2270,9 @@
     "code": "ryukyufront_8009004906723-3",
     "name": "アルチェネロ 有機 エキストラヴァージン オリーブオイル ドルチェ 250ml ×3本セット 送料無料 オーガニック （※賞味27年11月〜）",
     "shop": "琉球フロントWORLD SHOP ヤフー店",
-    "price": 4350,
+    "price": 4580,
     "total": 750.0,
-    "unit_price": 5800.0,
+    "unit_price": 6106.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fryukyufront%2F8009004906723-3.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/ryukyufront_8009004906723-3",
     "review_avg": 4.73,

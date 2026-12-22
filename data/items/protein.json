@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T16:45:38.095148+09:00",
+ "updated": "2026-12-23T05:58:48.417837+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 178,
+ "pool_size": 176,
  "items": [
   {
    "code": "sheepwingten_save-s5",
@@ -77,8 +77,8 @@
    "unit_price": 1660.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-770.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-770",
-   "review_avg": 4.51,
-   "review_count": 72,
+   "review_avg": 4.52,
+   "review_count": 73,
    "point_rate": 1
   },
   {
@@ -93,19 +93,6 @@
    "review_avg": 4.48,
    "review_count": 21,
    "point_rate": 10
-  },
-  {
-   "code": "limitest_75002000",
-   "name": "LIMITEST(リミテスト) 人工甘味料不使用 ソイプロテイン ３キロ なめらかプレーン 大豆 ３キロ 無添加 置き換え ダイエット 女性 男性 たんぱく質 低糖質 爆買",
-   "shop": "リミテスト公式 Yahoo!ショップ",
-   "price": 4980,
-   "total": 3000.0,
-   "unit_price": 1660.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flimitest%2F75002000.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/limitest_75002000",
-   "review_avg": 4.22,
-   "review_count": 9,
-   "point_rate": 1
   },
   {
    "code": "nichiga_protein-ame-1000x3",
@@ -195,7 +182,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
    "review_avg": 4.52,
-   "review_count": 632,
+   "review_count": 634,
    "point_rate": 1
   },
   {
@@ -207,8 +194,8 @@
    "unit_price": 1980.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fs-soy-01.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_s-soy-01",
-   "review_avg": 4.43,
-   "review_count": 138,
+   "review_avg": 4.44,
+   "review_count": 139,
    "point_rate": 10
   },
   {
@@ -222,19 +209,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/sheepwingten_save-pi1",
    "review_avg": 4.53,
    "review_count": 60,
-   "point_rate": 1
-  },
-  {
-   "code": "watson2023_4595989982097",
-   "name": "Verifyst ベリフィスト 3kg ソイ プロテイン 100 チョコレート風味 国内製造 大容量 ぷろていん",
-   "shop": "Watson2023",
-   "price": 5950,
-   "total": 3000.0,
-   "unit_price": 1983.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwatson2023%2F4595989982097.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/watson2023_4595989982097",
-   "review_avg": 0.0,
-   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -272,8 +246,8 @@
    "unit_price": 2180.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-714.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-714",
-   "review_avg": 4.27,
-   "review_count": 108,
+   "review_avg": 4.28,
+   "review_count": 109,
    "point_rate": 1
   },
   {
@@ -392,6 +366,32 @@
    "review_avg": 4.4,
    "review_count": 806,
    "point_rate": 1
+  },
+  {
+   "code": "sheepwingten_save-casein3",
+   "name": "カゼイン&ホエイ (3kg) SAVEプロテイン カゼイン & ホエイ プレーン 無添加 吸収スロープロテイン 3kg",
+   "shop": "シープウイング ヤフー店",
+   "price": 7490,
+   "total": 3000.0,
+   "unit_price": 2496.7,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsheepwingten%2Fsave-casein3.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sheepwingten_save-casein3",
+   "review_avg": 4.0,
+   "review_count": 21,
+   "point_rate": 1
+  },
+  {
+   "code": "libertylife_ogargeiner01",
+   "name": "ウェイトゲイナー ウエイトゲイナー プロテイン 3kg 増量 太る バルクアップ 筋トレ トレーニング 国内加工 【OgarMade】オーガーメイド",
+   "shop": "SAIJIRUSHI公式Yahoo!店",
+   "price": 8460,
+   "total": 3000.0,
+   "unit_price": 2820.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fogargeiner01.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_ogargeiner01",
+   "review_avg": 4.49,
+   "review_count": 55,
+   "point_rate": 10
   }
  ],
  "all_unit_prices": [
@@ -400,7 +400,6 @@
   1398.0,
   1426.7,
   1540.0,
-  1660.0,
   1660.0,
   1660.0,
   1696.7,
@@ -412,7 +411,6 @@
   1926.7,
   1980.0,
   1980.0,
-  1983.3,
   2050.0,
   2093.3,
   2180.0,
@@ -447,13 +445,14 @@
   3780.0,
   3833.3,
   3879.0,
+  3964.4,
+  3964.4,
   3966.7,
-  3975.6,
   3993.3,
-  4174.5,
   4244.4,
   4249.5,
   4296.7,
+  4298.9,
   4480.0,
   4480.0,
   4531.1,
@@ -518,7 +517,6 @@
   6588.0,
   6610.6,
   6633.0,
-  6637.5,
   6660.0,
   6660.0,
   6663.3,
@@ -598,8 +596,8 @@
     "unit_price": 2826.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-779.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-779",
-    "review_avg": 4.48,
-    "review_count": 203,
+    "review_avg": 4.47,
+    "review_count": 204,
     "point_rate": 1
    },
    {
@@ -716,7 +714,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_wpcfl-ch",
     "review_avg": 4.65,
-    "review_count": 3250,
+    "review_count": 3253,
     "point_rate": 1
    },
    {
@@ -1042,8 +1040,8 @@
     "unit_price": 1660.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-770.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-770",
-    "review_avg": 4.51,
-    "review_count": 72,
+    "review_avg": 4.52,
+    "review_count": 73,
     "point_rate": 1
    },
    {
@@ -1058,19 +1056,6 @@
     "review_avg": 4.48,
     "review_count": 21,
     "point_rate": 10
-   },
-   {
-    "code": "limitest_75002000",
-    "name": "LIMITEST(リミテスト) 人工甘味料不使用 ソイプロテイン ３キロ なめらかプレーン 大豆 ３キロ 無添加 置き換え ダイエット 女性 男性 たんぱく質 低糖質 爆買",
-    "shop": "リミテスト公式 Yahoo!ショップ",
-    "price": 4980,
-    "total": 3000.0,
-    "unit_price": 1660.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flimitest%2F75002000.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/limitest_75002000",
-    "review_avg": 4.22,
-    "review_count": 9,
-    "point_rate": 1
    },
    {
     "code": "nichiga_protein-ame-1000x3",
@@ -1134,7 +1119,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
     "review_avg": 4.52,
-    "review_count": 632,
+    "review_count": 634,
     "point_rate": 1
    },
    {
@@ -1146,22 +1131,9 @@
     "unit_price": 1980.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fs-soy-01.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_s-soy-01",
-    "review_avg": 4.43,
-    "review_count": 138,
+    "review_avg": 4.44,
+    "review_count": 139,
     "point_rate": 10
-   },
-   {
-    "code": "watson2023_4595989982097",
-    "name": "Verifyst ベリフィスト 3kg ソイ プロテイン 100 チョコレート風味 国内製造 大容量 ぷろていん",
-    "shop": "Watson2023",
-    "price": 5950,
-    "total": 3000.0,
-    "unit_price": 1983.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwatson2023%2F4595989982097.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/watson2023_4595989982097",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
    },
    {
     "code": "healthy-c_1-190",
@@ -1198,8 +1170,8 @@
     "unit_price": 2180.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-714.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-714",
-    "review_avg": 4.27,
-    "review_count": 108,
+    "review_avg": 4.28,
+    "review_count": 109,
     "point_rate": 1
    },
    {
@@ -1357,6 +1329,32 @@
     "review_avg": 4.64,
     "review_count": 11,
     "point_rate": 1
+   },
+   {
+    "code": "grong_grong-765",
+    "name": "12/25〜ポイント5%＋最大600円OFFクーポン｜ソイプロテイン 大豆プロテイン 植物由来甘味料 ステビア使用 ビタミン11種 ミネラル3種 3kg GronG 大容量 爆買",
+    "shop": "GronG Yahoo!店",
+    "price": 8980,
+    "total": 3000.0,
+    "unit_price": 2993.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-765.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-765",
+    "review_avg": 4.54,
+    "review_count": 120,
+    "point_rate": 1
+   },
+   {
+    "code": "sheepwingten_save-sinhoeisoi3",
+    "name": "SAVE 新感覚プロテイン 新感覚ホエイ＆ソイ風味 ( 3kg ) ダブルプロテイン ソイプロテイン 天然甘味料 3kg",
+    "shop": "シープウイング ヤフー店",
+    "price": 10390,
+    "total": 3000.0,
+    "unit_price": 3463.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsheepwingten%2Fsave-sinhoeisoi3.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sheepwingten_save-sinhoeisoi3",
+    "review_avg": 4.2,
+    "review_count": 10,
+    "point_rate": 1
    }
   ],
   "3kg": [
@@ -1395,8 +1393,8 @@
     "unit_price": 1660.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-770.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-770",
-    "review_avg": 4.51,
-    "review_count": 72,
+    "review_avg": 4.52,
+    "review_count": 73,
     "point_rate": 1
    },
    {
@@ -1411,19 +1409,6 @@
     "review_avg": 4.48,
     "review_count": 21,
     "point_rate": 10
-   },
-   {
-    "code": "limitest_75002000",
-    "name": "LIMITEST(リミテスト) 人工甘味料不使用 ソイプロテイン ３キロ なめらかプレーン 大豆 ３キロ 無添加 置き換え ダイエット 女性 男性 たんぱく質 低糖質 爆買",
-    "shop": "リミテスト公式 Yahoo!ショップ",
-    "price": 4980,
-    "total": 3000.0,
-    "unit_price": 1660.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flimitest%2F75002000.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/limitest_75002000",
-    "review_avg": 4.22,
-    "review_count": 9,
-    "point_rate": 1
    },
    {
     "code": "nichiga_protein-ame-1000x3",
@@ -1500,20 +1485,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
     "review_avg": 4.52,
-    "review_count": 632,
-    "point_rate": 1
-   },
-   {
-    "code": "watson2023_4595989982097",
-    "name": "Verifyst ベリフィスト 3kg ソイ プロテイン 100 チョコレート風味 国内製造 大容量 ぷろていん",
-    "shop": "Watson2023",
-    "price": 5950,
-    "total": 3000.0,
-    "unit_price": 1983.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwatson2023%2F4595989982097.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/watson2023_4595989982097",
-    "review_avg": 0.0,
-    "review_count": 0,
+    "review_count": 634,
     "point_rate": 1
    },
    {
@@ -1616,8 +1588,8 @@
     "unit_price": 2826.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-779.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-779",
-    "review_avg": 4.48,
-    "review_count": 203,
+    "review_avg": 4.47,
+    "review_count": 204,
     "point_rate": 1
    },
    {
@@ -1749,6 +1721,32 @@
     "review_avg": 4.62,
     "review_count": 90,
     "point_rate": 1
+   },
+   {
+    "code": "x-plosion_wpcfl-ch",
+    "name": "エクスプロージョン WPC 3kg ミルクチョコレート味 100%ホエイプロテイン 大容量",
+    "shop": "X-PLOSION Yahoo!店",
+    "price": 13790,
+    "total": 3000.0,
+    "unit_price": 4596.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_wpcfl-ch",
+    "review_avg": 4.65,
+    "review_count": 3253,
+    "point_rate": 1
+   },
+   {
+    "code": "rd-lohaco_1403822",
+    "name": "ホエイプロテイン パワープロダクション マックスロード チョコレート味 1袋（3kg） 大容量 グリコ WPC",
+    "shop": "LOHACO by アスクル",
+    "price": 13800,
+    "total": 3000.0,
+    "unit_price": 4600.0,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/1403822/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_1403822",
+    "review_avg": 4.4,
+    "review_count": 52,
+    "point_rate": 1
    }
   ],
   "popular": [
@@ -1762,7 +1760,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-399.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-399",
     "review_avg": 4.53,
-    "review_count": 7451,
+    "review_count": 7452,
     "point_rate": 1
    },
    {
@@ -1788,7 +1786,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_wpcfl-ch",
     "review_avg": 4.65,
-    "review_count": 3250,
+    "review_count": 3253,
     "point_rate": 1
    },
    {
@@ -1801,7 +1799,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvirginbeautyshop%2Fta-the-pr.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/virginbeautyshop_ta-the-pr",
     "review_avg": 4.46,
-    "review_count": 3030,
+    "review_count": 3031,
     "point_rate": 1
    },
    {
@@ -1879,7 +1877,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6664565.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_6664565",
     "review_avg": 4.77,
-    "review_count": 1400,
+    "review_count": 1403,
     "point_rate": 1
    },
    {
@@ -2139,7 +2137,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
     "review_avg": 4.52,
-    "review_count": 632,
+    "review_count": 634,
     "point_rate": 1
    }
   ],
@@ -2205,8 +2203,8 @@
     "unit_price": 1660.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-770.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-770",
-    "review_avg": 4.51,
-    "review_count": 72,
+    "review_avg": 4.52,
+    "review_count": 73,
     "point_rate": 1
    },
    {
@@ -2284,7 +2282,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
     "review_avg": 4.52,
-    "review_count": 632,
+    "review_count": 634,
     "point_rate": 1
    },
    {
@@ -2296,8 +2294,8 @@
     "unit_price": 1980.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fs-soy-01.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_s-soy-01",
-    "review_avg": 4.43,
-    "review_count": 138,
+    "review_avg": 4.44,
+    "review_count": 139,
     "point_rate": 10
    },
    {
@@ -2348,8 +2346,8 @@
     "unit_price": 2180.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-714.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-714",
-    "review_avg": 4.27,
-    "review_count": 108,
+    "review_avg": 4.28,
+    "review_count": 109,
     "point_rate": 1
    },
    {
@@ -2491,8 +2489,8 @@
     "unit_price": 2826.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-779.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-779",
-    "review_avg": 4.48,
-    "review_count": 203,
+    "review_avg": 4.47,
+    "review_count": 204,
     "point_rate": 1
    },
    {

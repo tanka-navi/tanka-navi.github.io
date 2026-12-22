@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T16:45:38.095148+09:00",
+ "updated": "2026-12-23T05:58:48.417837+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 146,
+ "pool_size": 147,
  "items": [
   {
    "code": "takaomarket_kz20139",
@@ -14,6 +14,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/takaomarket_kz20139",
    "review_avg": 3.67,
    "review_count": 3,
+   "point_rate": 1
+  },
+  {
+   "code": "liquor-boss1_35042bc24",
+   "name": "送料無料 トマトコーポレーション パストデコ オートミール（クイックオーツ） ポーランド産 400g×24個",
+   "shop": "リカーBOSS",
+   "price": 4795,
+   "total": 9600.0,
+   "unit_price": 499.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F35042bc24.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_35042bc24",
+   "review_avg": 0.0,
+   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -43,19 +56,6 @@
    "point_rate": 1
   },
   {
-   "code": "takaomarket_kz20175",
-   "name": "トマトコーポレーション パストデコ オートミール (ポーランド産） 400ｇ×12袋 送料無料(一部地域を除く)",
-   "shop": "たかおマーケット",
-   "price": 2592,
-   "total": 4800.0,
-   "unit_price": 540.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakaomarket%2Fkz20175.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/takaomarket_kz20175",
-   "review_avg": 0.0,
-   "review_count": 1,
-   "point_rate": 1
-  },
-  {
    "code": "kokokaranet_1736339-1",
    "name": "カークランドシグネチャー オートミール 4.54kg コストコ",
    "shop": "ココカラネット",
@@ -79,7 +79,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/likaman_953783-12",
    "review_avg": 0.0,
    "review_count": 1,
-   "point_rate": 3
+   "point_rate": 1
   },
   {
    "code": "cellar_953783-12",
@@ -144,7 +144,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/pricept_b8645120-001",
    "review_avg": 4.88,
    "review_count": 16,
-   "point_rate": 10
+   "point_rate": 1
   },
   {
    "code": "healthy-c_p000347",
@@ -200,7 +200,7 @@
   },
   {
    "code": "okinawangirls_alishan-quick2267",
-   "name": "【ポイント最大+5%！】12/22(火)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+   "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
    "shop": "ダイエットラボ",
    "price": 19980,
    "total": 22670.0,
@@ -213,7 +213,7 @@
   },
   {
    "code": "mega-health_alishan-quick2267",
-   "name": "【ポイント最大+9％！】12/22（火）限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+   "name": "【ポイント+6％！】 12/23(水)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
    "shop": "メガヘルス",
    "price": 19980,
    "total": 22670.0,
@@ -222,19 +222,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/mega-health_alishan-quick2267",
    "review_avg": 0.0,
    "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "bestone1_yk32769-a2603",
-   "name": "6個セット ケロッグ オートミール 徳用 800g",
-   "shop": "ベストワン",
-   "price": 4250,
-   "total": 4800.0,
-   "unit_price": 885.4,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestone1%2Fyk32769-a2603.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/bestone1_yk32769-a2603",
-   "review_avg": 0.0,
-   "review_count": 2,
    "point_rate": 1
   },
   {
@@ -285,19 +272,6 @@
    "unit_price": 937.1,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftomizawa%2F00203800.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/tomizawa_00203800",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "grackshop_rolled-010",
-   "name": "ぐるっと生活 サッとなじんで、すぐやわから オートミール クイックオーツ 大容量 2kg×3袋 食物繊維 国内加工",
-   "shop": "こめまる暮らし",
-   "price": 5680,
-   "total": 6000.0,
-   "unit_price": 946.7,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrackshop%2Frolled-010.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/grackshop_rolled-010",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -381,6 +355,32 @@
    "point_rate": 1
   },
   {
+   "code": "tsutsu-uraura_quaker-ro-800-6s",
+   "name": "クエーカー QUAKER ロールドオーツオートミール 800g ×6個",
+   "shop": "にっぽん津々浦々",
+   "price": 4812,
+   "total": 4800.0,
+   "unit_price": 1002.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fquaker-ro-800-6s.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_quaker-ro-800-6s",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "rd-lohaco_pw42058",
+   "name": "オートミール 徳用800g 6袋 ケロッグ",
+   "shop": "LOHACO by アスクル",
+   "price": 4840,
+   "total": 4800.0,
+   "unit_price": 1008.3,
+   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/pw42058/",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_pw42058",
+   "review_avg": 4.33,
+   "review_count": 3,
+   "point_rate": 1
+  },
+  {
    "code": "super-foods-japan_nsotrc006",
    "name": "お米と炊けるオーツ麦ごはん 4.8kg (800g×6袋) 送料無料 オートミール オーツ麦 燕麦 鉄分 水溶性食物繊維 炊飯用",
    "shop": "なみさとねっと",
@@ -396,9 +396,9 @@
  ],
  "all_unit_prices": [
   455.6,
+  499.5,
   524.2,
   528.4,
-  540.0,
   546.3,
   583.3,
   583.3,
@@ -412,18 +412,18 @@
   880.5,
   881.3,
   881.3,
-  885.4,
   897.2,
   902.2,
   902.3,
   937.1,
-  946.7,
   970.0,
   981.7,
   990.0,
   992.5,
   999.8,
   1000.0,
+  1002.5,
+  1008.3,
   1016.7,
   1020.0,
   1020.0,
@@ -434,10 +434,10 @@
   1080.0,
   1083.3,
   1083.8,
-  1093.8,
   1094.6,
   1096.0,
   1106.5,
+  1110.6,
   1116.7,
   1132.2,
   1133.3,
@@ -537,6 +537,7 @@
   3330.0,
   3540.3,
   3833.3,
+  3996.0,
   4650.0,
   4825.0,
   4950.0,
@@ -559,7 +560,7 @@
    },
    {
     "code": "okinawangirls_alishan-quick2267",
-    "name": "【ポイント最大+5%！】12/22(火)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+    "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
     "shop": "ダイエットラボ",
     "price": 19980,
     "total": 22670.0,
@@ -572,7 +573,7 @@
    },
    {
     "code": "mega-health_alishan-quick2267",
-    "name": "【ポイント最大+9％！】12/22（火）限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+    "name": "【ポイント+6％！】 12/23(水)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
     "shop": "メガヘルス",
     "price": 19980,
     "total": 22670.0,
@@ -740,16 +741,16 @@
     "point_rate": 1
    },
    {
-    "code": "soukai_598299",
-    "name": "日食 オーガニック ピュア トラディショナル オートミール ロールドタイプ ( 800g×5セット )",
+    "code": "soukai_598291",
+    "name": "日食 オーガニックピュアオートミール ( 800g×5セット )/ 日食",
     "shop": "爽快ドラッグ",
     "price": 4716,
     "total": 4000.0,
     "unit_price": 1179.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F598299.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/soukai_598299",
-    "review_avg": 0.0,
-    "review_count": 0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F598291.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/soukai_598291",
+    "review_avg": 4.67,
+    "review_count": 3,
     "point_rate": 1
    },
    {
@@ -986,7 +987,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/pricept_b8645120-001",
     "review_avg": 4.88,
     "review_count": 16,
-    "point_rate": 10
+    "point_rate": 1
    },
    {
     "code": "itemp-yh_ico4085y",
@@ -1041,6 +1042,19 @@
     "point_rate": 1
    },
    {
+    "code": "tsutsu-uraura_quaker-ro-800-6s",
+    "name": "クエーカー QUAKER ロールドオーツオートミール 800g ×6個",
+    "shop": "にっぽん津々浦々",
+    "price": 4812,
+    "total": 4800.0,
+    "unit_price": 1002.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fquaker-ro-800-6s.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_quaker-ro-800-6s",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "fuchigami_oatx5",
     "name": "ロールドオーツ オートミール 4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×5袋",
     "shop": "こめたつ",
@@ -1077,19 +1091,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/taiyou-megumi-kobo01_tmoom44412",
     "review_avg": 4.75,
     "review_count": 8,
-    "point_rate": 1
-   },
-   {
-    "code": "lwhana_248061-4ko",
-    "name": "ロールドオーツ オートミール 3.2kg(800g×4袋) 計量スプーン レシピ付き 無添加 食物繊維 オーツ麦 ダイエット 置き換え 訳あり 雑穀 送料無料 シリアル 腸活",
-    "shop": "酒本舗はな",
-    "price": 3500,
-    "total": 3200.0,
-    "unit_price": 1093.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flwhana%2F248061-4ko.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/lwhana_248061-4ko",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1140,19 +1141,6 @@
     "unit_price": 1170.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsasaokaya%2Falishan-oatmeal-04.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sasaokaya_alishan-oatmeal-04",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "soukai_598299",
-    "name": "日食 オーガニック ピュア トラディショナル オートミール ロールドタイプ ( 800g×5セット )",
-    "shop": "爽快ドラッグ",
-    "price": 4716,
-    "total": 4000.0,
-    "unit_price": 1179.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F598299.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/soukai_598299",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -1298,7 +1286,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kfvfruit_o-ganikku-o-tu1kg",
     "review_avg": 4.51,
     "review_count": 283,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "afcshop_f1786x03",
@@ -1325,9 +1313,35 @@
     "review_avg": 0.0,
     "review_count": 1,
     "point_rate": 1
+   },
+   {
+    "code": "sasaokaya_alishan-oatmeal-01",
+    "name": "アリサン オーガニック オートミール 1kg 1袋 ロールドオーツ 有機 安い",
+    "shop": "S.a.s.a.o.k.a.ya ヤフー店",
+    "price": 1680,
+    "total": 1000.0,
+    "unit_price": 1680.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsasaokaya%2Falishan-oatmeal-01.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sasaokaya_alishan-oatmeal-01",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
    }
   ],
   "quick": [
+   {
+    "code": "liquor-boss1_35042bc24",
+    "name": "送料無料 トマトコーポレーション パストデコ オートミール（クイックオーツ） ポーランド産 400g×24個",
+    "shop": "リカーBOSS",
+    "price": 4795,
+    "total": 9600.0,
+    "unit_price": 499.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F35042bc24.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_35042bc24",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
    {
     "code": "likaman_953783-12",
     "name": "パストデコ オートミール 400g 12個 1ケース販売 トマトコーポレーション オーツ麦 クイックオーツ シリアル 食物繊維 KOB",
@@ -1339,7 +1353,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_953783-12",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 3
+    "point_rate": 1
    },
    {
     "code": "cellar_953783-12",
@@ -1395,7 +1409,7 @@
    },
    {
     "code": "okinawangirls_alishan-quick2267",
-    "name": "【ポイント最大+5%！】12/22(火)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+    "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
     "shop": "ダイエットラボ",
     "price": 19980,
     "total": 22670.0,
@@ -1408,26 +1422,13 @@
    },
    {
     "code": "mega-health_alishan-quick2267",
-    "name": "【ポイント最大+9％！】12/22（火）限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+    "name": "【ポイント+6％！】 12/23(水)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
     "shop": "メガヘルス",
     "price": 19980,
     "total": 22670.0,
     "unit_price": 881.3,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmega-health%2Falishan-quick2267.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mega-health_alishan-quick2267",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "grackshop_rolled-010",
-    "name": "ぐるっと生活 サッとなじんで、すぐやわから オートミール クイックオーツ 大容量 2kg×3袋 食物繊維 国内加工",
-    "shop": "こめまる暮らし",
-    "price": 5680,
-    "total": 6000.0,
-    "unit_price": 946.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrackshop%2Frolled-010.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/grackshop_rolled-010",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -1757,7 +1758,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kfvfruit_o-ganikku-o-tu1kg",
     "review_avg": 4.51,
     "review_count": 283,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "nichiga_otomiru-500m",
@@ -2017,7 +2018,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/pricept_b8645120-001",
     "review_avg": 4.88,
     "review_count": 16,
-    "point_rate": 10
+    "point_rate": 1
    },
    {
     "code": "maedaya_muesligoro-1",
@@ -2227,7 +2228,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kfvfruit_o-ganikku-o-tu1kg",
     "review_avg": 4.51,
     "review_count": 283,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "super-foods-japan_nsotrc001",

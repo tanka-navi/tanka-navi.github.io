@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T16:45:38.095148+09:00",
+ "updated": "2026-12-23T05:58:48.417837+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 104,
+ "pool_size": 102,
  "items": [
   {
    "code": "liquor-boss1_7040bc6",
-   "name": "12/22限定P5% 送料無料 食品 天長食品 純粋はちみつ 1kg×6個",
+   "name": "送料無料 食品 天長食品 純粋はちみつ 1kg×6個",
    "shop": "リカーBOSS",
    "price": 4289,
    "total": 6000.0,
@@ -14,7 +14,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_7040bc6",
    "review_avg": 4.63,
    "review_count": 8,
-   "point_rate": 5
+   "point_rate": 1
   },
   {
    "code": "38kumate_gyomuyou-jun-12kg",
@@ -238,19 +238,6 @@
    "point_rate": 1
   },
   {
-   "code": "hands_dh-ahc2",
-   "name": "はちみつ アカシア蜂蜜 デイリーハニー アカシア蜂蜜 1kg×2個セット 中国産 農薬検査済み アカシアはちみつ 蜂蜜",
-   "shop": "マヌカハニーと健康食品のハンズ",
-   "price": 3796,
-   "total": 2000.0,
-   "unit_price": 1898.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands%2Fdh-ahc2.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/hands_dh-ahc2",
-   "review_avg": 4.5,
-   "review_count": 4,
-   "point_rate": 1
-  },
-  {
    "code": "worldglobal2_20260328000410-01517",
    "name": "明治屋 純粋はちみつ 720g",
    "shop": "木村流通",
@@ -290,19 +277,6 @@
    "point_rate": 1
   },
   {
-   "code": "peco1122_2022yr12mt18daywq069ic0ccf8sjgr",
-   "name": "BeeWorks アルゼンチン産 純粋はちみつ 蜂蜜 1000g (500gx2) 1kg ハチミツ honey はちみつ",
-   "shop": "ぺこストア",
-   "price": 2105,
-   "total": 1000.0,
-   "unit_price": 2105.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic0ccf8sjgr.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic0ccf8sjgr",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
    "code": "bushu3838_5615",
    "name": "アカシアはちみつ 売れています アカシア 花の露キッチンボトル 500g×6本セット 送料無料 蜂蜜 ハチミツ はちみつ 武州養蜂園 純粋はちみつ",
    "shop": "武州養蜂園Yahoo!店",
@@ -326,6 +300,32 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/honey-house_ukraine-1000g",
    "review_avg": 4.65,
    "review_count": 34,
+   "point_rate": 1
+  },
+  {
+   "code": "peco1122_2022yr12mt18daywq069ic0ccf8sjgr",
+   "name": "BeeWorks アルゼンチン産 純粋はちみつ 蜂蜜 1000g (500gx2) 1kg ハチミツ honey はちみつ",
+   "shop": "ぺこストア",
+   "price": 2352,
+   "total": 1000.0,
+   "unit_price": 2352.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic0ccf8sjgr.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic0ccf8sjgr",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "peco1122_2022yr12mt18daywq069ic09j7q16yw",
+   "name": "BeeWorks ルーマニア産 純粋はちみつ 500g 0.5kg",
+   "shop": "ぺこストア",
+   "price": 1181,
+   "total": 500.0,
+   "unit_price": 2362.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic09j7q16yw.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic09j7q16yw",
+   "review_avg": 0.0,
+   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -413,13 +413,13 @@
   1804.3,
   1840.0,
   1890.0,
-  1898.0,
   1912.5,
   1949.0,
   1990.0,
-  2105.0,
   2287.0,
   2300.0,
+  2352.0,
+  2362.0,
   2390.0,
   2480.0,
   2600.0,
@@ -438,11 +438,10 @@
   2980.0,
   2999.0,
   3000.0,
-  3001.0,
   3049.3,
+  3051.0,
   3179.5,
   3184.0,
-  3226.0,
   3235.0,
   3240.0,
   3257.1,
@@ -460,21 +459,21 @@
   4105.6,
   4212.0,
   4480.0,
+  4562.0,
   4596.7,
-  4606.0,
   4650.0,
   4960.0,
   5065.0,
   5092.0,
   5120.0,
   5400.0,
-  5660.0,
   5703.0,
   5820.0,
   5960.0,
   5960.0,
   5980.0,
   6166.7,
+  6283.8,
   6480.0,
   6480.0,
   6530.0,
@@ -496,9 +495,8 @@
   10224.0,
   10572.7,
   11633.3,
-  12633.3,
   13288.9,
-  14976.2
+  15735.7
  ],
  "sub": {
   "acacia": [
@@ -565,19 +563,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/hands_dh-ahc1000-3",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 1
-   },
-   {
-    "code": "hands_dh-ahc2",
-    "name": "はちみつ アカシア蜂蜜 デイリーハニー アカシア蜂蜜 1kg×2個セット 中国産 農薬検査済み アカシアはちみつ 蜂蜜",
-    "shop": "マヌカハニーと健康食品のハンズ",
-    "price": 3796,
-    "total": 2000.0,
-    "unit_price": 1898.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands%2Fdh-ahc2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/hands_dh-ahc2",
-    "review_avg": 4.5,
-    "review_count": 4,
     "point_rate": 1
    },
    {
@@ -759,7 +744,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands%2Fbh-aca1k.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hands_bh-aca1k",
     "review_avg": 4.47,
-    "review_count": 286,
+    "review_count": 287,
     "point_rate": 1
    },
    {
@@ -891,6 +876,19 @@
     "review_avg": 4.74,
     "review_count": 38,
     "point_rate": 1
+   },
+   {
+    "code": "yoga-pi_myh-nyusan-500",
+    "name": "MYHONEY マイハニー はちみつ マイハニー アカシアはちみつ 毎日の乳酸菌はちみつ 500g 非加熱 生はちみつ 乳酸菌 国産 ハンガリー産アカシア蜂蜜 チューブ nano",
+    "shop": "Yoga-Pi!",
+    "price": 3480,
+    "total": 500.0,
+    "unit_price": 6960.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyoga-pi%2Fmyh-nyusan-500.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/yoga-pi_myh-nyusan-500",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
    }
   ],
   "domestic": [
@@ -960,19 +958,6 @@
     "point_rate": 1
    },
    {
-    "code": "hands_dh-ahc2",
-    "name": "はちみつ アカシア蜂蜜 デイリーハニー アカシア蜂蜜 1kg×2個セット 中国産 農薬検査済み アカシアはちみつ 蜂蜜",
-    "shop": "マヌカハニーと健康食品のハンズ",
-    "price": 3796,
-    "total": 2000.0,
-    "unit_price": 1898.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands%2Fdh-ahc2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/hands_dh-ahc2",
-    "review_avg": 4.5,
-    "review_count": 4,
-    "point_rate": 1
-   },
-   {
     "code": "reversalhouse_hatimitu1000-2set",
     "name": "2個セット 国産純粋 百花はちみつ 1kg はちみつの恵 | 1000g 非加熱 純粋はちみつ",
     "shop": "GANTS FOOD HOUSE",
@@ -1028,9 +1013,9 @@
     "code": "peco1122_2022yr12mt18daywq069ic078z96f21",
     "name": "国産純粋はちみつ 1000g 1kg 非加熱【はちみつの恵】",
     "shop": "ぺこストア",
-    "price": 3001,
+    "price": 3051,
     "total": 1000.0,
-    "unit_price": 3001.0,
+    "unit_price": 3051.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic078z96f21.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic078z96f21",
     "review_avg": 0.0,
@@ -1119,9 +1104,9 @@
     "code": "peco1122_2022yr12mt18daywq069ic017trzuq0",
     "name": "はちみつ 専門店【かの蜂】 国産 百花 蜂蜜 1000g（1kg） 完熟 の 純粋 蜂蜜 （瓶容器）",
     "shop": "ぺこストア",
-    "price": 4606,
+    "price": 4562,
     "total": 1000.0,
-    "unit_price": 4606.0,
+    "unit_price": 4562.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic017trzuq0.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic017trzuq0",
     "review_avg": 0.0,
@@ -1152,6 +1137,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/honey-shop_600-2set",
     "review_avg": 4.89,
     "review_count": 178,
+    "point_rate": 1
+   },
+   {
+    "code": "cooksanchoku_yo-honey07",
+    "name": "はちみつ 国産 非加熱 無添加 純粋 100% 完熟 1050g 1本 糖度80度 山形 天然 百花蜜 抗生物質 保存料不使用",
+    "shop": "クックス産直ヤフー店",
+    "price": 6598,
+    "total": 1050.0,
+    "unit_price": 6283.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcooksanchoku%2Fyo-honey07.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/cooksanchoku_yo-honey07",
+    "review_avg": 4.61,
+    "review_count": 23,
     "point_rate": 1
    },
    {
@@ -1233,19 +1231,6 @@
     "point_rate": 1
    },
    {
-    "code": "wide_80185-2",
-    "name": "【本日ポイント5倍】 アカシアはちみつ 国産 北海道産 純粋 非加熱 45℃以下低温管理 北見 網走 300g 2本セット クセが少ない 上品な甘さ はち福堂",
-    "shop": "暮らしの幸便",
-    "price": 7580,
-    "total": 600.0,
-    "unit_price": 12633.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwide%2F80185-2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/wide_80185-2",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 5
-   },
-   {
     "code": "em-wear_mitu450",
     "name": "日本ミツバチの蜂蜜 450g 国産 純粋 はちみつ 幻の蜂蜜 百花蜜 非加熱 無添加 生 四国徳島県産 送料無料 阿波蜂蜜",
     "shop": "em-wear",
@@ -1287,19 +1272,6 @@
     "point_rate": 1
    },
    {
-    "code": "peco1122_2022yr12mt18daywq069ic0ccf8sjgr",
-    "name": "BeeWorks アルゼンチン産 純粋はちみつ 蜂蜜 1000g (500gx2) 1kg ハチミツ honey はちみつ",
-    "shop": "ぺこストア",
-    "price": 2105,
-    "total": 1000.0,
-    "unit_price": 2105.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic0ccf8sjgr.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic0ccf8sjgr",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "honey-house_ukraine-1000g",
     "name": "ウクライナ産純粋百花はちみつ1000g 蜂蜜 送料無料 1kg はちみつ 非加熱【まとめ買い対象商品】 〔Honey House〕",
     "shop": "はちみつ家",
@@ -1310,6 +1282,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/honey-house_ukraine-1000g",
     "review_avg": 4.65,
     "review_count": 34,
+    "point_rate": 1
+   },
+   {
+    "code": "peco1122_2022yr12mt18daywq069ic0ccf8sjgr",
+    "name": "BeeWorks アルゼンチン産 純粋はちみつ 蜂蜜 1000g (500gx2) 1kg ハチミツ honey はちみつ",
+    "shop": "ぺこストア",
+    "price": 2352,
+    "total": 1000.0,
+    "unit_price": 2352.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic0ccf8sjgr.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic0ccf8sjgr",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1459,9 +1444,9 @@
     "code": "peco1122_2022yr12mt18daywq069ic078z96f21",
     "name": "国産純粋はちみつ 1000g 1kg 非加熱【はちみつの恵】",
     "shop": "ぺこストア",
-    "price": 3001,
+    "price": 3051,
     "total": 1000.0,
-    "unit_price": 3001.0,
+    "unit_price": 3051.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic078z96f21.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic078z96f21",
     "review_avg": 0.0,
@@ -1543,7 +1528,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands%2Fbh-aca1k.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hands_bh-aca1k",
     "review_avg": 4.47,
-    "review_count": 286,
+    "review_count": 287,
     "point_rate": 1
    },
    {
@@ -1576,9 +1561,9 @@
     "code": "peco1122_2022yr12mt18daywq069ic017trzuq0",
     "name": "はちみつ 専門店【かの蜂】 国産 百花 蜂蜜 1000g（1kg） 完熟 の 純粋 蜂蜜 （瓶容器）",
     "shop": "ぺこストア",
-    "price": 4606,
+    "price": 4562,
     "total": 1000.0,
-    "unit_price": 4606.0,
+    "unit_price": 4562.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic017trzuq0.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic017trzuq0",
     "review_avg": 0.0,
@@ -1612,19 +1597,6 @@
     "point_rate": 1
    },
    {
-    "code": "jarrah_rewa-500x2",
-    "name": "レワレワハニー 大容量 500g ×2本セット rewarewa honey ニュージーランド産 蜂蜜 非加熱 無添加 純粋生はちみつ",
-    "shop": "ジャラハニーMEDY-JARA",
-    "price": 5660,
-    "total": 1000.0,
-    "unit_price": 5660.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjarrah%2Frewa-500x2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/jarrah_rewa-500x2",
-    "review_avg": 4.68,
-    "review_count": 41,
-    "point_rate": 1
-   },
-   {
     "code": "bushu3838_4298-2",
     "name": "アカシアはちみつ ハンガリー産 純粋アカシア蜂蜜500gスタンドボトル×2本 送料無料 マイルド 低GI値 はちみつ ハチミツ 蜂蜜 純粋はちみつ アカシア",
     "shop": "武州養蜂園Yahoo!店",
@@ -1646,6 +1618,19 @@
     "unit_price": 5960.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands%2Fahh500c-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hands_ahh500c-2",
+    "review_avg": 5.0,
+    "review_count": 6,
+    "point_rate": 1
+   },
+   {
+    "code": "daikichimiso_honey03",
+    "name": "国産 熊本県産 みかんはちみつ 1kg 非加熱 純粋はちみつ 送料無料",
+    "shop": "中山大吉商店",
+    "price": 6480,
+    "total": 1000.0,
+    "unit_price": 6480.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaikichimiso%2Fhoney03.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/daikichimiso_honey03",
     "review_avg": 5.0,
     "review_count": 6,
     "point_rate": 1
@@ -1805,7 +1790,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands%2Fbh-aca1k.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hands_bh-aca1k",
     "review_avg": 4.47,
-    "review_count": 286,
+    "review_count": 287,
     "point_rate": 1
    },
    {
@@ -2405,7 +2390,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands%2Fbh-aca1k.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hands_bh-aca1k",
     "review_avg": 4.47,
-    "review_count": 286,
+    "review_count": 287,
     "point_rate": 1
    },
    {
