@@ -59,7 +59,8 @@ def page(inner: str, date_label: str) -> str:
 
 def pick_category(categories: list[dict], day: dt.date) -> dict:
     """日付で順番に回す（同じカテゴリが続かない）。"""
-    return categories[day.toordinal() % len(categories)]
+    usable = [c for c in categories if not c.get("mixed")]  # 種類が混ざり、差が大きく出すぎるものは投稿しない
+    return usable[day.toordinal() % len(usable)]
 
 
 def make_post(cat: dict, data: dict, day: dt.date) -> dict | None:

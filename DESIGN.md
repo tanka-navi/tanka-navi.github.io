@@ -18,6 +18,17 @@ colors:
   cat-pasta: "#b0380d"
   cat-coffee: "#5c3920"
   cat-protein: "#6a3aa8"
+  cat-tea: "#4d6b12"
+  cat-vegetable-juice: "#b3261e"
+  cat-chicken: "#a8405a"
+  cat-oatmeal: "#7a5a34"
+  cat-nuts: "#8c4a1f"
+  cat-honey: "#946200"
+  cat-olive-oil: "#63680f"
+  cat-detergent: "#2a55b8"
+  cat-dog-food: "#96502a"
+  cat-cat-food: "#8a3d86"
+  cat-cat-litter: "#46607a"
 typography:
   body:
     fontFamily: "Hiragino Sans, Noto Sans JP, Yu Gothic, Meiryo, sans-serif"
@@ -77,6 +88,8 @@ components:
 
 ## Components
 - **band**：カテゴリ色の帯。パンくず・h1・facts（最安／中央値／比較／更新）。
+- **jump / shelf**（トップ）：売り場（飲み物・食品・日用品・ペット用品）ごとの見出しと棚。jump は上に固定する移動用の帯。
+- **トップのカード**：カテゴリ色は名前の帯だけに使い、単価は白地に大きな数字で置く（カテゴリが増えてもうるさくしない）。
 - **tabs**：サブランキングへのタブ。現在地は aria-current と下線。
 - **item**：順位・画像・名前・メタ・記入欄（slot）・合計とバッジ・ボタン。
 - **fold**：選び方とランキング説明は details で畳む（文字を減らす）。

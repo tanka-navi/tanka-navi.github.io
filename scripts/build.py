@@ -108,7 +108,9 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
         f'<meta property="og:type" content="website"><meta property="og:title" content="{e(title)}">'
         f'<meta property="og:description" content="{e(description)}"><meta property="og:site_name" content="{e(site["name"])}">'
         + (f'<meta property="og:url" content="{e(base + path)}">' if base else "")
-        + '<meta name="twitter:card" content="summary">'
+        + (f'<meta property="og:image" content="{e(base)}/og.png"><meta property="og:image:width" content="1200">'
+           '<meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">' if base else "")
+        + '<meta name="theme-color" content="#0f5a43">'
     )
     gsv = site.get("google_site_verification", "")
     verify = f'<meta name="google-site-verification" content="{e(gsv)}">' if gsv else ""
@@ -126,6 +128,7 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 {verify}
 {og}
 <link rel="preload" href="{rel}fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="{rel}icon.png" type="image/png"><link rel="apple-touch-icon" href="{rel}icon.png">
 <link rel="stylesheet" href="{rel}style.css">
 {ld}
 </head>
@@ -188,7 +191,7 @@ def badge(price: float, median: float | None) -> str:
     return f'<span class="off">中央値より{(1 - price / median) * 100:.0f}%安い</span>'
 
 
-def summary_sentence(label: str, items: list[dict], prices: list[float], unit: str) -> str:
+def summary_sentence(label: str, items: list[dict], prices: list[float], unit: str, mixed: bool = False) -> str:
     """データから毎日変わる要約文を作る（ページごとに固有の本文になる）。"""
     if not items:
         return ""
@@ -198,7 +201,7 @@ def summary_sentence(label: str, items: list[dict], prices: list[float], unit: s
         f"本日の{e(label)}の最安は<strong>{per}{top['unit_price']:,.0f}円</strong>"
         f"（{e(top['shop'])}・{fmt_total(top['total'], unit)} {top['price']:,}円）です。"
     )
-    if len(prices) >= 5:
+    if len(prices) >= 5 and not mixed:
         med = statistics.median(prices)
         s += (
             f"比較した{len(prices)}商品の単価の中央値は{med:,.0f}円/{u}で、"
@@ -255,6 +258,8 @@ def main() -> None:
     OUT.mkdir()
     shutil.copy(ROOT / "static/style.css", OUT / "style.css")
     shutil.copytree(ROOT / "static/fonts", OUT / "fonts")
+    for name in ("og.png", "icon.png"):
+        shutil.copy(ROOT / "static" / name, OUT / name)
     (OUT / ".nojekyll").write_text("")
 
     def write(path: str, html_text: str) -> None:
@@ -263,7 +268,7 @@ def main() -> None:
         (d / "index.html").write_text(html_text, encoding="utf-8")
         pages.append(path)
 
-    cards = []
+    cards: dict[str, list[str]] = {}
     pages: list[str] = []
     global NAV
     NAV = [(c["name"], c["slug"]) for c in config["categories"]]
@@ -277,6 +282,8 @@ def main() -> None:
         theme = cat["slug"]
         all_prices = data.get("all_unit_prices", [])
         median = statistics.median(all_prices) if len(all_prices) >= 5 else None
+        # 種類の違う商品が混ざるカテゴリ（大豆とホエイなど）は、全体の中央値との差が誤解を招くので割合を出さない
+        badge_median = None if cat.get("mixed") else median
 
         # 条件別ページ（十分な商品数があるものだけ）
         live_subs = [
@@ -287,7 +294,7 @@ def main() -> None:
         def related(up: str) -> str:
             links = "".join(
                 f'<li class="cat-{c["slug"]}"><a href="{up}{c["slug"]}/">{e(c["name"])}</a></li>'
-                for c in config["categories"] if c is not cat
+                for c in sorted(config["categories"], key=lambda c: c.get("group") != cat.get("group")) if c is not cat
             )
             return f'<nav class="others" aria-label="ほかのカテゴリ"><h2>ほかのカテゴリ</h2><ul>{links}</ul></nav>'
 
@@ -319,10 +326,12 @@ def main() -> None:
 
         def notes(label: str, rows: list[dict], prices: list[float], hist: dict, extra: str = "") -> str:
             trend = trend_sentence(hist, u)
+            mixed_note = (f"{e(cat['name'])}は種類によって値段が大きく違うため、同じ種類どうしで比べてください。" if cat.get("mixed")
+                          else f"「中央値より○%安い」は、{e(cat['name'])}全体で比較した商品の単価の中央値との比較です。")
             return f"""<section class="trend"><h2>最安単価の推移</h2>{f'<p>{trend}</p>' if trend else ''}{sparkline(hist)}</section>
 <details class="fold"><summary>{e(cat['name'])}の選び方</summary><p>{e(cat['guide'])}</p></details>
-<details class="fold"><summary>このランキングについて</summary>{summary_sentence(label, rows, prices, cat['unit'])}{extra}
-<p>{M['name']}で販売中の送料無料の商品だけを対象に、商品名から容量を読み取って{per}の価格を計算しています。容量が読み取れない商品や「選べる」商品は除外しています。「中央値より○%安い」は、{e(cat['name'])}全体で比較した商品の単価の中央値との比較です。</p></details>"""
+<details class="fold"><summary>このランキングについて</summary>{summary_sentence(label, rows, prices, cat['unit'], bool(cat.get('mixed')))}{extra}
+<p>{M['name']}で販売中の送料無料の商品だけを対象に、商品名から容量を読み取って{per}の価格を計算しています。容量が読み取れない商品や「選べる」商品は除外しています。{mixed_note}</p></details>"""
 
         for s in live_subs:
             sitems = data["sub"][s["slug"]]
@@ -347,7 +356,7 @@ def main() -> None:
 {band(crumb, h1, sitems, len(sitems))}
 {tabs(s['slug'])}
 <h2 class="list-head">{e(heading)}</h2>
-<ol class="items">{item_rows(sitems, cat['unit'], median)}</ol>
+<ol class="items">{item_rows(sitems, cat['unit'], badge_median)}</ol>
 {notes(label, sitems, [x['unit_price'] for x in sitems], hist, note)}
 {related("../../")}
 """
@@ -360,7 +369,7 @@ def main() -> None:
         title = f"{cat['name']}の{per}価格ランキング【毎日更新】｜{site['name']}"
         hist = history.get(cat["slug"], {})
         if items:
-            listing = f'<ol class="items">{item_rows(items, cat["unit"], median)}</ol>'
+            listing = f'<ol class="items">{item_rows(items, cat["unit"], badge_median)}</ol>'
         else:
             listing = '<p class="empty">データを準備中です。次回の自動更新をお待ちください。</p>'
         crumb = f'<a href="../">トップ</a><span>{e(cat["name"])}</span>'
@@ -387,27 +396,34 @@ def main() -> None:
         top = items[0] if items else None
         if top:
             img = f'<img src="{e(top["image"])}" alt="" loading="lazy" width="120" height="120">' if top["image"] else ""
-            cards.append(
+            cards.setdefault(cat.get("group", ""), []).append(
                 f'<li class="cell cat-{cat["slug"]}"><a href="{cat["slug"]}/">'
                 f'<span class="cell-name">{e(cat["name"])}</span>'
                 f'<span class="cell-img">{img}</span>'
-                f'<span class="slot on"><span class="slot-label">最安 {per}</span>'
+                f'<span class="slot"><span class="slot-label">最安 {per}</span>'
                 f'<span class="slot-num">{top["unit_price"]:,.0f}<small>円</small></span></span>'
                 f'<span class="cell-note">{e(top["name"][:40])}</span>'
-                f'{badge(top["unit_price"], median)}'
+                f'{badge(top["unit_price"], badge_median)}'
                 f'</a></li>'
             )
         else:
-            cards.append(f'<li class="cell cat-{cat["slug"]}"><a href="{cat["slug"]}/"><span class="cell-name">{e(cat["name"])}</span>'
+            cards.setdefault(cat.get("group", ""), []).append(f'<li class="cell cat-{cat["slug"]}"><a href="{cat["slug"]}/"><span class="cell-name">{e(cat["name"])}</span>'
                          f'<span class="cell-note">データを準備中です</span></a></li>')
 
-    stat = f'<p class="lede-facts">{len(cards)}カテゴリ・{pool_total:,}商品を毎朝更新</p>' if pool_total else ""
+    stat = f'<p class="lede-facts">{len(config["categories"])}カテゴリ・{pool_total:,}商品を毎朝更新</p>' if pool_total else ""
+    groups = [g for g in site.get("groups", []) if cards.get(g["slug"])]
+    jump = "".join(f'<a href="#{g["slug"]}">{e(g["name"])}</a>' for g in groups)
+    shelves = "".join(
+        f'<section class="shelf" id="{g["slug"]}"><h2>{e(g["name"])}</h2><ul class="catalog">{"".join(cards[g["slug"]])}</ul></section>'
+        for g in groups
+    )
     index_body = f"""
 <section class="lede">
   <h1>送料無料の商品を、<br>1kg・1Lあたりの値段で比べる。</h1>
   {stat}
 </section>
-<ul class="catalog">{''.join(cards)}</ul>
+<nav class="jump" aria-label="売り場へ移動">{jump}</nav>
+{shelves}
 <p class="to-sitemap"><a href="sitemap/">すべてのランキング一覧</a></p>
 """
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"], **({"url": base + "/"} if base else {})}

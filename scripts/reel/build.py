@@ -30,8 +30,8 @@ STYLE_ID = 3
 CREDIT = "VOICEVOX:ずんだもん"
 RATE = 48000
 REEL_DAYS = {1: 0, 3: 1, 5: 2}  # 火・木・土
-SKIP = {"protein"}  # 大豆とホエイが混ざり「○%安い」が大きく出すぎるため、種類別に比べられるまで動画にしない
-READING = {"お米": "おこめ", "コーヒー豆・粉": "コーヒー"}  # 音声ソフトが読み間違える名前（お米→オベエ）
+READING = {"お米": "おこめ", "コーヒー豆・粉": "コーヒー", "鶏むね肉": "とりむねにく", "猫砂": "ねこずな",
+           "野菜・トマトジュース": "野菜ジュースとトマトジュース"}  # 音声ソフトが読み間違える名前（お米→オベエ）
 SPOKEN = {"weight": "いちキロ", "volume": "いちリットル"}
 
 
@@ -74,7 +74,7 @@ def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
     slot = REEL_DAYS.get(day.weekday())
     if slot is None:
         return None
-    usable = [c for c in cats if c["slug"] not in SKIP]
+    usable = [c for c in cats if not c.get("mixed")]
     weeks = (day - dt.date(2026, 12, 21)).days // 7  # 開始週の月曜
     k = weeks * 3 + slot
     cat = usable[k % len(usable)]

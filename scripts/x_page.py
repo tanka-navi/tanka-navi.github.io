@@ -17,7 +17,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total  # noqa: E402
 from ig_build import pick_category  # noqa: E402
-from threads_publish import SKIP, pick as pick_threads  # noqa: E402
+from threads_publish import pick as pick_threads  # noqa: E402
 
 e = html.escape
 LIMIT = 280  # X の数え方：日本語は1文字2、英数字は1、URLは一律23
@@ -30,8 +30,8 @@ def weight(text: str) -> int:
 
 def pick(cats: list[dict], day: dt.date) -> dict:
     """同じ日の Instagram・Threads と違うカテゴリを順番に選ぶ。"""
-    used = SKIP | {pick_category(cats, day)["slug"], pick_threads(cats, day)["slug"]}
-    usable = [c for c in cats if c["slug"] not in used]
+    used = {pick_category(cats, day)["slug"], pick_threads(cats, day)["slug"]}
+    usable = [c for c in cats if c["slug"] not in used and not c.get("mixed")]
     return usable[day.toordinal() % len(usable)]
 
 
@@ -54,7 +54,9 @@ def make_texts(cat: dict, data: dict, day: dt.date) -> list[str]:
         f"【PR】{name}の{per}、安い順。\n\n{ranks}\n\n真ん中は{mid}です。\n{src}",
         f"【PR】{name}の値段の目安。\n\n1{u}で{mid}より安ければ、送料無料の{n}商品の中で安いほうの半分に入ります。\n最安は{top[0]:,}円でした。\n{src}",
     ]
-    k = day.toordinal() % 3  # 毎日ちがう案を先頭に出す
+    if top[0] < statistics.median(prices) * 0.95:  # 差が小さい日は使わない
+        texts.append(f"【PR】{top[0]:,}円と{mid}。\n\nどちらも{name}1{u}の値段です。\n前が最安、後ろが送料無料の{n}商品の真ん中。\n\nいつもの{name}はどちらに近いですか？\n{src}")
+    k = day.toordinal() % len(texts)  # 毎日ちがう案を先頭に出す
     texts = texts[k:] + texts[:k]
     return [t for t in texts if weight(t) + 1 + URL_WEIGHT <= LIMIT]
 

@@ -16,7 +16,7 @@ def test_texts_are_pr_labeled_short_and_rotate():
     for i in range(30):
         day = dt.date(2026, 12, 22) + dt.timedelta(days=i)
         cat = t.pick(cats, day)
-        assert cat["slug"] not in t.SKIP and cat["slug"] != t.pick_category(cats, day)["slug"]
+        assert not cat.get("mixed") and cat["slug"] != t.pick_category(cats, day)["slug"]
         text = t.make_text(cat, data, day)
         assert text.startswith("【PR】") and len(text) <= t.LIMIT and "200円" in text and "400円" in text
         seen.add(cat["slug"]); texts.add(text)

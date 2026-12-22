@@ -27,13 +27,12 @@ from ig_build import pick_category  # noqa: E402
 
 POSTED = ROOT / "data/threads_posted.json"
 API = "https://graph.threads.net/v1.0"
-SKIP = {"protein"}  # 大豆とホエイが混ざり、差が大きく出すぎるため
 LIMIT = 500
 
 
 def pick(cats: list[dict], day: dt.date) -> dict:
     """同じ日の Instagram と違うカテゴリを順番に選ぶ。"""
-    usable = [c for c in cats if c["slug"] not in SKIP and c["slug"] != pick_category(cats, day)["slug"]]
+    usable = [c for c in cats if not c.get("mixed") and c["slug"] != pick_category(cats, day)["slug"]]
     return usable[day.toordinal() % len(usable)]
 
 
@@ -52,6 +51,10 @@ def make_text(cat: dict, data: dict, day: dt.date) -> str | None:
         f"{name}、1{u}いくらで買ってますか？\n\n送料無料の{n}商品を{per}で比べたら\n・いちばん安い：{low}\n・真ん中：{mid}\nでした。\n\nみなさんの家はどのくらい？",
         f"{name}は量がバラバラで、値札だけ見てもどれが安いか分かりにくい。\n\nなので{per}に直して{n}商品を並べてみました。\n\nいちばん安かったのは{low}（{size}）。\n真ん中の値段は{mid}でした。",
         f"{name}を買うときの目安メモ。\n\n{per}で{mid}が、送料無料の{n}商品の真ん中。\nこれより安ければ、安いほうの半分に入ります。\n\nちなみに最安は{low}でした。",
+    ]
+    bodies += [
+        f"{low}と{mid}。\n\nどちらも{name}1{u}の値段です。前がいちばん安い商品、後ろが送料無料の{n}商品の真ん中。\n\nいつもの{name}がどちらに近いか、値段を容量で割ると分かります。",
+        f"{name}を1{u}{mid}より安く買えていたら、送料無料の{n}商品の中で安いほうの半分です。\n\nいちばん安い商品は{low}（{size}）でした。\n\nふだんどのサイズを買っていますか？",
     ]
     text = f"【PR】{bodies[day.toordinal() % len(bodies)]}\n\n（{when}。価格は変わります）"
     return text if len(text) <= LIMIT else None

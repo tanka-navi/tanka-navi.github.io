@@ -54,7 +54,7 @@ def test_reel_script_uses_only_real_numbers():
     tie = [{"unit_price": p, "total": 10000, "price": 1000, "shop": "店"} for p in (75.6, 75.6, 76.4, 80, 90)]
     assert [t["price"] for t in reel.make_script(cat, {**data, "items": tie})["top"]] == [76, 80, 90]
     import datetime as dt
-    cats = [{"slug": s} for s in ("rice", "water", "sparkling", "pasta", "coffee", "protein")]
+    cats = [{"slug": s, "mixed": s == "protein"} for s in ("rice", "water", "sparkling", "pasta", "coffee", "protein")]
     days = [dt.date(2026, 12, 21) + dt.timedelta(days=i) for i in range(70)]
     picks = [(d, reel.pick_reel_category(cats, d)) for d in days]
     assert {d.weekday() for d, c in picks if c} == {1, 3, 5}

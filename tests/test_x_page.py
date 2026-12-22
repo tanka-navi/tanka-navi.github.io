@@ -17,7 +17,7 @@ def test_x_texts_fit_and_differ_from_other_channels():
         cat = x.pick(cats, day)
         assert cat["slug"] not in {x.pick_category(cats, day)["slug"], x.pick_threads(cats, day)["slug"], "protein"}
         texts = x.make_texts(cat, data, day)
-        assert len(texts) == 3 and all(t.startswith("【PR】") and "12,345円" in t for t in texts)
+        assert len(texts) >= 3 and all(t.startswith("【PR】") and "12,345円" in t for t in texts)
     page = x.make_page(texts, "https://example.com/rice/", day)
-    assert "noindex" in page and page.count("https://x.com/intent/post?") == 3
+    assert "noindex" in page and page.count("https://x.com/intent/post?") == len(texts)
     assert x.make_texts(cats[0], {**data, "items": []}, day) == []
