@@ -5,8 +5,10 @@
 """
 from __future__ import annotations
 
+import html
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.parse
@@ -28,6 +30,11 @@ def _get_json(url: str, headers: dict | None = None) -> dict:
                 return {}
             raise RuntimeError(f"API error {e.code}: {detail}") from None
     return {}
+
+
+def clean_name(name: str) -> str:
+    """商品名に混ざった HTML の記号やタグ（&amp; や <br>）を、ふつうの文字に直す。"""
+    return re.sub(r"\s+", " ", re.sub(r"</?[a-zA-Z][^<>]*>", " ", html.unescape(name))).strip()
 
 
 class Yahoo:
@@ -71,7 +78,7 @@ class Yahoo:
         point = h.get("point") or {}
         return {
             "code": h.get("code") or "",
-            "name": h.get("name") or "",
+            "name": clean_name(h.get("name") or ""),
             "price": int(h.get("price") or 0),
             # 送料条件コード 2:送料無料（3:条件付き送料無料は、条件次第で送料がかかるため対象外）
             "free_shipping": (h.get("shipping") or {}).get("code") == 2,

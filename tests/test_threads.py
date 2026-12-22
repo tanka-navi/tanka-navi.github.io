@@ -22,3 +22,8 @@ def test_texts_are_pr_labeled_short_and_rotate():
         seen.add(cat["slug"]); texts.add(text)
     assert len(seen) >= 4 and len(texts) >= 8
     assert t.make_text(cats[0], {**data, "items": []}, dt.date(2026, 12, 22)) is None
+
+
+def test_clean_name():
+    from providers import clean_name
+    assert clean_name("ローズ &amp; マグノリア 400g×36袋&lt;br&gt;【送料無料】") == "ローズ & マグノリア 400g×36袋 【送料無料】"
