@@ -19,6 +19,7 @@ description: 単価ナビ（楽天アフィリエイトの単価比較サイト�
 
 ## 1. Check（現状を測る）
 1. `gh run list -R tanka-navi/tanka-navi.github.io --limit 14` で直近の自動実行を確認する。失敗があれば `gh run view <id> --log-failed` で原因を調べる。
+   - Threads のトークンは 2027-02-19 ごろに切れる。2027-02-07 以降は毎回、運営者への報告の先頭で「作り直して Secrets の THREADS_ACCESS_TOKEN を上書き」を頼む。更新されたら、この日付を約60日後に書き換える。
 2. `data/stats.json` の直近7日分を読み、カテゴリごとに次の値を表にまとめる。
    - 取得数（fetched）、ランキング掲載数（ranked）
    - 読み取り失敗率（unparsed / fetched）、送料別による除外数（postage）、NGワードによる除外数（ng）

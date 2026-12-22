@@ -5,7 +5,8 @@
   --preview  投稿せず文章だけ表示
   --check    投稿せず、トークンのアカウント名だけ確認
 手順: コンテナ作成（POST me/threads）→ 公開（POST me/threads_publish）。
-[要確認] Meta の公式ドキュメントを直接読めていないため、仕様は初回の実行結果で確認する。
+2026-12-22 に投稿の成功を確認。トークンは約60日で切れる。延長すると別のトークンが発行され、Secrets を自動で
+書き換えられないため、期限前に運営者に作り直してもらう（期限は docs/pdca-log.md と週次PDCAの手順を参照）。
 """
 from __future__ import annotations
 
@@ -56,10 +57,10 @@ def make_text(cat: dict, data: dict, day: dt.date) -> str | None:
     return text if len(text) <= LIMIT else None
 
 
-def _call(method: str, path: str, params: dict, root: bool = False) -> dict:
+def _call(method: str, path: str, params: dict) -> dict:
     token = os.environ["THREADS_ACCESS_TOKEN"].strip()
     data = urllib.parse.urlencode({**params, "access_token": token})
-    url = f"{API.rsplit('/', 1)[0] if root else API}/{path}"
+    url = f"{API}/{path}"
     req = urllib.request.Request(f"{url}?{data}") if method == "GET" else \
         urllib.request.Request(url, data=data.encode(), method="POST")
     try:
@@ -83,12 +84,6 @@ def main() -> int:
         return 0
     if "--check" in sys.argv:
         print(f"threads: トークンは有効です。投稿先 @{_call('GET', 'me', {'fields': 'username'}).get('username')}")
-        try:  # 期限の延長を試す（発行から24時間たたないと延長できない）。トークンの値は表示しない
-            r = _call("GET", "refresh_access_token", {"grant_type": "th_refresh_token"}, root=True)
-            same = r.get("access_token") == os.environ["THREADS_ACCESS_TOKEN"].strip()
-            print(f"threads: 延長できました。残り約{r.get('expires_in', 0) // 86400}日 / 登録済みのトークンと{'同じ' if same else '別のトークンが発行された'}")
-        except RuntimeError as err:
-            print(f"threads: 期限の延長はまだできません（{str(err)[:300]}）")
         return 0
     posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
     if day.isoformat() in posted:
