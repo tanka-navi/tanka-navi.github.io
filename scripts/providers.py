@@ -17,14 +17,15 @@ import urllib.request
 
 def _get_json(url: str, headers: dict | None = None) -> dict:
     req = urllib.request.Request(url, headers={"User-Agent": "tanka-navi/1.0", **(headers or {})})
-    for attempt in range(3):
+    waits = (20, 40, 60)  # 回数制限（429）は1分ほど続くことがあるので、長めに待って取り直す（2026-12-22の実行で確認）
+    for attempt in range(len(waits) + 1):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             detail = e.read().decode("utf-8", "replace")[:300]
-            if e.code == 429 and attempt < 2:
-                time.sleep(5 * (attempt + 1))
+            if e.code == 429 and attempt < len(waits):
+                time.sleep(waits[attempt])
                 continue
             if e.code == 404:
                 return {}
@@ -46,10 +47,10 @@ class Yahoo:
     name = "Yahoo!ショッピング"
     required_env = ("YAHOO_APP_ID",)
     endpoint = "https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch"
-    # (並び順, 開始位置)。利用制限は1クエリー/秒
+    # (並び順, 開始位置)。利用制限は1クエリー/秒だが、1.2秒間隔でも回数制限にかかったため2秒空ける
     main_combos = (("-score", 1), ("-score", 51), ("-review_count", 1))
     sub_combos = (("-score", 1), ("-review_count", 1))
-    interval = 1.2
+    interval = 2.0
 
     def search(self, keyword: str, combo: tuple) -> list[dict]:
         sort, start = combo
