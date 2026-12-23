@@ -42,6 +42,7 @@ description: 単価ナビ（楽天アフィリエイトの単価比較サイト�
    - 数値（Search Console、バリューコマースのクリック・成果）が届いていれば、それを根拠に優先度を決める。根拠のない数値は書かない。
    - **商品の種類を増やす（D30）**：毎月1〜3カテゴリを `config/categories.json` の `drafts` に追加し、翌日以降のデータで上位の商品名と単価を確認する。関係ない商品が混ざっていれば `must_include` / `ng_words` を直し、問題がなければ `categories` に移す（色は `static/style.css` と `DESIGN.md`、読み方は `scripts/reel/build.py` の READING も確認）。
    - **SNSを伸ばす**：`social`（投稿の型・Xの仕組み）と `content-strategy` を参考に、`scripts/threads_publish.py` と `scripts/x_page.py` の文章の型を見直す。反応の数字があれば伸びた型を増やし、なければ「数字なし」と書く。 投稿は `team/rules/sns-principles.md` の8つの原則に沿って作り、`data/*_posted.json` の `format` で型ごとの反応を比べて割合を変える。
+   - **伸びている動画**：`docs/viral-research.md` の最新の調査を読み、台本の改善に使う。
    - **市場調査**：`customer-research`、`competitor-profiling`、`seo-audit` を使う。
    - **スキルの追加（D29）**：足りない分野があれば、条件を満たすスキルを探して導入し、何を入れたかを報告する。
 6. **キー未登録時**：構造の改善（内部リンク、title、説明文、表示速度、アクセシビリティ）を1つ行う。運営者向けの報告に、キー登録が必要だと書く。
