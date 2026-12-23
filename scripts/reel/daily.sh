@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
-# 投稿日（火・木・土）だけ、その日のリール動画を作って site/ig/ に置く。GitHub Actions の update.yml から呼ぶ。
+# 毎日、その日のリール動画を作って site/ig/ に置く。GitHub Actions の update.yml から呼ぶ。
 set -euo pipefail
-case "$(TZ=Asia/Tokyo date +%u)" in 2|4|6) ;; *) echo "reel: 今日は投稿日ではありません"; exit 0;; esac
 export VV_DIR="${VV_DIR:-$HOME/voicevox}"
 work="$(mktemp -d)"
 get() { # URL 保存先 sha256（中身が違えば止める）
