@@ -27,7 +27,8 @@ from ig_build import pick_category  # noqa: E402
 
 POSTED = ROOT / "data/threads_posted.json"
 API = "https://graph.threads.net/v1.0"
-LIMIT = 500
+LIMIT = 500 - 60  # 残りは、URLを本文に入れるときのため
+BAD_LINK = "4279047"  # Invalid Link Attachment
 
 
 def pick(cats: list[dict], day: dt.date) -> dict:
@@ -81,6 +82,29 @@ def _call(method: str, path: str, params: dict) -> dict:
         raise RuntimeError(f"Threads API {e.code} ({path}): {detail}") from None
 
 
+def _publish(params: dict) -> str:
+    box = _call("POST", "me/threads", {"media_type": "TEXT", **params})["id"]
+    for _ in range(12):
+        time.sleep(5)
+        st = _call("GET", box, {"fields": "status,error_message"})
+        if st.get("status") == "FINISHED":
+            break
+        if st.get("status") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Threadsの処理に失敗しました: {st.get('error_message')}")
+    return _call("POST", "me/threads_publish", {"creation_id": box})["id"]
+
+
+def publish(text: str, link: str) -> str:
+    """リンクカード付きで投稿する。カードを断られたとき（2026-12-23 に発生）だけ、URLを本文に入れて投稿し直す。"""
+    try:
+        return _publish({"text": text, "link_attachment": link})
+    except RuntimeError as err:
+        if BAD_LINK not in str(err):  # 投稿できたか分からない失敗では、二重投稿を避けるため送り直さない
+            raise
+        print("::warning::Threads がリンクカードを受け付けなかったため、URLを本文に入れて投稿します")
+        return _publish({"text": f"{text}\n{link}"})
+
+
 def main() -> int:
     day = dt.datetime.now(JST).date()
     cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
@@ -103,15 +127,7 @@ def main() -> int:
         print("::warning::Threads用のデータが足りないため投稿しませんでした")
         return 0
     link = f"{os.environ.get('SITE_URL', '').rstrip('/')}/{cat['slug']}/"
-    box = _call("POST", "me/threads", {"media_type": "TEXT", "text": text, "link_attachment": link})["id"]
-    for _ in range(12):
-        time.sleep(5)
-        st = _call("GET", box, {"fields": "status,error_message"})
-        if st.get("status") == "FINISHED":
-            break
-        if st.get("status") in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"Threadsの処理に失敗しました: {st.get('error_message')}")
-    media = _call("POST", "me/threads_publish", {"creation_id": box})["id"]
+    media = publish(text, link)
     posted[day.isoformat()] = {"category": cat["slug"], "media_id": media, "format": text.split("\n")[0][:40]}
     POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"threads: {day} {cat['slug']} を投稿しました")

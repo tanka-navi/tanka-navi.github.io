@@ -27,3 +27,26 @@ def test_texts_are_pr_labeled_short_and_rotate():
 def test_clean_name():
     from providers import clean_name
     assert clean_name("ローズ &amp; マグノリア 400g×36袋&lt;br&gt;【送料無料】") == "ローズ & マグノリア 400g×36袋 【送料無料】"
+
+
+def test_bad_link_card_falls_back_to_url_in_text(monkeypatch):
+    import pytest
+    sent, monkey = [], {"code": "4279047"}
+
+    def call(method, path, params):
+        if path == "me/threads":
+            sent.append(params)
+            return {"id": "b"}
+        if path == "b":
+            return {"status": "FINISHED"}
+        if "link_attachment" in sent[-1]:
+            raise RuntimeError(f"Threads API 400: {monkey['code']}")
+        return {"id": "m"}
+    monkeypatch.setattr(t, "_call", call)
+    monkeypatch.setattr(t.time, "sleep", lambda s: None)
+    assert t.publish("本文", "https://e.com/rice/") == "m"
+    assert len(sent) == 2 and sent[1] == {"media_type": "TEXT", "text": "本文\nhttps://e.com/rice/"}
+    monkey["code"] = "other"
+    with pytest.raises(RuntimeError):
+        t.publish("本文", "https://e.com/rice/")
+    assert len(sent) == 3

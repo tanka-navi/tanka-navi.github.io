@@ -141,3 +141,4 @@
 - Do: TikTok投稿の仕組み（tiktok_publish.py、tiktok-post.yml）を追加。
 - 待ち: 運営者によるTikTokとBufferの接続、BUFFER_API_KEY に動画を送る権限（assets:write）があるかの確認。
 - 次に見ること: 購入ボタンのクリックが減っていないか（2位以下のボタンを線だけにした影響）。
+- 問題: 12/23 12:13 のThreads投稿が「Invalid Link Attachment」で失敗した（断られた理由は不明）。リンクカードを断られたときは、URLを本文に入れて投稿し直すようにした。
