@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T05:58:48.417837+09:00",
+ "updated": "2026-12-24T05:57:36.990252+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 157,
+ "pool_size": 160,
  "items": [
   {
    "code": "kilat_s06733",
@@ -444,7 +444,6 @@
   1900.0,
   1900.0,
   1900.0,
-  1908.0,
   1922.0,
   1922.0,
   1940.0,
@@ -487,20 +486,22 @@
   3380.0,
   3386.0,
   3402.5,
+  3502.0,
   3516.0,
   3545.6,
   3587.5,
   3600.0,
   3600.0,
+  3640.0,
   3680.0,
   3774.5,
   3780.0,
   3780.0,
   3840.0,
   3847.5,
+  3888.0,
   3916.0,
   3940.0,
-  3960.0,
   3968.0,
   3987.3,
   3998.0,
@@ -508,8 +509,8 @@
   4080.0,
   4104.0,
   4219.0,
-  4219.0,
   4237.0,
+  4300.0,
   4320.0,
   4396.0,
   4455.0,
@@ -522,6 +523,7 @@
   4968.0,
   5186.7,
   5240.0,
+  5497.8,
   5850.0,
   5900.0,
   6106.7,
@@ -544,6 +546,7 @@
   8760.0,
   8923.3,
   9720.0,
+  9836.0,
   9960.0,
   10080.0,
   10518.0,
@@ -961,19 +964,6 @@
     "point_rate": 1
    },
    {
-    "code": "e-felicity_22-delcs-orexl-6",
-    "name": "ポイント3倍 オリーブオイル デリシオーソ 有機 エキストラバージン オリーブオイル 500ml 瓶 6本セット 送料無料 包装不可",
-    "shop": "酒類の総合専門店 フェリシティー",
-    "price": 5724,
-    "total": 3000.0,
-    "unit_price": 1908.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-felicity%2F22-delcs-orexl-6.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/e-felicity_22-delcs-orexl-6",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 3
-   },
-   {
     "code": "felicity-y_22-delcs-orexl-3",
     "name": "ポイント3倍 オリーブオイル デリシオーソ 有機 エキストラバージン オリーブオイル 500ml 瓶 3本セット 送料無料 包装不可",
     "shop": "FELICITY Beer&Water",
@@ -1088,6 +1078,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kirarasizen_0123-00-h87x",
     "review_avg": 0.0,
     "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "kitchen-garden_10013249",
+    "name": "ヴィラブランカ 有機エキストラヴァージンオリーブオイル １０００ｍｌ（９１６ｇ） ＰＥＴボトル入り ２本セット オーガニック 輸入食品",
+    "shop": "Kitchen Garden Yahoo店",
+    "price": 7280,
+    "total": 2000.0,
+    "unit_price": 3640.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkitchen-garden%2F10013249.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kitchen-garden_10013249",
+    "review_avg": 4.77,
+    "review_count": 13,
     "point_rate": 1
    },
    {
@@ -1221,19 +1224,6 @@
     "point_rate": 1
    },
    {
-    "code": "soukai_24127",
-    "name": "ヴィラブランカ オーガニック エクストラバージン オリーブオイル ( 500ml×2本セット )/ ヴィラブランカ",
-    "shop": "爽快ドラッグ",
-    "price": 4219,
-    "total": 1000.0,
-    "unit_price": 4219.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F24127.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/soukai_24127",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "tsutsu-uraura_villa-blanca1000-2s",
     "name": "オリーブオイル エキストラバージンオリーブオイル 有機 1l ヴィラブランカ オーガニック エクストラバージンオリーブオイル 1000ml×2本 有機JAS",
     "shop": "にっぽん津々浦々",
@@ -1244,6 +1234,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_villa-blanca1000-2s",
     "review_avg": 4.38,
     "review_count": 8,
+    "point_rate": 1
+   },
+   {
+    "code": "rd-lohaco_aa90608",
+    "name": "スペイン産 ヴィラブランカ オーガニック エクストラバージンオリーブオイル PET 500ml 3本 nakato 有機",
+    "shop": "LOHACO by アスクル",
+    "price": 6450,
+    "total": 1500.0,
+    "unit_price": 4300.0,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/aa90608/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_aa90608",
+    "review_avg": 4.25,
+    "review_count": 4,
     "point_rate": 1
    },
    {

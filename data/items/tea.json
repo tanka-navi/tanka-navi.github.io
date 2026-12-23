@@ -1,21 +1,8 @@
 {
- "updated": "2026-12-23T05:58:48.417837+09:00",
+ "updated": "2026-12-24T05:57:36.990252+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 167,
+ "pool_size": 165,
  "items": [
-  {
-   "code": "dorinkuya2_4901085615416-1",
-   "name": "送料無料！見切り品！賞味期限２０２７年２月 伊藤園 おーいお茶 緑茶 ２Ｌ×１ケース（６本）",
-   "shop": "新ドリンク屋",
-   "price": 999,
-   "total": 12000.0,
-   "unit_price": 83.2,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdorinkuya2%2F4901085615416-1.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/dorinkuya2_4901085615416-1",
-   "review_avg": 4.75,
-   "review_count": 4,
-   "point_rate": 1
-  },
   {
    "code": "cocodecow_547842",
    "name": "お茶屋さんの烏龍茶 2L 12本",
@@ -40,19 +27,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_547841",
    "review_avg": 4.67,
    "review_count": 322,
-   "point_rate": 1
-  },
-  {
-   "code": "irisplaza_328967",
-   "name": "お茶 緑茶 2L 9本 ペットボトル ラベルレス ケース 箱 まとめ買い 箱買い すっきり 甘み 食事 朝 アイリスオーヤマ アイリスフーズ 緑 *",
-   "shop": "アイリスプラザ Yahoo!店",
-   "price": 1780,
-   "total": 18000.0,
-   "unit_price": 98.9,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F328967.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_328967",
-   "review_avg": 4.72,
-   "review_count": 240,
    "point_rate": 1
   },
   {
@@ -95,16 +69,16 @@
    "point_rate": 1
   },
   {
-   "code": "kodawari-y_m7252352",
-   "name": "お茶 緑茶 烏龍茶 2L 6本 アイリス ラベルレス ペットボトル ウーロン茶 煎茶 (代引不可)(D) 新生活",
+   "code": "kodawari-y_m7252353",
+   "name": "烏龍茶 2l 安い 6本 ペットボトル お茶 まとめ買い アイリスのお茶 アイリスオーヤマ ラベルレス 代引不可",
    "shop": "暮らし健康ネット館 Yahoo!店",
    "price": 1240,
    "total": 12000.0,
    "unit_price": 103.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2Fm7252352.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_m7252352",
-   "review_avg": 4.51,
-   "review_count": 55,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2Fm7252353.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_m7252353",
+   "review_avg": 4.68,
+   "review_count": 44,
    "point_rate": 1
   },
   {
@@ -199,6 +173,19 @@
    "point_rate": 1
   },
   {
+   "code": "irisplaza_328967",
+   "name": "お茶 緑茶 2L 9本 ペットボトル ラベルレス ケース 箱 まとめ買い 箱買い すっきり 甘み 食事 朝 アイリスオーヤマ アイリスフーズ 緑 *",
+   "shop": "アイリスプラザ Yahoo!店",
+   "price": 1980,
+   "total": 18000.0,
+   "unit_price": 110.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F328967.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_328967",
+   "review_avg": 4.72,
+   "review_count": 243,
+   "point_rate": 1
+  },
+  {
    "code": "tanomail_9649059",
    "name": "伊藤園 おーいお茶 緑茶 ラベルレス ２Ｌ ペットボトル １セット（１８本：９本×２ケース）",
    "shop": "ぱーそなるたのめーる",
@@ -207,8 +194,8 @@
    "unit_price": 111.6,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9649059.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9649059",
-   "review_avg": 4.74,
-   "review_count": 333,
+   "review_avg": 4.75,
+   "review_count": 334,
    "point_rate": 5
   },
   {
@@ -247,7 +234,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukoyaka-fuku-marche%2F219609-02.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/sukoyaka-fuku-marche_219609-02",
    "review_avg": 0.0,
-   "review_count": 0,
+   "review_count": 1,
    "point_rate": 1
   },
   {
@@ -303,6 +290,19 @@
    "point_rate": 1
   },
   {
+   "code": "liquor-boss1_14559c2",
+   "name": "あすつく 送料無料 サントリー GREEN DA・KA・RA グリーンダカラ やさしい麦茶 2000ml×12本 /2ケース 2L",
+   "shop": "リカーBOSS",
+   "price": 2933,
+   "total": 24000.0,
+   "unit_price": 122.2,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F14559c2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_14559c2",
+   "review_avg": 4.34,
+   "review_count": 111,
+   "point_rate": 1
+  },
+  {
    "code": "tanomail_9669516",
    "name": "伊藤園 健康ミネラルむぎ茶 黒豆麦茶 ６５０ｍＬ ペットボトル １セット（４８本：２４本×２ケース）",
    "shop": "ぱーそなるたのめーる",
@@ -316,19 +316,6 @@
    "point_rate": 5
   },
   {
-   "code": "liquor-boss1_14559c2",
-   "name": "あすつく 送料無料 サントリー GREEN DA・KA・RA グリーンダカラ やさしい麦茶 2000ml×12本 /2ケース 2L",
-   "shop": "リカーBOSS",
-   "price": 2959,
-   "total": 24000.0,
-   "unit_price": 123.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F14559c2.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_14559c2",
-   "review_avg": 4.34,
-   "review_count": 111,
-   "point_rate": 1
-  },
-  {
    "code": "felicity-02_ito0377",
    "name": "伊藤園 おーいお茶 ピュアグリーン 緑茶 2L 2000ml ペットボトル 6本 1ケース 送料無料 他商品と同時購入不可",
    "shop": "FELICITY ヤフーショップ",
@@ -338,7 +325,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-02%2Fito0377.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/felicity-02_ito0377",
    "review_avg": 5.0,
-   "review_count": 5,
+   "review_count": 4,
    "point_rate": 1
   },
   {
@@ -364,7 +351,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F60655-c1.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60655-c1",
    "review_avg": 4.82,
-   "review_count": 1238,
+   "review_count": 1239,
    "point_rate": 2
   },
   {
@@ -381,6 +368,19 @@
    "point_rate": 5
   },
   {
+   "code": "hkbussan_yakan2lp-2",
+   "name": "●5%OFFクーポン● 麦茶 お茶 ペットボトル やかんの麦茶 2L 12本(6本×2ケース) 2000ml 大容量 箱買い まとめ買い 送料無料",
+   "shop": "ほっかいどう物産館",
+   "price": 2980,
+   "total": 24000.0,
+   "unit_price": 124.2,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhkbussan%2Fyakan2lp-2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/hkbussan_yakan2lp-2",
+   "review_avg": 0.0,
+   "review_count": 2,
+   "point_rate": 1
+  },
+  {
    "code": "tanomail_9673375",
    "name": "キリンビバレッジ 生茶 ラベルレス ２Ｌ ペットボトル １セット（１８本：９本×２ケース）",
    "shop": "ぱーそなるたのめーる",
@@ -395,10 +395,8 @@
   }
  ],
  "all_unit_prices": [
-  83.2,
   96.8,
   97.9,
-  98.9,
   99.4,
   102.2,
   103.3,
@@ -410,6 +408,7 @@
   106.7,
   107.5,
   107.5,
+  110.0,
   111.6,
   115.0,
   115.0,
@@ -418,10 +417,11 @@
   120.4,
   120.8,
   121.2,
+  122.2,
   122.9,
   123.3,
-  123.3,
   124.0,
+  124.2,
   124.2,
   124.2,
   124.4,
@@ -442,6 +442,7 @@
   132.3,
   132.4,
   132.5,
+  132.8,
   133.2,
   134.0,
   134.4,
@@ -462,7 +463,6 @@
   145.0,
   145.7,
   146.2,
-  146.7,
   146.7,
   146.8,
   148.0,
@@ -510,6 +510,7 @@
   207.6,
   209.5,
   212.2,
+  218.1,
   228.3,
   231.8,
   255.0,
@@ -525,6 +526,7 @@
   340.0,
   340.0,
   340.0,
+  342.0,
   343.3,
   347.2,
   349.2,
@@ -536,13 +538,11 @@
   375.4,
   379.4,
   379.4,
-  379.4,
   383.5,
   385.7,
   388.8,
   390.0,
   395.0,
-  403.6,
   428.6,
   430.5,
   439.0,
@@ -556,28 +556,13 @@
   509.5,
   512.0,
   512.1,
-  546.1,
-  679.2,
   680.0,
-  774.2,
+  789.8,
   798.8,
   807.5
  ],
  "sub": {
   "2l": [
-   {
-    "code": "dorinkuya2_4901085615416-1",
-    "name": "送料無料！見切り品！賞味期限２０２７年２月 伊藤園 おーいお茶 緑茶 ２Ｌ×１ケース（６本）",
-    "shop": "新ドリンク屋",
-    "price": 999,
-    "total": 12000.0,
-    "unit_price": 83.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdorinkuya2%2F4901085615416-1.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/dorinkuya2_4901085615416-1",
-    "review_avg": 4.75,
-    "review_count": 4,
-    "point_rate": 1
-   },
    {
     "code": "cocodecow_547842",
     "name": "お茶屋さんの烏龍茶 2L 12本",
@@ -602,19 +587,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_547841",
     "review_avg": 4.67,
     "review_count": 322,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_328967",
-    "name": "お茶 緑茶 2L 9本 ペットボトル ラベルレス ケース 箱 まとめ買い 箱買い すっきり 甘み 食事 朝 アイリスオーヤマ アイリスフーズ 緑 *",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1780,
-    "total": 18000.0,
-    "unit_price": 98.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F328967.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_328967",
-    "review_avg": 4.72,
-    "review_count": 240,
     "point_rate": 1
    },
    {
@@ -657,16 +629,16 @@
     "point_rate": 1
    },
    {
-    "code": "kodawari-y_m7252352",
-    "name": "お茶 緑茶 烏龍茶 2L 6本 アイリス ラベルレス ペットボトル ウーロン茶 煎茶 (代引不可)(D) 新生活",
+    "code": "kodawari-y_m7252353",
+    "name": "烏龍茶 2l 安い 6本 ペットボトル お茶 まとめ買い アイリスのお茶 アイリスオーヤマ ラベルレス 代引不可",
     "shop": "暮らし健康ネット館 Yahoo!店",
     "price": 1240,
     "total": 12000.0,
     "unit_price": 103.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2Fm7252352.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_m7252352",
-    "review_avg": 4.51,
-    "review_count": 55,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2Fm7252353.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_m7252353",
+    "review_avg": 4.68,
+    "review_count": 44,
     "point_rate": 1
    },
    {
@@ -761,6 +733,19 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_328967",
+    "name": "お茶 緑茶 2L 9本 ペットボトル ラベルレス ケース 箱 まとめ買い 箱買い すっきり 甘み 食事 朝 アイリスオーヤマ アイリスフーズ 緑 *",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1980,
+    "total": 18000.0,
+    "unit_price": 110.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F328967.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_328967",
+    "review_avg": 4.72,
+    "review_count": 243,
+    "point_rate": 1
+   },
+   {
     "code": "tanomail_9649059",
     "name": "伊藤園 おーいお茶 緑茶 ラベルレス ２Ｌ ペットボトル １セット（１８本：９本×２ケース）",
     "shop": "ぱーそなるたのめーる",
@@ -769,8 +754,8 @@
     "unit_price": 111.6,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9649059.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9649059",
-    "review_avg": 4.74,
-    "review_count": 333,
+    "review_avg": 4.75,
+    "review_count": 334,
     "point_rate": 5
    },
    {
@@ -809,7 +794,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukoyaka-fuku-marche%2F219609-02.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sukoyaka-fuku-marche_219609-02",
     "review_avg": 0.0,
-    "review_count": 0,
+    "review_count": 1,
     "point_rate": 1
    },
    {
@@ -855,9 +840,9 @@
     "code": "liquor-boss1_14559c2",
     "name": "あすつく 送料無料 サントリー GREEN DA・KA・RA グリーンダカラ やさしい麦茶 2000ml×12本 /2ケース 2L",
     "shop": "リカーBOSS",
-    "price": 2959,
+    "price": 2933,
     "total": 24000.0,
-    "unit_price": 123.3,
+    "unit_price": 122.2,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F14559c2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_14559c2",
     "review_avg": 4.34,
@@ -874,7 +859,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-02%2Fito0377.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-02_ito0377",
     "review_avg": 5.0,
-    "review_count": 5,
+    "review_count": 4,
     "point_rate": 1
    },
    {
@@ -889,6 +874,19 @@
     "review_avg": 4.79,
     "review_count": 52,
     "point_rate": 5
+   },
+   {
+    "code": "hkbussan_yakan2lp-2",
+    "name": "●5%OFFクーポン● 麦茶 お茶 ペットボトル やかんの麦茶 2L 12本(6本×2ケース) 2000ml 大容量 箱買い まとめ買い 送料無料",
+    "shop": "ほっかいどう物産館",
+    "price": 2980,
+    "total": 24000.0,
+    "unit_price": 124.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhkbussan%2Fyakan2lp-2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/hkbussan_yakan2lp-2",
+    "review_avg": 0.0,
+    "review_count": 2,
+    "point_rate": 1
    },
    {
     "code": "tanomail_9673375",
@@ -958,19 +956,6 @@
   ],
   "ryokucha": [
    {
-    "code": "dorinkuya2_4901085615416-1",
-    "name": "送料無料！見切り品！賞味期限２０２７年２月 伊藤園 おーいお茶 緑茶 ２Ｌ×１ケース（６本）",
-    "shop": "新ドリンク屋",
-    "price": 999,
-    "total": 12000.0,
-    "unit_price": 83.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdorinkuya2%2F4901085615416-1.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/dorinkuya2_4901085615416-1",
-    "review_avg": 4.75,
-    "review_count": 4,
-    "point_rate": 1
-   },
-   {
     "code": "cocodecow_547841",
     "name": "お茶屋さんの緑茶 2L 12本",
     "shop": "ココデカウ",
@@ -981,19 +966,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_547841",
     "review_avg": 4.67,
     "review_count": 322,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_328967",
-    "name": "お茶 緑茶 2L 9本 ペットボトル ラベルレス ケース 箱 まとめ買い 箱買い すっきり 甘み 食事 朝 アイリスオーヤマ アイリスフーズ 緑 *",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1780,
-    "total": 18000.0,
-    "unit_price": 98.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F328967.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_328967",
-    "review_avg": 4.72,
-    "review_count": 240,
     "point_rate": 1
    },
    {
@@ -1020,19 +992,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_m7252352",
     "review_avg": 4.46,
     "review_count": 96,
-    "point_rate": 1
-   },
-   {
-    "code": "kodawari-y_m7252352",
-    "name": "お茶 緑茶 烏龍茶 2L 6本 アイリス ラベルレス ペットボトル ウーロン茶 煎茶 (代引不可)(D) 新生活",
-    "shop": "暮らし健康ネット館 Yahoo!店",
-    "price": 1240,
-    "total": 12000.0,
-    "unit_price": 103.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2Fm7252352.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_m7252352",
-    "review_avg": 4.51,
-    "review_count": 55,
     "point_rate": 1
    },
    {
@@ -1101,6 +1060,19 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_328967",
+    "name": "お茶 緑茶 2L 9本 ペットボトル ラベルレス ケース 箱 まとめ買い 箱買い すっきり 甘み 食事 朝 アイリスオーヤマ アイリスフーズ 緑 *",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1980,
+    "total": 18000.0,
+    "unit_price": 110.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F328967.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_328967",
+    "review_avg": 4.72,
+    "review_count": 243,
+    "point_rate": 1
+   },
+   {
     "code": "tanomail_9649059",
     "name": "伊藤園 おーいお茶 緑茶 ラベルレス ２Ｌ ペットボトル １セット（１８本：９本×２ケース）",
     "shop": "ぱーそなるたのめーる",
@@ -1109,8 +1081,8 @@
     "unit_price": 111.6,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9649059.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9649059",
-    "review_avg": 4.74,
-    "review_count": 333,
+    "review_avg": 4.75,
+    "review_count": 334,
     "point_rate": 5
    },
    {
@@ -1149,7 +1121,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-02%2Fito0377.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-02_ito0377",
     "review_avg": 5.0,
-    "review_count": 5,
+    "review_count": 4,
     "point_rate": 1
    },
    {
@@ -1214,7 +1186,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayacha-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayacha-500-48",
     "review_avg": 4.74,
-    "review_count": 1969,
+    "review_count": 1971,
     "point_rate": 1
    },
    {
@@ -1240,8 +1212,21 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F60895-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60895-c1",
     "review_avg": 4.78,
-    "review_count": 835,
+    "review_count": 836,
     "point_rate": 2
+   },
+   {
+    "code": "rd-lohaco_apk3272",
+    "name": "生茶 緑茶 ケース販売品 2L 1セット（18本） ラベルレス ペットボトル キリンビバレッジ",
+    "shop": "LOHACO by アスクル",
+    "price": 4780,
+    "total": 36000.0,
+    "unit_price": 132.8,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/apk3272/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_apk3272",
+    "review_avg": 0.0,
+    "review_count": 2,
+    "point_rate": 1
    },
    {
     "code": "felicity-02_ito0153",
@@ -1346,6 +1331,19 @@
     "review_avg": 4.6,
     "review_count": 374,
     "point_rate": 1
+   },
+   {
+    "code": "d-felicity_ito0026",
+    "name": "伊藤園 おーいお茶 緑茶 2L 2000ml ペットボトル 6本 1ケース 送料無料 他商品と同時購入不可",
+    "shop": "FELICITY Health&Beauty",
+    "price": 1740,
+    "total": 12000.0,
+    "unit_price": 145.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-felicity%2Fito0026.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/d-felicity_ito0026",
+    "review_avg": 4.61,
+    "review_count": 28,
+    "point_rate": 1
    }
   ],
   "mugicha": [
@@ -1372,7 +1370,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukoyaka-fuku-marche%2F219609-02.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sukoyaka-fuku-marche_219609-02",
     "review_avg": 0.0,
-    "review_count": 0,
+    "review_count": 1,
     "point_rate": 1
    },
    {
@@ -1389,6 +1387,19 @@
     "point_rate": 1
    },
    {
+    "code": "liquor-boss1_14559c2",
+    "name": "あすつく 送料無料 サントリー GREEN DA・KA・RA グリーンダカラ やさしい麦茶 2000ml×12本 /2ケース 2L",
+    "shop": "リカーBOSS",
+    "price": 2933,
+    "total": 24000.0,
+    "unit_price": 122.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F14559c2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_14559c2",
+    "review_avg": 4.34,
+    "review_count": 111,
+    "point_rate": 1
+   },
+   {
     "code": "tanomail_9669516",
     "name": "伊藤園 健康ミネラルむぎ茶 黒豆麦茶 ６５０ｍＬ ペットボトル １セット（４８本：２４本×２ケース）",
     "shop": "ぱーそなるたのめーる",
@@ -1402,19 +1413,6 @@
     "point_rate": 5
    },
    {
-    "code": "liquor-boss1_14559c2",
-    "name": "あすつく 送料無料 サントリー GREEN DA・KA・RA グリーンダカラ やさしい麦茶 2000ml×12本 /2ケース 2L",
-    "shop": "リカーBOSS",
-    "price": 2959,
-    "total": 24000.0,
-    "unit_price": 123.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F14559c2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_14559c2",
-    "review_avg": 4.34,
-    "review_count": 111,
-    "point_rate": 1
-   },
-   {
     "code": "jyonetsubatake_60655-c1",
     "name": "(ポイント2倍) 麦茶 お茶 ペットボトル 500ml 48本 ラベルレス ミツウロコ 24本 ×2箱 国産大麦 ノンカフェイン",
     "shop": "情熱畑 Yahoo!店",
@@ -1424,8 +1422,21 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F60655-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60655-c1",
     "review_avg": 4.82,
-    "review_count": 1238,
+    "review_count": 1239,
     "point_rate": 2
+   },
+   {
+    "code": "hkbussan_yakan2lp-2",
+    "name": "●5%OFFクーポン● 麦茶 お茶 ペットボトル やかんの麦茶 2L 12本(6本×2ケース) 2000ml 大容量 箱買い まとめ買い 送料無料",
+    "shop": "ほっかいどう物産館",
+    "price": 2980,
+    "total": 24000.0,
+    "unit_price": 124.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhkbussan%2Fyakan2lp-2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/hkbussan_yakan2lp-2",
+    "review_avg": 0.0,
+    "review_count": 2,
+    "point_rate": 1
    },
    {
     "code": "tanomail_9628766",
@@ -1696,8 +1707,8 @@
     "unit_price": 173.3,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7258241f.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7258241f",
-    "review_avg": 4.75,
-    "review_count": 20,
+    "review_avg": 4.71,
+    "review_count": 21,
     "point_rate": 1
    },
    {
@@ -1723,37 +1734,11 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frakushindenki%2Fcola-500ml-pet-ccw2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rakushindenki_cola-500ml-pet-ccw2",
     "review_avg": 4.77,
-    "review_count": 6356,
+    "review_count": 6360,
     "point_rate": 6
-   },
-   {
-    "code": "rd-lohaco_xh79437",
-    "name": "やかんの麦茶 410ml 1セット（48本） ラベルレス ペットボトル コカ・コーラ",
-    "shop": "LOHACO by アスクル",
-    "price": 4176,
-    "total": 19680.0,
-    "unit_price": 212.2,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xh79437/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_xh79437",
-    "review_avg": 4.77,
-    "review_count": 26,
-    "point_rate": 1
    }
   ],
   "labelless": [
-   {
-    "code": "irisplaza_328967",
-    "name": "お茶 緑茶 2L 9本 ペットボトル ラベルレス ケース 箱 まとめ買い 箱買い すっきり 甘み 食事 朝 アイリスオーヤマ アイリスフーズ 緑 *",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1780,
-    "total": 18000.0,
-    "unit_price": 98.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F328967.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_328967",
-    "review_avg": 4.72,
-    "review_count": 240,
-    "point_rate": 1
-   },
    {
     "code": "tanomail_9618774",
     "name": "伊藤園 健康ミネラルむぎ茶 ラベルレス ２Ｌ ペットボトル １セット（１８本：９本×２ケース）",
@@ -1781,16 +1766,16 @@
     "point_rate": 1
    },
    {
-    "code": "kodawari-y_m7252352",
-    "name": "お茶 緑茶 烏龍茶 2L 6本 アイリス ラベルレス ペットボトル ウーロン茶 煎茶 (代引不可)(D) 新生活",
+    "code": "kodawari-y_m7252353",
+    "name": "烏龍茶 2l 安い 6本 ペットボトル お茶 まとめ買い アイリスのお茶 アイリスオーヤマ ラベルレス 代引不可",
     "shop": "暮らし健康ネット館 Yahoo!店",
     "price": 1240,
     "total": 12000.0,
     "unit_price": 103.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2Fm7252352.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_m7252352",
-    "review_avg": 4.51,
-    "review_count": 55,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2Fm7252353.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_m7252353",
+    "review_avg": 4.68,
+    "review_count": 44,
     "point_rate": 1
    },
    {
@@ -1820,6 +1805,19 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_328967",
+    "name": "お茶 緑茶 2L 9本 ペットボトル ラベルレス ケース 箱 まとめ買い 箱買い すっきり 甘み 食事 朝 アイリスオーヤマ アイリスフーズ 緑 *",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1980,
+    "total": 18000.0,
+    "unit_price": 110.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F328967.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_328967",
+    "review_avg": 4.72,
+    "review_count": 243,
+    "point_rate": 1
+   },
+   {
     "code": "tanomail_9649059",
     "name": "伊藤園 おーいお茶 緑茶 ラベルレス ２Ｌ ペットボトル １セット（１８本：９本×２ケース）",
     "shop": "ぱーそなるたのめーる",
@@ -1828,8 +1826,8 @@
     "unit_price": 111.6,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9649059.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9649059",
-    "review_avg": 4.74,
-    "review_count": 333,
+    "review_avg": 4.75,
+    "review_count": 334,
     "point_rate": 5
    },
    {
@@ -1855,7 +1853,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F60655-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60655-c1",
     "review_avg": 4.82,
-    "review_count": 1238,
+    "review_count": 1239,
     "point_rate": 2
    },
    {
@@ -1933,7 +1931,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayacha-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayacha-500-48",
     "review_avg": 4.74,
-    "review_count": 1969,
+    "review_count": 1971,
     "point_rate": 1
    },
    {
@@ -1972,8 +1970,21 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F60895-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60895-c1",
     "review_avg": 4.78,
-    "review_count": 835,
+    "review_count": 836,
     "point_rate": 2
+   },
+   {
+    "code": "rd-lohaco_apk3272",
+    "name": "生茶 緑茶 ケース販売品 2L 1セット（18本） ラベルレス ペットボトル キリンビバレッジ",
+    "shop": "LOHACO by アスクル",
+    "price": 4780,
+    "total": 36000.0,
+    "unit_price": 132.8,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/apk3272/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_apk3272",
+    "review_avg": 0.0,
+    "review_count": 2,
+    "point_rate": 1
    },
    {
     "code": "felicity-y_kib0192",
@@ -2117,19 +2128,6 @@
     "review_avg": 4.69,
     "review_count": 119,
     "point_rate": 11
-   },
-   {
-    "code": "irisplaza_7262716f",
-    "name": "お茶 ペットボトル 500ml 24本 ジャスミン茶 ジャスミンティー アイリスオーヤマ 送料無料 飲料 水分補給 ラベルレス まとめ買い",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1980,
-    "total": 12000.0,
-    "unit_price": 165.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7262716f.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7262716f",
-    "review_avg": 4.65,
-    "review_count": 182,
-    "point_rate": 1
    }
   ],
   "popular": [
@@ -2156,7 +2154,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frakushindenki%2Fcola-500ml-pet-ccw2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rakushindenki_cola-500ml-pet-ccw2",
     "review_avg": 4.77,
-    "review_count": 6356,
+    "review_count": 6360,
     "point_rate": 6
    },
    {
@@ -2187,7 +2185,7 @@
    },
    {
     "code": "lifedrinkcompany_kurooolong-500-nbk",
-    "name": "黒烏龍茶 機能性表示食品【 つづけるプラス 黒烏龍茶 】500ml 24本 送料無料 体脂肪 ウーロン茶 ポイント消化 ペットボトル 爆買",
+    "name": "【期間限定200円OFFクーポン】黒烏龍茶 機能性表示食品【 つづけるプラス 黒烏龍茶 】500ml 24本 送料無料 体脂肪 ウーロン茶 ポイント消化 ペットボトル 爆買",
     "shop": "LIFEDRINKオンラインストア",
     "price": 2358,
     "total": 12000.0,
@@ -2195,7 +2193,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fkurooolong-500-nbk.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_kurooolong-500-nbk",
     "review_avg": 4.78,
-    "review_count": 2404,
+    "review_count": 2405,
     "point_rate": 1
    },
    {
@@ -2208,7 +2206,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayacha-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayacha-500-48",
     "review_avg": 4.74,
-    "review_count": 1969,
+    "review_count": 1971,
     "point_rate": 1
    },
    {
@@ -2260,7 +2258,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F60655-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60655-c1",
     "review_avg": 4.82,
-    "review_count": 1238,
+    "review_count": 1239,
     "point_rate": 2
    },
    {
@@ -2299,7 +2297,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9605170.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9605170",
     "review_avg": 4.79,
-    "review_count": 877,
+    "review_count": 878,
     "point_rate": 5
    },
    {
@@ -2312,7 +2310,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F60895-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60895-c1",
     "review_avg": 4.78,
-    "review_count": 835,
+    "review_count": 836,
     "point_rate": 2
    },
    {
@@ -2365,19 +2363,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_9721592",
     "review_avg": 4.56,
     "review_count": 683,
-    "point_rate": 1
-   },
-   {
-    "code": "mashimo_10020104",
-    "name": "※送料無料 サントリー 伊右衛門 特茶 1000ml×12本入 ペット 2ケースセット 計24本",
-    "shop": "酒宝庫 MASHIMO Yahoo!店",
-    "price": 8150,
-    "total": 12000.0,
-    "unit_price": 679.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmashimo%2F10020104.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/mashimo_10020104",
-    "review_avg": 4.64,
-    "review_count": 657,
     "point_rate": 1
    },
    {
@@ -2522,6 +2507,19 @@
     "review_avg": 4.7,
     "review_count": 483,
     "point_rate": 1
+   },
+   {
+    "code": "drinkya_021-0132-147",
+    "name": "コカコーラ お茶 綾鷹 濃い茶 爽健美茶 525 650 ml PET × 48本 [24本×2箱] 選り取り 送料無料",
+    "shop": "ドリンク屋 Yahoo!ショッピング店",
+    "price": 4546,
+    "total": 31200.0,
+    "unit_price": 145.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdrinkya%2F021-0132-147.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/drinkya_021-0132-147",
+    "review_avg": 4.81,
+    "review_count": 475,
+    "point_rate": 1
    }
   ],
   "toprated": [
@@ -2549,19 +2547,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_547841",
     "review_avg": 4.67,
     "review_count": 322,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_328967",
-    "name": "お茶 緑茶 2L 9本 ペットボトル ラベルレス ケース 箱 まとめ買い 箱買い すっきり 甘み 食事 朝 アイリスオーヤマ アイリスフーズ 緑 *",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1780,
-    "total": 18000.0,
-    "unit_price": 98.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F328967.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_328967",
-    "review_avg": 4.72,
-    "review_count": 240,
     "point_rate": 1
    },
    {
@@ -2604,16 +2589,16 @@
     "point_rate": 1
    },
    {
-    "code": "kodawari-y_m7252352",
-    "name": "お茶 緑茶 烏龍茶 2L 6本 アイリス ラベルレス ペットボトル ウーロン茶 煎茶 (代引不可)(D) 新生活",
+    "code": "kodawari-y_m7252353",
+    "name": "烏龍茶 2l 安い 6本 ペットボトル お茶 まとめ買い アイリスのお茶 アイリスオーヤマ ラベルレス 代引不可",
     "shop": "暮らし健康ネット館 Yahoo!店",
     "price": 1240,
     "total": 12000.0,
     "unit_price": 103.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2Fm7252352.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_m7252352",
-    "review_avg": 4.51,
-    "review_count": 55,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2Fm7252353.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_m7252353",
+    "review_avg": 4.68,
+    "review_count": 44,
     "point_rate": 1
    },
    {
@@ -2669,6 +2654,19 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_328967",
+    "name": "お茶 緑茶 2L 9本 ペットボトル ラベルレス ケース 箱 まとめ買い 箱買い すっきり 甘み 食事 朝 アイリスオーヤマ アイリスフーズ 緑 *",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1980,
+    "total": 18000.0,
+    "unit_price": 110.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F328967.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_328967",
+    "review_avg": 4.72,
+    "review_count": 243,
+    "point_rate": 1
+   },
+   {
     "code": "tanomail_9649059",
     "name": "伊藤園 おーいお茶 緑茶 ラベルレス ２Ｌ ペットボトル １セット（１８本：９本×２ケース）",
     "shop": "ぱーそなるたのめーる",
@@ -2677,8 +2675,8 @@
     "unit_price": 111.6,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9649059.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9649059",
-    "review_avg": 4.74,
-    "review_count": 333,
+    "review_avg": 4.75,
+    "review_count": 334,
     "point_rate": 5
    },
    {
@@ -2721,6 +2719,19 @@
     "point_rate": 1
    },
    {
+    "code": "liquor-boss1_14559c2",
+    "name": "あすつく 送料無料 サントリー GREEN DA・KA・RA グリーンダカラ やさしい麦茶 2000ml×12本 /2ケース 2L",
+    "shop": "リカーBOSS",
+    "price": 2933,
+    "total": 24000.0,
+    "unit_price": 122.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F14559c2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_14559c2",
+    "review_avg": 4.34,
+    "review_count": 111,
+    "point_rate": 1
+   },
+   {
     "code": "tanomail_9669516",
     "name": "伊藤園 健康ミネラルむぎ茶 黒豆麦茶 ６５０ｍＬ ペットボトル １セット（４８本：２４本×２ケース）",
     "shop": "ぱーそなるたのめーる",
@@ -2732,19 +2743,6 @@
     "review_avg": 4.76,
     "review_count": 55,
     "point_rate": 5
-   },
-   {
-    "code": "liquor-boss1_14559c2",
-    "name": "あすつく 送料無料 サントリー GREEN DA・KA・RA グリーンダカラ やさしい麦茶 2000ml×12本 /2ケース 2L",
-    "shop": "リカーBOSS",
-    "price": 2959,
-    "total": 24000.0,
-    "unit_price": 123.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F14559c2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_14559c2",
-    "review_avg": 4.34,
-    "review_count": 111,
-    "point_rate": 1
    },
    {
     "code": "izmic-ec_664736-02",
@@ -2769,7 +2767,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F60655-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60655-c1",
     "review_avg": 4.82,
-    "review_count": 1238,
+    "review_count": 1239,
     "point_rate": 2
    },
    {
@@ -2873,7 +2871,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9605170.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9605170",
     "review_avg": 4.79,
-    "review_count": 877,
+    "review_count": 878,
     "point_rate": 5
    },
    {
@@ -2886,7 +2884,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayacha-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayacha-500-48",
     "review_avg": 4.74,
-    "review_count": 1969,
+    "review_count": 1971,
     "point_rate": 1
    },
    {
@@ -2912,7 +2910,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyonetsubatake%2F60895-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60895-c1",
     "review_avg": 4.78,
-    "review_count": 835,
+    "review_count": 836,
     "point_rate": 2
    }
   ]
