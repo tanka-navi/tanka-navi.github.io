@@ -20,6 +20,7 @@ import statistics
 import struct
 import sys
 import wave
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -99,6 +100,28 @@ def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
             "lines": [{"scene": s, "say": a, "sub": b} for s, a, b in lines]}
 
 
+def make_chart(cat: dict, data: dict) -> dict | None:
+    """約10秒の「早見表」の台本。よく売られている量ごとに、安い値段と真ん中の値段を1画面で見せる。"""
+    base, prices = make_script(cat, data), sorted(data.get("all_unit_prices") or [])
+    if not base or len(prices) < 20:
+        return None
+    listed = {i["url"]: i["total"] for part in [data["items"], *data.get("sub", {}).values()] for i in part}
+    sizes = sorted(t for t, n in Counter(listed.values()).most_common(3) if n >= 3)
+    if len(sizes) < 3:
+        return None
+    low, mid = prices[len(prices) // 4 - 1], statistics.median(prices)  # 安いほうから4分の1の境目と、真ん中
+    rows = [{"total": fmt_total(t, cat["unit"]), "low": int(low * t / 1000 // 10 * 10),
+             "mid": round(mid * t / 1000 / 10) * 10} for t in sizes]
+    name = base["name"]
+    lines = [
+        ("sheet", f"{READING.get(name, name)}、いくらなら安い？{_spoken_size(rows[0]['total'])}で、{rows[0]['low']}円。"
+                  f"{_spoken_size(rows[1]['total'])}で、{rows[1]['low']}円が目安なのだ。", ""),
+        ("save", "保存して、買う前に見てほしいのだ。", ""),
+    ]
+    return {**base, "format": "chart", "rows": rows, "low": round(low), "median": round(mid),
+            "lines": [{"scene": s, "say": a, "sub": b} for s, a, b in lines]}
+
+
 def reel_index(day: dt.date) -> int | None:
     """投稿の通し番号。投稿日でなければ None。"""
     slot = REEL_DAYS.get(day.weekday())
@@ -136,7 +159,22 @@ def make_quiz_caption(r: dict, sns: str) -> str:
     )
 
 
+def make_chart_caption(r: dict, sns: str) -> str:
+    tag = r["name"].replace("豆・粉", "")
+    table = "\n".join(f"{x['total']}　安い {x['low']:,}円／真ん中 {x['mid']:,}円" for x in r["rows"])
+    return with_pr(
+        f"{tag}、いくらなら安い？\n\n{table}\n\n"
+        f"「安い」は、送料無料の{r['count']}商品を安い順に並べて、前から4分の1に入る値段です。"
+        f"{r['per']}{r['low']:,}円、真ん中は{r['median']:,}円として量をかけました（{r['date']}時点・Yahoo!ショッピング）。\n\n"
+        "保存しておくと、買う前に見返せます。\n\n"
+        f"{WHERE[sns]}\n価格は変わるので、購入前に販売ページで確認してください。\n\n"
+        f"音声：{r['credit']}\n\n#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #節約"
+    )
+
+
 def make_caption(r: dict, sns: str = "instagram") -> str:
+    if r.get("format") == "chart":
+        return make_chart_caption(r, sns)
     if r.get("format") == "quiz":
         return make_quiz_caption(r, sns)
     u, top = r["unit"], r["top"][0]
@@ -201,7 +239,10 @@ def main() -> int:
     data = json.loads((ROOT / f"data/items/{slug}.json").read_text(encoding="utf-8"))
     # 「どっちが安い？」と「順位発表」を交互に出し、反応を比べる。--quiz / --ranking で指定もできる
     want = "--quiz" in sys.argv or ("--ranking" not in sys.argv and (reel_index(day) or 0) % 2 == 1)
-    reel = (make_quiz(cat, data, day) if want else None) or make_script(cat, data)
+    if "--chart" in sys.argv:  # 早見表は見本の段階。自動投稿ではまだ使わない
+        reel = make_chart(cat, data)
+    else:
+        reel = (make_quiz(cat, data, day) if want else None) or make_script(cat, data)
     if not reel:
         print("::warning::リール用のデータが足りないため作りませんでした")
         return 0
@@ -216,12 +257,12 @@ def main() -> int:
         syn.load_voice_model(m)
 
     gap = {"hook": .35, "count": .3, "r3": .35, "r2": .45, "r1": .7, "bar": .5, "cta": 1.4,
-           "qa": .2, "qb": .25, "think": 1.2, "ans": .9, "tip": .5}
+           "qa": .2, "qb": .25, "think": 1.2, "ans": .9, "tip": .5, "sheet": .3, "save": .8}
     track: list[int] = [0] * int(RATE * .15)
     marks = []
     for ln in reel["lines"]:
         q = syn.create_audio_query(ln["say"], STYLE_ID)
-        q.speed_scale, q.intonation_scale = 1.48 if reel.get("format") == "quiz" else 1.38, 1.15
+        q.speed_scale, q.intonation_scale = 1.48 if reel.get("format") in ("quiz", "chart") else 1.38, 1.15
         q.output_sampling_rate, q.output_stereo = RATE, False
         q.pre_phoneme_length = q.post_phoneme_length = 0.05
         ln["start"] = round(len(track) / RATE, 3)

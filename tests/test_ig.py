@@ -70,6 +70,11 @@ def test_reel_script_uses_only_real_numbers():
         assert "｜PR" in qc.split("\n")[0] and "VOICEVOX:" in qc and "200円/kg" in qc
     assert reel.make_quiz(cat, data, dt.date(2026, 12, 24)) is None
     assert reel.reel_index(dt.date(2026, 12, 24)) == 1 and reel.reel_index(dt.date(2026, 12, 29)) == 3
+    many = [{"url": f"u{i}", "unit_price": 200 + i * 10, "total": (5000, 10000, 20000)[i % 3], "price": 1, "shop": "店"} for i in range(24)]
+    ch = reel.make_chart(cat, {**data, "items": many, "all_unit_prices": [x["unit_price"] for x in many]})
+    assert [x["total"] for x in ch["rows"]] == ["5kg", "10kg", "20kg"] and ch["rows"][0] == {"total": "5kg", "low": 1250, "mid": 1580}
+    assert "｜PR" in reel.make_caption(ch).split("\n")[0] and "VOICEVOX:" in reel.make_caption(ch)
+    assert reel.make_chart(cat, data) is None
     cap = reel.make_caption(r)
     assert "プロフィール" not in reel.make_caption(r, "tiktok") and "｜PR" in reel.make_caption(r, "tiktok").split("\n")[0]
     assert "｜PR" in cap.split("\n")[0] and "VOICEVOX:" in cap
