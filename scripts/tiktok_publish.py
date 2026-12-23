@@ -2,7 +2,7 @@
 
 環境変数: BUFFER_API_KEY（GitHub Secrets。値は表示しない。動画を送るため assets:write の権限が必要）, SITE_URL
 Buffer に TikTok がつながっていなければ、何もせず終わる。同じ日付は二度投稿しない（data/tiktok_posted.json に記録）。
-  --check  投稿せず、つながっている TikTok アカウント名だけ確認
+  --check  投稿せず、ファイルを送る権限と、つながっている TikTok アカウント名だけ確認
 仕様（2026-12-23 確認）: https://developers.buffer.com/guides/hosting-media.html と types/TikTokPostMetadataInput.html
 """
 from __future__ import annotations
@@ -37,14 +37,14 @@ def tiktok_channel() -> dict | None:
     return found[0] if found else None
 
 
-def upload(video: bytes, org: str) -> str:
+def upload(video: bytes, org: str, name: str = "reel.mp4") -> str:
     """動画を Buffer に送り、投稿に付けるための番号を返す。"""
     key = os.environ["BUFFER_API_KEY"].strip()
     b64 = lambda s: base64.b64encode(s.encode()).decode()  # noqa: E731
     req = urllib.request.Request(UPLOAD, data=video, method="POST", headers={
         "Authorization": f"Bearer {key}", "Tus-Resumable": "1.0.0", "User-Agent": "tanka-navi",
         "Content-Type": "application/offset+octet-stream", "Upload-Length": str(len(video)),
-        "Upload-Metadata": f"filename {b64('reel.mp4')},organizationId {b64(org)}"})
+        "Upload-Metadata": f"filename {b64(name)},organizationId {b64(org)}"})
     try:
         with urllib.request.urlopen(req, timeout=180) as r:
             asset = json.load(r)
@@ -62,6 +62,10 @@ def main() -> int:
     if not os.environ.get("BUFFER_API_KEY"):
         print("::warning::BUFFER_API_KEY が未設定のため、TikTokへの投稿をスキップしました")
         return 0
+    if "--check" in sys.argv:  # 小さな画像を試しに送る（投稿には使わず、7日で Buffer から自動で消える）
+        org = _gql("query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
+        upload((ROOT / "static/icon.png").read_bytes(), org, "icon.png")
+        print("tiktok: ファイルを送る権限があります")
     channel = tiktok_channel()
     if not channel:
         print("::notice::Buffer に TikTok がつながっていないため、投稿をスキップしました")
