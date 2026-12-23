@@ -26,3 +26,12 @@ def test_pick_pair_none_when_no_contrast():
 
 def test_shelf_columns():
     assert [shelf_columns(n) for n in (1, 3, 5, 7, 8, 9, 10)] == [1, 3, 5, 4, 4, 5, 5]
+
+
+def test_calm_name_drops_hype_but_keeps_facts():
+    from build import calm_name
+    assert calm_name("【1kgあたり291円から！】新米8年産 24kg (8kg×3袋) 送料無料") == "新米8年産 24kg (8kg×3袋)"
+    assert calm_name("【訳あり 限定セール】無洗米 10kg") == "【訳あり 限定セール】無洗米 10kg"
+    assert calm_name("送料無料！見切り品！賞味期限2027年2月 お茶 2L") == "見切り品！賞味期限2027年2月 お茶 2L"
+    for keep in ("洗剤 10kg『送料無料（一部地域除く）』", "大豆 1kg×3袋【送料無料(沖縄を除く)】"):
+        assert calm_name(keep) == keep

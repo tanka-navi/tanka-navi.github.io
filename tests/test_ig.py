@@ -19,7 +19,7 @@ def data(n):
 
 def test_post_has_pr_and_real_numbers():
     post = make_post(CAT, data(10), dt.date(2026, 12, 19))
-    assert post["caption"].startswith("【PR】")
+    assert "｜PR" in post["caption"].split("\n")[0]
     assert "400円/kg" in post["caption"]
     assert len(post["slides"]) == 5
     assert all('class="pr"' in s for s in post["slides"])
@@ -67,8 +67,9 @@ def test_reel_script_uses_only_real_numbers():
         assert q["side"][q["answer"]]["price"] == 200 and q["side"][q["tag"]]["price"] == 400
         assert q["side"][q["tag"]]["pay"] < q["side"][q["answer"]]["pay"]
         qc = reel.make_caption(q)
-        assert qc.startswith("【PR】") and "VOICEVOX:" in qc and "200円/kg" in qc
+        assert "｜PR" in qc.split("\n")[0] and "VOICEVOX:" in qc and "200円/kg" in qc
     assert reel.make_quiz(cat, data, dt.date(2026, 12, 24)) is None
     assert reel.reel_index(dt.date(2026, 12, 24)) == 1 and reel.reel_index(dt.date(2026, 12, 29)) == 3
     cap = reel.make_caption(r)
-    assert cap.startswith("【PR】") and "VOICEVOX:" in cap
+    assert "プロフィール" not in reel.make_caption(r, "tiktok") and "｜PR" in reel.make_caption(r, "tiktok").split("\n")[0]
+    assert "｜PR" in cap.split("\n")[0] and "VOICEVOX:" in cap

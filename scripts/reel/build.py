@@ -24,7 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ig_build import pick_category  # noqa: E402
-from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, quiz  # noqa: E402
+from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, quiz, with_pr  # noqa: E402
 
 STYLE_ID = 3
 CREDIT = "VOICEVOX:ずんだもん"
@@ -62,7 +62,7 @@ def make_script(cat: dict, data: dict) -> dict | None:
         ("r2", f"2位、{top[1]['price']}円。", f"2位は {top[1]['price']:,}円"),
         ("r1", f"いちばん安かったのは、{top[0]['price']}円！", f"いちばん安かったのは {top[0]['price']:,}円"),
         ("bar", f"真ん中の値段より、{off}パーセント安い計算なのだ。", f"真ん中の値段 {med:,}円より\n{off}%安い計算です"),
-        ("cta", "続きは、プロフィールのリンクから見てほしいのだ。", "続きはプロフィールの\nリンクから"),
+        ("cta", "ほかの商品は、単価ナビに、のせているのだ。", ""),
     ]
     return {"category": cat["slug"], "name": name, "unit": unit, "per": per, "count": n, "median": med, "off": off,
             "top": top, "date": f"{updated.month}月{updated.day}日", "credit": CREDIT,
@@ -117,35 +117,39 @@ def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
     return cat
 
 
-def make_quiz_caption(r: dict) -> str:
+WHERE = {"instagram": "ほかの商品の値段は、プロフィールのリンク（単価ナビ）にのせています。",
+         "tiktok": "ほかの商品の値段は、単価ナビ（tanka-navi.github.io）にのせています。"}  # TikTok はリンクを置けないことがある
+
+
+def make_quiz_caption(r: dict, sns: str) -> str:
     tag, u, s, ok, ng = r["name"].replace("豆・粉", ""), r["unit"], r["side"], r["answer"], r["tag"]
-    return (
-        f"【PR】{tag}、{r['per']}で安いのはどっち？\n\n"
+    return with_pr(
+        f"{tag}、{r['per']}で安いのはどっち？\n\n"
         f"A　{s['A']['total']} {s['A']['pay']:,}円\nB　{s['B']['total']} {s['B']['pay']:,}円\n\n"
         f"値札が安いのは{ng}、{r['per']}で安いのは{ok}でした。\nA {s['A']['price']:,}円/{u}、B {s['B']['price']:,}円/{u}（{r['date']}時点）\n\n"
         "買う前に「値段÷容量」。覚えておくと、お店でもそのまま使えます。あとで見返せるように保存しておくと便利です。\n\n"
         "少しずつ買う派ですか？まとめ買い派ですか？コメントで教えてください。\n\n"
-        "ほかの商品の値段は、プロフィールのリンク（単価ナビ）から見られます。\n"
+        f"{WHERE[sns]}\n"
         "Yahoo!ショッピングの送料無料商品で計算しています。価格は変わるので、購入前に販売ページで確認してください。\n"
-        "※リンク先の商品を購入すると、運営者に報酬が支払われることがあります。\n\n"
-        f"音声：{r['credit']}\n\n#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #Yahooショッピング #節約 #まとめ買い"
+        "\n"
+        f"音声：{r['credit']}\n\n#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #節約"
     )
 
 
-def make_caption(r: dict) -> str:
+def make_caption(r: dict, sns: str = "instagram") -> str:
     if r.get("format") == "quiz":
-        return make_quiz_caption(r)
+        return make_quiz_caption(r, sns)
     u, top = r["unit"], r["top"][0]
     tag = r["name"].replace("豆・粉", "")
-    return (
-        f"【PR】{tag}、1{u}いくらで買ってる？\n\n"
+    return with_pr(
+        f"{tag}、1{u}いくらで買ってる？\n\n"
         f"Yahoo!ショッピングの送料無料の{r['count']}商品を{r['per']}の値段で比べると、{r['date']}時点の最安は"
         f"{top['price']:,}円/{u}（{top['total']}・{top['pay']:,}円）。真ん中の値段（中央値）{r['median']:,}円/{u}より{r['off']}%安い計算です。\n\n"
-        "最新のランキングは、プロフィールのリンク（単価ナビ）から見られます。\n"
+        f"{WHERE[sns]}\n"
         "価格は変わるので、購入前に販売ページで確認してください。\n"
-        "※リンク先の商品を購入すると、運営者に報酬が支払われることがあります。\n\n"
+        "\n"
         f"音声：{r['credit']}\n\n"
-        f"#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #Yahooショッピング #節約 #まとめ買い"
+        f"#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #節約"
     )
 
 
@@ -158,7 +162,7 @@ def publish(work: Path) -> int:
     base = os.environ["SITE_URL"].rstrip("/")  # 空だと動画のURLが壊れるので必須にする
     if not base.startswith("https://"):
         raise SystemExit("reel: SITE_URL が正しくありません")
-    meta = {"date": r["day"], "category": r["category"], "format": r.get("format", "ranking"), "caption": make_caption(r),
+    meta = {"date": r["day"], "category": r["category"], "format": r.get("format", "ranking"), "caption": make_caption(r), "caption_tiktok": make_caption(r, "tiktok"),
             "video": f"{base}/ig/{r['day']}/reel.mp4"}
     (OUT / "ig/reel.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"reel: {r['day']} {r['category']} を公開用に置きました")

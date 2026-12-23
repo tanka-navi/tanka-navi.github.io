@@ -27,7 +27,7 @@ CSS = """
 *{box-sizing:border-box;margin:0}
 body{width:1080px;height:1350px;font-family:"Noto Sans CJK JP","Noto Sans JP","Hiragino Sans",sans-serif;
   background:#fafaf7;color:#1f2328;display:flex;flex-direction:column;padding:90px 84px 70px;position:relative}
-.pr{position:absolute;top:36px;right:44px;font-size:30px;color:#656d76;border:2px solid #c9c9c2;border-radius:10px;padding:2px 14px}
+.pr{position:absolute;top:36px;right:48px;font-size:30px;color:#656d76}
 .brand{position:absolute;bottom:44px;left:84px;font-size:34px;font-weight:800;color:#bf0000}
 .src{position:absolute;bottom:50px;right:84px;font-size:24px;color:#656d76;text-align:right}
 .kicker{font-size:40px;color:#bf0000;font-weight:700;margin-bottom:24px}
@@ -44,7 +44,7 @@ td.u{text-align:right;font-weight:900;font-size:48px;white-space:nowrap}
 td .m{display:block;font-size:30px;color:#656d76;font-weight:400}
 .point{font-size:52px;line-height:1.8}
 .cta{font-size:56px;line-height:1.6;font-weight:800}
-.box{background:#fff;border:3px solid #bf0000;border-radius:28px;padding:48px;margin-top:40px}
+.box{background:#fff;border:2px solid #d9d9d2;border-radius:28px;padding:48px;margin-top:40px}
 .center{margin:auto 0}
 """
 
@@ -98,18 +98,18 @@ def make_post(cat: dict, data: dict, day: dt.date) -> dict | None:
         f'<h2>{e(name)}の選び方</h2><p class="point">{e(cat["guide"][:150])}</p>',
 
         f'<div class="center"><p class="cta">買い物の前に<br>見返せるように<br>保存しておくと便利です</p>'
-        f'<div class="box"><p class="cta" style="font-size:46px">毎日更新のランキングは<br>プロフィールのリンク<br>（単価ナビ）から</p></div>'
+        f'<div class="box"><p class="cta" style="font-size:46px">ほかの商品の値段は<br>プロフィールの<br>「単価ナビ」に</p></div>'
         f'<p class="lead" style="font-size:32px">価格は変わるため、購入前に販売ページで確認してください。</p></div>',
     ]
     caption = (
-        f"【PR】{name}、{per}でいちばん安いのはいくら？\n\n"
+        f"{name}、{per}でいちばん安いのはいくら？｜PR\n\n"
         f"Yahoo!ショッピングの送料無料の{name}{len(prices)}商品を{per}の価格に計算しなおすと、"
         f"{date_label}時点の最安は{top['unit_price']:,.0f}円/{u}でした"
         f"（{fmt_total(top['total'], cat['unit'])}・{top['price']:,}円）。中央値の{med:,.0f}円/{u}より{off:.0f}%安い計算です。\n\n"
         "毎日更新の最新ランキングは、プロフィールのリンク（単価ナビ）から見られます。\n"
         "価格は変わるので、購入前に販売ページで確認してください。\n"
-        "※リンク先の商品を購入すると、運営者に報酬が支払われることがあります。\n\n"
-        f"#{name.replace('・', '')} #{name.replace('・', '')}比較 #Yahooショッピング #節約 #まとめ買い"
+        "\n"
+        f"#{name.replace('・', '')} #{name.replace('・', '')}比較 #節約"
     )
     return {"date": day.isoformat(), "category": cat["slug"], "slides": [page(s, date_label) for s in slides],
             "caption": caption}

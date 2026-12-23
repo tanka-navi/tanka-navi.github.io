@@ -138,14 +138,14 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 <a class="skip" href="#main">本文へ移動</a>
 <header class="bar"><div class="wrap">
   <a class="logo" href="{rel or './'}">{e(site['name'])}</a>
-  <span class="pr-mark">PR・広告</span>
+  <span class="pr-mark">広告を含みます</span>
   <span class="tagline">送料無料の商品を、1kg・1Lあたりの値段で毎日比較</span>
 </div></header>
 <main class="wrap" id="main">
 {body}
 </main>
 <footer class="site-footer wrap">
-  <p class="pr-note">【PR】このサイトはアフィリエイト広告を利用しています。</p>
+  <p class="pr-note">このサイトはアフィリエイト広告を利用しています。</p>
   <p>価格・在庫・ポイント倍率は更新時点のものです。購入前に必ず販売ページでご確認ください。</p>
   <nav class="foot-cats" aria-label="カテゴリ">{"".join(f'<a href="{rel}{slug}/">{e(name)}</a>' for name, slug in NAV)}</nav>
   <p><a href="{rel}sitemap/">サイトマップ</a> ／ <a href="{rel}about/">運営者情報・免責事項</a> ／ <a href="{rel}privacy/">プライバシーポリシー</a></p>
@@ -176,7 +176,7 @@ def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
   <span class="rank">{i}</span>
   <a class="thumb" href="{url}" target="_blank" rel="nofollow sponsored noopener" tabindex="-1" aria-hidden="true">{img}</a>
   <div class="body">
-    <a class="name" href="{url}" target="_blank" rel="nofollow sponsored noopener">{e(it['name'][:90])}</a>
+    <a class="name" href="{url}" target="_blank" rel="nofollow sponsored noopener">{e(calm_name(it['name'])[:90])}</a>
     <p class="meta">{' ・ '.join(meta)}</p>
   </div>
   <div class="deal">
@@ -187,6 +187,16 @@ def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
 </li>"""
         )
     return "\n".join(rows)
+
+
+HYPE = re.compile(r"【[^】]*(?:送料無料|クーポン|限定|セール|ポイント|OFF|オフ|ランキング|円から|%|％|倍)[^】]*】|(?:全国)?送料無料(?![！!]*\s*[（(])[！!]*|[★☆♪◆◇■□]+")
+
+
+def calm_name(name: str) -> str:
+    """商品名から売り込みの文句だけを省いて表示する。訳あり・賞味期限・送料の対象外地域など、買う人に必要な情報は残す。"""
+    out = HYPE.sub(lambda m: m.group() if CLEARANCE.search(m.group()) or "除" in m.group() else " ", name)
+    out = " ".join(out.split()).strip("!！ ")
+    return out if len(out) >= 6 else name
 
 
 CLEARANCE = re.compile("訳あり|訳アリ|見切り|賞味期限|アウトレット|処分")
@@ -209,6 +219,12 @@ def pick_pair(data: dict) -> tuple[dict, dict] | None:
     if not cheaper_tag:
         return None
     return min(cheaper_tag, key=lambda x: (abs(x["unit_price"] - median), x["price"])), b
+
+
+def with_pr(text: str) -> str:
+    """1行目の終わりに「｜PR」を付ける。折りたたまれても見える位置に置く（D33）。"""
+    first, _, rest = text.partition("\n")
+    return f"{first}｜PR\n{rest}"
 
 
 def quiz(data: dict, day: dt.date) -> dict | None:
@@ -464,7 +480,7 @@ def main() -> None:
                 f'<span class="cell-img">{img}</span>'
                 f'<span class="slot"><span class="slot-label">最安 {per}</span>'
                 f'<span class="slot-num">{top["unit_price"]:,.0f}<small>円</small></span></span>'
-                f'<span class="cell-note">{e(top["name"][:40])}</span>'
+                f'<span class="cell-note">{e(calm_name(top["name"])[:40])}</span>'
                 f'{badge(top["unit_price"], badge_median)}'
                 f'</a></li>'
             )

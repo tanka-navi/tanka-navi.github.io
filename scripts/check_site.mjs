@@ -49,7 +49,7 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
       title: document.title,
       pr: [".bar .pr-mark", ".site-footer .pr-note"].every((s) => {
         const el = document.querySelector(s);
-        return el && el.textContent.includes("PR") && el.getClientRects().length > 0;
+        return el && el.textContent.includes("広告") && el.getClientRects().length > 0;
       }),
       credit: !!document.querySelector(".credit a[href]"),
       overflow: document.documentElement.scrollWidth > window.innerWidth + 1,

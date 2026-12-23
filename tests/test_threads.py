@@ -18,7 +18,7 @@ def test_texts_are_pr_labeled_short_and_rotate():
         cat = t.pick(cats, day)
         assert not cat.get("mixed") and cat["slug"] != t.pick_category(cats, day)["slug"]
         text = t.make_text(cat, data, day)
-        assert text.startswith("【PR】") and len(text) <= t.LIMIT and "200円" in text and "400円" in text
+        assert text.split("\n")[0].endswith("｜PR") and len(text) <= t.LIMIT and "200円" in text and "400円" in text
         seen.add(cat["slug"]); texts.add(text)
     assert len(seen) >= 4 and len(texts) >= 8
     assert t.make_text(cats[0], {**data, "items": []}, dt.date(2026, 12, 22)) is None

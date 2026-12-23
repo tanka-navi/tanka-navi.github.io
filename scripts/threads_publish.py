@@ -22,7 +22,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build import JST, ROOT, UNIT_LABEL, fmt_total, quiz  # noqa: E402
+from build import JST, ROOT, UNIT_LABEL, fmt_total, quiz, with_pr  # noqa: E402
 from ig_build import pick_category  # noqa: E402
 
 POSTED = ROOT / "data/threads_posted.json"
@@ -63,7 +63,7 @@ def make_text(cat: dict, data: dict, day: dt.date) -> str | None:
             f"{name}、{per}で安いのはどっち？\n\nA　{size_of(a)}\nB　{size_of(b)}\n\n値札だけ見ると{q['tag']}。\nでも答えは{q['answer']}でした。\n\n{per}にすると、{q['tag']}は{ng['unit_price']:,.0f}円、{q['answer']}は{ok['unit_price']:,.0f}円です。\n\n少しずつ買う派ですか？まとめ買い派ですか？",
             f"安いと思って選んだ{name}、1{u}で割ると高いほうだった。そういうこと、ありませんか？\n\n・{size_of(ng)} → 1{u} {ng['unit_price']:,.0f}円\n・{size_of(ok)} → 1{u} {ok['unit_price']:,.0f}円\n\n値札が安いのは上、{per}で安いのは下です。\n\n買う前に「値段÷容量」。これだけで比べられます。",
         ]
-    text = f"【PR】{bodies[day.toordinal() % len(bodies)]}\n\n（{when}。価格は変わります）"
+    text = with_pr(f"{bodies[day.toordinal() % len(bodies)]}\n\n（{when}。価格は変わります）")
     return text if len(text) <= LIMIT else None
 
 
