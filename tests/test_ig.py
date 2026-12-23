@@ -57,7 +57,7 @@ def test_reel_script_uses_only_real_numbers():
     cats = [{"slug": s, "mixed": s == "protein"} for s in ("rice", "water", "sparkling", "pasta", "coffee", "protein")]
     days = [dt.date(2026, 12, 21) + dt.timedelta(days=i) for i in range(70)]
     picks = [(d, reel.pick_reel_category(cats, d)) for d in days]
-    assert {d.weekday() for d, c in picks if c} == {1, 3, 5}
+    assert {d.weekday() for d, c in picks if c} == set(range(7))
     assert {c["slug"] for _, c in picks if c} == {"rice", "water", "sparkling", "pasta", "coffee"}
     assert all(c["slug"] != reel.pick_category(cats, d)["slug"] for d, c in picks if c)
     qdata = {**data, "items": [{**items[0], "total": 20000, "price": 4000, "name": "米 20kg"}, *items[1:]],
@@ -69,7 +69,14 @@ def test_reel_script_uses_only_real_numbers():
         qc = reel.make_caption(q)
         assert "｜PR" in qc.split("\n")[0] and "VOICEVOX:" in qc and "200円/kg" in qc
     assert reel.make_quiz(cat, data, dt.date(2026, 12, 24)) is None
-    assert reel.reel_index(dt.date(2026, 12, 24)) == 1 and reel.reel_index(dt.date(2026, 12, 29)) == 3
+    days = [d for i in range(120) if reel.reel_index(d := dt.date(2026, 12, 24) + dt.timedelta(i)) is not None]
+    assert [reel.pick_format(d) for d in days[:4]] == ["quiz", "chart", "ranking", "quiz"]
+    kinds = [reel.pick_format(d) for d in days]
+    assert max(kinds.count(f) for f in reel.FORMATS) - min(kinds.count(f) for f in reel.FORMATS) <= 1
+    real = json.loads((reel.ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
+    picks = [reel.pick_reel_category(real, d)["slug"] for d in days]
+    assert all(len(set(picks[i:i + 6])) == 6 for i in range(len(picks) - 5)) and len(set(picks)) == sum(not c.get("mixed") for c in real)
+    assert reel.reel_index(dt.date(2026, 12, 22)) is None and reel.reel_index(dt.date(2026, 12, 24)) == 1
     many = [{"url": f"u{i}", "unit_price": 200 + i * 10, "total": (5000, 10000, 20000)[i % 3], "price": 1, "shop": "店"} for i in range(24)]
     ch = reel.make_chart(cat, {**data, "items": many, "all_unit_prices": [x["unit_price"] for x in many]})
     assert [x["total"] for x in ch["rows"]] == ["5kg", "10kg", "20kg"] and ch["rows"][0] == {"total": "5kg", "low": 1250, "mid": 1580}

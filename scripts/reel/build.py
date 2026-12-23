@@ -2,7 +2,7 @@
 
 使い方: python scripts/reel/build.py <カテゴリslug|--daily> <作業フォルダ>
   続けて node scripts/reel/render.mjs <作業フォルダ> で動画（reel.mp4）になる。
-  --daily は投稿日（火・木・土）だけ、その日の順番のカテゴリで作る。
+  --daily はその日の順番のカテゴリと型で作る（毎日）。
   最後に python scripts/reel/build.py --publish <作業フォルダ> で site/ig/ に置く（投稿は scripts/ig_publish.py --reel）。
 環境変数 VV_DIR: VOICEVOX CORE の置き場所（ort/, dic/, vvm/0.vvm）。voicevox_core が必要。
 ルール: 数値はすべて data/ の実データ（D08）。PR表記を常に表示。商品画像は使わない。
@@ -30,7 +30,7 @@ from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, quiz, with_pr  # noqa: 
 STYLE_ID = 3
 CREDIT = "VOICEVOX:ずんだもん"
 RATE = 48000
-REEL_DAYS = {1: 0, 3: 1, 5: 2}  # 火・木・土
+REEL_START = dt.date(2026, 12, 23)  # 通し番号の起点。12/24 から毎日投稿
 READING = {"お米": "おこめ", "コーヒー豆・粉": "コーヒー", "鶏むね肉": "とりむねにく", "猫砂": "ねこずな",
            "野菜・トマトジュース": "野菜ジュースとトマトジュース"}  # 音声ソフトが読み間違える名前（お米→オベエ）
 SPOKEN = {"weight": "いちキロ", "volume": "いちリットル"}
@@ -123,21 +123,31 @@ def make_chart(cat: dict, data: dict) -> dict | None:
 
 
 def reel_index(day: dt.date) -> int | None:
-    """投稿の通し番号。投稿日でなければ None。"""
-    slot = REEL_DAYS.get(day.weekday())
-    return None if slot is None else (day - dt.date(2026, 12, 21)).days // 7 * 3 + slot
+    """投稿の通し番号。始める前の日は None。"""
+    k = (day - REEL_START).days
+    return k if k >= 0 else None
+
+
+FORMATS = ("ranking", "quiz", "chart")
+
+
+def pick_format(day: dt.date) -> str:
+    """順位発表・どっちが安い？・早見表を順番に。3日で1周なので、同じ型が同じ曜日に偏らない。"""
+    return FORMATS[(reel_index(day) or 0) % 3]
 
 
 def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
-    """火・木・土だけ投稿。カテゴリは順番に回し、同じ日の画像投稿と重なったら次に送る。"""
+    """カテゴリは順番に回し、同じ日の画像投稿や、直近5回の動画と重なるときは次に送る。"""
     k = reel_index(day)
     if k is None:
         return None
     usable = [c for c in cats if not c.get("mixed")]
-    cat = usable[k % len(usable)]
-    if cat["slug"] == pick_category(cats, day)["slug"]:
-        cat = usable[(k + 1) % len(usable)]
-    return cat
+    keep = min(5, len(usable) - 2)
+    done: list[str] = []
+    for n in range(k + 1):  # 直近が何だったかは、最初の回から順にたどって求める
+        avoid = {*done[-keep:], pick_category(cats, REEL_START + dt.timedelta(days=n))["slug"]}
+        done.append(next(c["slug"] for i in range(len(usable)) if (c := usable[(n + i) % len(usable)])["slug"] not in avoid))
+    return next(c for c in usable if c["slug"] == done[-1])
 
 
 WHERE = {"instagram": "ほかの商品の値段は、プロフィールのリンク（単価ナビ）にのせています。",
@@ -237,12 +247,10 @@ def main() -> int:
         return 0
     slug = cat["slug"]
     data = json.loads((ROOT / f"data/items/{slug}.json").read_text(encoding="utf-8"))
-    # 「どっちが安い？」と「順位発表」を交互に出し、反応を比べる。--quiz / --ranking で指定もできる
-    want = "--quiz" in sys.argv or ("--ranking" not in sys.argv and (reel_index(day) or 0) % 2 == 1)
-    if "--chart" in sys.argv:  # 早見表は見本の段階。自動投稿ではまだ使わない
-        reel = make_chart(cat, data)
-    else:
-        reel = (make_quiz(cat, data, day) if want else None) or make_script(cat, data)
+    # 3つの型を順番に出し、反応を比べる。--quiz / --chart / --ranking で指定もできる。作れない日は順位発表
+    want = next((f for f in FORMATS if f"--{f}" in sys.argv), None) or pick_format(day)
+    reel = {"quiz": lambda: make_quiz(cat, data, day), "chart": lambda: make_chart(cat, data),
+            "ranking": lambda: None}[want]() or make_script(cat, data)
     if not reel:
         print("::warning::リール用のデータが足りないため作りませんでした")
         return 0

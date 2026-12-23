@@ -2,7 +2,7 @@ name: TikTokに投稿
 
 on:
   schedule:
-    - cron: "52 11 * * 2,4,6"  # 火・木・土 20:52（日本時間）。Instagramのリールの後
+    - cron: "52 11 * * *"  # 毎日 20:52（日本時間）。Instagramのリールの後
   workflow_dispatch:
     inputs:
       mode:

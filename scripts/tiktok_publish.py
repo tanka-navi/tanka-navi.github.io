@@ -1,4 +1,4 @@
-"""Instagram と同じリール動画を、Buffer（予約投稿サービス）の公式API経由で TikTok に投稿する（火・木・土、0円）。
+"""Instagram と同じリール動画を、Buffer（予約投稿サービス）の公式API経由で TikTok に投稿する（毎日、0円）。
 
 環境変数: BUFFER_API_KEY（GitHub Secrets。値は表示しない。動画を送るため assets:write の権限が必要）, SITE_URL
 Buffer に TikTok がつながっていなければ、何もせず終わる。同じ日付は二度投稿しない（data/tiktok_posted.json に記録）。

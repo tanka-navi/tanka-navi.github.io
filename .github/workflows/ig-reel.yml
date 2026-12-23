@@ -2,7 +2,7 @@ name: Instagramにリールを投稿
 
 on:
   schedule:
-    - cron: "37 11 * * 2,4,6"  # 火・木・土 20:37（日本時間）。動画は朝5時台の更新で公開済み
+    - cron: "37 11 * * *"  # 毎日 20:37（日本時間）。動画は朝5時台の更新で公開済み
   workflow_dispatch:
 
 permissions:
