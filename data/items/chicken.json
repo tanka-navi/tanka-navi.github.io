@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T05:57:36.990252+09:00",
+ "updated": "2026-12-25T05:56:43.179891+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 43,
+ "pool_size": 42,
  "items": [
   {
    "code": "dansyaku_10000314-14kg",
@@ -105,7 +105,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10001200",
    "review_avg": 4.57,
    "review_count": 14,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "syokuniku_01-002-s12000g",
@@ -365,7 +365,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
    "review_avg": 4.89,
    "review_count": 35,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "chicken-nakata_10000357",
@@ -378,7 +378,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
    "review_avg": 4.68,
    "review_count": 37,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "nagato-ec2404_2005",
@@ -431,7 +431,6 @@
   2748.9,
   2992.4,
   2992.4,
-  3194.3,
   3504.8,
   4253.3,
   4266.0,
@@ -543,7 +542,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10001200",
     "review_avg": 4.57,
     "review_count": 14,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "syokuniku_01-002-s12000g",
@@ -777,7 +776,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
     "review_avg": 4.89,
     "review_count": 35,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "chicken-nakata_10000357",
@@ -790,7 +789,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
     "review_avg": 4.68,
     "review_count": 37,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "midoriya_yb2t-igb-mun-s002",
@@ -948,7 +947,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
     "review_avg": 4.89,
     "review_count": 35,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "chicken-nakata_10000357",
@@ -961,7 +960,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
     "review_avg": 4.68,
     "review_count": 37,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "nagato-ec2404_2005",
@@ -1067,7 +1066,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/gettosauce_6700144-20",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 10
    }
   ],
   "popular": [
@@ -1160,7 +1159,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
     "review_avg": 4.68,
     "review_count": 37,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "dansyaku_10000314-14kg",
@@ -1186,7 +1185,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
     "review_avg": 4.89,
     "review_count": 35,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "otoshuclub_8200278",
@@ -1212,7 +1211,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10001200",
     "review_avg": 4.57,
     "review_count": 14,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "tucano_kokusanmune-6sm",
@@ -1565,7 +1564,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
     "review_avg": 4.89,
     "review_count": 35,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "chicken-nakata_10000357",
@@ -1578,7 +1577,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
     "review_avg": 4.68,
     "review_count": 37,
-    "point_rate": 1
+    "point_rate": 5
    }
   ]
  }

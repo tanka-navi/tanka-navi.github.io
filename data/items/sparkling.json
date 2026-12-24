@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T05:57:36.990252+09:00",
+ "updated": "2026-12-25T05:56:43.179891+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 143,
+ "pool_size": 140,
  "items": [
   {
    "code": "irisplaza_312032",
@@ -13,7 +13,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F312032.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_312032",
    "review_avg": 4.67,
-   "review_count": 298,
+   "review_count": 299,
    "point_rate": 1
   },
   {
@@ -51,8 +51,8 @@
    "unit_price": 98.3,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh322763.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h322763",
-   "review_avg": 4.73,
-   "review_count": 85,
+   "review_avg": 4.74,
+   "review_count": 89,
    "point_rate": 1
   },
   {
@@ -90,8 +90,8 @@
    "unit_price": 106.7,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
-   "review_avg": 4.68,
-   "review_count": 606,
+   "review_avg": 4.69,
+   "review_count": 603,
    "point_rate": 1
   },
   {
@@ -147,6 +147,32 @@
    "point_rate": 1
   },
   {
+   "code": "irisplaza_h311521f",
+   "name": "炭酸水 1L 15本 富士山の強炭酸水 プレーン レモン ラベルあり ケース 1L×15本 強炭酸水 強炭酸 1000ml ケース アイリスオーヤマ",
+   "shop": "アイリスプラザ Yahoo!店",
+   "price": 1680,
+   "total": 15000.0,
+   "unit_price": 112.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311521f.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311521f",
+   "review_avg": 4.72,
+   "review_count": 843,
+   "point_rate": 1
+  },
+  {
+   "code": "irisplaza_1922004-cp",
+   "name": "炭酸水 500ml 48本 強炭酸水 ラベルレス アイリスオーヤマ 炭酸飲料 アイリスフーズ クリスタルスパーク ラベルあり",
+   "shop": "アイリスプラザ Yahoo!店",
+   "price": 2780,
+   "total": 24000.0,
+   "unit_price": 115.8,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1922004-cp.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1922004-cp",
+   "review_avg": 4.5,
+   "review_count": 663,
+   "point_rate": 1
+  },
+  {
    "code": "izmic-ec_674429-02",
    "name": "日本サンガリア 伊賀の天然水強炭酸水 ラベルレス 1L 1000ml×12本×2ケース (24本)",
    "shop": "イズミックワールド",
@@ -157,19 +183,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_674429-02",
    "review_avg": 4.74,
    "review_count": 39,
-   "point_rate": 1
-  },
-  {
-   "code": "irisplaza_h311521f",
-   "name": "炭酸水 1L 15本 富士山の強炭酸水 プレーン レモン ラベルあり ケース 1L×15本 強炭酸水 強炭酸 1000ml ケース アイリスオーヤマ",
-   "shop": "アイリスプラザ Yahoo!店",
-   "price": 1780,
-   "total": 15000.0,
-   "unit_price": 118.7,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311521f.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311521f",
-   "review_avg": 4.72,
-   "review_count": 843,
    "point_rate": 1
   },
   {
@@ -248,7 +261,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/likaman2_918318-2",
    "review_avg": 4.68,
    "review_count": 191,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "izmic-ec_643280-02",
@@ -273,7 +286,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fcq-4580360133410.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_cq-4580360133410",
    "review_avg": 4.8,
-   "review_count": 325,
+   "review_count": 324,
    "point_rate": 1
   },
   {
@@ -293,13 +306,26 @@
    "code": "liquor-boss2_13943c2",
    "name": "あすつく 炭酸水 送料無料 サンガリア 伊賀の天然水 強炭酸水 グレープフルーツ 1000ml(1L)×24本",
    "shop": "リカーBOSS 2号店",
-   "price": 2986,
+   "price": 2927,
    "total": 24000.0,
-   "unit_price": 124.4,
+   "unit_price": 122.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F13943c2.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss2_13943c2",
    "review_avg": 0.0,
    "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "irisplaza_312010-cp",
+   "name": "炭酸水 500ml 24本 強炭酸水 アイリスオーヤマ クリスタルスパーク プレーン クリスパ ラベルレス ラベルあり",
+   "shop": "アイリスプラザ Yahoo!店",
+   "price": 1480,
+   "total": 12000.0,
+   "unit_price": 123.3,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F312010-cp.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_312010-cp",
+   "review_avg": 4.7,
+   "review_count": 252,
    "point_rate": 1
   },
   {
@@ -352,7 +378,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/inskagu-y_p311102-cp",
    "review_avg": 4.89,
    "review_count": 9,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "insdenki-y_310791-cp",
@@ -365,32 +391,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/insdenki-y_310791-cp",
    "review_avg": 4.29,
    "review_count": 7,
-   "point_rate": 1
-  },
-  {
-   "code": "joylight_310791-cp",
-   "name": "炭酸水 500ml 24本 強炭酸 スパークリングウォーター CRYSTALSPARK クリスタルスパーク ラベルレス ミネラルウォーター 国産 天然水 アイリスオーヤマ 送料無料",
-   "shop": "マイルーム Yahoo!店",
-   "price": 1520,
-   "total": 12000.0,
-   "unit_price": 126.7,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoylight%2F310791-cp.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/joylight_310791-cp",
-   "review_avg": 4.0,
-   "review_count": 4,
-   "point_rate": 1
-  },
-  {
-   "code": "izmic-ec_635163-02",
-   "name": "日本サンガリア 伊賀の天然水 強炭酸水 500ml×24本×2ケース (48本)",
-   "shop": "イズミックワールド",
-   "price": 3048,
-   "total": 24000.0,
-   "unit_price": 127.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fizmic-ec%2F635163-02.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_635163-02",
-   "review_avg": 4.76,
-   "review_count": 9702,
    "point_rate": 1
   }
  ],
@@ -406,8 +406,9 @@
   111.6,
   111.7,
   111.7,
+  112.0,
   115.8,
-  118.7,
+  115.8,
   118.7,
   118.7,
   118.7,
@@ -417,7 +418,8 @@
   120.4,
   120.7,
   121.5,
-  124.4,
+  122.0,
+  123.3,
   125.2,
   126.2,
   126.7,
@@ -439,31 +441,28 @@
   131.7,
   131.7,
   131.7,
+  131.7,
   132.1,
   132.3,
   133.2,
   133.3,
   133.7,
   134.0,
+  134.7,
   134.8,
   137.0,
   137.4,
-  137.4,
-  137.5,
   137.5,
   137.5,
   140.0,
-  140.0,
-  140.8,
   141.2,
   141.5,
   141.5,
   143.3,
-  144.2,
+  144.3,
   144.9,
   145.0,
   145.5,
-  147.2,
   148.7,
   148.7,
   151.2,
@@ -480,7 +479,6 @@
   158.2,
   158.2,
   158.2,
-  158.2,
   162.2,
   164.2,
   164.2,
@@ -491,35 +489,34 @@
   166.6,
   170.0,
   170.8,
+  170.8,
   173.3,
   173.3,
-  174.2,
   178.3,
   183.3,
+  183.6,
   184.5,
   185.4,
   185.4,
   187.1,
   187.5,
+  191.2,
   191.6,
-  191.9,
   192.8,
   196.0,
   196.3,
-  196.4,
   196.5,
   196.5,
-  197.5,
   198.0,
   199.5,
   199.5,
   199.5,
-  200.0,
   203.3,
   203.3,
   203.4,
   203.4,
   208.3,
+  214.5,
   220.9,
   223.3,
   227.9,
@@ -551,7 +548,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F312032.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_312032",
     "review_avg": 4.67,
-    "review_count": 298,
+    "review_count": 299,
     "point_rate": 1
    },
    {
@@ -589,8 +586,8 @@
     "unit_price": 98.3,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh322763.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h322763",
-    "review_avg": 4.73,
-    "review_count": 85,
+    "review_avg": 4.74,
+    "review_count": 89,
     "point_rate": 1
    },
    {
@@ -628,8 +625,8 @@
     "unit_price": 106.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
-    "review_avg": 4.68,
-    "review_count": 606,
+    "review_avg": 4.69,
+    "review_count": 603,
     "point_rate": 1
    },
    {
@@ -659,6 +656,19 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_1922004-cp",
+    "name": "炭酸水 500ml 48本 強炭酸水 ラベルレス アイリスオーヤマ 炭酸飲料 アイリスフーズ クリスタルスパーク ラベルあり",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 2780,
+    "total": 24000.0,
+    "unit_price": 115.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1922004-cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1922004-cp",
+    "review_avg": 4.5,
+    "review_count": 663,
+    "point_rate": 1
+   },
+   {
     "code": "lifedrinkcompany_zaosoda-500-48",
     "name": "＼ウメ新登場／強炭酸水【 OZA SODA 48本 】 炭酸水 500ml 24本入×2ケース 48本入 強炭酸 LIFEDRINK 無糖 ソーダ まとめ買い ポイント消化 ラベルレス 爆買",
     "shop": "LIFEDRINKオンラインストア",
@@ -682,6 +692,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman2_918318-2",
     "review_avg": 4.68,
     "review_count": 191,
+    "point_rate": 5
+   },
+   {
+    "code": "irisplaza_312010-cp",
+    "name": "炭酸水 500ml 24本 強炭酸水 アイリスオーヤマ クリスタルスパーク プレーン クリスパ ラベルレス ラベルあり",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1480,
+    "total": 12000.0,
+    "unit_price": 123.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F312010-cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_312010-cp",
+    "review_avg": 4.7,
+    "review_count": 252,
     "point_rate": 1
    },
    {
@@ -721,7 +744,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/inskagu-y_p311102-cp",
     "review_avg": 4.89,
     "review_count": 9,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "insdenki-y_310791-cp",
@@ -784,8 +807,8 @@
     "unit_price": 130.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvs2-4964621201702.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vs2-4964621201702",
-    "review_avg": 4.7,
-    "review_count": 266,
+    "review_avg": 4.69,
+    "review_count": 267,
     "point_rate": 1
    },
    {
@@ -802,6 +825,19 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_h310791cp",
+    "name": "炭酸水 500ml 24本 富士山の強炭酸水 炭酸水 アイリスオーヤマ プレーン レモン グレープフルーツ 割材 CRYSTALSPARK クリスタルスパーク",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1580,
+    "total": 12000.0,
+    "unit_price": 131.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310791cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310791cp",
+    "review_avg": 4.63,
+    "review_count": 1325,
+    "point_rate": 1
+   },
+   {
     "code": "cliqle_vs-4964621201702",
     "name": "送料無料 炭酸水 500ml 24本 無糖 VanaSilica バナシリカ 強炭酸 バナジウム シリカ PFOS PFOA PFAS 検査済み 検出限界以下",
     "shop": "クリックル",
@@ -811,7 +847,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvs-4964621201702.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vs-4964621201702",
     "review_avg": 4.65,
-    "review_count": 504,
+    "review_count": 501,
     "point_rate": 1
    },
    {
@@ -855,7 +891,7 @@
    },
    {
     "code": "whisky_918318-2",
-    "name": "炭酸水 500ml 48本 シリカ32〜38mg/L チェリオ 強炭酸水 送料無料 24本×2ケース ラベルレス GLY",
+    "name": "12/25 P+5％ 炭酸水 500ml 48本 シリカ32〜38mg/L チェリオ 強炭酸水 送料無料 24本×2ケース ラベルレス GLY",
     "shop": "WHISKY LIFE Yahoo!店",
     "price": 3298,
     "total": 24000.0,
@@ -864,7 +900,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/whisky_918318-2",
     "review_avg": 4.69,
     "review_count": 431,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "likaman_914648-48",
@@ -877,11 +913,11 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_914648-48",
     "review_avg": 4.67,
     "review_count": 995,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "whisky_914648-48",
-    "name": "最安値 サンガリア 強炭酸水 送料無料 伊賀の天然水 24本×2ケース R炭酸水 500ml 48本 GLY",
+    "name": "12/25 P+5％ 最安値 サンガリア 強炭酸水 送料無料 伊賀の天然水 24本×2ケース R炭酸水 500ml 48本 GLY",
     "shop": "WHISKY LIFE Yahoo!店",
     "price": 3300,
     "total": 24000.0,
@@ -889,47 +925,8 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwhisky%2F914648-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/whisky_914648-48",
     "review_avg": 4.83,
-    "review_count": 195,
-    "point_rate": 1
-   },
-   {
-    "code": "izumise_914648-48",
-    "name": "最安値 サンガリア 強炭酸水 送料無料 伊賀の天然水 500ml 48本 24本×2ケース GLY",
-    "shop": "日本のSAKE 和泉清Yahoo!店",
-    "price": 3300,
-    "total": 24000.0,
-    "unit_price": 137.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fizumise%2F914648-48.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/izumise_914648-48",
-    "review_avg": 4.63,
-    "review_count": 30,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_h310791cp",
-    "name": "炭酸水 500ml 24本 富士山の強炭酸水 炭酸水 アイリスオーヤマ プレーン レモン グレープフルーツ 割材 CRYSTALSPARK クリスタルスパーク",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1680,
-    "total": 12000.0,
-    "unit_price": 140.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310791cp.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310791cp",
-    "review_avg": 4.63,
-    "review_count": 1325,
-    "point_rate": 1
-   },
-   {
-    "code": "petkan_310791",
-    "name": "強炭酸水 500ml 24本 炭酸水 アイリスオーヤマ 炭酸水 プレーン レモン グレープフルーツ CRYSTALSPARK クリスタルスパーク 富士山の強炭酸水",
-    "shop": "メガストア Yahoo!店",
-    "price": 1680,
-    "total": 12000.0,
-    "unit_price": 140.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310791.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310791",
-    "review_avg": 4.62,
-    "review_count": 1221,
-    "point_rate": 1
+    "review_count": 196,
+    "point_rate": 6
    }
   ],
   "1l": [
@@ -960,6 +957,19 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_h311521f",
+    "name": "炭酸水 1L 15本 富士山の強炭酸水 プレーン レモン ラベルあり ケース 1L×15本 強炭酸水 強炭酸 1000ml ケース アイリスオーヤマ",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1680,
+    "total": 15000.0,
+    "unit_price": 112.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311521f.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311521f",
+    "review_avg": 4.72,
+    "review_count": 843,
+    "point_rate": 1
+   },
+   {
     "code": "izmic-ec_674429-02",
     "name": "日本サンガリア 伊賀の天然水強炭酸水 ラベルレス 1L 1000ml×12本×2ケース (24本)",
     "shop": "イズミックワールド",
@@ -970,19 +980,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_674429-02",
     "review_avg": 4.74,
     "review_count": 39,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_h311521f",
-    "name": "炭酸水 1L 15本 富士山の強炭酸水 プレーン レモン ラベルあり ケース 1L×15本 強炭酸水 強炭酸 1000ml ケース アイリスオーヤマ",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1780,
-    "total": 15000.0,
-    "unit_price": 118.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311521f.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311521f",
-    "review_avg": 4.72,
-    "review_count": 843,
     "point_rate": 1
    },
    {
@@ -1067,9 +1064,9 @@
     "code": "liquor-boss2_13943c2",
     "name": "あすつく 炭酸水 送料無料 サンガリア 伊賀の天然水 強炭酸水 グレープフルーツ 1000ml(1L)×24本",
     "shop": "リカーBOSS 2号店",
-    "price": 2986,
+    "price": 2927,
     "total": 24000.0,
-    "unit_price": 124.4,
+    "unit_price": 122.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F13943c2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss2_13943c2",
     "review_avg": 0.0,
@@ -1111,8 +1108,8 @@
     "unit_price": 131.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsair-y%2Fp312160.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/insair-y_p312160",
-    "review_avg": 4.75,
-    "review_count": 16,
+    "review_avg": 4.76,
+    "review_count": 17,
     "point_rate": 1
    },
    {
@@ -1152,20 +1149,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/takuhaibin_m312160",
     "review_avg": 4.67,
     "review_count": 3,
-    "point_rate": 1
-   },
-   {
-    "code": "hitotoki-y_312160f",
-    "name": "炭酸水 1L 12本 レモン プレーン 強炭酸水 炭酸 ミネラルウォーター 天然水 無糖 割り材 まとめ買い アイリスオーヤマ CRYSTAL SPARK クリスタルスパーク *",
-    "shop": "お酒のひとときYahoo!店",
-    "price": 1580,
-    "total": 12000.0,
-    "unit_price": 131.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhitotoki-y%2F312160f.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/hitotoki-y_312160f",
-    "review_avg": 5.0,
-    "review_count": 3,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "unidy-y_m312160",
@@ -1179,6 +1163,19 @@
     "review_avg": 3.67,
     "review_count": 3,
     "point_rate": 5
+   },
+   {
+    "code": "hitotoki-y_312160f",
+    "name": "炭酸水 1L 12本 レモン プレーン 強炭酸水 炭酸 ミネラルウォーター 天然水 無糖 割り材 まとめ買い アイリスオーヤマ CRYSTAL SPARK クリスタルスパーク *",
+    "shop": "お酒のひとときYahoo!店",
+    "price": 1580,
+    "total": 12000.0,
+    "unit_price": 131.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhitotoki-y%2F312160f.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/hitotoki-y_312160f",
+    "review_avg": 5.0,
+    "review_count": 3,
+    "point_rate": 1
    },
    {
     "code": "kodawari-y_m312160",
@@ -1272,6 +1269,19 @@
     "point_rate": 1
    },
    {
+    "code": "liquor-boss2_20856",
+    "name": "あすつく 炭酸水 送料無料 サンガリア 伊賀の天然水 強炭酸水 1000ml 1L×12本/1ケース",
+    "shop": "リカーBOSS 2号店",
+    "price": 1616,
+    "total": 12000.0,
+    "unit_price": 134.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F20856.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss2_20856",
+    "review_avg": 5.0,
+    "review_count": 8,
+    "point_rate": 1
+   },
+   {
     "code": "ministop-netshop_636712-02",
     "name": "サンガリア 伊賀の天然水 強炭酸水 1L×12本×2ケース (24本)(送料無料、一部地域は除く)",
     "shop": "ミニストップネットショップ",
@@ -1282,19 +1292,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/ministop-netshop_636712-02",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 1
-   },
-   {
-    "code": "liquor-boss2_20856",
-    "name": "あすつく 炭酸水 送料無料 サンガリア 伊賀の天然水 強炭酸水 1000ml 1L×12本/1ケース",
-    "shop": "リカーBOSS 2号店",
-    "price": 1649,
-    "total": 12000.0,
-    "unit_price": 137.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F20856.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss2_20856",
-    "review_avg": 5.0,
-    "review_count": 8,
     "point_rate": 1
    },
    {
@@ -1312,7 +1309,7 @@
    },
    {
     "code": "liquor-boss1_13943",
-    "name": "あすつく 炭酸水 送料無料 サンガリア 伊賀の天然水 強炭酸水 グレープフルーツ 1000ml(1L)×12本",
+    "name": "12/25限定P2% あすつく 炭酸水 送料無料 サンガリア 伊賀の天然水 強炭酸水 グレープフルーツ 1000ml(1L)×12本",
     "shop": "リカーBOSS",
     "price": 1698,
     "total": 12000.0,
@@ -1321,7 +1318,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_13943",
     "review_avg": 5.0,
     "review_count": 5,
-    "point_rate": 1
+    "point_rate": 2
    }
   ],
   "kyotansan": [
@@ -1335,7 +1332,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F312032.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_312032",
     "review_avg": 4.67,
-    "review_count": 298,
+    "review_count": 299,
     "point_rate": 1
    },
    {
@@ -1347,8 +1344,8 @@
     "unit_price": 98.3,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh322763.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h322763",
-    "review_avg": 4.73,
-    "review_count": 85,
+    "review_avg": 4.74,
+    "review_count": 89,
     "point_rate": 1
    },
    {
@@ -1373,8 +1370,8 @@
     "unit_price": 106.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
-    "review_avg": 4.68,
-    "review_count": 606,
+    "review_avg": 4.69,
+    "review_count": 603,
     "point_rate": 1
    },
    {
@@ -1417,6 +1414,32 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_h311521f",
+    "name": "炭酸水 1L 15本 富士山の強炭酸水 プレーン レモン ラベルあり ケース 1L×15本 強炭酸水 強炭酸 1000ml ケース アイリスオーヤマ",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1680,
+    "total": 15000.0,
+    "unit_price": 112.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311521f.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311521f",
+    "review_avg": 4.72,
+    "review_count": 843,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_1922004-cp",
+    "name": "炭酸水 500ml 48本 強炭酸水 ラベルレス アイリスオーヤマ 炭酸飲料 アイリスフーズ クリスタルスパーク ラベルあり",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 2780,
+    "total": 24000.0,
+    "unit_price": 115.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1922004-cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1922004-cp",
+    "review_avg": 4.5,
+    "review_count": 663,
+    "point_rate": 1
+   },
+   {
     "code": "izmic-ec_674429-02",
     "name": "日本サンガリア 伊賀の天然水強炭酸水 ラベルレス 1L 1000ml×12本×2ケース (24本)",
     "shop": "イズミックワールド",
@@ -1427,19 +1450,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_674429-02",
     "review_avg": 4.74,
     "review_count": 39,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_h311521f",
-    "name": "炭酸水 1L 15本 富士山の強炭酸水 プレーン レモン ラベルあり ケース 1L×15本 強炭酸水 強炭酸 1000ml ケース アイリスオーヤマ",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1780,
-    "total": 15000.0,
-    "unit_price": 118.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311521f.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311521f",
-    "review_avg": 4.72,
-    "review_count": 843,
     "point_rate": 1
    },
    {
@@ -1518,7 +1528,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman2_918318-2",
     "review_avg": 4.68,
     "review_count": 191,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "izmic-ec_643280-02",
@@ -1550,13 +1560,26 @@
     "code": "liquor-boss2_13943c2",
     "name": "あすつく 炭酸水 送料無料 サンガリア 伊賀の天然水 強炭酸水 グレープフルーツ 1000ml(1L)×24本",
     "shop": "リカーBOSS 2号店",
-    "price": 2986,
+    "price": 2927,
     "total": 24000.0,
-    "unit_price": 124.4,
+    "unit_price": 122.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F13943c2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss2_13943c2",
     "review_avg": 0.0,
     "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_312010-cp",
+    "name": "炭酸水 500ml 24本 強炭酸水 アイリスオーヤマ クリスタルスパーク プレーン クリスパ ラベルレス ラベルあり",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1480,
+    "total": 12000.0,
+    "unit_price": 123.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F312010-cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_312010-cp",
+    "review_avg": 4.7,
+    "review_count": 252,
     "point_rate": 1
    },
    {
@@ -1609,7 +1632,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/inskagu-y_p311102-cp",
     "review_avg": 4.89,
     "review_count": 9,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "insdenki-y_310791-cp",
@@ -1659,8 +1682,8 @@
     "unit_price": 130.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvs2-4964621201702.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vs2-4964621201702",
-    "review_avg": 4.7,
-    "review_count": 266,
+    "review_avg": 4.69,
+    "review_count": 267,
     "point_rate": 1
    },
    {
@@ -1677,42 +1700,16 @@
     "point_rate": 1
    },
    {
-    "code": "cliqle_vs-4964621201702",
-    "name": "送料無料 炭酸水 500ml 24本 無糖 VanaSilica バナシリカ 強炭酸 バナジウム シリカ PFOS PFOA PFAS 検査済み 検出限界以下",
-    "shop": "クリックル",
+    "code": "irisplaza_h310791cp",
+    "name": "炭酸水 500ml 24本 富士山の強炭酸水 炭酸水 アイリスオーヤマ プレーン レモン グレープフルーツ 割材 CRYSTALSPARK クリスタルスパーク",
+    "shop": "アイリスプラザ Yahoo!店",
     "price": 1580,
     "total": 12000.0,
     "unit_price": 131.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvs-4964621201702.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vs-4964621201702",
-    "review_avg": 4.65,
-    "review_count": 504,
-    "point_rate": 1
-   },
-   {
-    "code": "petkan_m312160",
-    "name": "炭酸水 1L 12本 レモン プレーン 強炭酸水 炭酸 ミネラルウォーター 天然水 無糖 割り材 まとめ買い アイリスオーヤマ クリスタルスパーク",
-    "shop": "メガストア Yahoo!店",
-    "price": 1580,
-    "total": 12000.0,
-    "unit_price": 131.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fm312160.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_m312160",
-    "review_avg": 4.67,
-    "review_count": 70,
-    "point_rate": 1
-   },
-   {
-    "code": "insair-y_p312160",
-    "name": "炭酸水 1L 12本 レモン プレーン 強炭酸水 炭酸 ミネラルウォーター 天然水 無糖 割り材 まとめ買い アイリスオーヤマ CRYSTAL SPARK クリスタルスパーク *",
-    "shop": "照明とエアコン イエプロYahoo!店",
-    "price": 1580,
-    "total": 12000.0,
-    "unit_price": 131.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsair-y%2Fp312160.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/insair-y_p312160",
-    "review_avg": 4.75,
-    "review_count": 16,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310791cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310791cp",
+    "review_avg": 4.63,
+    "review_count": 1325,
     "point_rate": 1
    }
   ],
@@ -1752,8 +1749,8 @@
     "unit_price": 106.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
-    "review_avg": 4.68,
-    "review_count": 606,
+    "review_avg": 4.69,
+    "review_count": 603,
     "point_rate": 1
    },
    {
@@ -1780,6 +1777,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_662441-02",
     "review_avg": 4.76,
     "review_count": 1282,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_1922004-cp",
+    "name": "炭酸水 500ml 48本 強炭酸水 ラベルレス アイリスオーヤマ 炭酸飲料 アイリスフーズ クリスタルスパーク ラベルあり",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 2780,
+    "total": 24000.0,
+    "unit_price": 115.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1922004-cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1922004-cp",
+    "review_avg": 4.5,
+    "review_count": 663,
     "point_rate": 1
    },
    {
@@ -1845,7 +1855,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman2_918318-2",
     "review_avg": 4.68,
     "review_count": 191,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "cliqle_cq-4580360133410",
@@ -1857,7 +1867,20 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fcq-4580360133410.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_cq-4580360133410",
     "review_avg": 4.8,
-    "review_count": 325,
+    "review_count": 324,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_312010-cp",
+    "name": "炭酸水 500ml 24本 強炭酸水 アイリスオーヤマ クリスタルスパーク プレーン クリスパ ラベルレス ラベルあり",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1480,
+    "total": 12000.0,
+    "unit_price": 123.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F312010-cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_312010-cp",
+    "review_avg": 4.7,
+    "review_count": 252,
     "point_rate": 1
    },
    {
@@ -1897,7 +1920,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/inskagu-y_p311102-cp",
     "review_avg": 4.89,
     "review_count": 9,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "insdenki-y_310791-cp",
@@ -1966,7 +1989,7 @@
    },
    {
     "code": "whisky_918318-2",
-    "name": "炭酸水 500ml 48本 シリカ32〜38mg/L チェリオ 強炭酸水 送料無料 24本×2ケース ラベルレス GLY",
+    "name": "12/25 P+5％ 炭酸水 500ml 48本 シリカ32〜38mg/L チェリオ 強炭酸水 送料無料 24本×2ケース ラベルレス GLY",
     "shop": "WHISKY LIFE Yahoo!店",
     "price": 3298,
     "total": 24000.0,
@@ -1975,20 +1998,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/whisky_918318-2",
     "review_avg": 4.69,
     "review_count": 431,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_1922004-cp",
-    "name": "炭酸水 500ml 48本 強炭酸水 ラベルレス アイリスオーヤマ 炭酸飲料 アイリスフーズ クリスタルスパーク ラベルあり",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 3380,
-    "total": 24000.0,
-    "unit_price": 140.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1922004-cp.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1922004-cp",
-    "review_avg": 4.5,
-    "review_count": 662,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "izmic-ec_646438-01",
@@ -2053,19 +2063,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_pw98307",
     "review_avg": 4.72,
     "review_count": 144,
-    "point_rate": 1
-   },
-   {
-    "code": "likaman2_918318",
-    "name": "炭酸水 最安値に挑戦 天然水 強炭酸水 500ml×24本 1ケース シリカ32〜38mg/L シリカ炭酸水 ラベルレス STRONG チェリオ GLY",
-    "shop": "ビアーザワールドYahoo!店",
-    "price": 1898,
-    "total": 12000.0,
-    "unit_price": 158.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flikaman2%2F918318.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/likaman2_918318",
-    "review_avg": 4.62,
-    "review_count": 90,
     "point_rate": 1
    },
    {
@@ -2158,7 +2155,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F1908795.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_1908795",
     "review_avg": 4.68,
-    "review_count": 3942,
+    "review_count": 3941,
     "point_rate": 1
    },
    {
@@ -2269,9 +2266,9 @@
     "code": "irisplaza_h310791cp",
     "name": "炭酸水 500ml 24本 富士山の強炭酸水 炭酸水 アイリスオーヤマ プレーン レモン グレープフルーツ 割材 CRYSTALSPARK クリスタルスパーク",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 1680,
+    "price": 1580,
     "total": 12000.0,
-    "unit_price": 140.0,
+    "unit_price": 131.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310791cp.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310791cp",
     "review_avg": 4.63,
@@ -2328,7 +2325,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_914648-48",
     "review_avg": 4.67,
     "review_count": 995,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "izmic-ec_636712-02",
@@ -2347,9 +2344,9 @@
     "code": "irisplaza_h311521f",
     "name": "炭酸水 1L 15本 富士山の強炭酸水 プレーン レモン ラベルあり ケース 1L×15本 強炭酸水 強炭酸 1000ml ケース アイリスオーヤマ",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 1780,
+    "price": 1680,
     "total": 15000.0,
-    "unit_price": 118.7,
+    "unit_price": 112.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311521f.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311521f",
     "review_avg": 4.72,
@@ -2425,13 +2422,13 @@
     "code": "irisplaza_1922004-cp",
     "name": "炭酸水 500ml 48本 強炭酸水 ラベルレス アイリスオーヤマ 炭酸飲料 アイリスフーズ クリスタルスパーク ラベルあり",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 3380,
+    "price": 2780,
     "total": 24000.0,
-    "unit_price": 140.8,
+    "unit_price": 115.8,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1922004-cp.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1922004-cp",
     "review_avg": 4.5,
-    "review_count": 662,
+    "review_count": 663,
     "point_rate": 1
    },
    {
@@ -2456,8 +2453,8 @@
     "unit_price": 106.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
-    "review_avg": 4.68,
-    "review_count": 606,
+    "review_avg": 4.69,
+    "review_count": 603,
     "point_rate": 1
    },
    {
@@ -2496,7 +2493,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvs-4964621201702.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vs-4964621201702",
     "review_avg": 4.65,
-    "review_count": 504,
+    "review_count": 501,
     "point_rate": 1
    }
   ],
@@ -2511,7 +2508,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F312032.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_312032",
     "review_avg": 4.67,
-    "review_count": 298,
+    "review_count": 299,
     "point_rate": 1
    },
    {
@@ -2536,8 +2533,8 @@
     "unit_price": 98.3,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh322763.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h322763",
-    "review_avg": 4.73,
-    "review_count": 85,
+    "review_avg": 4.74,
+    "review_count": 89,
     "point_rate": 1
    },
    {
@@ -2562,8 +2559,8 @@
     "unit_price": 106.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokyo-syusui%2F8297796002.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8297796002",
-    "review_avg": 4.68,
-    "review_count": 606,
+    "review_avg": 4.69,
+    "review_count": 603,
     "point_rate": 1
    },
    {
@@ -2619,6 +2616,32 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_h311521f",
+    "name": "炭酸水 1L 15本 富士山の強炭酸水 プレーン レモン ラベルあり ケース 1L×15本 強炭酸水 強炭酸 1000ml ケース アイリスオーヤマ",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1680,
+    "total": 15000.0,
+    "unit_price": 112.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311521f.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311521f",
+    "review_avg": 4.72,
+    "review_count": 843,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_1922004-cp",
+    "name": "炭酸水 500ml 48本 強炭酸水 ラベルレス アイリスオーヤマ 炭酸飲料 アイリスフーズ クリスタルスパーク ラベルあり",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 2780,
+    "total": 24000.0,
+    "unit_price": 115.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1922004-cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1922004-cp",
+    "review_avg": 4.5,
+    "review_count": 663,
+    "point_rate": 1
+   },
+   {
     "code": "izmic-ec_674429-02",
     "name": "日本サンガリア 伊賀の天然水強炭酸水 ラベルレス 1L 1000ml×12本×2ケース (24本)",
     "shop": "イズミックワールド",
@@ -2629,19 +2652,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_674429-02",
     "review_avg": 4.74,
     "review_count": 39,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_h311521f",
-    "name": "炭酸水 1L 15本 富士山の強炭酸水 プレーン レモン ラベルあり ケース 1L×15本 強炭酸水 強炭酸 1000ml ケース アイリスオーヤマ",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1780,
-    "total": 15000.0,
-    "unit_price": 118.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311521f.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311521f",
-    "review_avg": 4.72,
-    "review_count": 843,
     "point_rate": 1
    },
    {
@@ -2707,7 +2717,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman2_918318-2",
     "review_avg": 4.68,
     "review_count": 191,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "izmic-ec_643280-02",
@@ -2732,7 +2742,20 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fcq-4580360133410.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_cq-4580360133410",
     "review_avg": 4.8,
-    "review_count": 325,
+    "review_count": 324,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_312010-cp",
+    "name": "炭酸水 500ml 24本 強炭酸水 アイリスオーヤマ クリスタルスパーク プレーン クリスパ ラベルレス ラベルあり",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1480,
+    "total": 12000.0,
+    "unit_price": 123.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F312010-cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_312010-cp",
+    "review_avg": 4.7,
+    "review_count": 252,
     "point_rate": 1
    },
    {
@@ -2783,8 +2806,8 @@
     "unit_price": 130.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvs2-4964621201702.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vs2-4964621201702",
-    "review_avg": 4.7,
-    "review_count": 266,
+    "review_avg": 4.69,
+    "review_count": 267,
     "point_rate": 1
    },
    {
@@ -2801,6 +2824,19 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_h310791cp",
+    "name": "炭酸水 500ml 24本 富士山の強炭酸水 炭酸水 アイリスオーヤマ プレーン レモン グレープフルーツ 割材 CRYSTALSPARK クリスタルスパーク",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1580,
+    "total": 12000.0,
+    "unit_price": 131.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310791cp.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310791cp",
+    "review_avg": 4.63,
+    "review_count": 1325,
+    "point_rate": 1
+   },
+   {
     "code": "cliqle_vs-4964621201702",
     "name": "送料無料 炭酸水 500ml 24本 無糖 VanaSilica バナシリカ 強炭酸 バナジウム シリカ PFOS PFOA PFAS 検査済み 検出限界以下",
     "shop": "クリックル",
@@ -2810,7 +2846,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fvs-4964621201702.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_vs-4964621201702",
     "review_avg": 4.65,
-    "review_count": 504,
+    "review_count": 501,
     "point_rate": 1
    },
    {
@@ -2850,45 +2886,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_3297796001",
     "review_avg": 4.76,
     "review_count": 63,
-    "point_rate": 1
-   },
-   {
-    "code": "izmic-ec_668852-02",
-    "name": "友桝飲料 シリカ＆バナジウム強炭酸水 500ml×24本×2ケース (48本)",
-    "shop": "イズミックワールド",
-    "price": 3216,
-    "total": 24000.0,
-    "unit_price": 134.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fizmic-ec%2F668852-02.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_668852-02",
-    "review_avg": 4.46,
-    "review_count": 57,
-    "point_rate": 1
-   },
-   {
-    "code": "whisky_918318-2",
-    "name": "炭酸水 500ml 48本 シリカ32〜38mg/L チェリオ 強炭酸水 送料無料 24本×2ケース ラベルレス GLY",
-    "shop": "WHISKY LIFE Yahoo!店",
-    "price": 3298,
-    "total": 24000.0,
-    "unit_price": 137.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwhisky%2F918318-2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/whisky_918318-2",
-    "review_avg": 4.69,
-    "review_count": 431,
-    "point_rate": 1
-   },
-   {
-    "code": "likaman_914648-48",
-    "name": "炭酸水 500ml 48本 最安値 サンガリア 強炭酸水 送料無料 炭酸水 伊賀の天然水 送料無料 24本×2ケース GLY",
-    "shop": "リカマンYahoo!店",
-    "price": 3300,
-    "total": 24000.0,
-    "unit_price": 137.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flikaman%2F914648-48.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/likaman_914648-48",
-    "review_avg": 4.67,
-    "review_count": 995,
     "point_rate": 1
    }
   ]
