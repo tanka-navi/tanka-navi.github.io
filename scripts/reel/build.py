@@ -55,12 +55,13 @@ def make_script(cat: dict, data: dict) -> dict | None:
     med = round(statistics.median(prices))
     off = round((1 - items[0]["unit_price"] / statistics.median(prices)) * 100)
     n, name = len(prices), cat["name"]
+    nl = lambda x: "\n" + x["note"] if x["note"] else ""  # noqa: E731  注記は改行して、途中で折り返さない
     lines = [  # (場面, 読み上げ, 字幕)
         ("hook", f"{READING.get(name, name)}、{say}、いくらで買ってる？", f"{name}、1{unit}いくらで買ってる？"),
         ("count", f"送料無料の{n}商品を、{say}あたりで比べました。", f"送料無料の{n}商品を\n{per}の値段で比べました"),
-        ("r3", f"3位、{top[2]['price']}円。", f"3位は {top[2]['price']:,}円{top[2]['note']}"),
-        ("r2", f"2位、{top[1]['price']}円。", f"2位は {top[1]['price']:,}円{top[1]['note']}"),
-        ("r1", f"いちばん安かったのは、{'訳あり品で、' if top[0]['note'] else ''}{top[0]['price']}円！", f"いちばん安かったのは {top[0]['price']:,}円{top[0]['note']}"),
+        ("r3", f"3位、{top[2]['price']}円。", f"3位は {top[2]['price']:,}円{nl(top[2])}"),
+        ("r2", f"2位、{top[1]['price']}円。", f"2位は {top[1]['price']:,}円{nl(top[1])}"),
+        ("r1", f"いちばん安かったのは、{'訳あり品で、' if top[0]['note'] else ''}{top[0]['price']}円！", f"いちばん安かったのは {top[0]['price']:,}円{nl(top[0])}"),
         ("bar", f"真ん中の値段より、{off}パーセント安い計算なのだ。", f"真ん中の値段 {med:,}円より\n{off}%安い計算です"),
         ("cta", "ほかの商品は、単価ナビに、のせているのだ。", ""),
     ]
