@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -119,21 +120,33 @@ def check() -> int:
     return 0
 
 
+def _redo() -> tuple[dict, bytes] | None:
+    """出し直し。REDO に日付があれば、目で確認ずみの data/redo/<日付>.mp4 をそのまま使う（D41）。"""
+    day = os.environ.get("REDO", "").strip()
+    if not day:
+        return None
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+        raise RuntimeError("REDO は 2026-12-24 の形で指定してください")
+    d = ROOT / "data/redo"
+    return json.loads((d / f"{day}.json").read_text(encoding="utf-8")), (d / f"{day}.mp4").read_bytes()
+
+
 def post_reel() -> int:
     """site/ig/reel.json の動画をリールとして投稿する。今日の動画がなければ失敗にして気づけるようにする。"""
     base = os.environ.get("SITE_URL", "").rstrip("/")
-    meta = json.loads(_fetch(f"{base}/ig/reel.json"))
+    redo = _redo()
+    meta = redo[0] if redo else json.loads(_fetch(f"{base}/ig/reel.json"))
     today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 9 * 3600))
-    key = f"{meta['date']}-reel"
+    key = f"{meta['date']}-reel" + ("-redo" if redo else "")
     posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
     if key in posted:
         print(f"instagram: {key} は投稿済みのためスキップ")
         return 0
-    if meta["date"] != today:
+    if not redo and meta["date"] != today:
         raise RuntimeError(f"今日（{today}）の動画がありません。最後に作られたのは {meta['date']} です")
     user = os.environ["IG_USER_ID"].strip()
     # 動画はURLで渡さず直接送る（URL渡しは 2207076 で失敗した。公開サイト側の一時保存の影響も受けない）
-    video = _fetch(meta["video"])
+    video = redo[1] if redo else _fetch(meta["video"])
     print(f"instagram: 動画 {len(video):,} バイト")
     made = _call("POST", f"{user}/media", {"media_type": "REELS", "upload_type": "resumable",
                                            "caption": meta["caption"], "share_to_feed": "true"})

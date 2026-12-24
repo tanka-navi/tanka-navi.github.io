@@ -11,6 +11,7 @@ import base64
 import datetime as dt
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -58,6 +59,17 @@ def upload(video: bytes, org: str, name: str = "reel.mp4") -> str:
     return asset["id"]
 
 
+def _redo() -> tuple[dict, bytes] | None:
+    """出し直し。REDO に日付があれば、目で確認ずみの data/redo/<日付>.mp4 をそのまま使う（D41）。"""
+    day = os.environ.get("REDO", "").strip()
+    if not day:
+        return None
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+        raise RuntimeError("REDO は 2026-12-24 の形で指定してください")
+    d = ROOT / "data/redo"
+    return json.loads((d / f"{day}.json").read_text(encoding="utf-8")), (d / f"{day}.mp4").read_bytes()
+
+
 def main() -> int:
     if not os.environ.get("BUFFER_API_KEY"):
         print("::warning::BUFFER_API_KEY が未設定のため、TikTokへの投稿をスキップしました")
@@ -73,15 +85,16 @@ def main() -> int:
     if "--check" in sys.argv:
         print(f"tiktok: Buffer につながりました。投稿先: {channel['name']}")
         return 0
-    today = dt.datetime.now(JST).date().isoformat()
+    redo, today = _redo(), dt.datetime.now(JST).date().isoformat()
+    key = f"{redo[0]['date']}-redo" if redo else today
     posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
-    if today in posted:
-        print(f"tiktok: {today} は投稿済みのためスキップ")
+    if key in posted:
+        print(f"tiktok: {key} は投稿済みのためスキップ")
         return 0
-    meta = json.loads(_fetch(f"{os.environ.get('SITE_URL', '').rstrip('/')}/ig/reel.json"))
-    if meta["date"] != today:
+    meta = redo[0] if redo else json.loads(_fetch(f"{os.environ.get('SITE_URL', '').rstrip('/')}/ig/reel.json"))
+    if not redo and meta["date"] != today:
         raise RuntimeError(f"今日（{today}）の動画がありません。最後に作られたのは {meta['date']} です")
-    asset = upload(_fetch(meta["video"]), channel["org"])
+    asset = upload(redo[1] if redo else _fetch(meta["video"]), channel["org"])
     res = _gql("""mutation($input: CreatePostInput!) { createPost(input: $input) {
         ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""", {"input": {
         "text": meta["caption_tiktok"], "channelId": channel["id"], "schedulingType": "automatic", "mode": "shareNow",
@@ -92,9 +105,9 @@ def main() -> int:
     if not post:
         raise RuntimeError(f"Buffer が投稿を受け付けませんでした: {res['createPost'].get('message')}")
     # 受け付けられた時点で記録する（この後の確認に失敗しても、二重に投稿しないため）
-    posted[today] = {"category": meta["category"], "format": meta.get("format", "ranking"), "buffer_post_id": post["id"]}
+    posted[key] = {"category": meta["category"], "format": meta.get("format", "ranking"), "buffer_post_id": post["id"]}
     POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
-    print(f"tiktok: {today} {meta['category']} を {channel['name']} あてに受け付けました")
+    print(f"tiktok: {key} {meta['category']} を {channel['name']} あてに受け付けました")
     state: dict = {}
     for _ in range(18):
         time.sleep(10)

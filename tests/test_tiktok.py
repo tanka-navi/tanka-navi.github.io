@@ -82,3 +82,18 @@ def test_missing_permission_is_explained(monkeypatch):
     monkeypatch.setattr(t.urllib.request, "urlopen", fail)
     with pytest.raises(RuntimeError, match="assets:write"):
         t.upload(b"mp4", "o1")
+
+
+def test_redo_posts_checked_file_once_and_keeps_todays_slot(env, monkeypatch, tmp_path):
+    calls = env([TT])
+    monkeypatch.setattr(t, "ROOT", tmp_path)
+    (tmp_path / "data/redo").mkdir(parents=True)
+    (tmp_path / "data/redo/2026-12-24.json").write_text(json.dumps({"date": "2026-12-24", "category": "sparkling", "caption_tiktok": "直した｜PR"}), encoding="utf-8")
+    (tmp_path / "data/redo/2026-12-24.mp4").write_bytes(b"fixed")
+    sent = []
+    monkeypatch.setattr(t, "upload", lambda video, org: sent.append(video) or "a1")
+    monkeypatch.setenv("REDO", "2026-12-24")
+    assert t.main() == 0 and t.main() == 0
+    monkeypatch.setenv("REDO", "")
+    assert t.main() == 0
+    assert sent == [b"fixed", b"mp4"] and [p["text"] for p in made(calls)] == ["直した｜PR", "お米｜PR\n本文"]
