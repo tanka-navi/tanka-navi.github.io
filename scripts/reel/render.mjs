@@ -15,13 +15,48 @@ const total = Math.ceil(reel.duration * FPS);
 const frames = fs.mkdtempSync(path.join(os.tmpdir(), 'reel-'));
 const html = 'file://' + fileURLToPath(new URL('./template.html', import.meta.url));
 
+// 各場面で、見えるべき文字が本当に見えているかを確かめる。隠れていたら動画を作らず止める（12/24に別の枠が全場面を覆ったまま投稿したため）
+const MUST = {
+  ranking: { hook: ['#ht', '#hu'], count: ['#cn'], r3: ['#p3'], r2: ['#p2', '#p3'], r1: ['#p1', '#p2', '#p3'], bar: ['#vm .n', '#vl .n', '#off'], cta: ['#cta h1'] },
+  quiz: { hook: ['#vn', '#vh h1', '#vtags .n'], qa: ['#oA .n'], qb: ['#oA .n', '#oB .n'], think: ['#oA .n', '#oB .n'], ans: ['#vw', '#vA .n', '#vB .n'], tip: ['#vt .fx', '#ve .n'], cta: ['#vc h1'] },
+  chart: { sheet: ['#sn', '#sh h1', '#sb td .n', '#sv'], save: ['#sn', '#sb td .n', '#sv'] },
+};
+async function verify(page) {
+  const must = MUST[reel.format || 'ranking'];
+  const bad = [];
+  for (const line of reel.lines) {
+    if (!must[line.scene]) { bad.push(`${line.scene}: 検査の決まりがない場面`); continue; }
+    bad.push(...await page.evaluate(([t, scene, sels]) => {
+      render(t);
+      const alpha = (el) => { let a = 1; for (; el; el = el.parentElement) { const c = getComputedStyle(el); a *= c.display === 'none' || c.visibility === 'hidden' ? 0 : +c.opacity; } return a; };
+      const out = [];
+      for (const sel of [...sels, '.pr']) {
+        const els = [...document.querySelectorAll(sel)];
+        if (!els.length) out.push(`${scene}: ${sel} がない`);
+        for (const el of els) {
+          const b = el.getBoundingClientRect(), x = b.x + b.width / 2, y = b.y + b.height / 2;
+          const over = document.elementsFromPoint(x, y).find((o) => o.contains(el) || el.contains(o) || (alpha(o) > 0.05 && getComputedStyle(o).backgroundColor !== 'rgba(0, 0, 0, 0)'));
+          if (!el.textContent.trim()) out.push(`${scene}: ${sel} が空`);
+          else if (alpha(el) < 0.9) out.push(`${scene}: ${sel} が見えない`);
+          else if (b.left < 0 || b.right > 1080 || b.top < 0 || b.bottom > 1920) out.push(`${scene}: ${sel} が画面からはみ出している`);
+          else if (!over || !(over.contains(el) || el.contains(over))) out.push(`${scene}: ${sel} が #${over?.id || over?.className} に隠れている`);
+        }
+      }
+      return out;
+    }, [line.voice_end, line.scene, must[line.scene]]));
+  }
+  if (bad.length) throw new Error(`動画の画面に問題があります\n${bad.join('\n')}`);
+  console.log(`reel: ${reel.lines.length}場面の文字が見えることを確認しました`);
+}
+
 const workers = Math.max(2, os.cpus().length);
 let next = 0;
-await Promise.all(Array.from({ length: workers }, async () => {
+await Promise.all(Array.from({ length: workers }, async (_, n) => {
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
   await page.goto(html);
   await page.evaluate(async (r) => { init(r); await document.fonts.load('800 100px Num'); await document.fonts.ready; }, reel);
+  if (n === 0) await verify(page);
   while (next < total) {
     const i = next++;
     await page.evaluate((t) => render(t), i / FPS);
