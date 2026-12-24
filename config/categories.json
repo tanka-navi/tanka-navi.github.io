@@ -116,6 +116,7 @@
     },
     {
       "slug": "tea",
+      "kinds": ["緑茶|煎茶", "烏龍茶|ウーロン", "麦茶|むぎ茶", "ルイボス", "ジャスミン", "ほうじ茶", "紅茶", "玄米茶"],
       "name": "お茶",
       "unit": "volume",
       "group": "drink",
@@ -250,6 +251,7 @@
     },
     {
       "slug": "vegetable-juice",
+      "kinds": ["トマト", "野菜"],
       "name": "野菜・トマトジュース",
       "unit": "volume",
       "group": "drink",
@@ -535,6 +537,7 @@
     },
     {
       "slug": "chicken",
+      "kinds": ["国産|国内産", "ブラジル|タイ産"],
       "name": "鶏むね肉",
       "unit": "weight",
       "group": "food",
@@ -823,6 +826,7 @@
     },
     {
       "slug": "olive-oil",
+      "kinds": ["エキストラ|エクストラ|EXV", "ピュア"],
       "name": "オリーブオイル",
       "unit": "volume",
       "group": "food",
@@ -950,6 +954,7 @@
     },
     {
       "slug": "detergent",
+      "kinds": ["粉末|粉洗剤", "液体|ジェル"],
       "name": "洗濯洗剤",
       "unit": "weight",
       "group": "daily",
@@ -1172,6 +1177,7 @@
     },
     {
       "slug": "cat-litter",
+      "kinds": ["紙", "おから|オカラ", "ベントナイト|鉱物", "木製|木の|ひのき|ヒノキ|檜|パイン|ウッド", "シリカ"],
       "name": "猫砂",
       "unit": "volume",
       "group": "pet",

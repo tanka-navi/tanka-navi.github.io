@@ -22,7 +22,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build import JST, ROOT, UNIT_LABEL, fmt_total, quiz, with_pr  # noqa: E402
+from build import JST, ROOT, UNIT_LABEL, fmt_total, quiz, wakeari, with_pr  # noqa: E402
 from ig_build import pick_category  # noqa: E402
 
 POSTED = ROOT / "data/threads_posted.json"
@@ -46,7 +46,7 @@ def make_text(cat: dict, data: dict, day: dt.date) -> str | None:
     up = dt.datetime.fromisoformat(data["updated"]).astimezone(JST)
     when = f"{up.month}/{up.day}時点・Yahoo!ショッピング"
     med, top = statistics.median(prices), items[0]
-    low, mid, n = f"{top['unit_price']:,.0f}円", f"{med:,.0f}円", len(prices)
+    low, mid, n = f"{top['unit_price']:,.0f}円{wakeari(top)}", f"{med:,.0f}円", len(prices)
     size = f"{fmt_total(top['total'], cat['unit'])}で{top['price']:,}円"
     bodies = [
         f"{name}、1{u}いくらで買ってますか？\n\n送料無料の{n}商品を{per}で比べたら\n・いちばん安い：{low}\n・真ん中：{mid}\nでした。\n\nみなさんの家はどのくらい？",
@@ -57,7 +57,7 @@ def make_text(cat: dict, data: dict, day: dt.date) -> str | None:
         f"{low}と{mid}。\n\nどちらも{name}1{u}の値段です。前がいちばん安い商品、後ろが送料無料の{n}商品の真ん中。\n\nいつもの{name}がどちらに近いか、値段を容量で割ると分かります。",
         f"{name}を1{u}{mid}より安く買えていたら、送料無料の{n}商品の中で安いほうの半分です。\n\nいちばん安い商品は{low}（{size}）でした。\n\nふだんどのサイズを買っていますか？",
     ]
-    if q := quiz(data, day):  # 意外性・共感・問いかけの型（team/rules/sns-principles.md）
+    if q := quiz(data, day, cat.get("kinds")):  # 意外性・共感・問いかけの型（team/rules/sns-principles.md）
         a, b, ok, ng = q["A"], q["B"], q[q["answer"]], q[q["tag"]]
         size_of = lambda x: f"{fmt_total(x['total'], cat['unit'])} {x['price']:,}円"  # noqa: E731
         bodies += [

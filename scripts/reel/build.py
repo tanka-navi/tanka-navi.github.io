@@ -24,7 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ig_build import pick_category  # noqa: E402
-from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, price_chart, quiz, with_pr  # noqa: E402
+from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, price_chart, quiz, wakeari, with_pr  # noqa: E402
 
 STYLE_ID = 3
 CREDIT = "VOICEVOX:ずんだもん"
@@ -49,7 +49,7 @@ def make_script(cat: dict, data: dict) -> dict | None:
     updated = dt.datetime.fromisoformat(data["updated"]).astimezone(JST)
     top = [
         {"price": round(i["unit_price"]), "total": fmt_total(i["total"], cat["unit"]),
-         "pay": i["price"], "shop": i["shop"]}
+         "pay": i["price"], "shop": ("訳あり品・" if wakeari(i) else "") + i["shop"], "note": wakeari(i)}
         for i in items[:3]
     ]
     med = round(statistics.median(prices))
@@ -58,9 +58,9 @@ def make_script(cat: dict, data: dict) -> dict | None:
     lines = [  # (場面, 読み上げ, 字幕)
         ("hook", f"{READING.get(name, name)}、{say}、いくらで買ってる？", f"{name}、1{unit}いくらで買ってる？"),
         ("count", f"送料無料の{n}商品を、{say}あたりで比べました。", f"送料無料の{n}商品を\n{per}の値段で比べました"),
-        ("r3", f"3位、{top[2]['price']}円。", f"3位は {top[2]['price']:,}円"),
-        ("r2", f"2位、{top[1]['price']}円。", f"2位は {top[1]['price']:,}円"),
-        ("r1", f"いちばん安かったのは、{top[0]['price']}円！", f"いちばん安かったのは {top[0]['price']:,}円"),
+        ("r3", f"3位、{top[2]['price']}円。", f"3位は {top[2]['price']:,}円{top[2]['note']}"),
+        ("r2", f"2位、{top[1]['price']}円。", f"2位は {top[1]['price']:,}円{top[1]['note']}"),
+        ("r1", f"いちばん安かったのは、{'訳あり品で、' if top[0]['note'] else ''}{top[0]['price']}円！", f"いちばん安かったのは {top[0]['price']:,}円{top[0]['note']}"),
         ("bar", f"真ん中の値段より、{off}パーセント安い計算なのだ。", f"真ん中の値段 {med:,}円より\n{off}%安い計算です"),
         ("cta", "ほかの商品は、単価ナビに、のせているのだ。", ""),
     ]
@@ -78,7 +78,7 @@ def _spoken_size(size: str) -> str:
 
 def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
     """「どっちが安い？」の台本。冒頭＝意外性、中盤＝共感と問いかけ、最後＝役立つ計算（team/rules/sns-principles.md）。"""
-    base, q = make_script(cat, data), quiz(data, day)
+    base, q = make_script(cat, data), quiz(data, day, cat.get("kinds"))
     if not base or not q:
         return None
     unit, per, name, say = base["unit"], base["per"], base["name"], SPOKEN[cat["unit"]]
@@ -188,7 +188,7 @@ def make_caption(r: dict, sns: str = "instagram") -> str:
     return with_pr(
         f"{tag}、1{u}いくらで買ってる？\n\n"
         f"Yahoo!ショッピングの送料無料の{r['count']}商品を{r['per']}の値段で比べると、{r['date']}時点の最安は"
-        f"{top['price']:,}円/{u}（{top['total']}・{top['pay']:,}円）。真ん中の値段（中央値）{r['median']:,}円/{u}より{r['off']}%安い計算です。\n\n"
+        f"{top['price']:,}円/{u}（{top['total']}・{top['pay']:,}円）{top['note']}。真ん中の値段（中央値）{r['median']:,}円/{u}より{r['off']}%安い計算です。\n\n"
         f"{WHERE[sns]}\n"
         "価格は変わるので、購入前に販売ページで確認してください。\n"
         "\n"

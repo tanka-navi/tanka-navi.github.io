@@ -200,13 +200,27 @@ def calm_name(name: str) -> str:
     return out if len(out) >= 6 else name
 
 
-CLEARANCE = re.compile("訳あり|訳アリ|見切り|賞味期限|アウトレット|処分")
+WAKEARI = re.compile("訳あり|訳アリ|訳有|わけあり|見切り|アウトレット|処分|切れ端|不揃い|規格外")
+CLEARANCE = re.compile(WAKEARI.pattern + "|賞味期限")
 
 
-def pick_pair(data: dict) -> tuple[dict, dict] | None:
+def wakeari(item: dict) -> str:
+    """SNSで「最安」と書くときに添える注記。訳あり品を普通の商品のように見せない（D40）。"""
+    return "（訳あり品）" if WAKEARI.search(item.get("name", "")) else ""
+
+
+ALWAYS = ["有機|オーガニック", "種セット|飲み比べ|食べ比べ|アソート"]  # どのカテゴリでも、普通の商品とは比べない
+
+
+def kind_of(name: str, kinds: list[str]) -> tuple[str, ...]:
+    return tuple(k for k in kinds if re.search(k, name))
+
+
+def pick_pair(data: dict, kinds: list[str] | None = None) -> tuple[dict, dict] | None:
     """値札は安いのに単価は高い商品（a）と、単価がいちばん安い商品（b）の組。トップの実例に使う。
 
     極端な例を選ばないよう、a は単価が中央値にいちばん近いものにする。訳あり品などは条件が違うので使わない。
+    kinds（種類の言葉）があるカテゴリでは、トマトと野菜のように違う種類どうしを比べない（D40）。
     """
     prices = data.get("all_unit_prices", [])
     pool = [it for rows in [data.get("items", []), *data.get("sub", {}).values()] for it in rows
@@ -214,6 +228,18 @@ def pick_pair(data: dict) -> tuple[dict, dict] | None:
     if len(prices) < 5 or not pool:
         return None
     median = statistics.median(prices)
+    groups: dict[tuple, list[dict]] = {}
+    for it in pool:
+        k = kind_of(it.get("name", ""), kinds or [])
+        if k or not kinds:  # 種類が分からない商品は比べない
+            groups.setdefault((k, kind_of(it.get("name", ""), ALWAYS)), []).append(it)
+    for rows in sorted(groups.values(), key=lambda g: min(x["unit_price"] for x in g)):
+        if pair := _pair_in(rows, median):
+            return pair
+    return None
+
+
+def _pair_in(pool: list[dict], median: float) -> tuple[dict, dict] | None:
     b = min(pool, key=lambda x: x["unit_price"])
     cheaper_tag = [x for x in pool if x["price"] < b["price"] and x["total"] < b["total"] and x["total"] != 1000  # 1kg・1Lちょうどは値札＝単価になり例にならない
                    and x["unit_price"] >= b["unit_price"] * 1.25]
@@ -241,9 +267,9 @@ def price_chart(cat: dict, data: dict) -> dict | None:
         for t in sizes]}
 
 
-def quiz(data: dict, day: dt.date) -> dict | None:
+def quiz(data: dict, day: dt.date, kinds: list[str] | None = None) -> dict | None:
     """「どっちが安い？」の問題。答えがいつも同じ側にならないよう、日ごとに A と B を入れ替える。"""
-    pair = pick_pair(data)
+    pair = pick_pair(data, kinds)
     if not pair:
         return None
     small, big = pair
@@ -483,7 +509,7 @@ def main() -> None:
             + "".join(f'<li><a href="../{cat["slug"]}/{x["slug"]}/">{e(x["name"])}</a></li>' for x in live_subs)
             + "</ul></section>"
         )
-        if not cat.get("mixed") and (pair := pick_pair(data)):
+        if not cat.get("mixed") and (pair := pick_pair(data, cat.get("kinds"))):
             pairs.append((cat, pair))
         top = items[0] if items else None
         if top:
