@@ -1,8 +1,7 @@
 name: Instagramに投稿
 
 on:
-  schedule:
-    - cron: "7 10 * * *"  # 毎日 19:07（日本時間）。画像は朝5時台の更新で公開済み
+  # 毎日の画像投稿は 2026-12-25 から停止（D38：動画メインにする）。手動でだけ投稿できる
   workflow_dispatch:
     inputs:
       mode:

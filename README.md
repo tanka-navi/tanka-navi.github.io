@@ -41,7 +41,7 @@ npm install && node scripts/check_site.mjs --screenshots shots   # 表示チェ�
 ## Instagram の自動投稿
 
 毎朝のサイト更新で、その日のデータからカルーセル投稿（画像5枚とキャプション）を作り、`/ig/latest.json` として公開します。
-毎日19:07（日本時間）に「Instagramに投稿」ワークフローが、これを Instagram に投稿します。
+Instagram は動画（リール、毎日20:37）だけを自動投稿します。画像は「Instagramに投稿」ワークフローを手動で動かしたときだけ投稿します（D38）。
 
 運営者の準備（1回だけ）:
 1. Instagram のアカウントをプロアカウント（クリエイターまたはビジネス）にする。プロフィールのリンクに `https://tanka-navi.github.io/` を入れる。
