@@ -30,7 +30,7 @@ def env(monkeypatch, tmp_path):
     monkeypatch.setenv("SITE_URL", "https://example.com")
     monkeypatch.setattr(x, "POSTED", tmp_path / "x.json")
     monkeypatch.setattr(x.time, "sleep", lambda s: None)
-    monkeypatch.setattr(x, "today_text", lambda day: ("rice", "【PR】本文\nhttps://example.com/rice/"))
+    monkeypatch.setattr(x, "today_text", lambda day, slot=0: ("rice", "【PR】本文\nhttps://example.com/rice/"))
     monkeypatch.setattr(sys, "argv", ["x_publish.py"])
     return monkeypatch
 
@@ -42,6 +42,15 @@ def test_posts_once_per_day(env):
     made = [v["input"] for q, v in calls if "createPost" in q]
     assert len(made) == 1 and made[0]["channelId"] == "c1" and made[0]["text"].startswith("【PR】")
     assert len(json.loads(x.POSTED.read_text())) == 1
+
+
+def test_three_slots_a_day_without_double_posting(env):
+    calls = []
+    env.setattr(x, "_gql", fake([X], calls))
+    for name in ("morning", "noon", "evening", "noon", "evening"):
+        env.setattr(sys, "argv", ["x_publish.py", "--slot", name])
+        assert x.main() == 0
+    assert sum("createPost" in q for q, _ in calls) == 3 and len(json.loads(x.POSTED.read_text())) == 3
 
 
 @pytest.mark.parametrize("channels", [[], [X, {**X, "id": "c3"}]])

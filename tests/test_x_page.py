@@ -21,3 +21,19 @@ def test_x_texts_fit_and_differ_from_other_channels():
     page = x.make_page(texts, "https://example.com/rice/", day)
     assert "noindex" in page and page.count("https://x.com/intent/post?") == len(texts)
     assert x.make_texts(cats[0], {**data, "items": []}, day) == []
+
+
+def test_three_posts_a_day_are_all_different(monkeypatch):
+    """X は同じ・ほぼ同じ投稿の繰り返しを禁じている。実データで、1日の3本の商品と文章の型が重ならないことを確かめる。"""
+    import x_publish as p
+    monkeypatch.setenv("SITE_URL", "https://example.com")
+    seen = set()
+    for i in range(30):
+        day = dt.date(2026, 12, 25) + dt.timedelta(days=i)
+        posts = [p.today_text(day, s) for s in range(3)]
+        assert len({slug for slug, _ in posts}) == 3 and all(t for _, t in posts)
+        assert ["https://example.com/" in t for _, t in posts] == [True, True, False]
+        assert "いくらなら安い？" in posts[1][1] and "いくらなら安い？" not in posts[0][1] + posts[2][1]
+        assert all("｜PR" in t.split("\n")[0] and x.weight(t) <= x.LIMIT + 40 for _, t in posts)
+        seen |= {slug for slug, _ in posts}
+    assert len(seen) >= 12

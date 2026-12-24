@@ -20,12 +20,11 @@ import statistics
 import struct
 import sys
 import wave
-from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ig_build import pick_category  # noqa: E402
-from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, quiz, with_pr  # noqa: E402
+from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, price_chart, quiz, with_pr  # noqa: E402
 
 STYLE_ID = 3
 CREDIT = "VOICEVOX:ずんだもん"
@@ -102,16 +101,13 @@ def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
 
 def make_chart(cat: dict, data: dict) -> dict | None:
     """約10秒の「早見表」の台本。よく売られている量ごとに、安い値段と真ん中の値段を1画面で見せる。"""
-    base, prices = make_script(cat, data), sorted(data.get("all_unit_prices") or [])
-    if not base or len(prices) < 20:
+    base = make_script(cat, data)
+    if not base:
         return None
-    listed = {i["url"]: i["total"] for part in [data["items"], *data.get("sub", {}).values()] for i in part}
-    sizes = sorted(t for t, n in Counter(listed.values()).most_common(3) if n >= 3)
-    if len(sizes) < 3:
+    c = price_chart(cat, data)
+    if not c:
         return None
-    low, mid = prices[len(prices) // 4 - 1], statistics.median(prices)  # 安いほうから4分の1の境目と、真ん中
-    rows = [{"total": fmt_total(t, cat["unit"]), "low": int(low * t / 1000 // 10 * 10),
-             "mid": round(mid * t / 1000 / 10) * 10} for t in sizes]
+    rows, low, mid = c["rows"], c["low"], c["mid"]
     name = base["name"]
     lines = [
         ("sheet", f"{READING.get(name, name)}、いくらなら安い？{_spoken_size(rows[0]['total'])}で、{rows[0]['low']}円。"

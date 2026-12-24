@@ -2,7 +2,9 @@ name: Xに投稿
 
 on:
   schedule:
-    - cron: "11 23 * * *"  # 毎日 8:11（日本時間）
+    - cron: "11 23 * * *"  # 朝 8:11（日本時間）
+    - cron: "41 3 * * *"   # 昼 12:41
+    - cron: "41 10 * * *"  # 夜 19:41
   workflow_dispatch:
     inputs:
       mode:
@@ -10,6 +12,11 @@ on:
         default: post
         type: choice
         options: [post, check]
+      slot:
+        description: "時間帯（同じ日の同じ時間帯は二度投稿しない）"
+        default: morning
+        type: choice
+        options: [morning, noon, evening]
 
 permissions:
   contents: write
@@ -30,7 +37,8 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           SITE_URL: ${{ github.event.repository.name == format('{0}.github.io', github.repository_owner) && format('https://{0}.github.io', github.repository_owner) || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
-        run: python scripts/x_publish.py ${{ inputs.mode == 'check' && '--check' || '' }}
+          SLOT: ${{ inputs.slot || (github.event.schedule == '41 3 * * *' && 'noon') || (github.event.schedule == '41 10 * * *' && 'evening') || 'morning' }}
+        run: python scripts/x_publish.py --slot "$SLOT" ${{ inputs.mode == 'check' && '--check' || '' }}
       - name: 投稿記録をコミット
         if: always()
         run: |

@@ -8,6 +8,7 @@ import os
 import re
 import shutil
 import statistics
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -225,6 +226,19 @@ def with_pr(text: str) -> str:
     """1行目の終わりに「｜PR」を付ける。折りたたまれても見える位置に置く（D33）。"""
     first, _, rest = text.partition("\n")
     return f"{first}｜PR\n{rest}"
+
+
+def price_chart(cat: dict, data: dict) -> dict | None:
+    """早見表。よく売られている量3つについて、安いほうから4分の1の境目と、真ん中の値段を出す。"""
+    prices = sorted(data.get("all_unit_prices") or [])
+    listed = {i["url"]: i["total"] for part in [data.get("items") or [], *data.get("sub", {}).values()] for i in part if i.get("url")}
+    sizes = sorted(t for t, n in Counter(listed.values()).most_common(3) if n >= 3)
+    if len(prices) < 20 or len(sizes) < 3:
+        return None
+    low, mid = prices[len(prices) // 4 - 1], statistics.median(prices)
+    return {"low": low, "mid": mid, "rows": [
+        {"total": fmt_total(t, cat["unit"]), "low": int(low * t / 1000 // 10 * 10), "mid": round(mid * t / 1000 / 10) * 10}
+        for t in sizes]}
 
 
 def quiz(data: dict, day: dt.date) -> dict | None:

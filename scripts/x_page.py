@@ -15,7 +15,7 @@ import urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, quiz, with_pr  # noqa: E402
+from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, price_chart, quiz, with_pr  # noqa: E402
 from ig_build import pick_category  # noqa: E402
 from threads_publish import pick as pick_threads  # noqa: E402
 
@@ -28,14 +28,27 @@ def weight(text: str) -> int:
     return sum(1 if ord(c) < 0x1100 else 2 for c in text)
 
 
-def pick(cats: list[dict], day: dt.date) -> dict:
-    """同じ日の Instagram・Threads と違うカテゴリを順番に選ぶ。"""
+SLOTS = ("morning", "noon", "evening")  # 朝：値段の目安／昼：早見表／夜：問いかけ（リンクなし）
+
+
+def pick(cats: list[dict], day: dt.date, slot: int = 0) -> dict:
+    """同じ日の Instagram・Threads と違うカテゴリを順番に選ぶ。朝・昼・夜も重ならない。"""
     used = {pick_category(cats, day)["slug"], pick_threads(cats, day)["slug"]}
     usable = [c for c in cats if c["slug"] not in used and not c.get("mixed")]
-    return usable[day.toordinal() % len(usable)]
+    return usable[(day.toordinal() + slot * 4) % len(usable)]
 
 
-def make_texts(cat: dict, data: dict, day: dt.date) -> list[str]:
+def chart_text(cat: dict, data: dict, src: str) -> str | None:
+    c = price_chart(cat, data)
+    if not c:
+        return None
+    rows = "\n".join(f"{r['total']} {r['low']:,}円" for r in c["rows"])
+    return (f"{cat['name'].replace('豆・粉', '')}、いくらなら安い？\n\n{rows}\n\n"
+            f"これ以下なら、送料無料の{len(data['all_unit_prices'])}商品で安いほうの4分の1に入る計算です。\n買う前の目安にどうぞ。\n{src}")
+
+
+def make_texts(cat: dict, data: dict, day: dt.date, slot: int = 0) -> list[str]:
+    """その時間帯の型を先頭に、使える文章を並べて返す。Xは似た投稿の繰り返しを禁じているため、時間帯ごとに型を分ける。"""
     items, prices = data.get("items") or [], data.get("all_unit_prices") or []
     best: dict[int, dict] = {}
     for i in items:
@@ -54,17 +67,21 @@ def make_texts(cat: dict, data: dict, day: dt.date) -> list[str]:
         f"{name}の{per}、安い順。\n\n{ranks}\n\n真ん中は{mid}です。\n{src}",
         f"{name}の値段の目安。\n\n1{u}で{mid}より安ければ、送料無料の{n}商品の中で安いほうの半分に入ります。\n最安は{top[0]:,}円でした。\n{src}",
     ]
+    talk = []
     if top[0] < statistics.median(prices) * 0.95:  # 差が小さい日は使わない
-        texts.append(f"{top[0]:,}円と{mid}。\n\nどちらも{name}1{u}の値段です。\n前が最安、後ろが送料無料の{n}商品の真ん中。\n\nいつもの{name}はどちらに近いですか？\n{src}")
+        talk.append(f"{top[0]:,}円と{mid}。\n\nどちらも{name}1{u}の値段です。\n前が最安、後ろが送料無料の{n}商品の真ん中。\n\nいつもの{name}はどちらに近いですか？\n{src}")
     if q := quiz(data, day):
         a, b = q["A"], q["B"]
-        texts.append(
+        talk.append(
             f"{name}、{per}で安いのはどっち？\n\nA {fmt_total(a['total'], cat['unit'])} {a['price']:,}円\nB {fmt_total(b['total'], cat['unit'])} {b['price']:,}円\n\n"
             f"値札は{q['tag']}、答えは{q['answer']}。\nAは{a['unit_price']:,.0f}円、Bは{b['unit_price']:,.0f}円です。\n少しずつ派？まとめ買い派？\n{src}")
-    texts = [with_pr(t) for t in texts]
-    k = day.toordinal() % len(texts)  # 毎日ちがう案を先頭に出す
-    texts = texts[k:] + texts[:k]
-    return [t for t in texts if weight(t) + 1 + URL_WEIGHT <= LIMIT]
+    def turn(pool: list[str]) -> list[str]:  # 毎日ちがう案を先頭に出す
+        k = day.toordinal() % len(pool) if pool else 0
+        return pool[k:] + pool[:k]
+
+    chart = [t for t in [chart_text(cat, data, src)] if t] if slot == 1 else []
+    order = turn(talk) + turn(texts) if slot == 2 else chart + turn(texts) + turn(talk)
+    return [t for t in map(with_pr, order) if weight(t) + 1 + URL_WEIGHT <= LIMIT]
 
 
 def make_page(texts: list[str], url: str, day: dt.date) -> str:
@@ -83,7 +100,7 @@ section{{background:#fff;border:1px solid #d5dbd6;padding:16px;margin:0 0 16px}}
 .t{{white-space:pre-line;margin:0 0 8px}}.u{{color:#1c60a3;font-size:.85rem;word-break:break-all;margin:0 0 14px}}.lead{{margin:0 0 16px;color:#545e59}}
 .btn{{display:flex;align-items:center;justify-content:center;min-height:52px;background:#17201c;color:#fff;font-weight:700;text-decoration:none}}
 </style></head><body><header>単価ナビ（運営者用）</header><main>
-<h1>{day.month}月{day.day}日のX投稿</h1><p class="lead">1つ選んでボタンを押し、開いた画面で「ポストする」を押してください。1日1回で十分です。</p>
+<h1>{day.month}月{day.day}日のX投稿</h1><p class="lead">1つ選んでボタンを押し、開いた画面で「ポストする」を押してください。自動投稿とは別に出したいときだけ使います。</p>
 {cards}</main></body></html>
 """
 

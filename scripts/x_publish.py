@@ -1,8 +1,9 @@
-"""その日のデータの文章を、Buffer（予約投稿サービス）の公式API経由で X に投稿する（1日1回・0円）。
+"""その日のデータの文章を、Buffer（予約投稿サービス）の公式API経由で X に投稿する（1日3回：朝・昼・夜、0円）。
 
 X の公式APIは有料、ブラウザの自動操作は X の規約違反のため、どちらも使わない（D28）。
 環境変数: BUFFER_API_KEY（GitHub Secrets。値は表示しない）, SITE_URL
-未設定なら何もしない。同じ日付は二度投稿しない（data/x_posted.json に記録）。
+未設定なら何もしない。同じ日の同じ時間帯は二度投稿しない（data/x_posted.json に記録）。
+  --slot morning|noon|evening  時間帯（省略時は朝）。夜は問いかけだけでリンクを付けない
   --preview  投稿せず文章だけ表示
   --check    投稿せず、つながっている X アカウント名だけ確認
 仕様: https://developers.buffer.com/guides/your-first-post.html（2026-12-22 確認）
@@ -20,7 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build import JST, ROOT  # noqa: E402
-from x_page import make_texts, pick  # noqa: E402
+from x_page import SLOTS, make_texts, pick  # noqa: E402
 
 POSTED = ROOT / "data/x_posted.json"
 API = "https://api.buffer.com"
@@ -56,17 +57,22 @@ def x_channel() -> dict:
     return found[0]
 
 
-def today_text(day: dt.date) -> tuple[str, str | None]:
+def today_text(day: dt.date, slot: int = 0) -> tuple[str, str | None]:
     cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
-    cat = pick(cats, day)
-    texts = make_texts(cat, json.loads((ROOT / f"data/items/{cat['slug']}.json").read_text(encoding="utf-8")), day)
+    cat = pick(cats, day, slot)
+    texts = make_texts(cat, json.loads((ROOT / f"data/items/{cat['slug']}.json").read_text(encoding="utf-8")), day, slot)
     url = f"{os.environ.get('SITE_URL', '').rstrip('/')}/{cat['slug']}/"
-    return cat["slug"], f"{texts[0]}\n{url}" if texts else None
+    if not texts:
+        return cat["slug"], None
+    return cat["slug"], texts[0] if slot == 2 else f"{texts[0]}\n{url}"
 
 
 def main() -> int:
     day = dt.datetime.now(JST).date()
-    slug, text = today_text(day)
+    name = sys.argv[sys.argv.index("--slot") + 1] if "--slot" in sys.argv else SLOTS[0]
+    slot = SLOTS.index(name)
+    key = day.isoformat() + (f"-{name}" if slot else "")  # 朝はこれまでの記録と同じ形
+    slug, text = today_text(day, slot)
     if "--preview" in sys.argv:
         print(text)
         return 0
@@ -78,8 +84,8 @@ def main() -> int:
         print(f"x: Buffer につながりました。投稿先のXアカウント: {channel['name']}")
         return 0
     posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
-    if day.isoformat() in posted:
-        print(f"x: {day} は投稿済みのためスキップ")
+    if key in posted:
+        print(f"x: {key} は投稿済みのためスキップ")
         return 0
     if not text or not os.environ.get("SITE_URL", "").startswith("https://"):
         print("::warning::X用のデータかサイトのURLが足りないため投稿しませんでした")
@@ -91,9 +97,9 @@ def main() -> int:
     if not post:
         raise RuntimeError(f"Buffer が投稿を受け付けませんでした: {res['createPost'].get('message')}")
     # 受け付けられた時点で記録する（この後の確認に失敗しても、二重に投稿しないため）
-    posted[day.isoformat()] = {"category": slug, "buffer_post_id": post["id"], "format": text.split("\n")[0][:40]}
+    posted[key] = {"category": slug, "buffer_post_id": post["id"], "format": text.split("\n")[0][:40]}
     POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
-    print(f"x: {day} {slug} を {channel['name']} あてに受け付けました")
+    print(f"x: {key} {slug} を {channel['name']} あてに受け付けました")
     state: dict = {}
     for _ in range(12):
         time.sleep(5)
