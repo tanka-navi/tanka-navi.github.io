@@ -35,6 +35,51 @@
     }
    }
   },
+  "threads": {
+   "followers": 0,
+   "posts": {
+    "2026-12-22": {
+     "category": "rice",
+     "format": "その他",
+     "likes": 0,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 1
+    },
+    "2026-12-23": {
+     "category": "pasta",
+     "format": "2つの値段",
+     "likes": 0,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 1
+    },
+    "2026-12-24": {
+     "category": "chicken",
+     "format": "判定",
+     "likes": 0,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 1
+    },
+    "2026-12-25": {
+     "category": "oatmeal",
+     "format": "クイズ",
+     "likes": 0,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 0
+    }
+   }
+  },
   "tiktok": {
    "posts": {
     "2026-12-24": {
@@ -70,7 +115,7 @@
      "clicks": 0,
      "comments": 0,
      "engagementRate": 1.47,
-     "format": null,
+     "format": "その他",
      "impressions": 68,
      "reactions": 1,
      "reposts": 0
@@ -80,7 +125,7 @@
      "clicks": 1,
      "comments": 0,
      "engagementRate": 14.29,
-     "format": "【PR】1,990円と3,877円。",
+     "format": "2つの値段",
      "impressions": 21,
      "reactions": 1,
      "reposts": 0
@@ -90,7 +135,7 @@
      "clicks": 0,
      "comments": 0,
      "engagementRate": 7.14,
-     "format": "お米、1kgあたりで安いのはどっち？｜PR",
+     "format": "クイズ",
      "impressions": 14,
      "reactions": 1,
      "reposts": 0
@@ -100,7 +145,7 @@
      "clicks": 0,
      "comments": 0,
      "engagementRate": 0,
-     "format": "パスタの1kgあたり、安い順。｜PR",
+     "format": "安い順",
      "impressions": 0,
      "reactions": 0,
      "reposts": 0
@@ -110,7 +155,7 @@
      "clicks": 0,
      "comments": 0,
      "engagementRate": 0,
-     "format": "洗濯洗剤、いくらなら安い？｜PR",
+     "format": "早見表",
      "impressions": 0,
      "reactions": 0,
      "reposts": 0
