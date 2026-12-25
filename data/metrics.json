@@ -1,0 +1,39 @@
+{
+ "2026-12-25": {
+  "instagram": {
+   "followers": 1,
+   "posts": {
+    "2026-12-22": {
+     "category": "coffee",
+     "comments": 0,
+     "format": "image",
+     "likes": 0
+    },
+    "2026-12-22-reel": {
+     "category": "rice",
+     "comments": 0,
+     "format": "ranking",
+     "likes": 1
+    },
+    "2026-12-23": {
+     "category": "water",
+     "comments": 0,
+     "format": "image",
+     "likes": 0
+    },
+    "2026-12-24": {
+     "category": "tea",
+     "comments": 0,
+     "format": "image",
+     "likes": 0
+    },
+    "2026-12-24-reel-redo": {
+     "category": "sparkling",
+     "comments": 0,
+     "format": "quiz",
+     "likes": 0
+    }
+   }
+  }
+ }
+}
