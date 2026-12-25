@@ -24,13 +24,14 @@ jobs:
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python scripts/measure.py
       - name: 記録をコミット
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/metrics.json 2>/dev/null || true
+          git add data/metrics.json docs/analysis.md 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "投稿の反応を記録 [skip ci]"
             git pull --rebase origin main

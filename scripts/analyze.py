@@ -1,0 +1,73 @@
+"""記録した反応を、SNSごと・型ごとに比べる表にする。数が足りないうちは良し悪しを決めない（D44）。"""
+from __future__ import annotations
+
+import datetime as dt
+import statistics
+
+NAMES = {"x": "X", "instagram": "Instagram", "threads": "Threads", "tiktok": "TikTok"}
+FORMATS = {"ranking": "ランキング", "quiz": "クイズ", "chart": "早見表", "image": "画像"}
+VIEW, LIKE, SAVE = ("views", "impressions"), ("likes", "reactions"), ("saved",)
+MIN = 3  # 型ごとにこの本数がそろうまで比べない
+AGE = 2  # 投稿からこの日数がたった投稿だけを比べる（出したばかりは数字が少ないため）
+
+
+def _get(row: dict, names: tuple[str, ...]) -> float | None:
+    return next((row[n] for n in names if row.get(n) is not None), None)
+
+
+def latest(log: dict, name: str) -> dict:
+    """投稿ごとに、いちばん新しい記録を使う。"""
+    out: dict = {}
+    for day in sorted(log):
+        out |= log[day].get(name, {}).get("posts", {})
+    return out
+
+
+def groups(posts: dict, today: str) -> dict[str, list[dict]]:
+    limit = (dt.date.fromisoformat(today) - dt.timedelta(days=AGE)).isoformat()
+    out: dict[str, list[dict]] = {}
+    for key, row in posts.items():
+        if key[:10] <= limit and _get(row, VIEW) is not None:
+            out.setdefault(FORMATS.get(row.get("format"), row.get("format") or "その他"), []).append(row)
+    return out
+
+
+def verdict(g: dict[str, list[dict]]) -> str:
+    ready = {k: statistics.median(_get(r, VIEW) for r in rows) for k, rows in g.items() if len(rows) >= MIN}
+    if len(ready) < 2:
+        return f"まだ比べられません（{MIN}本以上そろった型が2つ必要。いま{len(ready)}つ）。"
+    order = sorted(ready, key=ready.get, reverse=True)
+    top, last = order[0], order[-1]
+    if ready[top] < 1.5 * max(ready[last], 1):
+        return "型による差は、まだはっきりしません。"
+    return f"見られている型は「{top}」（真ん中の値 {ready[top]:,.0f}回）、少ない型は「{last}」（{ready[last]:,.0f}回）。本数が少ないので目安です。"
+
+
+def report(log: dict) -> str:
+    today = max(log)
+    num = lambda v: "未取得" if v is None else f"{v:,.0f}"  # noqa: E731
+    out = [f"# 投稿の反応（{today} 時点・自動作成）", "", f"投稿から{AGE}日以上たったものを型ごとに比べる。数字は公式APIで取れたものだけ。"]
+    for name, label in NAMES.items():
+        posts = latest(log, name)
+        fans = [(d, log[d][name]["followers"]) for d in sorted(log) if log[d].get(name, {}).get("followers") is not None]
+        out += ["", f"## {label}"]
+        if fans:
+            out.append(f"フォロワー {fans[-1][1]:,}人（{fans[0][0]} は {fans[0][1]:,}人）")
+        if not posts:
+            out.append("まだ記録がありません。")
+            continue
+        total = [_get(r, VIEW) for r in posts.values()]
+        out.append(f"記録した投稿 {len(posts)}件、いいね合計 {sum(_get(r, LIKE) or 0 for r in posts.values()):,.0f}")
+        if all(v is None for v in total):
+            out.append("見られた回数は未取得（許可が必要）。")
+            continue
+        g = groups(posts, today)
+        if g:
+            out += ["", "| 型 | 本数 | 見られた回数（真ん中） | いいね | 保存 |", "|---|---|---|---|---|"]
+            for k, rows in sorted(g.items(), key=lambda x: -statistics.median(_get(r, VIEW) for r in x[1])):
+                saves = [s for r in rows if (s := _get(r, SAVE)) is not None]
+                out.append(f"| {k} | {len(rows)} | {num(statistics.median(_get(r, VIEW) for r in rows))} | "
+                           f"{num(sum(_get(r, LIKE) or 0 for r in rows))} | {num(sum(saves) if saves else None)} |")
+            out.append("")
+        out.append("判断: " + verdict(g))
+    return "\n".join(out) + "\n"
