@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T05:56:43.179891+09:00",
+ "updated": "2026-12-26T05:54:27.087256+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 42,
+ "pool_size": 43,
  "items": [
   {
    "code": "dansyaku_10000314-14kg",
@@ -428,6 +428,7 @@
   2340.0,
   2340.0,
   2500.0,
+  2700.0,
   2748.9,
   2992.4,
   2992.4,
@@ -1066,7 +1067,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/gettosauce_6700144-20",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 10
+    "point_rate": 1
    }
   ],
   "popular": [

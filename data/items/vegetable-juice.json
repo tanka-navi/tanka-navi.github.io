@@ -1,21 +1,8 @@
 {
- "updated": "2026-12-25T05:56:43.179891+09:00",
+ "updated": "2026-12-26T05:54:27.087256+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 116,
+ "pool_size": 115,
  "items": [
-  {
-   "code": "liquor-boss1_6123",
-   "name": "送料無料 伊藤園 熟トマト 730ml×1ケース/15本 トマトジュース",
-   "shop": "リカーBOSS",
-   "price": 2979,
-   "total": 10950.0,
-   "unit_price": 272.1,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F6123.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_6123",
-   "review_avg": 4.61,
-   "review_count": 70,
-   "point_rate": 1
-  },
   {
    "code": "felicity-02_kik0111",
    "name": "ポイント5倍 デルモンテ 食塩無添加 トマトジュース 800ml ペットボトル 15本 1ケース 送料無料",
@@ -25,8 +12,8 @@
    "unit_price": 290.7,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-02%2Fkik0111.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/felicity-02_kik0111",
-   "review_avg": 4.8,
-   "review_count": 125,
+   "review_avg": 4.79,
+   "review_count": 126,
    "point_rate": 5
   },
   {
@@ -40,6 +27,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8279102024",
    "review_avg": 5.0,
    "review_count": 10,
+   "point_rate": 1
+  },
+  {
+   "code": "liquor-boss1_6123",
+   "name": "送料無料 伊藤園 熟トマト 730ml×1ケース/15本 トマトジュース",
+   "shop": "リカーBOSS",
+   "price": 3225,
+   "total": 10950.0,
+   "unit_price": 294.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F6123.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_6123",
+   "review_avg": 4.61,
+   "review_count": 70,
    "point_rate": 1
   },
   {
@@ -108,6 +108,19 @@
    "point_rate": 1
   },
   {
+   "code": "pocket-cvs_4901306024232-2set",
+   "name": "送料無料 カゴメ トマトジュース 食塩無添加 『機能性表示食品』 720mlスマートペットボトル 30本(15本×2ケース) 野菜ジュース 爆買",
+   "shop": "ポケットコンビニ ヤフー店",
+   "price": 7150,
+   "total": 21600.0,
+   "unit_price": 331.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpocket-cvs%2F4901306024232-2set.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pocket-cvs_4901306024232-2set",
+   "review_avg": 4.67,
+   "review_count": 343,
+   "point_rate": 1
+  },
+  {
    "code": "quickfactory_9050",
    "name": "送料無料 カゴメ トマトジュース 無塩 食塩無添加 トマト100％ 720ml ×30本 (15本入×2ケース) 野菜ジュース とまとジュース まとめ買い",
    "shop": "クイックファクトリー",
@@ -119,19 +132,6 @@
    "review_avg": 3.83,
    "review_count": 6,
    "point_rate": 1
-  },
-  {
-   "code": "pocket-cvs_4901306024232-2set",
-   "name": "ポイントUP中▲ 送料無料 カゴメ トマトジュース 食塩無添加 『機能性表示食品』 720mlスマートペットボトル 30本(15本×2ケース) 野菜ジュース 爆買",
-   "shop": "ポケットコンビニ ヤフー店",
-   "price": 7200,
-   "total": 21600.0,
-   "unit_price": 333.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpocket-cvs%2F4901306024232-2set.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/pocket-cvs_4901306024232-2set",
-   "review_avg": 4.67,
-   "review_count": 342,
-   "point_rate": 6
   },
   {
    "code": "izmic-ec_611792-02",
@@ -338,7 +338,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-y%2Fkag0018.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/felicity-y_kag0018",
    "review_avg": 4.77,
-   "review_count": 295,
+   "review_count": 296,
    "point_rate": 1
   },
   {
@@ -395,16 +395,16 @@
   }
  ],
  "all_unit_prices": [
-  272.1,
   290.7,
   290.8,
+  294.5,
   296.3,
   306.2,
   306.2,
   318.9,
   321.8,
+  331.0,
   333.2,
-  333.3,
   333.3,
   335.2,
   338.7,
@@ -461,7 +461,6 @@
   507.7,
   513.0,
   515.0,
-  517.5,
   520.0,
   520.0,
   521.1,
@@ -515,19 +514,6 @@
  "sub": {
   "tomato": [
    {
-    "code": "liquor-boss1_6123",
-    "name": "送料無料 伊藤園 熟トマト 730ml×1ケース/15本 トマトジュース",
-    "shop": "リカーBOSS",
-    "price": 2979,
-    "total": 10950.0,
-    "unit_price": 272.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F6123.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_6123",
-    "review_avg": 4.61,
-    "review_count": 70,
-    "point_rate": 1
-   },
-   {
     "code": "felicity-02_kik0111",
     "name": "ポイント5倍 デルモンテ 食塩無添加 トマトジュース 800ml ペットボトル 15本 1ケース 送料無料",
     "shop": "FELICITY ヤフーショップ",
@@ -536,8 +522,8 @@
     "unit_price": 290.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-02%2Fkik0111.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-02_kik0111",
-    "review_avg": 4.8,
-    "review_count": 125,
+    "review_avg": 4.79,
+    "review_count": 126,
     "point_rate": 5
    },
    {
@@ -551,6 +537,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8279102024",
     "review_avg": 5.0,
     "review_count": 10,
+    "point_rate": 1
+   },
+   {
+    "code": "liquor-boss1_6123",
+    "name": "送料無料 伊藤園 熟トマト 730ml×1ケース/15本 トマトジュース",
+    "shop": "リカーBOSS",
+    "price": 3225,
+    "total": 10950.0,
+    "unit_price": 294.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F6123.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_6123",
+    "review_avg": 4.61,
+    "review_count": 70,
     "point_rate": 1
    },
    {
@@ -606,6 +605,19 @@
     "point_rate": 1
    },
    {
+    "code": "pocket-cvs_4901306024232-2set",
+    "name": "送料無料 カゴメ トマトジュース 食塩無添加 『機能性表示食品』 720mlスマートペットボトル 30本(15本×2ケース) 野菜ジュース 爆買",
+    "shop": "ポケットコンビニ ヤフー店",
+    "price": 7150,
+    "total": 21600.0,
+    "unit_price": 331.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpocket-cvs%2F4901306024232-2set.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/pocket-cvs_4901306024232-2set",
+    "review_avg": 4.67,
+    "review_count": 343,
+    "point_rate": 1
+   },
+   {
     "code": "quickfactory_9050",
     "name": "送料無料 カゴメ トマトジュース 無塩 食塩無添加 トマト100％ 720ml ×30本 (15本入×2ケース) 野菜ジュース とまとジュース まとめ買い",
     "shop": "クイックファクトリー",
@@ -617,19 +629,6 @@
     "review_avg": 3.83,
     "review_count": 6,
     "point_rate": 1
-   },
-   {
-    "code": "pocket-cvs_4901306024232-2set",
-    "name": "ポイントUP中▲ 送料無料 カゴメ トマトジュース 食塩無添加 『機能性表示食品』 720mlスマートペットボトル 30本(15本×2ケース) 野菜ジュース 爆買",
-    "shop": "ポケットコンビニ ヤフー店",
-    "price": 7200,
-    "total": 21600.0,
-    "unit_price": 333.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpocket-cvs%2F4901306024232-2set.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/pocket-cvs_4901306024232-2set",
-    "review_avg": 4.67,
-    "review_count": 342,
-    "point_rate": 6
    },
    {
     "code": "izmic-ec_611792-02",
@@ -810,7 +809,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-y%2Fkag0018.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-y_kag0018",
     "review_avg": 4.77,
-    "review_count": 295,
+    "review_count": 296,
     "point_rate": 1
    },
    {
@@ -1032,8 +1031,8 @@
     "unit_price": 484.4,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-02%2Fkag0019-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-02_kag0019-2",
-    "review_avg": 4.64,
-    "review_count": 42,
+    "review_avg": 4.65,
+    "review_count": 43,
     "point_rate": 10
    },
    {
@@ -1111,7 +1110,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-felicity%2Fkag0019-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/d-felicity_kag0019-2",
     "review_avg": 4.81,
-    "review_count": 83,
+    "review_count": 84,
     "point_rate": 10
    },
    {
@@ -1128,17 +1127,17 @@
     "point_rate": 1
    },
    {
-    "code": "pocket-cvs_4901306087985-4setdc",
-    "name": "ポイントUP中▲ 送料無料 カゴメ 野菜一日これ一本 200ml紙パック 96本(24本×4ケース) 野菜ジュース 爆買",
+    "code": "pocket-cvs_4901306040379-4setdc",
+    "name": "送料無料 カゴメ トマトジュース 食塩無添加(濃縮トマト還元) 200ml紙パック 96本(24本×4ケース) 野菜ジュース 機能性表示食品 爆買",
     "shop": "ポケットコンビニ ヤフー店",
     "price": 9850,
     "total": 19200.0,
     "unit_price": 513.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpocket-cvs%2F4901306087985-4setdc.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/pocket-cvs_4901306087985-4setdc",
-    "review_avg": 4.93,
-    "review_count": 15,
-    "point_rate": 5
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpocket-cvs%2F4901306040379-4setdc.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/pocket-cvs_4901306040379-4setdc",
+    "review_avg": 4.84,
+    "review_count": 32,
+    "point_rate": 1
    },
    {
     "code": "petkan_7269037-cp",
@@ -1151,19 +1150,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7269037-cp",
     "review_avg": 4.76,
     "review_count": 41,
-    "point_rate": 1
-   },
-   {
-    "code": "world-cl_2025338",
-    "name": "送料無料 カゴメ 野菜ジュース 糖質オフ 200ml ×48本 低糖質 野菜ジュース 果汁100％",
-    "shop": "ワールドコンタクト",
-    "price": 4968,
-    "total": 9600.0,
-    "unit_price": 517.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fworld-cl%2F2025338.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/world-cl_2025338",
-    "review_avg": 5.0,
-    "review_count": 5,
     "point_rate": 1
    },
    {
@@ -1241,7 +1227,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2Ffm8012.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kilat_fm8012",
     "review_avg": 4.7,
-    "review_count": 147,
+    "review_count": 148,
     "point_rate": 1
    },
    {
@@ -1295,6 +1281,19 @@
     "review_avg": 4.79,
     "review_count": 484,
     "point_rate": 10
+   },
+   {
+    "code": "felicity-y_ito0093",
+    "name": "ポイント3倍 伊藤園 1日分の野菜 200ml 紙パック 24本 1ケース 送料無料",
+    "shop": "FELICITY Beer&Water",
+    "price": 2614,
+    "total": 4800.0,
+    "unit_price": 544.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-y%2Fito0093.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/felicity-y_ito0093",
+    "review_avg": 4.77,
+    "review_count": 154,
+    "point_rate": 3
    }
   ],
   "no-salt": [
@@ -1307,8 +1306,8 @@
     "unit_price": 290.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-02%2Fkik0111.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-02_kik0111",
-    "review_avg": 4.8,
-    "review_count": 125,
+    "review_avg": 4.79,
+    "review_count": 126,
     "point_rate": 5
    },
    {
@@ -1364,6 +1363,19 @@
     "point_rate": 1
    },
    {
+    "code": "pocket-cvs_4901306024232-2set",
+    "name": "送料無料 カゴメ トマトジュース 食塩無添加 『機能性表示食品』 720mlスマートペットボトル 30本(15本×2ケース) 野菜ジュース 爆買",
+    "shop": "ポケットコンビニ ヤフー店",
+    "price": 7150,
+    "total": 21600.0,
+    "unit_price": 331.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpocket-cvs%2F4901306024232-2set.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/pocket-cvs_4901306024232-2set",
+    "review_avg": 4.67,
+    "review_count": 343,
+    "point_rate": 1
+   },
+   {
     "code": "quickfactory_9050",
     "name": "送料無料 カゴメ トマトジュース 無塩 食塩無添加 トマト100％ 720ml ×30本 (15本入×2ケース) 野菜ジュース とまとジュース まとめ買い",
     "shop": "クイックファクトリー",
@@ -1375,19 +1387,6 @@
     "review_avg": 3.83,
     "review_count": 6,
     "point_rate": 1
-   },
-   {
-    "code": "pocket-cvs_4901306024232-2set",
-    "name": "ポイントUP中▲ 送料無料 カゴメ トマトジュース 食塩無添加 『機能性表示食品』 720mlスマートペットボトル 30本(15本×2ケース) 野菜ジュース 爆買",
-    "shop": "ポケットコンビニ ヤフー店",
-    "price": 7200,
-    "total": 21600.0,
-    "unit_price": 333.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpocket-cvs%2F4901306024232-2set.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/pocket-cvs_4901306024232-2set",
-    "review_avg": 4.67,
-    "review_count": 342,
-    "point_rate": 6
    },
    {
     "code": "izmic-ec_611792-02",
@@ -1529,7 +1528,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-y%2Fkag0018.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-y_kag0018",
     "review_avg": 4.77,
-    "review_count": 295,
+    "review_count": 296,
     "point_rate": 1
    },
    {
@@ -1900,16 +1899,16 @@
    },
    {
     "code": "pocket-cvs_4901306024232-2set",
-    "name": "ポイントUP中▲ 送料無料 カゴメ トマトジュース 食塩無添加 『機能性表示食品』 720mlスマートペットボトル 30本(15本×2ケース) 野菜ジュース 爆買",
+    "name": "送料無料 カゴメ トマトジュース 食塩無添加 『機能性表示食品』 720mlスマートペットボトル 30本(15本×2ケース) 野菜ジュース 爆買",
     "shop": "ポケットコンビニ ヤフー店",
-    "price": 7200,
+    "price": 7150,
     "total": 21600.0,
-    "unit_price": 333.3,
+    "unit_price": 331.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpocket-cvs%2F4901306024232-2set.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/pocket-cvs_4901306024232-2set",
     "review_avg": 4.67,
-    "review_count": 342,
-    "point_rate": 6
+    "review_count": 343,
+    "point_rate": 1
    },
    {
     "code": "felicity-y_kag0018",
@@ -1921,7 +1920,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-y%2Fkag0018.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-y_kag0018",
     "review_avg": 4.77,
-    "review_count": 295,
+    "review_count": 296,
     "point_rate": 1
    },
    {
@@ -2055,6 +2054,19 @@
     "point_rate": 1
    },
    {
+    "code": "kilat_fm8012",
+    "name": "一日分の野菜 紙パック 200ml 48本 伊藤園 野菜ジュース",
+    "shop": "よろずやマルシェYahoo!ショッピング店",
+    "price": 5130,
+    "total": 9600.0,
+    "unit_price": 534.4,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2Ffm8012.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kilat_fm8012",
+    "review_avg": 4.7,
+    "review_count": 148,
+    "point_rate": 1
+   },
+   {
     "code": "felicity-y_kag0019-4",
     "name": "ポイント10倍 機能性表示食品 カゴメ トマトジュース 食塩無添加 200ml 紙パック 24本×4ケース（96本） 送料無料",
     "shop": "FELICITY Beer&Water",
@@ -2066,35 +2078,9 @@
     "review_avg": 4.8,
     "review_count": 147,
     "point_rate": 10
-   },
-   {
-    "code": "kilat_fm8012",
-    "name": "一日分の野菜 紙パック 200ml 48本 伊藤園 野菜ジュース",
-    "shop": "よろずやマルシェYahoo!ショッピング店",
-    "price": 5130,
-    "total": 9600.0,
-    "unit_price": 534.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2Ffm8012.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kilat_fm8012",
-    "review_avg": 4.7,
-    "review_count": 147,
-    "point_rate": 1
    }
   ],
   "toprated": [
-   {
-    "code": "liquor-boss1_6123",
-    "name": "送料無料 伊藤園 熟トマト 730ml×1ケース/15本 トマトジュース",
-    "shop": "リカーBOSS",
-    "price": 2979,
-    "total": 10950.0,
-    "unit_price": 272.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F6123.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_6123",
-    "review_avg": 4.61,
-    "review_count": 70,
-    "point_rate": 1
-   },
    {
     "code": "felicity-02_kik0111",
     "name": "ポイント5倍 デルモンテ 食塩無添加 トマトジュース 800ml ペットボトル 15本 1ケース 送料無料",
@@ -2104,9 +2090,22 @@
     "unit_price": 290.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-02%2Fkik0111.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-02_kik0111",
-    "review_avg": 4.8,
-    "review_count": 125,
+    "review_avg": 4.79,
+    "review_count": 126,
     "point_rate": 5
+   },
+   {
+    "code": "liquor-boss1_6123",
+    "name": "送料無料 伊藤園 熟トマト 730ml×1ケース/15本 トマトジュース",
+    "shop": "リカーBOSS",
+    "price": 3225,
+    "total": 10950.0,
+    "unit_price": 294.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss1%2F6123.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_6123",
+    "review_avg": 4.61,
+    "review_count": 70,
+    "point_rate": 1
    },
    {
     "code": "d-felicity_kik0111",
@@ -2149,16 +2148,16 @@
    },
    {
     "code": "pocket-cvs_4901306024232-2set",
-    "name": "ポイントUP中▲ 送料無料 カゴメ トマトジュース 食塩無添加 『機能性表示食品』 720mlスマートペットボトル 30本(15本×2ケース) 野菜ジュース 爆買",
+    "name": "送料無料 カゴメ トマトジュース 食塩無添加 『機能性表示食品』 720mlスマートペットボトル 30本(15本×2ケース) 野菜ジュース 爆買",
     "shop": "ポケットコンビニ ヤフー店",
-    "price": 7200,
+    "price": 7150,
     "total": 21600.0,
-    "unit_price": 333.3,
+    "unit_price": 331.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpocket-cvs%2F4901306024232-2set.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/pocket-cvs_4901306024232-2set",
     "review_avg": 4.67,
-    "review_count": 342,
-    "point_rate": 6
+    "review_count": 343,
+    "point_rate": 1
    },
    {
     "code": "izmic-ec_611792-02",
@@ -2274,7 +2273,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-y%2Fkag0018.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/felicity-y_kag0018",
     "review_avg": 4.77,
-    "review_count": 295,
+    "review_count": 296,
     "point_rate": 1
    },
    {

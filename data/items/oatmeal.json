@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:56:43.179891+09:00",
+ "updated": "2026-12-26T05:54:27.087256+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 148,
  "items": [
@@ -92,7 +92,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/likaman_953783-12",
    "review_avg": 0.0,
    "review_count": 1,
-   "point_rate": 5
+   "point_rate": 1
   },
   {
    "code": "cellar_953783-12",
@@ -118,7 +118,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/sakeichi_953783-12",
    "review_avg": 0.0,
    "review_count": 0,
-   "point_rate": 5
+   "point_rate": 1
   },
   {
    "code": "tokimekiya777_cos02906",
@@ -147,6 +147,19 @@
    "point_rate": 1
   },
   {
+   "code": "eckawa_rolledoats2kg-2",
+   "name": "勅使川原オートミール ロールドオーツ 2kg 2個セット 計4kg 賞味期限2027年10月8日",
+   "shop": "ECkawaストア",
+   "price": 3180,
+   "total": 4000.0,
+   "unit_price": 795.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feckawa%2Frolledoats2kg-2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/eckawa_rolledoats2kg-2",
+   "review_avg": 4.83,
+   "review_count": 6,
+   "point_rate": 1
+  },
+  {
    "code": "pricept_b8645120-001",
    "name": "味源 オートミール 500g 1ケース20個組 送料無料 ロールドオーツ オーツ麦100％",
    "shop": "プリセプト通販事業部 Yahoo!店",
@@ -157,7 +170,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/pricept_b8645120-001",
    "review_avg": 4.88,
    "review_count": 16,
-   "point_rate": 10
+   "point_rate": 1
   },
   {
    "code": "healthy-c_p000347",
@@ -213,7 +226,7 @@
   },
   {
    "code": "okinawangirls_alishan-quick2267",
-   "name": "【ポイント+4％！】 12/25(金)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+   "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
    "shop": "ダイエットラボ",
    "price": 19980,
    "total": 22670.0,
@@ -226,7 +239,7 @@
   },
   {
    "code": "mega-health_alishan-quick2267",
-   "name": "【ポイント+4％！】 12/25(金)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+   "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
    "shop": "メガヘルス",
    "price": 19980,
    "total": 22670.0,
@@ -368,29 +381,16 @@
    "point_rate": 1
   },
   {
-   "code": "rd-lohaco_pw42058",
-   "name": "オートミール 徳用800g 6袋 ケロッグ",
-   "shop": "LOHACO by アスクル",
-   "price": 4840,
+   "code": "tsutsu-uraura_quaker-ro-800-6s",
+   "name": "クエーカー QUAKER ロールドオーツオートミール 800g ×6個",
+   "shop": "にっぽん津々浦々",
+   "price": 4812,
    "total": 4800.0,
-   "unit_price": 1008.3,
-   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/pw42058/",
-   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_pw42058",
-   "review_avg": 4.33,
-   "review_count": 3,
-   "point_rate": 1
-  },
-  {
-   "code": "super-foods-japan_nsotrc006",
-   "name": "お米と炊けるオーツ麦ごはん 4.8kg (800g×6袋) 送料無料 オートミール オーツ麦 燕麦 鉄分 水溶性食物繊維 炊飯用",
-   "shop": "なみさとねっと",
-   "price": 4880,
-   "total": 4800.0,
-   "unit_price": 1016.7,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuper-foods-japan%2Fnsotrc006.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/super-foods-japan_nsotrc006",
+   "unit_price": 1002.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fquaker-ro-800-6s.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_quaker-ro-800-6s",
    "review_avg": 0.0,
-   "review_count": 1,
+   "review_count": 0,
    "point_rate": 1
   }
  ],
@@ -406,6 +406,7 @@
   583.3,
   774.5,
   790.0,
+  795.0,
   810.0,
   850.0,
   873.4,
@@ -423,6 +424,7 @@
   992.5,
   999.8,
   1000.0,
+  1002.5,
   1008.3,
   1016.7,
   1020.0,
@@ -439,7 +441,6 @@
   1096.0,
   1106.5,
   1110.6,
-  1116.7,
   1133.3,
   1137.2,
   1144.8,
@@ -457,15 +458,14 @@
   1205.0,
   1210.6,
   1217.5,
-  1219.2,
   1224.3,
   1230.0,
   1246.7,
   1250.0,
   1263.5,
-  1263.5,
   1270.6,
   1287.5,
+  1290.0,
   1295.0,
   1298.9,
   1308.3,
@@ -528,6 +528,7 @@
   2155.6,
   2190.0,
   2245.0,
+  2326.6,
   2350.0,
   2360.0,
   2700.0,
@@ -538,7 +539,6 @@
   3330.0,
   3540.3,
   3833.3,
-  3996.0,
   4650.0,
   4825.0,
   4950.0,
@@ -561,7 +561,7 @@
    },
    {
     "code": "okinawangirls_alishan-quick2267",
-    "name": "【ポイント+4％！】 12/25(金)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+    "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
     "shop": "ダイエットラボ",
     "price": 19980,
     "total": 22670.0,
@@ -574,7 +574,7 @@
    },
    {
     "code": "mega-health_alishan-quick2267",
-    "name": "【ポイント+4％！】 12/25(金)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+    "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
     "shop": "メガヘルス",
     "price": 19980,
     "total": 22670.0,
@@ -639,7 +639,7 @@
    },
    {
     "code": "fuchigami_oatx5",
-    "name": "ロールドオーツ オートミール 4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×5袋",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×5袋",
     "shop": "こめたつ",
     "price": 4080,
     "total": 4000.0,
@@ -648,7 +648,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oatx5",
     "review_avg": 4.83,
     "review_count": 215,
-    "point_rate": 1
+    "point_rate": 15
    },
    {
     "code": "vape-land_jj221021-3500",
@@ -691,7 +691,7 @@
    },
    {
     "code": "fuchigami_oatx3",
-    "name": "ロールドオーツ オートミール 2.4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×3袋",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 2.4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×3袋",
     "shop": "こめたつ",
     "price": 2780,
     "total": 2400.0,
@@ -700,7 +700,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oatx3",
     "review_avg": 4.79,
     "review_count": 385,
-    "point_rate": 1
+    "point_rate": 15
    },
    {
     "code": "vape-land_jn210926-1857",
@@ -807,19 +807,6 @@
     "point_rate": 1
    },
    {
-    "code": "esheland_s04-2901-1-s04-2901-12",
-    "name": "12個セット アリサン 有機 クイックオーツ 1kg オーツ麦 オートミール インスタントオーツ シリアル オーガニック 有機 Alishan",
-    "shop": "エシェランド オーガニック",
-    "price": 14630,
-    "total": 12000.0,
-    "unit_price": 1219.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fesheland%2Fs04-2901-1-s04-2901-12.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/esheland_s04-2901-1-s04-2901-12",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "quickfactory-annex_4173",
     "name": "日食 オートミール オーガニックピュア オートミール 330g ×12個 送料無料",
     "shop": "クイックファクトリーアネックス",
@@ -833,14 +820,14 @@
     "point_rate": 1
    },
    {
-    "code": "tsutsu-uraura_teshigawara-or-oat1000-4s",
-    "name": "勅使川原精麦所 有機オートミール 1kg × 4個 有機JAS ／ オーガニック オートミール 有機ロールドオーツ フィンランド 低GI グルテンフリー てしがわら",
-    "shop": "にっぽん津々浦々",
-    "price": 5054,
-    "total": 4000.0,
-    "unit_price": 1263.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fteshigawara-or-oat1000-4s.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_teshigawara-or-oat1000-4s",
+    "code": "esheland_s04-2901-1-s04-2901-6",
+    "name": "6個セット アリサン 有機 クイックオーツ 1kg オーツ麦 オートミール インスタントオーツ シリアル オーガニック 有機 Alishan",
+    "shop": "エシェランド オーガニック",
+    "price": 7740,
+    "total": 6000.0,
+    "unit_price": 1290.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fesheland%2Fs04-2901-1-s04-2901-6.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/esheland_s04-2901-1-s04-2901-6",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -873,7 +860,7 @@
    },
    {
     "code": "fuchigami_oat",
-    "name": "ロールドオーツ オートミール 800g オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 メール便",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 800g オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 メール便",
     "shop": "こめたつ",
     "price": 1080,
     "total": 800.0,
@@ -881,8 +868,8 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuchigami%2Foat.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oat",
     "review_avg": 4.69,
-    "review_count": 977,
-    "point_rate": 1
+    "review_count": 978,
+    "point_rate": 15
    },
    {
     "code": "vape-land_jn210926-658",
@@ -935,6 +922,19 @@
     "review_avg": 5.0,
     "review_count": 4,
     "point_rate": 1
+   },
+   {
+    "code": "tsutsu-uraura_nihonshokuhin-org800-4s",
+    "name": "《送料無料》日本食品製造 日食 オーガニックピュアオートミール 800g × 4個 有機JAS",
+    "shop": "にっぽん津々浦々",
+    "price": 4547,
+    "total": 3200.0,
+    "unit_price": 1420.9,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fnihonshokuhin-org800-4s.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_nihonshokuhin-org800-4s",
+    "review_avg": 5.0,
+    "review_count": 5,
+    "point_rate": 1
    }
   ],
   "rolled": [
@@ -978,6 +978,19 @@
     "point_rate": 1
    },
    {
+    "code": "eckawa_rolledoats2kg-2",
+    "name": "勅使川原オートミール ロールドオーツ 2kg 2個セット 計4kg 賞味期限2027年10月8日",
+    "shop": "ECkawaストア",
+    "price": 3180,
+    "total": 4000.0,
+    "unit_price": 795.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feckawa%2Frolledoats2kg-2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/eckawa_rolledoats2kg-2",
+    "review_avg": 4.83,
+    "review_count": 6,
+    "point_rate": 1
+   },
+   {
     "code": "pricept_b8645120-001",
     "name": "味源 オートミール 500g 1ケース20個組 送料無料 ロールドオーツ オーツ麦100％",
     "shop": "プリセプト通販事業部 Yahoo!店",
@@ -988,7 +1001,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/pricept_b8645120-001",
     "review_avg": 4.88,
     "review_count": 16,
-    "point_rate": 10
+    "point_rate": 1
    },
    {
     "code": "itemp-yh_ico4085y",
@@ -1043,8 +1056,21 @@
     "point_rate": 1
    },
    {
+    "code": "tsutsu-uraura_quaker-ro-800-6s",
+    "name": "クエーカー QUAKER ロールドオーツオートミール 800g ×6個",
+    "shop": "にっぽん津々浦々",
+    "price": 4812,
+    "total": 4800.0,
+    "unit_price": 1002.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fquaker-ro-800-6s.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_quaker-ro-800-6s",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "fuchigami_oatx5",
-    "name": "ロールドオーツ オートミール 4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×5袋",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×5袋",
     "shop": "こめたつ",
     "price": 4080,
     "total": 4000.0,
@@ -1053,7 +1079,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oatx5",
     "review_avg": 4.83,
     "review_count": 215,
-    "point_rate": 1
+    "point_rate": 15
    },
    {
     "code": "garden-square_gs-9556174813683-3",
@@ -1095,19 +1121,6 @@
     "point_rate": 1
    },
    {
-    "code": "lwhana_248061-3ko",
-    "name": "ロールドオーツ オートミール 2.4kg(800g×3袋) 計量スプーン レシピ付き 無添加 食物繊維 オーツ麦 ダイエット 置き換え 訳あり 雑穀 送料無料 シリアル 腸活",
-    "shop": "酒本舗はな",
-    "price": 2680,
-    "total": 2400.0,
-    "unit_price": 1116.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flwhana%2F248061-3ko.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/lwhana_248061-3ko",
-    "review_avg": 4.0,
-    "review_count": 3,
-    "point_rate": 1
-   },
-   {
     "code": "garden-square_gs-9556174813683-2",
     "name": "クエーカー オールドファッション オートミール 1.2kg×2個セット QUAKER ロールドオーツ オーツ麦 食物繊維 米化 大容量 送料無料",
     "shop": "ガーデンスクエア",
@@ -1122,7 +1135,7 @@
    },
    {
     "code": "fuchigami_oatx3",
-    "name": "ロールドオーツ オートミール 2.4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×3袋",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 2.4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×3袋",
     "shop": "こめたつ",
     "price": 2780,
     "total": 2400.0,
@@ -1131,7 +1144,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oatx3",
     "review_avg": 4.79,
     "review_count": 385,
-    "point_rate": 1
+    "point_rate": 15
    },
    {
     "code": "sasaokaya_alishan-oatmeal-04",
@@ -1186,19 +1199,6 @@
     "point_rate": 1
    },
    {
-    "code": "tsutsu-uraura_teshigawara-or-oat1000-4s",
-    "name": "勅使川原精麦所 有機オートミール 1kg × 4個 有機JAS ／ オーガニック オートミール 有機ロールドオーツ フィンランド 低GI グルテンフリー てしがわら",
-    "shop": "にっぽん津々浦々",
-    "price": 5054,
-    "total": 4000.0,
-    "unit_price": 1263.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fteshigawara-or-oat1000-4s.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_teshigawara-or-oat1000-4s",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "taiyou-megumi-kobo01_tmoom480-44412",
     "name": "太平洋 オートミール 有機 オーガニック ロールド 480g オーツ麦 米化 ダイエット 小分け ポイント消費",
     "shop": "太陽の恵み工房",
@@ -1213,7 +1213,7 @@
    },
    {
     "code": "fuchigami_oat",
-    "name": "ロールドオーツ オートミール 800g オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 メール便",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 800g オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 メール便",
     "shop": "こめたつ",
     "price": 1080,
     "total": 800.0,
@@ -1221,8 +1221,8 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuchigami%2Foat.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oat",
     "review_avg": 4.69,
-    "review_count": 977,
-    "point_rate": 1
+    "review_count": 978,
+    "point_rate": 15
    },
    {
     "code": "lwhana_248061",
@@ -1354,7 +1354,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_953783-12",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "cellar_953783-12",
@@ -1380,7 +1380,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/sakeichi_953783-12",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "healthy-c_p000347",
@@ -1410,7 +1410,7 @@
    },
    {
     "code": "okinawangirls_alishan-quick2267",
-    "name": "【ポイント+4％！】 12/25(金)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+    "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
     "shop": "ダイエットラボ",
     "price": 19980,
     "total": 22670.0,
@@ -1423,7 +1423,7 @@
    },
    {
     "code": "mega-health_alishan-quick2267",
-    "name": "【ポイント+4％！】 12/25(金)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+    "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
     "shop": "メガヘルス",
     "price": 19980,
     "total": 22670.0,
@@ -1500,19 +1500,6 @@
     "point_rate": 1
    },
    {
-    "code": "esheland_s04-2901-1-s04-2901-12",
-    "name": "12個セット アリサン 有機 クイックオーツ 1kg オーツ麦 オートミール インスタントオーツ シリアル オーガニック 有機 Alishan",
-    "shop": "エシェランド オーガニック",
-    "price": 14630,
-    "total": 12000.0,
-    "unit_price": 1219.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fesheland%2Fs04-2901-1-s04-2901-12.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/esheland_s04-2901-1-s04-2901-12",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "hl-labo_free-d976",
     "name": "オートミール 1kg×2個 クイックオーツ 無添加 インスタント シリアル オーツ麦 安い",
     "shop": "自然健康社 公式 ヤフーショッピング店",
@@ -1523,6 +1510,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/hl-labo_free-d976",
     "review_avg": 5.0,
     "review_count": 12,
+    "point_rate": 1
+   },
+   {
+    "code": "esheland_s04-2901-1-s04-2901-6",
+    "name": "6個セット アリサン 有機 クイックオーツ 1kg オーツ麦 オートミール インスタントオーツ シリアル オーガニック 有機 Alishan",
+    "shop": "エシェランド オーガニック",
+    "price": 7740,
+    "total": 6000.0,
+    "unit_price": 1290.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fesheland%2Fs04-2901-1-s04-2901-6.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/esheland_s04-2901-1-s04-2901-6",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1627,7 +1627,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itempost_1-nuthyougo847-205",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "itempost_1-nuthyougo847-204",
@@ -1640,7 +1640,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itempost_1-nuthyougo847-204",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "esheland_s04-2901-1-s04-2901-1",
@@ -1679,7 +1679,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itempost_1-nuthyougo847-203",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "keyroom_keyroom-10000802",
@@ -1711,7 +1711,7 @@
   "popular": [
    {
     "code": "fuchigami_oat",
-    "name": "ロールドオーツ オートミール 800g オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 メール便",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 800g オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 メール便",
     "shop": "こめたつ",
     "price": 1080,
     "total": 800.0,
@@ -1719,8 +1719,8 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuchigami%2Foat.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oat",
     "review_avg": 4.69,
-    "review_count": 977,
-    "point_rate": 1
+    "review_count": 978,
+    "point_rate": 15
    },
    {
     "code": "bokunotamatebakoya_h11000894",
@@ -1737,7 +1737,7 @@
    },
    {
     "code": "fuchigami_oatx3",
-    "name": "ロールドオーツ オートミール 2.4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×3袋",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 2.4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×3袋",
     "shop": "こめたつ",
     "price": 2780,
     "total": 2400.0,
@@ -1746,7 +1746,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oatx3",
     "review_avg": 4.79,
     "review_count": 385,
-    "point_rate": 1
+    "point_rate": 15
    },
    {
     "code": "kfvfruit_o-ganikku-o-tu1kg",
@@ -1776,7 +1776,7 @@
    },
    {
     "code": "fuchigami_oatx5",
-    "name": "ロールドオーツ オートミール 4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×5袋",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×5袋",
     "shop": "こめたつ",
     "price": 4080,
     "total": 4000.0,
@@ -1785,7 +1785,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oatx5",
     "review_avg": 4.83,
     "review_count": 215,
-    "point_rate": 1
+    "point_rate": 15
    },
    {
     "code": "m-h-s_oat-meal",
@@ -1835,8 +1835,8 @@
     "unit_price": 1600.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuper-foods-japan%2Fnsotrc001.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/super-foods-japan_nsotrc001",
-    "review_avg": 4.67,
-    "review_count": 63,
+    "review_avg": 4.69,
+    "review_count": 62,
     "point_rate": 1
    },
    {
@@ -2019,7 +2019,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/pricept_b8645120-001",
     "review_avg": 4.88,
     "review_count": 16,
-    "point_rate": 10
+    "point_rate": 1
    },
    {
     "code": "maedaya_muesligoro-1",
@@ -2116,7 +2116,7 @@
    },
    {
     "code": "fuchigami_oatx5",
-    "name": "ロールドオーツ オートミール 4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×5袋",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×5袋",
     "shop": "こめたつ",
     "price": 4080,
     "total": 4000.0,
@@ -2125,7 +2125,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oatx5",
     "review_avg": 4.83,
     "review_count": 215,
-    "point_rate": 1
+    "point_rate": 15
    },
    {
     "code": "healthy-c_p000337",
@@ -2142,7 +2142,7 @@
    },
    {
     "code": "fuchigami_oatx3",
-    "name": "ロールドオーツ オートミール 2.4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×3袋",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 2.4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×3袋",
     "shop": "こめたつ",
     "price": 2780,
     "total": 2400.0,
@@ -2151,7 +2151,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oatx3",
     "review_avg": 4.79,
     "review_count": 385,
-    "point_rate": 1
+    "point_rate": 15
    },
    {
     "code": "bokunotamatebakoya_h11000894",
@@ -2168,7 +2168,7 @@
    },
    {
     "code": "fuchigami_oat",
-    "name": "ロールドオーツ オートミール 800g オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 メール便",
+    "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 800g オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 メール便",
     "shop": "こめたつ",
     "price": 1080,
     "total": 800.0,
@@ -2176,8 +2176,8 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuchigami%2Foat.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oat",
     "review_avg": 4.69,
-    "review_count": 977,
-    "point_rate": 1
+    "review_count": 978,
+    "point_rate": 15
    },
    {
     "code": "lwhana_248061",
@@ -2240,8 +2240,8 @@
     "unit_price": 1600.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuper-foods-japan%2Fnsotrc001.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/super-foods-japan_nsotrc001",
-    "review_avg": 4.67,
-    "review_count": 63,
+    "review_avg": 4.69,
+    "review_count": 62,
     "point_rate": 1
    },
    {
