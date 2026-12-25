@@ -34,6 +34,88 @@
      "likes": 0
     }
    }
+  },
+  "tiktok": {
+   "posts": {
+    "2026-12-24": {
+     "averageTimeWatched": 2.84,
+     "category": "sparkling",
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "quiz",
+     "reach": 0,
+     "reactions": 0,
+     "shares": 0,
+     "totalTimeWatched": 0.47,
+     "views": 4
+    },
+    "2026-12-24-redo": {
+     "averageTimeWatched": 0,
+     "category": "sparkling",
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "quiz",
+     "reach": 0,
+     "reactions": 0,
+     "shares": 0,
+     "totalTimeWatched": 0,
+     "views": 0
+    }
+   }
+  },
+  "x": {
+   "posts": {
+    "2026-12-22": {
+     "category": "sparkling",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 1.47,
+     "format": null,
+     "impressions": 68,
+     "reactions": 1,
+     "reposts": 0
+    },
+    "2026-12-23": {
+     "category": "coffee",
+     "clicks": 1,
+     "comments": 0,
+     "engagementRate": 14.29,
+     "format": "【PR】1,990円と3,877円。",
+     "impressions": 21,
+     "reactions": 1,
+     "reposts": 0
+    },
+    "2026-12-24": {
+     "category": "rice",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 7.14,
+     "format": "お米、1kgあたりで安いのはどっち？｜PR",
+     "impressions": 14,
+     "reactions": 1,
+     "reposts": 0
+    },
+    "2026-12-25": {
+     "category": "pasta",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "パスタの1kgあたり、安い順。｜PR",
+     "impressions": 0,
+     "reactions": 0,
+     "reposts": 0
+    },
+    "2026-12-25-noon": {
+     "category": "detergent",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "洗濯洗剤、いくらなら安い？｜PR",
+     "impressions": 0,
+     "reactions": 0,
+     "reposts": 0
+    }
+   }
   }
  }
 }
