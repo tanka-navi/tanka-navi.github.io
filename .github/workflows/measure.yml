@@ -25,7 +25,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: python scripts/measure.py ${{ github.event_name == 'workflow_dispatch' && '--schema' || '' }}
+        run: python scripts/measure.py
       - name: 記録をコミット
         run: |
           git config user.name "github-actions[bot]"

@@ -53,3 +53,13 @@ def test_different_kinds_are_not_compared():
     data = {"all_unit_prices": [100, 200, 300, 400, 500], "items": [it("トマトジュース", 2000, 12000), it("野菜ジュース", 1900, 5000)], "sub": {}}
     assert quiz(data, DAY) and quiz(data, DAY, ["トマト", "野菜"]) is None
     assert wakeari({"name": "国産むね肉 不揃い"}) and not wakeari({"name": "国産むね肉"})
+
+
+@pytest.mark.parametrize("cat", CATS, ids=lambda c: c["slug"])
+def test_every_reel_ends_with_like_and_follow(cat):
+    data = json.loads((ROOT / f"data/items/{cat['slug']}.json").read_text(encoding="utf-8"))
+    for r in (reel.make_script(cat, data), reel.make_quiz(cat, data, DAY), reel.make_chart(cat, data)):
+        if r:
+            assert r["lines"][-1]["scene"] == "cta" and "フォローしてね" in r["lines"][-1]["say"]
+            for sns in ("instagram", "tiktok"):
+                assert "いいねとフォロー" in reel.make_caption({**r, "day": "x"}, sns)

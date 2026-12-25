@@ -35,6 +35,11 @@ READING = {"お米": "おこめ", "コーヒー豆・粉": "コーヒー", "鶏�
 SPOKEN = {"weight": "いちキロ", "volume": "いちリットル"}
 
 
+# 最後の呼びかけ（運営者の指示、D43）。どの型でも同じ
+ENDING = ("cta", "これからも最安値を追求していくのだ。いいねと、フォローしてね！", "")
+ASK = "これからも最安値を追求していきます。参考になったら、いいねとフォローをお願いします。\n\n"
+
+
 def make_script(cat: dict, data: dict) -> dict | None:
     """台本と画面に出す数値。比較にならない日は None（作らない）。"""
     items, prices = data.get("items") or [], data.get("all_unit_prices") or []
@@ -63,7 +68,7 @@ def make_script(cat: dict, data: dict) -> dict | None:
         ("r2", f"2位、{top[1]['price']}円。", f"2位は {top[1]['price']:,}円{nl(top[1])}"),
         ("r1", f"いちばん安かったのは、{'訳あり品で、' if top[0]['note'] else ''}{top[0]['price']}円！", f"いちばん安かったのは {top[0]['price']:,}円{nl(top[0])}"),
         ("bar", f"真ん中の値段より、{off}パーセント安い計算なのだ。", f"真ん中の値段 {med:,}円より\n{off}%安い計算です"),
-        ("cta", "ほかの商品は、単価ナビに、のせているのだ。", ""),
+        ENDING,
     ]
     return {"category": cat["slug"], "name": name, "unit": unit, "per": per, "count": n, "median": med, "off": off,
             "top": top, "date": f"{updated.month}月{updated.day}日", "credit": CREDIT,
@@ -94,7 +99,7 @@ def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
         ("think", f"値札なら、{kana[ng]}。でも、{say}だと、どっち？", f"値札だけ見ると{ng}を選びそう\n{per}で安いのはどっち？"),
         ("ans", f"正解は、{kana[ok]}！{say}、{side[ok]['price']}円なのだ。", f"正解は{ok}！\n{per}{side[ok]['price']:,}円"),
         ("tip", "値段わる容量。これで比べられるのだ。", "買う前に「値段÷容量」\nこれだけで比べられます"),
-        ("cta", "少しずつ派？まとめ買い派？コメントで教えてなのだ。", ""),
+        ENDING,
     ]
     return {**base, "format": "quiz", "side": side, "answer": ok, "tag": ng,
             "lines": [{"scene": s, "say": a, "sub": b} for s, a, b in lines]}
@@ -114,6 +119,7 @@ def make_chart(cat: dict, data: dict) -> dict | None:
         ("sheet", f"{READING.get(name, name)}、いくらなら安い？{_spoken_size(rows[0]['total'])}で、{rows[0]['low']}円。"
                   f"{_spoken_size(rows[1]['total'])}で、{rows[1]['low']}円が目安なのだ。", ""),
         ("save", "保存して、買う前に見てほしいのだ。", ""),
+        ENDING,
     ]
     return {**base, "format": "chart", "rows": rows, "low": round(low), "median": round(mid),
             "lines": [{"scene": s, "say": a, "sub": b} for s, a, b in lines]}
@@ -159,7 +165,7 @@ def make_quiz_caption(r: dict, sns: str) -> str:
         f"値札が安いのは{ng}、{r['per']}で安いのは{ok}でした。\nA {s['A']['price']:,}円/{u}、B {s['B']['price']:,}円/{u}（{r['date']}時点）\n\n"
         "買う前に「値段÷容量」。覚えておくと、お店でもそのまま使えます。あとで見返せるように保存しておくと便利です。\n\n"
         "少しずつ買う派ですか？まとめ買い派ですか？コメントで教えてください。\n\n"
-        f"{WHERE[sns]}\n"
+        f"{ASK}{WHERE[sns]}\n"
         "Yahoo!ショッピングの送料無料商品で計算しています。価格は変わるので、購入前に販売ページで確認してください。\n"
         "\n"
         f"音声：{r['credit']}\n\n#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #節約"
@@ -174,7 +180,7 @@ def make_chart_caption(r: dict, sns: str) -> str:
         f"「安い」は、送料無料の{r['count']}商品を安い順に並べて、前から4分の1に入る値段です。"
         f"{r['per']}{r['low']:,}円、真ん中は{r['median']:,}円として量をかけました（{r['date']}時点・Yahoo!ショッピング）。\n\n"
         "保存しておくと、買う前に見返せます。\n\n"
-        f"{WHERE[sns]}\n価格は変わるので、購入前に販売ページで確認してください。\n\n"
+        f"{ASK}{WHERE[sns]}\n価格は変わるので、購入前に販売ページで確認してください。\n\n"
         f"音声：{r['credit']}\n\n#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #節約"
     )
 
@@ -190,7 +196,7 @@ def make_caption(r: dict, sns: str = "instagram") -> str:
         f"{tag}、1{u}いくらで買ってる？\n\n"
         f"Yahoo!ショッピングの送料無料の{r['count']}商品を{r['per']}の値段で比べると、{r['date']}時点の最安は"
         f"{top['price']:,}円/{u}（{top['total']}・{top['pay']:,}円）{top['note']}。真ん中の値段（中央値）{r['median']:,}円/{u}より{r['off']}%安い計算です。\n\n"
-        f"{WHERE[sns]}\n"
+        f"{ASK}{WHERE[sns]}\n"
         "価格は変わるので、購入前に販売ページで確認してください。\n"
         "\n"
         f"音声：{r['credit']}\n\n"

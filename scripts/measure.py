@@ -52,28 +52,37 @@ def instagram() -> dict:
     return out
 
 
-def buffer_schema() -> None:
-    """Buffer が投稿の反応を返せるかを調べる（項目名だけを表示する）。"""
-    d = x_publish._gql('{ __type(name: "Post") { fields { name type { name kind ofType { name kind } } } } }')
-    m = next(f["type"] for f in d["__type"]["fields"] if f["name"] == "metrics")
-    names = {t["name"] for t in (m, m.get("ofType") or {}) if t.get("name")} | {"PostMetric", "PostMetrics"}
-    print("measure: metrics の型", json.dumps(m))
-    for n in sorted(names):
-        t = x_publish._gql(f'{{ __type(name: "{n}") {{ name kind fields {{ name type {{ name kind ofType {{ name }} }} }} }} }}')["__type"]
-        if t:
-            print("measure:", json.dumps(t))
+def buffer_posts(name: str) -> dict:
+    """Buffer が持っている投稿ごとの反応。まだ集計されていない投稿は載せない。"""
+    out = {}
+    for key, p in _posted(name).items():
+        if not p.get("buffer_post_id"):
+            continue
+        try:
+            post = x_publish._gql("query($id: PostId!) { post(input: { id: $id }) { metrics { type value } metricsUpdatedAt } }",
+                                  {"id": p["buffer_post_id"]})["post"]
+        except RuntimeError as e:
+            print(f"::warning::{name} {key} を取得できません: {str(e)[:160]}")
+            continue
+        if post.get("metrics"):
+            out[key] = {"category": p.get("category"), "format": p.get("format"),
+                        **{m["type"]: m["value"] for m in post["metrics"]}}
+        else:
+            print(f"measure: {name} {key} はまだ数字がありません")
+    return {"posts": out} if out else {}
 
 
 def main() -> int:
     day = dt.datetime.now(JST).date().isoformat()
     log = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
-    if "--schema" in sys.argv:
-        buffer_schema()
-    ig = instagram()
-    if ig:
-        log[day] = {**log.get(day, {}), "instagram": ig}
+    row = {"instagram": instagram()}
+    if os.environ.get("BUFFER_API_KEY"):
+        row |= {n: buffer_posts(n) for n in ("tiktok", "x")}
+    row = {k: v for k, v in row.items() if v}
+    if row:
+        log[day] = {**log.get(day, {}), **row}
         OUT.write_text(json.dumps(log, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
-        print(json.dumps(ig, ensure_ascii=False, indent=1))
+        print(json.dumps(row, ensure_ascii=False, indent=1))
     return 0
 
 
