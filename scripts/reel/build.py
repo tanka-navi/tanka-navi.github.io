@@ -139,17 +139,41 @@ def pick_format(day: dt.date) -> str:
     return FORMATS[(reel_index(day) or 0) % 3]
 
 
+SEASON_START = dt.date(2026, 12, 26)
+SEASONS = json.loads((ROOT / "config/seasons.json").read_text(encoding="utf-8"))["seasons"]
+
+
+def season_of(day: dt.date) -> dict | None:
+    """その日の時期。12-26〜01-03 のように年をまたぐものもある。"""
+    d = day.strftime("%m-%d")
+    for s in SEASONS:
+        a, b = s["from"], s["to"]
+        if (a <= d <= b) if a <= b else (d >= a or d <= b):
+            return s
+    return None
+
+
 def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
-    """カテゴリは順番に回し、同じ日の画像投稿や、直近5回の動画と重なるときは次に送る。"""
+    """時期に合う商品を優先し、なければ順番に回す。直近5回と同じ商品、直近12回と同じ「商品×型」は出さない。"""
     k = reel_index(day)
     if k is None:
         return None
     usable = [c for c in cats if not c.get("mixed")]
     keep = min(5, len(usable) - 2)
     done: list[str] = []
+    pairs = [("rice", "ranking")]  # 12/22 の1本目
     for n in range(k + 1):  # 直近が何だったかは、最初の回から順にたどって求める
+        date = REEL_START + dt.timedelta(days=n)
+        if date >= SEASON_START:
+            rest = [usable[(n + i) % len(usable)]["slug"] for i in range(len(usable))]
+            wish = [s for s in (season_of(date) or {}).get("slugs", []) if s in rest] + rest
+            done.append(next((s for s in wish if s not in done[-keep:] and (s, pick_format(date)) not in pairs[-12:]),
+                             next(s for s in rest if s not in done[-keep:])))
+            pairs.append((done[-1], pick_format(date)))
+            continue
         avoid = {*done[-keep:], pick_category(cats, REEL_START + dt.timedelta(days=n))["slug"]}
         done.append(next(c["slug"] for i in range(len(usable)) if (c := usable[(n + i) % len(usable)])["slug"] not in avoid))
+        pairs.append((done[-1], pick_format(date)))
     return next(c for c in usable if c["slug"] == done[-1])
 
 
@@ -186,6 +210,14 @@ def make_chart_caption(r: dict, sns: str) -> str:
 
 
 def make_caption(r: dict, sns: str = "instagram") -> str:
+    text = _caption(r, sns)
+    if not r.get("season"):
+        return text
+    first, _, rest = text.partition("\n")
+    return f"{first}\n\n{r['season']}、値段の目安をまとめました。\n{rest}"
+
+
+def _caption(r: dict, sns: str) -> str:
     if r.get("format") == "chart":
         return make_chart_caption(r, sns)
     if r.get("format") == "quiz":
@@ -213,7 +245,7 @@ def publish(work: Path) -> int:
     base = os.environ["SITE_URL"].rstrip("/")  # 空だと動画のURLが壊れるので必須にする
     if not base.startswith("https://"):
         raise SystemExit("reel: SITE_URL が正しくありません")
-    meta = {"date": r["day"], "category": r["category"], "format": r.get("format", "ranking"), "caption": make_caption(r), "caption_tiktok": make_caption(r, "tiktok"),
+    meta = {"date": r["day"], "category": r["category"], "format": r.get("format", "ranking"), "season": r.get("season", ""), "caption": make_caption(r), "caption_tiktok": make_caption(r, "tiktok"),
             "video": f"{base}/ig/{r['day']}/reel.mp4"}
     (OUT / "ig/reel.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"reel: {r['day']} {r['category']} を公開用に置きました")
@@ -260,6 +292,8 @@ def main() -> int:
     from voicevox_core.blocking import Onnxruntime, OpenJtalk, Synthesizer, VoiceModelFile
 
     reel["day"] = day.isoformat()
+    s = season_of(day)
+    reel["season"] = s["label"] if s and slug in s["slugs"] else ""
     out.mkdir(parents=True, exist_ok=True)
     vv = Path(os.environ["VV_DIR"])
     ort = Onnxruntime.load_once(filename=str(next(vv.glob("ort/**/libvoicevox_onnxruntime.so*"))))

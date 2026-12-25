@@ -30,7 +30,7 @@ async function verify(page) {
       render(t);
       const alpha = (el) => { let a = 1; for (; el; el = el.parentElement) { const c = getComputedStyle(el); a *= c.display === 'none' || c.visibility === 'hidden' ? 0 : +c.opacity; } return a; };
       const out = [];
-      for (const sel of [...sels, '.pr']) {
+      for (const sel of [...sels, '.pr', ...(R.season ? ['#sea'] : [])]) {
         const els = [...document.querySelectorAll(sel)];
         if (!els.length) out.push(`${scene}: ${sel} がない`);
         for (const el of els) {

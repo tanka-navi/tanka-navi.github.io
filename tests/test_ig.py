@@ -59,7 +59,7 @@ def test_reel_script_uses_only_real_numbers():
     picks = [(d, reel.pick_reel_category(cats, d)) for d in days]
     assert {d.weekday() for d, c in picks if c} == set(range(7))
     assert {c["slug"] for _, c in picks if c} == {"rice", "water", "sparkling", "pasta", "coffee"}
-    assert all(c["slug"] != reel.pick_category(cats, d)["slug"] for d, c in picks if c)
+    assert all(c["slug"] != reel.pick_category(cats, d)["slug"] for d, c in picks if c and d < reel.SEASON_START)  # 画像投稿は12/25で停止（D38）
     qdata = {**data, "items": [{**items[0], "total": 20000, "price": 4000, "name": "米 20kg"}, *items[1:]],
              "sub": {"s": [{"unit_price": 400, "total": 5000, "price": 2000, "shop": "店", "name": "米 5kg"}]}}
     for i in (0, 1):  # A と B は日ごとに入れ替わり、答えは必ず単価の安いほう

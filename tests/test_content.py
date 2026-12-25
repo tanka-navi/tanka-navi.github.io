@@ -63,3 +63,19 @@ def test_every_reel_ends_with_like_and_follow(cat):
             assert r["lines"][-1]["scene"] == "cta" and "フォローしてね" in r["lines"][-1]["say"]
             for sns in ("instagram", "tiktok"):
                 assert "いいねとフォロー" in reel.make_caption({**r, "day": "x"}, sns)
+
+
+def test_seasonal_products_come_first_without_repeats():
+    all_cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
+    slugs = {c["slug"] for c in CATS}
+    assert all(set(s["slugs"]) <= slugs for s in reel.SEASONS)
+    assert reel.season_of(dt.date(2027, 1, 3))["label"] == reel.season_of(dt.date(2026, 12, 26))["label"] and reel.season_of(dt.date(2027, 5, 10)) is None
+    days = [dt.date(2026, 12, 26) + dt.timedelta(days=i) for i in range(370)]
+    picks = [(reel.pick_reel_category(all_cats, d)["slug"], reel.pick_format(d)) for d in days[:60]]
+    assert [p[0] for p in picks[:3]] == ["water", "rice", "detergent"]
+    for i, p in enumerate(picks):
+        assert p not in picks[max(0, i - 12):i] and p[0] not in [q[0] for q in picks[max(0, i - 5):i]]
+    data = json.loads((ROOT / "data/items/water.json").read_text(encoding="utf-8"))
+    r = {**reel.make_script(next(c for c in CATS if c["slug"] == "water"), data), "season": "年末年始の買い出しに"}
+    text = reel.make_caption(r)
+    assert "｜PR" in text.split("\n")[0] and "年末年始の買い出しに" in text

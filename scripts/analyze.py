@@ -23,12 +23,12 @@ def latest(log: dict, name: str) -> dict:
     return out
 
 
-def groups(posts: dict, today: str) -> dict[str, list[dict]]:
+def groups(posts: dict, today: str, by=lambda r: FORMATS.get(r.get("format"), r.get("format") or "その他")) -> dict[str, list[dict]]:
     limit = (dt.date.fromisoformat(today) - dt.timedelta(days=AGE)).isoformat()
     out: dict[str, list[dict]] = {}
     for key, row in posts.items():
         if key[:10] <= limit and _get(row, VIEW) is not None:
-            out.setdefault(FORMATS.get(row.get("format"), row.get("format") or "その他"), []).append(row)
+            out.setdefault(by(row), []).append(row)
     return out
 
 
@@ -70,4 +70,7 @@ def report(log: dict) -> str:
                            f"{num(sum(_get(r, LIKE) or 0 for r in rows))} | {num(sum(saves) if saves else None)} |")
             out.append("")
         out.append("判断: " + verdict(g))
+        if any(r.get("season") for r in posts.values()):
+            t = groups(posts, today, lambda r: "時期に合う商品" if r.get("season") else "ほかの商品")
+            out.append("テーマ: " + "、".join(f"{k} {len(v)}本・真ん中 {num(statistics.median(_get(r, VIEW) for r in v))}回" for k, v in t.items()) + "。" + verdict(t))
     return "\n".join(out) + "\n"

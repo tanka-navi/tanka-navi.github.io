@@ -6,6 +6,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:va
 /* Instagramの操作ボタンが重なる上220px・下400px・右110pxには大事なものを置かない */
 .n{font-family:Num;font-weight:800;line-height:.9;font-variant-numeric:tabular-nums}
 .head{position:absolute;inset:0 0 auto;height:320px;z-index:2;color:var(--ink);padding:226px 90px 0;display:flex;justify-content:space-between;align-items:flex-start;font-size:48px;line-height:60px}
+#sea{font-size:38px;background:var(--red);color:#fff;padding:0 22px;white-space:nowrap}#sea:empty{display:none}
 .head .pr{font-size:38px;font-weight:400;margin-right:30px}
 .scene{position:absolute;left:0;right:0;top:320px;height:920px;opacity:0}
 .sub{position:absolute;left:90px;right:90px;top:1262px;height:180px;display:flex;align-items:center;justify-content:center;text-align:center;white-space:pre-line;font-size:54px;line-height:1.4}
@@ -81,7 +82,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:va
 <div class="scene" id="vt"><div class="fx">値段 ÷ 容量</div><div class="ex" id="ve"></div></div>
 <div class="scene" id="vh"><div class="chip" id="vn"></div><h1>値札が安いほうが<br><em>実は高い</em>かも？</h1><div class="tags" id="vtags"></div></div>
 <div class="scene" id="sh"><div class="chip" id="sn"></div><h1>いくらなら安い？</h1><table><thead><tr><th>量</th><th>これ以下は安い</th><th>真ん中</th></tr></thead><tbody id="sb"></tbody></table><p id="sp"></p><div id="sv">保存して、買う前に見る</div><small id="ss"></small></div>
-<div class="head" id="head"><span>単価ナビ</span><span class="pr">PR</span></div>
+<div class="head" id="head"><span>単価ナビ</span><span id="sea"></span><span class="pr">PR</span></div>
 <div class="sub" id="sub"></div><div class="foot" id="foot"></div>
 <script>
 const $=i=>document.getElementById(i),c01=x=>Math.max(0,Math.min(1,x)),out=x=>1-Math.pow(1-c01(x),4);
@@ -99,7 +100,7 @@ function init(r){R=r;document.body.className=r.category+(Math.max(...r.top.map(x
   d.innerHTML=`<span class="r">${medal(i+1)}</span><span class="m">${x.total}で${yen(x.pay)}円<small></small></span><span class="slot"><span class="n" id="p${i+1}"></span>円</span>`;d.querySelector('small').textContent=x.shop;$('rows').append(d)});
  const w=900;$('fm').style.width=w+'px';$('fl').style.width=w*r.top[0].price/r.median+'px';
  $('off').innerHTML=`<span class="n">${r.off}</span>%安い`;
- $('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品で計算<br>音声：${r.credit}`;
+ $('sea').textContent=r.season||'';$('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品で計算<br>音声：${r.credit}`;
  $('fs').innerHTML=`単価ナビが比べた送料無料の商品の中での値段です。<br>${r.date}時点。購入前に販売ページで確認してください。<br>音声：${r.credit}`;
  if(r.format=='quiz')initQuiz(r,nm);
  if(r.format=='chart'){document.body.classList.add('chart');$('sn').textContent=nm;

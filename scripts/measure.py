@@ -45,7 +45,7 @@ def instagram() -> dict:
             continue
         reel = "-reel" in key
         row = {"category": p.get("category"), "format": p.get("format") or ("ranking" if reel else "image"),
-               "likes": m.get("like_count"), "comments": m.get("comments_count")}
+               "likes": m.get("like_count"), "comments": m.get("comments_count"), "season": p.get("season")}
         for name in IG_METRICS if allowed else ():
             if name.startswith("ig_reels") and not reel:
                 continue
@@ -108,7 +108,7 @@ def buffer_posts(name: str) -> dict:
     for k, g in got.items():
         if g.get("metrics"):
             f = todo[k].get("format")
-            posts[k] = {"category": todo[k].get("category"), "format": kind(f) if name == "x" else f,
+            posts[k] = {"category": todo[k].get("category"), "format": kind(f) if name == "x" else f, "season": todo[k].get("season"),
                         **{m["type"]: m["value"] for m in g["metrics"]}}
     return {"posts": posts} if posts else {}
 
