@@ -17,9 +17,9 @@ const html = 'file://' + fileURLToPath(new URL('./template.html', import.meta.ur
 
 // 各場面で、見えるべき文字が本当に見えているかを確かめる。隠れていたら動画を作らず止める（12/24に別の枠が全場面を覆ったまま投稿したため）
 const MUST = {
-  ranking: { hook: ['#ht', '#hu'], count: ['#cn'], r3: ['#p3'], r2: ['#p2', '#p3'], r1: ['#p1', '#p2', '#p3'], bar: ['#vm .n', '#vl .n', '#off'], cta: ['#fw h1', '#fw .ask div', '#fw .end'] },
-  quiz: { hook: ['#vn', '#vh h1', '#vtags .n'], qa: ['#oA .n'], qb: ['#oA .n', '#oB .n'], think: ['#oA .n', '#oB .n'], ans: ['#vw', '#vA .n', '#vB .n'], tip: ['#vt .fx', '#ve .n'], cta: ['#fw h1', '#fw .ask div', '#fw .end'] },
-  chart: { sheet: ['#sn', '#sh h1', '#sb td .n', '#sv'], save: ['#sn', '#sb td .n', '#sv'], cta: ['#sn', '#sb td .n', '#sv'] },
+  ranking: { hook: ['#ht', '#hp', '#hu', '#hq'], count: ['#cn'], r3: ['#p3'], r2: ['#p2', '#p3'], r1: ['#p1', '#p2', '#p3'], bar: ['#vm .n', '#vl .n', '#off'], cta: ['#fw h1', '#fw .ask div', '#fw .end'] },
+  quiz: { hook: ['#vn', '#vh h1', '#vtags u', '#vtags .n'], think: ['#oA .n', '#oB .n'], ans: ['#vw', '#vA .n', '#vB .n'], tip: ['#vt .fx', '#ve .n'], cta: ['#fw h1', '#fw .ask div', '#fw .end'] },
+  chart: { hook: ['#cn1', '#ct', '#cv', '#ch .q'], sheet: ['#sn', '#sh h1', '#sb td .n', '#sv'], save: ['#sn', '#sb td .n', '#sv'], cta: ['#sn', '#sb td .n', '#sv'] },
 };
 async function verify(page) {
   const must = MUST[reel.format || 'ranking'];

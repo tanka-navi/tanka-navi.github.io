@@ -14,8 +14,9 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:va
 .slot{background:#fff;display:inline-flex;align-items:baseline;justify-content:center;gap:12px;overflow:hidden}
 #hook{top:0;height:1920px;background:var(--burst);padding:430px 90px 0}
 #hook .chip{display:inline-block;background:var(--ink);color:#fff;font-size:110px;line-height:1.35;padding:0 44px 10px}
-#hook .big{display:flex;align-items:baseline;margin-top:44px;white-space:nowrap}
-#hook .big .n{font-size:340px;color:var(--red);letter-spacing:-6px}#hook .big b{font-size:104px;margin-left:20px}
+#hook .hp{font-size:76px;line-height:1.2;margin-top:44px}#hook .slot i{font-style:normal;font-size:52px;line-height:1.3;margin-right:20px}
+#hook .big{display:flex;align-items:baseline;margin-top:22px;white-space:nowrap}
+#hook .big .n{font-size:300px;color:var(--red);letter-spacing:-6px}#hook .big b{font-size:104px;margin-left:20px}
 #hook .q{font-size:130px;line-height:1.2;margin-top:20px;white-space:nowrap}
 #hook .slot{margin-top:50px;width:850px;height:270px;align-items:center;font-size:90px;border:10px solid var(--ink)}
 #hook .slot .n{font-size:250px;color:var(--red)}
@@ -46,7 +47,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:va
 #vh .chip{display:inline-block;background:var(--ink);color:#fff;font-size:100px;line-height:1.35;padding:0 40px 10px;white-space:nowrap}
 #vh h1{font-size:108px;line-height:1.28;margin-top:44px;white-space:nowrap}#vh h1 em{font-style:normal;color:var(--red)}
 .tags{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:64px}
-.tag{background:#fff;border:8px solid var(--ink);padding:20px 10px 26px;text-align:center;font-size:44px}.tag b{display:block;font-size:84px;line-height:1.2}.tag .n{font-size:150px}
+.tag{background:#fff;border:8px solid var(--ink);padding:20px 10px 26px;text-align:center;font-size:44px}.tag b{display:block;font-size:84px;line-height:1.2}.tag u{display:block;text-decoration:none;font-size:72px;line-height:1.3}.tag .n{font-size:150px}.tag span,.tag i{white-space:nowrap}.tag{white-space:nowrap}.tags.long .n{font-size:122px}
 #vq{padding:40px 66px 0}#vq h2{font-size:58px;text-align:center;margin-bottom:28px}
 .opt{height:350px;background:#fff;border:8px solid var(--ink);display:grid;grid-template-columns:190px minmax(0,1fr);align-items:center;margin-bottom:26px}
 .opt>b{height:100%;display:flex;align-items:center;justify-content:center;background:var(--ink);color:var(--y);font-size:130px}
@@ -60,6 +61,9 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:va
 .chart .scene,.chart #sub,.chart #foot{display:none}#sh{display:none;top:0;height:1920px;background:var(--cream);padding:330px 110px 0 70px;opacity:1}
 .chart .head{padding-left:70px;padding-right:80px}
 .chart #sh{display:block}
+#ch{display:none}.chart #ch{display:block;top:0;height:1920px;background:var(--burst);padding:430px 90px 0}
+#ch .chip{display:inline-block;background:var(--ink);color:#fff;font-size:100px;line-height:1.35;padding:0 40px 10px;white-space:nowrap}#ch p{font-size:120px;line-height:1.2;margin-top:60px}
+#ch .pr2{font-size:110px;white-space:nowrap}#ch .pr2 .n{font-size:350px;color:var(--red);letter-spacing:-6px}#ch .q{font-size:140px;line-height:1.2;margin-top:44px;white-space:nowrap}
 #sh .chip{display:inline-block;background:var(--ink);color:#fff;font-size:76px;line-height:1.35;padding:0 34px 8px}
 #sh h1{font-size:112px;line-height:1.25;margin:18px 0 34px;white-space:nowrap}
 #sh table{width:100%;border-collapse:collapse;background:#fff;border:6px solid var(--ink)}
@@ -75,13 +79,14 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:va
 <div class="scene" id="rank"><h2 id="rh"></h2><div id="rows"></div></div>
 <div class="scene" id="bar"><div class="b"><p>真ん中の値段（中央値）</p><div class="t"><div class="f" id="fm"></div><div class="v" id="vm"></div></div></div>
 <div class="b lo"><p>いちばん安い値段</p><div class="t"><div class="f" id="fl"></div><div class="v" id="vl"></div></div></div><div style="text-align:center"><div class="off" id="off"></div></div></div>
-<div class="scene" id="hook"><div class="chip" id="ht"></div><div class="big"><span class="n" id="hu"></span><b>いくらで</b></div><div class="q">買ってる？</div><div class="slot"><span class="n" id="hq">?</span>円</div></div>
+<div class="scene" id="hook"><div class="chip" id="ht"></div><p class="hp" id="hp"></p><div class="big"><span class="n" id="hu"></span><b>円で</b></div><div class="q">買ってない？</div><div class="slot"><i>いちばん<br>安いのは</i><span class="n" id="hq">?</span>円</div></div>
 <div class="scene" id="fw"><p>これからも</p><h1>最安値を追求</h1><p>していきます</p><div class="ask"><div><svg viewBox="-4 -4 108 100"><path d="M50 88 C18 62 5 46 5 27 A23 23 0 0 1 50 18 A23 23 0 0 1 95 27 C95 46 82 62 50 88 Z" fill="#d3311c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>いいね</div><div><svg viewBox="-4 -4 108 100"><path d="M39 6 H61 V35 H90 V57 H61 V86 H39 V57 H10 V35 H39 Z" fill="#ffd23f" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>フォロー</div></div><p class="end">してね！</p><small id="fs"></small></div>
 <div class="scene" id="vq"><h2 id="vqh"></h2><div class="opt" id="oA"></div><div class="opt" id="oB"></div><div id="timer"><i id="ti"></i></div></div>
 <div class="scene" id="va"><h2>正解は <span id="vw"></span></h2><div id="vb"></div></div>
 <div class="scene" id="vt"><div class="fx">値段 ÷ 容量</div><div class="ex" id="ve"></div></div>
-<div class="scene" id="vh"><div class="chip" id="vn"></div><h1>値札が安いほうが<br><em>実は高い</em>かも？</h1><div class="tags" id="vtags"></div></div>
+<div class="scene" id="vh"><div class="chip" id="vn"></div><h1><span id="vp"></span>で<br><em>安いのはどっち？</em></h1><div class="tags" id="vtags"></div></div>
 <div class="scene" id="sh"><div class="chip" id="sn"></div><h1>いくらなら安い？</h1><table><thead><tr><th>量</th><th>これ以下は安い</th><th>真ん中</th></tr></thead><tbody id="sb"></tbody></table><p id="sp"></p><div id="sv">保存して、買う前に見る</div><small id="ss"></small></div>
+<div class="scene" id="ch"><div class="chip" id="cn1"></div><p id="ct"></p><div class="pr2"><span class="n" id="cv"></span>円</div><div class="q">これ、安い？</div></div>
 <div class="head" id="head"><span>単価ナビ</span><span id="sea"></span><span class="pr">PR</span></div>
 <div class="sub" id="sub"></div><div class="foot" id="foot"></div>
 <script>
@@ -94,7 +99,7 @@ function medal(k){const num=(y,z,c)=>`<text x="50" y="${y}" text-anchor="middle"
  return `<svg viewBox="0 0 100 112"><path d="M22 2 L44 2 L58 44 L36 50 Z" fill="#d3311c" ${ln}/><path d="M78 2 L56 2 L42 44 L64 50 Z" fill="#a8220f" ${ln}/><circle cx="50" cy="72" r="37" fill="${f}" ${ln}/><circle cx="50" cy="72" r="28" fill="${g}"/>${num(88,48,'#17201c')}</svg>`}
 function init(r){R=r;document.body.className=r.category+(Math.max(...r.top.map(x=>x.price))>999?' long':'');r.lines.forEach(l=>S[l.scene]=l);
  const nm=r.name.replace('豆・粉','');
- $('ht').textContent=nm;if(nm.length>7)$('ht').style.fontSize='88px';$('hu').textContent='1'+r.unit;
+ $('ht').textContent=nm;if(nm.length>7)$('ht').style.fontSize=nm.length>9?'70px':'88px';$('hu').textContent=yen(r.median);$('hp').textContent=r.per;
  $('cp').textContent=`商品を${r.per}で比較`;$('rh').textContent=`${nm}・${r.per}の安い順`;if(nm.length>7)$('rh').style.fontSize='43px';
  r.top.forEach((x,i)=>{const d=document.createElement('div');d.className='row'+(i?'':' first');d.id='row'+(i+1);
   d.innerHTML=`<span class="r">${medal(i+1)}</span><span class="m">${x.total}で${yen(x.pay)}円<small></small></span><span class="slot"><span class="n" id="p${i+1}"></span>円</span>`;d.querySelector('small').textContent=x.shop;$('rows').append(d)});
@@ -103,21 +108,21 @@ function init(r){R=r;document.body.className=r.category+(Math.max(...r.top.map(x
  $('sea').textContent=r.season||'';$('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品で計算<br>音声：${r.credit}`;
  $('fs').innerHTML=`単価ナビが比べた送料無料の商品の中での値段です。<br>${r.date}時点。購入前に販売ページで確認してください。<br>音声：${r.credit}`;
  if(r.format=='quiz')initQuiz(r,nm);
- if(r.format=='chart'){document.body.classList.add('chart');$('sn').textContent=nm;
+ if(r.format=='chart'){document.body.classList.add('chart');$('sn').textContent=nm;$('cn1').textContent=nm;if(nm.length>8)$('cn1').style.fontSize='76px';$('ct').textContent=r.rows[0].total+'で';$('cv').textContent=yen(r.rows[0].mid);if(r.rows[0].mid>9999)$('cv').style.fontSize='290px';
   $('sb').className=r.rows.some(x=>x.low>9999)?'long':'';$('sb').innerHTML=r.rows.map(x=>`<tr><td>${x.total}</td><td><span class="n">${yen(x.low)}</span>円</td><td><span class="n">${yen(x.mid)}</span>円</td></tr>`).join('');
   $('sp').textContent=`送料無料の${r.count}商品を安い順に並べ、前から4分の1に入る値段が「安い」。${r.per}${yen(r.low)}円で計算。`;
   $('ss').innerHTML=`${r.date}時点・Yahoo!ショッピング。価格は変わります。<br>音声：${r.credit}`}}
 function initQuiz(r,nm){document.body.classList.add('quiz');const s=r.side;
  $('vn').textContent=nm;if(nm.length>8)$('vn').style.fontSize='80px';$('vqh').textContent=`${r.per}で安いのはどっち？`;$('vw').textContent=r.answer;
- $('vtags').innerHTML=['A','B'].map(k=>`<div class="tag"><b>${k}</b><span class="n">${yen(s[k].pay)}</span>円</div>`).join('');
+ $('vp').textContent=r.per;$('vtags').classList.toggle('long',Math.max(s.A.pay,s.B.pay)>9999);$('vtags').innerHTML=['A','B'].map(k=>`<div class="tag"><b>${k}</b><u>${s[k].total}</u><span class="n">${yen(s[k].pay)}</span>円</div>`).join('');
  for(const k of 'AB'){$('o'+k).innerHTML=`<b>${k}</b><div>${s[k].total}で<br><span class="n">${yen(s[k].pay)}</span>円<small></small></div>`;$('o'+k).querySelector('small').textContent=s[k].shop}
  const hi=s[r.tag].price;$('vb').innerHTML=['A','B'].map(k=>{const w=900*s[k].price/hi,inside=w>(s[k].price>999?470:370);
   return `<div class="b ${k==r.answer?'ok':''}"><p>${k}　${s[k].total}で${yen(s[k].pay)}円</p><div class="t"><div class="f" id="f${k}" style="width:${w}px"></div><div class="v" id="v${k}" style="left:${inside?36:w+24}px;color:${k==r.answer?(inside?'#fff':'var(--red)'):'var(--ink)'}"><span class="n">${yen(s[k].price)}</span>円</div></div></div>`}).join('');
  const o=s[r.answer];$('ve').innerHTML=`${yen(o.pay)}円 ÷ ${o.total}<br>＝ ${r.per} <span class="n">${yen(o.price)}</span>円`;}
 function renderQuiz(t){const at=k=>t-S[k].start+.12,g=(a,b)=>t>=S[a].start-.12&&(!b||t<S[b].start-.12)?1:0;
- show('vh',t<S.qa.start-.12?1:0);show('vq',g('qa','ans'));show('va',g('ans','tip'));show('vt',g('tip','cta'));show('fw',g('cta'));
+ show('vh',t<S.think.start-.12?1:0);show('vq',g('think','ans'));show('va',g('ans','tip'));show('vt',g('tip','cta'));show('fw',g('cta'));
  [...$('vtags').children].forEach((el,i)=>el.style.transform=`translateY(${Math.sin(t*5+i*3.1)*8}px)`);
- for(const [k,s] of [['A','qa'],['B','qb']]){const p=out(at(s)/.35);$('o'+k).style.opacity=p;$('o'+k).style.transform=`translateX(${(1-p)*90}px)`}
+ for(const k of 'AB'){const w=k==R.tag?1+.04*Math.sin(Math.PI*c01((at('think')-.6)/.4)):1;$('o'+k).style.transform=`scale(${w})`}
  const T=S.think,q=c01((t-T.voice_end)/1.15);$('timer').style.opacity=t>=T.voice_end-.1?1:0;$('ti').style.transform=`scaleX(${1-q})`;
  const a=at('ans');$('vw').style.transform=`scale(${1+.35*(1-out(a/.35))})`;
  'AB'.split('').forEach((k,i)=>{$('f'+k).style.transform=`scaleX(${out((a-.5-i*.2)/.6)})`;$('v'+k).style.opacity=out((a-.7-i*.2)/.4)});
@@ -128,7 +133,8 @@ function show(id,a,y=0){$(id).style.opacity=a;$(id).style.transform=`translateY(
 function render(t){
  if(R.format=='quiz')return renderQuiz(t);
  if(R.format=='chart'){ // 話している段だけ軽く色を付ける。表はずっと動かさない（読む時間を取るため）
-  const s=S.sheet,p=(t-s.start)/(s.voice_end-s.start),on=p<.3||p>1?-1:p<.62?0:1;
+  const c=t<S.sheet.start-.12?1:0;$('ch').style.opacity=c;$('cv').style.transform='';
+  const s=S.sheet,p=(t-s.start)/(s.voice_end-s.start),on=p<.32||p>1?-1:p<.6?0:1;
   [...$('sb').children].forEach((el,i)=>el.style.background=i==on?'#ffe48a':'#fff');
   const b=c01((t-S.save.start)/.35);const f=t>=S.cta.start-.12;$('sv').textContent=f?'いいねとフォローしてね！':'保存して、買う前に見る';$('sv').style.background=f?'var(--red)':'';
   $('sv').style.transform=`scale(${1+.05*Math.sin(Math.PI*(f?c01((t-S.cta.start)/.35):b))})`;return}

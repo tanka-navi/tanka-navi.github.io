@@ -62,7 +62,7 @@ def make_script(cat: dict, data: dict) -> dict | None:
     n, name = len(prices), cat["name"]
     nl = lambda x: "\n" + x["note"] if x["note"] else ""  # noqa: E731  注記は改行して、途中で折り返さない
     lines = [  # (場面, 読み上げ, 字幕)
-        ("hook", f"{READING.get(name, name)}、{say}、いくらで買ってる？", f"{name}、1{unit}いくらで買ってる？"),
+        ("hook", f"{READING.get(name, name)}、{say}{med}円で、買ってない？", ""),
         ("count", f"送料無料の{n}商品を、{say}あたりで比べました。", f"送料無料の{n}商品を\n{per}の値段で比べました"),
         ("r3", f"3位、{top[2]['price']}円。", f"3位は {top[2]['price']:,}円{nl(top[2])}"),
         ("r2", f"2位、{top[1]['price']}円。", f"2位は {top[1]['price']:,}円{nl(top[1])}"),
@@ -93,10 +93,9 @@ def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
                 "pay": q[k]["price"], "shop": q[k]["shop"]} for k in "AB"}
     ok, ng = q["answer"], q["tag"]
     lines = [
-        ("hook", f"{READING.get(name, name)}、値札が安いほうが、実は高いかも？", ""),
-        ("qa", f"エー、{_spoken_size(side['A']['total'])}、{side['A']['pay']}円。", f"Aは {side['A']['total']}で{side['A']['pay']:,}円"),
-        ("qb", f"ビー、{_spoken_size(side['B']['total'])}、{side['B']['pay']}円。", f"Bは {side['B']['total']}で{side['B']['pay']:,}円"),
-        ("think", f"値札なら、{kana[ng]}。でも、{say}だと、どっち？", f"値札だけ見ると{ng}を選びそう\n{per}で安いのはどっち？"),
+        ("hook", f"{READING.get(name, name)}、{_spoken_size(side['A']['total'])}{side['A']['pay']}円と、{_spoken_size(side['B']['total'])}{side['B']['pay']}円。"
+                 f"{say}で安いのは、どっち？", ""),
+        ("think", f"値札だけなら、{kana[ng]}だけど？", f"値札だけ見ると{ng}を選びそう\n{per}で安いのはどっち？"),
         ("ans", f"正解は、{kana[ok]}！{say}、{side[ok]['price']}円なのだ。", f"正解は{ok}！\n{per}{side[ok]['price']:,}円"),
         ("tip", "値段わる容量。これで比べられるのだ。", "買う前に「値段÷容量」\nこれだけで比べられます"),
         ENDING,
@@ -116,8 +115,9 @@ def make_chart(cat: dict, data: dict) -> dict | None:
     rows, low, mid = c["rows"], c["low"], c["mid"]
     name = base["name"]
     lines = [
-        ("sheet", f"{READING.get(name, name)}、いくらなら安い？{_spoken_size(rows[0]['total'])}で、{rows[0]['low']}円。"
-                  f"{_spoken_size(rows[1]['total'])}で、{rows[1]['low']}円が目安なのだ。", ""),
+        ("hook", f"{READING.get(name, name)}{_spoken_size(rows[0]['total'])}、{rows[0]['mid']}円。これ、安い？", ""),
+        ("sheet", f"じつは、真ん中の値段。{_spoken_size(rows[0]['total'])}なら{rows[0]['low']}円、"
+                  f"{_spoken_size(rows[1]['total'])}なら{rows[1]['low']}円までが、安い目安なのだ。", ""),
         ("save", "保存して、買う前に見てほしいのだ。", ""),
         ENDING,
     ]
@@ -200,7 +200,7 @@ def make_chart_caption(r: dict, sns: str) -> str:
     tag = r["name"].replace("豆・粉", "")
     table = "\n".join(f"{x['total']}　安い {x['low']:,}円／真ん中 {x['mid']:,}円" for x in r["rows"])
     return with_pr(
-        f"{tag}、いくらなら安い？\n\n{table}\n\n"
+        f"{tag}{r['rows'][0]['total']}、{r['rows'][0]['mid']:,}円は安い？\n\nじつは真ん中の値段です。安い目安はこちら。\n\n{table}\n\n"
         f"「安い」は、送料無料の{r['count']}商品を安い順に並べて、前から4分の1に入る値段です。"
         f"{r['per']}{r['low']:,}円、真ん中は{r['median']:,}円として量をかけました（{r['date']}時点・Yahoo!ショッピング）。\n\n"
         "保存しておくと、買う前に見返せます。\n\n"
@@ -225,7 +225,7 @@ def _caption(r: dict, sns: str) -> str:
     u, top = r["unit"], r["top"][0]
     tag = r["name"].replace("豆・粉", "")
     return with_pr(
-        f"{tag}、1{u}いくらで買ってる？\n\n"
+        f"{tag}、1{u}{r['median']:,}円で買ってない？\n\n"
         f"Yahoo!ショッピングの送料無料の{r['count']}商品を{r['per']}の値段で比べると、{r['date']}時点の最安は"
         f"{top['price']:,}円/{u}（{top['total']}・{top['pay']:,}円）{top['note']}。真ん中の値段（中央値）{r['median']:,}円/{u}より{r['off']}%安い計算です。\n\n"
         f"{ASK}{WHERE[sns]}\n"

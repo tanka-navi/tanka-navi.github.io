@@ -79,3 +79,14 @@ def test_seasonal_products_come_first_without_repeats():
     r = {**reel.make_script(next(c for c in CATS if c["slug"] == "water"), data), "season": "年末年始の買い出しに"}
     text = reel.make_caption(r)
     assert "｜PR" in text.split("\n")[0] and "年末年始の買い出しに" in text
+
+
+@pytest.mark.parametrize("cat", CATS, ids=lambda c: c["slug"])
+def test_opening_uses_a_real_price(cat):
+    data = json.loads((ROOT / f"data/items/{cat['slug']}.json").read_text(encoding="utf-8"))
+    r, q, c = reel.make_script(cat, data), reel.make_quiz(cat, data, DAY), reel.make_chart(cat, data)
+    assert f"{r['median']}円" in r["lines"][0]["say"]
+    if q:
+        assert all(f"{q['side'][k]['pay']}円" in q["lines"][0]["say"] for k in "AB")
+    if c:
+        assert f"{c['rows'][0]['mid']}円" in c["lines"][0]["say"] and c["rows"][0]["low"] < c["rows"][0]["mid"]
