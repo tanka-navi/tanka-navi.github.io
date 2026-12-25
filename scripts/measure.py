@@ -55,7 +55,13 @@ def instagram() -> dict:
 def buffer_schema() -> None:
     """Buffer が投稿の反応を返せるかを調べる（項目名だけを表示する）。"""
     d = x_publish._gql('{ __type(name: "Post") { fields { name type { name kind ofType { name kind } } } } }')
-    print("measure: Buffer Post の項目 " + ", ".join(f["name"] for f in d["__type"]["fields"]))
+    m = next(f["type"] for f in d["__type"]["fields"] if f["name"] == "metrics")
+    names = {t["name"] for t in (m, m.get("ofType") or {}) if t.get("name")} | {"PostMetric", "PostMetrics"}
+    print("measure: metrics の型", json.dumps(m))
+    for n in sorted(names):
+        t = x_publish._gql(f'{{ __type(name: "{n}") {{ name kind fields {{ name type {{ name kind ofType {{ name }} }} }} }} }}')["__type"]
+        if t:
+            print("measure:", json.dumps(t))
 
 
 def main() -> int:
