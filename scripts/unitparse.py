@@ -136,12 +136,19 @@ def piece_label(name: str, kind: str) -> str:
     return f"{got[0]:g}{'m' if kind == 'length' else '組'}×{got[1]}{'ロール' if kind == 'length' else '個'}" if got else ""
 
 
+# 「本体900ml+詰替800ml×4」「1kg×4袋+5L容器」のように、違う量や容器を足した商品は総量を決められない
+_MIXED_SET_RE = re.compile(r"\d\s*(?:ml|l|kg|g)(?![a-z])[^+]*\+[^+]{0,8}?\d\s*(?:ml|l|kg|g)(?![a-z])", re.I)
+
+
 def parse_total(name: str, kind: str) -> float | None:
     """商品名から総量を返す（weight→g, volume→ml, それ以外は PIECES の内部の数）。読み取れなければ None。"""
     t = normalize(name)
     if kind in PIECES:
         got = _parse_pieces(t, kind)
         return round(got[0] * got[1] * PIECES[kind][1], 3) if got else None
+
+    if _MIXED_SET_RE.search(t):
+        return None
 
     # 1) 「計10kg」のように合計が明記されていれば最優先
     totals = set()

@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-26T14:39:38.534812+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 216,
+ "pool_size": 215,
  "items": [
   {
    "code": "kohnan-eshop_452283103893003",
@@ -570,7 +570,6 @@
   2395.0,
   2395.0,
   2420.0,
-  2450.6,
   2475.0,
   2475.0,
   2618.0,
@@ -1630,19 +1629,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/tricolor-pet_c2542",
     "review_avg": 5.0,
     "review_count": 8,
-    "point_rate": 1
-   },
-   {
-    "code": "chanet_297290",
-    "name": "キャットフード ピュリナワン 猫 キャット グレインフリー チキン １．６ｋｇ×２袋＋白身魚 １．６ｋｇ×１袋",
-    "shop": "チャーム charm ヤフー店",
-    "price": 7842,
-    "total": 3200.0,
-    "unit_price": 2450.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F297290.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_297290",
-    "review_avg": 4.77,
-    "review_count": 22,
     "point_rate": 1
    },
    {

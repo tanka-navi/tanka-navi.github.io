@@ -60,3 +60,10 @@ def test_conditional_shipping_is_excluded():
 
 def test_one_set_of_n():
     assert parse_total("柔軟剤 超特大 1335mL 1セット(1個×6)", "volume") == 8010
+
+
+def test_sets_of_different_sizes_are_unparsed():
+    assert parse_total("【1kgＸ4袋＋5L希釈容器 セット】マイソフトコンク 食器用洗剤", "volume") is None
+    assert parse_total("ダウニー 本体900ml×1本+詰替800ml×4袋", "volume") is None
+    assert parse_total("チキン １．６ｋｇ×２袋＋白身魚 １．６ｋｇ×１袋", "weight") is None
+    assert parse_total("薬用泡ハンドソープ 4L 殺菌+消毒 シトラスフルーティ 4000ml", "volume") == 4000
