@@ -5,6 +5,7 @@
 """
 from __future__ import annotations
 
+import math
 import re
 import unicodedata
 
@@ -66,9 +67,72 @@ def _resolve_counts(counts: set[int]) -> int | None:
     return None
 
 
+# 長さ・組数・枚数で比べる日用品。(1つ分の量の書き方, 1単位を内部の数にする倍率, 1つ分としてありえる範囲)
+# 単価はどの種類も「内部の数 1000 あたり」で計算する。長さは100m、組は100組、枚は10枚がちょうど1000になる
+PIECES = {
+    "length": (r"(?:m|メートル)(?![a-z0-9²])", 10.0, (10, 400)),
+    "pair": (r"組", 10.0, (50, 400)),
+    "sheet": (r"枚(?!重ね|仕立|合わせ)", 100.0, (5, 1000)),
+}
+_PIECE_COUNTER = r"(?:ロール|巻(?!き)|r(?![a-z])|個|コ|パック|pk?(?![a-z])|袋|箱|ケース|セット|冊|束|本)"
+
+
+def _parse_pieces(t: str, kind: str) -> float | None:
+    """「50m×12ロール×8パック（96ロール）」のような商品名から総量を返す。
+    個数どうしの関係が商品名の中で確かめられないとき（「12ロール 6パック」など）は None。"""
+    word, factor, (lo, hi) = PIECES[kind]
+    token = re.compile(rf"(?P<n>\d+(?:\.\d+)?)\s*(?:(?P<size>{word})|(?P<cnt>{_PIECE_COUNTER}))?")
+    chains: list[tuple[list[float], list[float]]] = []  # 「×」でつながった数のまとまり
+    end = None
+    for m in token.finditer(t):
+        linked = end is not None and re.fullmatch(r"\s*(?:入り?|巻き?|セット|パック)?\s*[×x\*]\s*", t[end:m.start()])
+        if not m["size"] and not m["cnt"] and not linked:
+            continue
+        if not linked:
+            chains.append(([], []))
+        chains[-1][0 if m["size"] else 1].append(float(m["n"]))
+        end = m.end()
+    sizes = {s for c in chains for s in c[0]}
+    values: set[int] = set()  # 商品名に出てくる個数と、「×」でつないだ積
+    chain: set[int] = set()   # 「×」でつながった個数
+    confirmed: set[int] = set()
+    for ss, cs in chains:
+        if len(ss) > 1 or any(c != int(c) or c <= 0 for c in cs):
+            return None
+        cs = [int(c) for c in cs if c != 1]
+        if not cs:
+            continue
+        p = math.prod(cs)
+        values.add(p)
+        if len(cs) > 1:
+            confirmed.add(p)
+            chain |= set(cs)
+    if not values or not sizes or len(confirmed) > 1:
+        return None
+    n = max(values)
+    rest = values - {n}
+    if confirmed:
+        # 「×」の積がいちばん大きく、ほかの個数はその内訳に出てくるものだけ
+        if n not in confirmed or rest - chain - {a * b for a in chain for b in chain}:
+            return None
+    elif rest and n not in {a * b for a in rest for b in rest if a != b}:
+        return None
+    if len(sizes) == 2:  # 「50m 4800m 96ロール」のように総量も書かれている
+        small, big = sorted(sizes)
+        if abs(small * n - big) > 1e-6:
+            return None
+        sizes = {small}
+    if len(sizes) != 1:
+        return None
+    size = sizes.pop()
+    return round(size * n * factor, 3) if lo <= size <= hi and n <= 2000 else None
+
+
 def parse_total(name: str, kind: str) -> float | None:
-    """商品名から総量を返す（weight→g, volume→ml）。読み取れなければ None。"""
+    """商品名から総量を返す（weight→g, volume→ml, それ以外は PIECES の内部の数）。読み取れなければ None。"""
     t = normalize(name)
+    if kind in PIECES:
+        return _parse_pieces(t, kind)
 
     # 1) 「計10kg」のように合計が明記されていれば最優先
     totals = set()

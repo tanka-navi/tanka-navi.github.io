@@ -41,6 +41,9 @@ def build_ranking(cat: dict, items: list[dict]) -> tuple[list[dict], dict]:
         if cat.get("must_include") and not any(normalize(w) in norm for w in cat["must_include"]):
             stats["off_category"] = stats.get("off_category", 0) + 1
             continue
+        if cat.get("require") and not any(normalize(w) in norm for w in cat["require"]):
+            stats["off_category"] = stats.get("off_category", 0) + 1
+            continue
         # 送料無料でない商品は、実際の単価が分からないので除外
         if not it.get("free_shipping"):
             stats["postage"] += 1
@@ -49,7 +52,7 @@ def build_ranking(cat: dict, items: list[dict]) -> tuple[list[dict], dict]:
         if total is None:
             stats["unparsed"] += 1
             stats.setdefault("unparsed_samples", [])
-            if len(stats["unparsed_samples"]) < 15:
+            if len(stats["unparsed_samples"]) < cat.get("samples", 15):
                 stats["unparsed_samples"].append(name[:120])
             continue
         if not (cat["min_total"] <= total <= cat["max_total"]):
@@ -155,7 +158,11 @@ def main() -> int:
         return got
 
     # drafts は公開前の下書き。データだけ集め、中身を確かめてから categories に移す（サイトとSNSには出ない）
-    for cat in config["categories"] + config.get("drafts", []):
+    drafts = config.get("drafts", [])
+    if "--drafts" in sys.argv:  # 下書きだけを取り直す。その日のほかの記録は残す
+        day_stats = {**all_stats.get(today, {}), **day_stats}
+        config["categories"] = []
+    for cat in config["categories"] + drafts:
         items: list[dict] = []
         for kw in cat["keywords"]:
             items += search(kw, provider.main_combos)
@@ -175,7 +182,7 @@ def main() -> int:
         (out_dir / f"{cat['slug']}.json").write_text(
             json.dumps(
                 {"updated": now.isoformat(), "marketplace": provider.name, "pool_size": len(ranked),
-                 "items": ranked[:RANK_SIZE], "all_unit_prices": [x["unit_price"] for x in ranked], "sub": subs},
+                 "items": ranked if cat in drafts else ranked[:RANK_SIZE], "all_unit_prices": [x["unit_price"] for x in ranked], "sub": subs},
                 ensure_ascii=False, indent=1),
             encoding="utf-8",
         )
