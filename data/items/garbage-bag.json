@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T14:39:38.534812+09:00",
+ "updated": "2026-12-27T05:51:35.272916+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 123,
+ "pool_size": 122,
  "items": [
   {
    "code": "sundrugec_4974824132284x15",
@@ -66,7 +66,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-50",
    "review_avg": 4.65,
    "review_count": 17,
-   "point_rate": 1
+   "point_rate": 6
   },
   {
    "code": "akaneashop_cdk04-pb45hcl-10set",
@@ -92,7 +92,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-53-3",
    "review_avg": 4.88,
    "review_count": 16,
-   "point_rate": 1
+   "point_rate": 6
   },
   {
    "code": "lucky9_cdk04-pb45hcl-10set",
@@ -118,7 +118,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-53",
    "review_avg": 4.61,
    "review_count": 93,
-   "point_rate": 1
+   "point_rate": 6
   },
   {
    "code": "poly-stadium_bx-530t",
@@ -131,7 +131,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_bx-530t",
    "review_avg": 4.78,
    "review_count": 9,
-   "point_rate": 1
+   "point_rate": 6
   },
   {
    "code": "poly-stadium_kn-59",
@@ -144,7 +144,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-59",
    "review_avg": 4.8,
    "review_count": 5,
-   "point_rate": 1
+   "point_rate": 6
   },
   {
    "code": "better-tech-life_gomi-45l-40x10",
@@ -222,20 +222,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ks-54",
    "review_avg": 4.56,
    "review_count": 9,
-   "point_rate": 1
-  },
-  {
-   "code": "poly-stadium_06100540",
-   "name": "ゴミ袋 箱タイプ 45L 乳白半透明 65x80cm 0.015mm厚 100枚x8小箱 BX-540 サンキョウプラテック",
-   "shop": "ポリスタジアムヤフー店",
-   "price": 6240,
-   "total": 80000.0,
-   "unit_price": 78.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpoly-stadium%2F06100540.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_06100540",
-   "review_avg": 5.0,
-   "review_count": 4,
-   "point_rate": 1
+   "point_rate": 6
   },
   {
    "code": "poly-life_ka-52",
@@ -300,7 +287,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_g1-45001k",
    "review_avg": 5.0,
    "review_count": 14,
-   "point_rate": 1
+   "point_rate": 2
   },
   {
    "code": "insdenki-y_7286999",
@@ -339,7 +326,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-43",
    "review_avg": 4.93,
    "review_count": 14,
-   "point_rate": 1
+   "point_rate": 6
   },
   {
    "code": "poly-life_ka-43",
@@ -391,7 +378,20 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_bx-530-2kobako",
    "review_avg": 4.75,
    "review_count": 16,
-   "point_rate": 1
+   "point_rate": 6
+  },
+  {
+   "code": "poly-stadium_06100540-k2",
+   "name": "ゴミ袋 箱タイプ 45L 乳白半透明 65x80cm 0.015mm厚 100枚x2小箱 BX-540-2kobako サンキョウプラテック 送料無料",
+   "shop": "ポリスタジアムヤフー店",
+   "price": 2060,
+   "total": 20000.0,
+   "unit_price": 103.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpoly-stadium%2F06100540-k2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_06100540-k2",
+   "review_avg": 4.68,
+   "review_count": 22,
+   "point_rate": 6
   }
  ],
  "all_unit_prices": [
@@ -413,7 +413,6 @@
   76.6,
   78.0,
   78.0,
-  78.0,
   79.6,
   79.8,
   89.8,
@@ -427,6 +426,7 @@
   101.0,
   103.0,
   106.0,
+  108.0,
   108.9,
   109.6,
   113.6,
@@ -435,7 +435,6 @@
   120.0,
   121.3,
   124.0,
-  128.0,
   128.0,
   128.0,
   132.0,
@@ -491,7 +490,6 @@
   208.0,
   211.3,
   215.4,
-  219.5,
   220.9,
   222.8,
   223.8,
@@ -508,6 +506,7 @@
   272.1,
   277.8,
   289.4,
+  294.3,
   295.0,
   334.8,
   347.6,
@@ -584,7 +583,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-50",
     "review_avg": 4.65,
     "review_count": 17,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "akaneashop_cdk04-pb45hcl-10set",
@@ -610,7 +609,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-53-3",
     "review_avg": 4.88,
     "review_count": 16,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "lucky9_cdk04-pb45hcl-10set",
@@ -636,7 +635,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-53",
     "review_avg": 4.61,
     "review_count": 93,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_bx-530t",
@@ -649,7 +648,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_bx-530t",
     "review_avg": 4.78,
     "review_count": 9,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_kn-59",
@@ -662,7 +661,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-59",
     "review_avg": 4.8,
     "review_count": 5,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-life_kpl-450",
@@ -727,20 +726,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ks-54",
     "review_avg": 4.56,
     "review_count": 9,
-    "point_rate": 1
-   },
-   {
-    "code": "poly-stadium_06100540",
-    "name": "ゴミ袋 箱タイプ 45L 乳白半透明 65x80cm 0.015mm厚 100枚x8小箱 BX-540 サンキョウプラテック",
-    "shop": "ポリスタジアムヤフー店",
-    "price": 6240,
-    "total": 80000.0,
-    "unit_price": 78.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpoly-stadium%2F06100540.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_06100540",
-    "review_avg": 5.0,
-    "review_count": 4,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "akakabeshop_4991437803134-10",
@@ -792,7 +778,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_g1-45001k",
     "review_avg": 5.0,
     "review_count": 14,
-    "point_rate": 1
+    "point_rate": 2
    },
    {
     "code": "insdenki-y_7286999",
@@ -831,7 +817,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-43",
     "review_avg": 4.93,
     "review_count": 14,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-life_ka-43",
@@ -883,7 +869,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_bx-530-2kobako",
     "review_avg": 4.75,
     "review_count": 16,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_06100540-k2",
@@ -896,7 +882,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_06100540-k2",
     "review_avg": 4.68,
     "review_count": 22,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "rd-lohaco_aa76757",
@@ -909,6 +895,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_aa76757",
     "review_avg": 4.68,
     "review_count": 38,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_7287000",
+    "name": "ゴミ袋 45l 100枚 半透明 45L 厚型 10個セット 半透明ごみ袋45L 厚型100枚 0.02mm ビニール袋 ごみ袋 収納 コンパクト DONGSHENG",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 10800,
+    "total": 100000.0,
+    "unit_price": 108.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7287000.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7287000",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    }
   ],
@@ -937,7 +936,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_un-48",
     "review_avg": 4.71,
     "review_count": 14,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-life_ua-48",
@@ -976,7 +975,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_un-68",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "kawae-shop_5501",
@@ -1054,7 +1053,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/hcvalor2_trusco-4336997",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "housoushizainoharu_1111104040",
@@ -1147,7 +1146,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_hk-420eco",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_ln-62-3",
@@ -1160,7 +1159,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ln-62-3",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "housoushizainoharu_1111102160",
@@ -1199,7 +1198,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ln-67-3",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "atlife_101-x060-4580287291736",
@@ -1292,7 +1291,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_tth-48-3",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_tth-48",
@@ -1305,7 +1304,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_tth-48",
     "review_avg": 4.8,
     "review_count": 5,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_tts-49-3",
@@ -1318,7 +1317,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_tts-49-3",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "wagonsale_4974824131898-4",
@@ -1344,7 +1343,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_tts-49",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "rd-lohaco_xp01343",
@@ -1490,19 +1489,6 @@
     "point_rate": 1
    },
    {
-    "code": "recommendo_ho-75660-010",
-    "name": "単品10個セット KF43 取っ手付きゴミ袋 45L半透明 ポリ袋 10枚 代引不可",
-    "shop": "リコメン堂",
-    "price": 2195,
-    "total": 10000.0,
-    "unit_price": 219.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecommendo%2Fho-75660-010.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/recommendo_ho-75660-010",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "rd-lohaco_uw21508",
     "name": "ゴミ袋 取っ手付き nocoo in 半透明 45L 厚さ:0.022mm 5パック（50枚入×5）日本サニパック",
     "shop": "LOHACO by アスクル",
@@ -1567,7 +1553,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-53",
     "review_avg": 4.61,
     "review_count": 93,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "wagonsale_4974824122612-4",
@@ -1593,7 +1579,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ln-64",
     "review_avg": 4.94,
     "review_count": 54,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_ln-44",
@@ -1606,7 +1592,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ln-44",
     "review_avg": 4.7,
     "review_count": 47,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "tanomail_7661730",
@@ -1697,7 +1683,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ln-54",
     "review_avg": 4.68,
     "review_count": 25,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_06100540-k2",
@@ -1710,7 +1696,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_06100540-k2",
     "review_avg": 4.68,
     "review_count": 22,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_kn-50",
@@ -1723,7 +1709,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-50",
     "review_avg": 4.65,
     "review_count": 17,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_kn-53-3",
@@ -1736,7 +1722,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-53-3",
     "review_avg": 4.88,
     "review_count": 16,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_bx-530-2kobako",
@@ -1749,7 +1735,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_bx-530-2kobako",
     "review_avg": 4.75,
     "review_count": 16,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "nontarou_g1-45001k",
@@ -1762,7 +1748,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_g1-45001k",
     "review_avg": 5.0,
     "review_count": 14,
-    "point_rate": 1
+    "point_rate": 2
    },
    {
     "code": "poly-stadium_kn-43",
@@ -1775,7 +1761,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-43",
     "review_avg": 4.93,
     "review_count": 14,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_un-48",
@@ -1788,7 +1774,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_un-48",
     "review_avg": 4.71,
     "review_count": 14,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_ln-69",
@@ -1801,7 +1787,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ln-69",
     "review_avg": 4.91,
     "review_count": 11,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "fujinamisquare_457126158019901",
@@ -1827,7 +1813,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_hk-440eco",
     "review_avg": 4.7,
     "review_count": 10,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_bx-530t",
@@ -1840,7 +1826,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_bx-530t",
     "review_avg": 4.78,
     "review_count": 9,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "poly-stadium_ks-54",
@@ -1853,7 +1839,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ks-54",
     "review_avg": 4.56,
     "review_count": 9,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "nuljapan_dgs527",
@@ -1944,7 +1930,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_un-44",
     "review_avg": 4.33,
     "review_count": 6,
-    "point_rate": 1
+    "point_rate": 6
    }
   ],
   "toprated": [
@@ -1959,7 +1945,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-53",
     "review_avg": 4.61,
     "review_count": 93,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "tanomail_7661730",
@@ -2024,7 +2010,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ln-44",
     "review_avg": 4.7,
     "review_count": 47,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "tanomail_7671432",
@@ -2050,7 +2036,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ln-64",
     "review_avg": 4.94,
     "review_count": 54,
-    "point_rate": 1
+    "point_rate": 6
    }
   ]
  }

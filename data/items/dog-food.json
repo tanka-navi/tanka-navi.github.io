@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T14:39:38.534812+09:00",
+ "updated": "2026-12-27T05:51:35.272916+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 242,
+ "pool_size": 235,
  "items": [
   {
    "code": "kohnan-eshop_452283178091402",
@@ -170,7 +170,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/morinaga-milk_ppswolml0302",
    "review_avg": 4.55,
    "review_count": 74,
-   "point_rate": 6
+   "point_rate": 1
   },
   {
    "code": "white-store-yafuu2_2024120531bm3",
@@ -453,7 +453,6 @@
   1250.0,
   1250.0,
   1250.0,
-  1250.0,
   1274.2,
   1274.2,
   1280.0,
@@ -471,7 +470,6 @@
   1412.5,
   1417.7,
   1425.4,
-  1435.1,
   1435.1,
   1435.1,
   1440.0,
@@ -555,6 +553,7 @@
   1965.6,
   1973.0,
   1973.0,
+  1973.6,
   2022.2,
   2026.3,
   2026.3,
@@ -574,8 +573,6 @@
   2390.0,
   2466.7,
   2493.3,
-  2493.3,
-  2520.8,
   2593.3,
   2593.3,
   2645.9,
@@ -584,8 +581,6 @@
   2716.7,
   2746.7,
   2750.0,
-  2783.3,
-  2783.3,
   2805.0,
   2805.0,
   2860.0,
@@ -596,14 +591,12 @@
   2871.4,
   2871.4,
   2883.3,
-  2883.3,
   2956.0,
   2996.7,
   3037.0,
   3037.0,
   3045.9,
   3071.4,
-  3110.0,
   3147.2,
   3147.2,
   3153.3,
@@ -626,8 +619,8 @@
   3593.3,
   3644.6,
   3666.7,
-  3722.5,
   3788.9,
+  4098.8,
   4510.0,
   4533.3,
   4537.5,
@@ -792,21 +785,8 @@
     "unit_price": 1435.1,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F201962.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/chanet_201962",
-    "review_avg": 4.72,
-    "review_count": 827,
-    "point_rate": 1
-   },
-   {
-    "code": "kurosu_33110111ku",
-    "name": "ロイヤルカナン インドア 8kg ミニ アダルト 小型犬 室内で生活する小型犬の成犬用 10ヵ月齢以上 SHN ロイヤルカナン犬 ドッグフード ドライ",
-    "shop": "ペッツビレッジクロスヤフー店",
-    "price": 11481,
-    "total": 8000.0,
-    "unit_price": 1435.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F33110111ku.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kurosu_33110111ku",
-    "review_avg": 4.66,
-    "review_count": 126,
+    "review_avg": 4.71,
+    "review_count": 830,
     "point_rate": 1
    },
    {
@@ -831,8 +811,8 @@
     "unit_price": 1495.6,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F310350.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/chanet_310350",
-    "review_avg": 4.83,
-    "review_count": 30,
+    "review_avg": 4.81,
+    "review_count": 31,
     "point_rate": 1
    },
    {
@@ -962,7 +942,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F330519.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/chanet_330519",
     "review_avg": 4.81,
-    "review_count": 395,
+    "review_count": 396,
     "point_rate": 1
    },
    {
@@ -1028,6 +1008,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kurosu_10011886",
     "review_avg": 4.77,
     "review_count": 553,
+    "point_rate": 1
+   },
+   {
+    "code": "nutro-galenus_su-s-a-6",
+    "name": "ニュートロ シュプレモ 小型犬用 成犬用 (小粒) [６kg] 正規品 NS109",
+    "shop": "ペットスマイル ガレノス",
+    "price": 10341,
+    "total": 6000.0,
+    "unit_price": 1723.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnutro-galenus%2Fsu-s-a-6.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/nutro-galenus_su-s-a-6",
+    "review_avg": 4.71,
+    "review_count": 357,
     "point_rate": 1
    }
   ],
@@ -1603,7 +1596,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fperromartjp%2F4582677440168.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/perromartjp_4582677440168",
     "review_avg": 4.66,
-    "review_count": 90,
+    "review_count": 91,
     "point_rate": 1
    },
    {
@@ -1890,8 +1883,8 @@
     "unit_price": 1435.1,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F201962.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/chanet_201962",
-    "review_avg": 4.72,
-    "review_count": 827,
+    "review_avg": 4.71,
+    "review_count": 830,
     "point_rate": 1
    },
    {
@@ -2112,7 +2105,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F330519.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/chanet_330519",
     "review_avg": 4.81,
-    "review_count": 395,
+    "review_count": 396,
     "point_rate": 1
    },
    {
@@ -2258,7 +2251,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/morinaga-milk_ppswolml0302",
     "review_avg": 4.55,
     "review_count": 74,
-    "point_rate": 6
+    "point_rate": 1
    },
    {
     "code": "tepec_4516950110509",
@@ -2521,19 +2514,6 @@
     "point_rate": 1
    },
    {
-    "code": "familypet_52902076",
-    "name": "ロイヤルカナン BHN ラブラドールレトリバー 子犬用 12kg (52902076) ※お一人様5個まで [犬 ドッグ ドライフード]",
-    "shop": "ペットファミリー アニマルボンズ",
-    "price": 15000,
-    "total": 12000.0,
-    "unit_price": 1250.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52902076.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/familypet_52902076",
-    "review_avg": 4.7,
-    "review_count": 50,
-    "point_rate": 1
-   },
-   {
     "code": "petoukoku_224",
     "name": "プロフェッショナル・バランス 7歳から高齢犬用 6kg ドッグフード シニア 国産 総合栄養食",
     "shop": "pet oukoku premium",
@@ -2596,6 +2576,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/rocky_aa121110",
     "review_avg": 4.59,
     "review_count": 217,
+    "point_rate": 1
+   },
+   {
+    "code": "sakurasow-2_akana-12-ol",
+    "name": "【アウトレット賞味期限印字不良】アカナ シニアレシピ（シニア犬用）11.4kg【ドッグフード】【正規品】",
+    "shop": "サクラソーケンネルYahoo!ショッピング店",
+    "price": 16087,
+    "total": 11400.0,
+    "unit_price": 1411.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakurasow-2%2Fakana-12-ol.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sakurasow-2_akana-12-ol",
+    "review_avg": 4.63,
+    "review_count": 136,
     "point_rate": 1
    }
   ]

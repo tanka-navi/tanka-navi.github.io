@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T14:39:38.534812+09:00",
+ "updated": "2026-12-27T05:51:35.272916+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 109,
+ "pool_size": 111,
  "items": [
   {
    "code": "liquor-boss1_7040bc6",
-   "name": "送料無料 食品 天長食品 純粋はちみつ 1kg×6個",
+   "name": "12/27限定P5% 送料無料 食品 天長食品 純粋はちみつ 1kg×6個",
    "shop": "リカーBOSS",
    "price": 4289,
    "total": 6000.0,
@@ -14,7 +14,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_7040bc6",
    "review_avg": 4.63,
    "review_count": 8,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "38kumate_gyomuyou-jun-12kg",
@@ -425,6 +425,7 @@
   2474.0,
   2480.0,
   2600.0,
+  2600.0,
   2614.1,
   2646.0,
   2649.0,
@@ -494,6 +495,7 @@
   8400.0,
   8558.1,
   8640.0,
+  9000.0,
   9266.7,
   9300.0,
   9600.0,
@@ -503,7 +505,7 @@
   12633.3,
   13288.9,
   13520.0,
-  15735.7
+  14976.2
  ],
  "sub": {
   "acacia": [
@@ -634,7 +636,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F38kumate%2Fhangari.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/38kumate_hangari",
     "review_avg": 4.68,
-    "review_count": 424,
+    "review_count": 425,
     "point_rate": 1
    },
    {
@@ -1383,6 +1385,19 @@
     "point_rate": 1
    },
    {
+    "code": "honey-house_romania-1000g",
+    "name": "ルーマニア産純粋百花はちみつ1000g 蜂蜜 送料無料 1kg はちみつ 非加熱【まとめ買い対象商品】 〔Honey House〕",
+    "shop": "はちみつ家",
+    "price": 2600,
+    "total": 1000.0,
+    "unit_price": 2600.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoney-house%2Fromania-1000g.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/honey-house_romania-1000g",
+    "review_avg": 4.36,
+    "review_count": 14,
+    "point_rate": 1
+   },
+   {
     "code": "kichibei-0318_kitibeikh3g-ffk-j84",
     "name": "水谷養蜂園 松治郎の純粋はちみつ 1000g",
     "shop": "きちべい",
@@ -1667,19 +1682,6 @@
     "review_avg": 5.0,
     "review_count": 6,
     "point_rate": 1
-   },
-   {
-    "code": "daikichimiso_honey03",
-    "name": "国産 熊本県産 みかんはちみつ 1kg 非加熱 純粋はちみつ 送料無料",
-    "shop": "中山大吉商店",
-    "price": 6480,
-    "total": 1000.0,
-    "unit_price": 6480.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaikichimiso%2Fhoney03.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/daikichimiso_honey03",
-    "review_avg": 5.0,
-    "review_count": 6,
-    "point_rate": 1
    }
   ],
   "popular": [
@@ -1758,7 +1760,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F38kumate%2Fhangari.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/38kumate_hangari",
     "review_avg": 4.68,
-    "review_count": 424,
+    "review_count": 425,
     "point_rate": 1
    },
    {
@@ -2306,7 +2308,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F38kumate%2Fhangari.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/38kumate_hangari",
     "review_avg": 4.68,
-    "review_count": 424,
+    "review_count": 425,
     "point_rate": 1
    },
    {

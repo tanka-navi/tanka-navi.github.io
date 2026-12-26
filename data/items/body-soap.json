@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T14:39:38.534812+09:00",
+ "updated": "2026-12-27T05:51:35.272916+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 204,
+ "pool_size": 207,
  "items": [
   {
    "code": "k-relight_009-windhill20cs",
@@ -92,7 +92,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00601",
    "review_avg": 4.76,
    "review_count": 94,
-   "point_rate": 1
+   "point_rate": 2
   },
   {
    "code": "tenpoyouhinshop_sctb",
@@ -170,7 +170,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00401",
    "review_avg": 4.4,
    "review_count": 10,
-   "point_rate": 1
+   "point_rate": 2
   },
   {
    "code": "nuljapan_dgs706",
@@ -475,6 +475,7 @@
   926.7,
   928.9,
   930.0,
+  930.0,
   954.2,
   966.7,
   976.7,
@@ -508,7 +509,6 @@
   1198.3,
   1225.0,
   1246.7,
-  1305.2,
   1321.2,
   1330.2,
   1333.3,
@@ -526,6 +526,7 @@
   1480.0,
   1484.2,
   1560.0,
+  1608.0,
   1615.3,
   1633.3,
   1638.3,
@@ -538,6 +539,7 @@
   1690.0,
   1698.0,
   1708.3,
+  1709.1,
   1712.0,
   1723.7,
   1740.0,
@@ -545,14 +547,14 @@
   1754.9,
   1760.0,
   1780.0,
-  1783.3,
   1787.2,
   1798.0,
-  1800.0,
   1801.2,
+  1816.7,
   1819.1,
   1821.4,
   1840.0,
+  1841.7,
   1842.0,
   1858.5,
   1875.0,
@@ -589,6 +591,7 @@
   2818.8,
   2831.8,
   2833.3,
+  2906.7,
   2985.7,
   2991.7,
   3135.0,
@@ -860,7 +863,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/daily-shop_4537130102466",
     "review_avg": 5.0,
     "review_count": 8,
-    "point_rate": 1
+    "point_rate": 3
    },
    {
     "code": "cosmebox_j4537130102466s6",
@@ -873,19 +876,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/cosmebox_j4537130102466s6",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "rd-lohaco_u396165",
-    "name": "家族のせっけん 泡ボディソープ 詰め替え 550ml 6個 ミヨシ石鹸【泡タイプ】",
-    "shop": "LOHACO by アスクル",
-    "price": 4307,
-    "total": 3300.0,
-    "unit_price": 1305.2,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/u396165/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_u396165",
-    "review_avg": 5.0,
-    "review_count": 7,
     "point_rate": 1
    },
    {
@@ -990,6 +980,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_hr87335",
     "review_avg": 5.0,
     "review_count": 7,
+    "point_rate": 1
+   },
+   {
+    "code": "pigeon-shop_2000431s",
+    "name": "全身泡ソープ ベーシック（詰めかえ用3.5回分 1400ml×2個） 0ヵ月〜 ベビーソープ ボディソープ ベビー石鹸 泡石鹸 ピジョン pigeon",
+    "shop": "ピジョン公式Yahoo!ショッピング店",
+    "price": 3920,
+    "total": 2800.0,
+    "unit_price": 1400.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpigeon-shop%2F2000431s.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/pigeon-shop_2000431s",
+    "review_avg": 4.92,
+    "review_count": 134,
     "point_rate": 1
    }
   ],
@@ -1356,7 +1359,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_l9-06092",
     "review_avg": 4.33,
     "review_count": 9,
-    "point_rate": 1
+    "point_rate": 2
    },
    {
     "code": "nuljapan_dgs131",
@@ -1382,7 +1385,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_l9-06091k",
     "review_avg": 4.73,
     "review_count": 11,
-    "point_rate": 1
+    "point_rate": 2
    }
   ],
   "natural": [
@@ -1566,7 +1569,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/daily-shop_4537130102466",
     "review_avg": 5.0,
     "review_count": 8,
-    "point_rate": 1
+    "point_rate": 3
    },
    {
     "code": "cosmebox_j4537130102466s6",
@@ -1655,6 +1658,19 @@
     "unit_price": 1474.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjetdrug%2F4901797033027-10.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/jetdrug_4901797033027-10",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "select-mofu-y_u508738",
+    "name": "シャボン玉石けん 無添加ボディソープ たっぷり泡タイプ 詰め替え用 470ml×4個セット ボディウォッシュ バスグッズ",
+    "shop": "ライフスタイル&生活雑貨のMofu",
+    "price": 3023,
+    "total": 1880.0,
+    "unit_price": 1608.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fselect-mofu-y%2Fu508738.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/select-mofu-y_u508738",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -1761,19 +1777,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/sgline_shabontama-bodysoap-470ml-2",
     "review_avg": 4.73,
     "review_count": 15,
-    "point_rate": 1
-   },
-   {
-    "code": "akit-store_mamabutter-soap2",
-    "name": "MAMA BUTTER(ママバター) ボディソープ 2袋セット 無添加 無香料 (詰め替え) オーガニックシアバター配合 高保湿 400ml",
-    "shop": "サプリメントならAKITストア",
-    "price": 1680,
-    "total": 800.0,
-    "unit_price": 2100.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakit-store%2Fmamabutter-soap2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/akit-store_mamabutter-soap2",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    }
   ],
@@ -2246,7 +2249,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00601",
     "review_avg": 4.76,
     "review_count": 94,
-    "point_rate": 1
+    "point_rate": 2
    },
    {
     "code": "nashigikan_sonota27",
@@ -2586,7 +2589,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00601",
     "review_avg": 4.76,
     "review_count": 94,
-    "point_rate": 1
+    "point_rate": 2
    },
    {
     "code": "wagonsale_4513574035614",

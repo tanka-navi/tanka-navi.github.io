@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T14:39:38.534812+09:00",
+ "updated": "2026-12-27T05:51:35.272916+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 83,
+ "pool_size": 82,
  "items": [
   {
    "code": "itoman_10200006",
@@ -491,7 +491,6 @@
   297.4,
   298.5,
   312.0,
-  315.0,
   326.7,
   327.7,
   340.0,
@@ -859,7 +858,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/try3_4901750227203",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "tanomail_7692741",
@@ -1113,7 +1112,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fujiyaku_4902727011856-8",
     "review_avg": 4.5,
     "review_count": 6,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "rd-lohaco_ep88182",

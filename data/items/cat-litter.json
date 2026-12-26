@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T14:39:38.534812+09:00",
+ "updated": "2026-12-27T05:51:35.272916+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 262,
+ "pool_size": 263,
  "items": [
   {
    "code": "tanomail_5659867",
@@ -195,7 +195,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F212901.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_212901",
    "review_avg": 5.0,
-   "review_count": 4,
+   "review_count": 5,
    "point_rate": 1
   },
   {
@@ -222,7 +222,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/hcvalor_vh-2133902362650",
    "review_avg": 0.0,
    "review_count": 2,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "hcvalor_vh-2133902800008",
@@ -235,7 +235,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/hcvalor_vh-2133902800008",
    "review_avg": 4.69,
    "review_count": 32,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "rd-lohaco_x887589",
@@ -363,8 +363,8 @@
    "unit_price": 87.2,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F212901.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_212901",
-   "review_avg": 4.52,
-   "review_count": 25,
+   "review_avg": 4.54,
+   "review_count": 26,
    "point_rate": 1
   },
   {
@@ -540,6 +540,7 @@
   124.6,
   124.6,
   124.8,
+  125.5,
   126.4,
   126.4,
   126.8,
@@ -550,7 +551,6 @@
   127.9,
   128.1,
   128.7,
-  129.5,
   130.3,
   130.9,
   131.4,
@@ -580,6 +580,7 @@
   153.0,
   157.1,
   157.1,
+  159.0,
   159.5,
   159.5,
   159.8,
@@ -611,7 +612,6 @@
   178.6,
   179.0,
   179.6,
-  180.0,
   180.7,
   184.0,
   188.0,
@@ -645,6 +645,7 @@
   327.8,
   327.8,
   328.9,
+  331.7,
   332.7,
   333.1,
   341.6,
@@ -774,7 +775,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F212901.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_212901",
     "review_avg": 5.0,
-    "review_count": 4,
+    "review_count": 5,
     "point_rate": 1
    },
    {
@@ -801,7 +802,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/hcvalor_vh-2133902800008",
     "review_avg": 4.69,
     "review_count": 32,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "rd-lohaco_x887589",
@@ -877,8 +878,8 @@
     "unit_price": 87.2,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F212901.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_212901",
-    "review_avg": 4.52,
-    "review_count": 25,
+    "review_avg": 4.54,
+    "review_count": 26,
     "point_rate": 1
    },
    {
@@ -916,8 +917,8 @@
     "unit_price": 87.6,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F1906047.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_1906047",
-    "review_avg": 4.6,
-    "review_count": 178,
+    "review_avg": 4.59,
+    "review_count": 179,
     "point_rate": 1
    },
    {
@@ -1047,7 +1048,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1906047.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1906047",
     "review_avg": 4.52,
-    "review_count": 690,
+    "review_count": 691,
     "point_rate": 1
    }
   ],
@@ -1295,8 +1296,8 @@
     "unit_price": 117.9,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4952667436424.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4952667436424",
-    "review_avg": 4.63,
-    "review_count": 8,
+    "review_avg": 4.56,
+    "review_count": 9,
     "point_rate": 1
    },
    {
@@ -1796,6 +1797,19 @@
     "point_rate": 1
    },
    {
+    "code": "weimall_casn020l",
+    "name": "猫砂 ベントナイト 固まる 鉱物系 20L 猫 トイレ ネコ砂 猫用 飛び散り防止 無香料 抗菌 消臭 ペレット 瞬間吸収 キャットトイレ トイレ 猫",
+    "shop": "WEIMALL公式ストア Yahoo!店",
+    "price": 2510,
+    "total": 20000.0,
+    "unit_price": 125.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fweimall%2Fcasn020l.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/weimall_casn020l",
+    "review_avg": 4.62,
+    "review_count": 379,
+    "point_rate": 1
+   },
+   {
     "code": "irisplaza_1523533",
     "name": "猫砂 鉱物系 木製 アイリスオーヤマ ウッディフレッシュ まとめ買い 消臭 抗菌 固まる猫砂 8L 3袋セット 木 ベントナイト ハイパーウッディフレッシュ HWF-80",
     "shop": "アイリスプラザ Yahoo!店",
@@ -1806,19 +1820,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1523533",
     "review_avg": 4.34,
     "review_count": 56,
-    "point_rate": 1
-   },
-   {
-    "code": "weimall_casn020l",
-    "name": "猫砂 ベントナイト 固まる 鉱物系 20L 猫 トイレ ネコ砂 猫用 飛び散り防止 無香料 抗菌 消臭 ペレット 瞬間吸収 キャットトイレ トイレ 猫",
-    "shop": "WEIMALL公式ストア Yahoo!店",
-    "price": 2590,
-    "total": 20000.0,
-    "unit_price": 129.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fweimall%2Fcasn020l.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/weimall_casn020l",
-    "review_avg": 4.62,
-    "review_count": 378,
     "point_rate": 1
    },
    {
@@ -1925,7 +1926,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/hcvalor_vh-2133902362650",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "wannyan_1533456",
@@ -2368,7 +2369,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4903351011250.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4903351011250",
     "review_avg": 4.83,
-    "review_count": 707,
+    "review_count": 705,
     "point_rate": 1
    },
    {
@@ -2381,7 +2382,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1906047.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1906047",
     "review_avg": 4.52,
-    "review_count": 690,
+    "review_count": 691,
     "point_rate": 1
    },
    {
@@ -2505,13 +2506,13 @@
     "code": "weimall_casn020l",
     "name": "猫砂 ベントナイト 固まる 鉱物系 20L 猫 トイレ ネコ砂 猫用 飛び散り防止 無香料 抗菌 消臭 ペレット 瞬間吸収 キャットトイレ トイレ 猫",
     "shop": "WEIMALL公式ストア Yahoo!店",
-    "price": 2590,
+    "price": 2510,
     "total": 20000.0,
-    "unit_price": 129.5,
+    "unit_price": 125.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fweimall%2Fcasn020l.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/weimall_casn020l",
     "review_avg": 4.62,
-    "review_count": 378,
+    "review_count": 379,
     "point_rate": 1
    },
    {
@@ -2615,7 +2616,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fp533439x.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_p533439x",
     "review_avg": 4.27,
-    "review_count": 290,
+    "review_count": 291,
     "point_rate": 1
    }
   ],
@@ -2748,7 +2749,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/hcvalor_vh-2133902800008",
     "review_avg": 4.69,
     "review_count": 32,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "kilat_9p3458",
@@ -2837,8 +2838,8 @@
     "unit_price": 87.6,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F1906047.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_1906047",
-    "review_avg": 4.6,
-    "review_count": 178,
+    "review_avg": 4.59,
+    "review_count": 179,
     "point_rate": 1
    },
    {
