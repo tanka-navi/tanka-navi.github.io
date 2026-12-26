@@ -137,7 +137,7 @@ def piece_label(name: str, kind: str) -> str:
 
 
 # 「本体900ml+詰替800ml×4」「1kg×4袋+5L容器」のように、違う量や容器を足した商品は総量を決められない
-_MIXED_SET_RE = re.compile(r"\d\s*(?:ml|l|kg|g)(?![a-z])[^+]*\+[^+]{0,8}?\d\s*(?:ml|l|kg|g)(?![a-z])", re.I)
+_MIXED_SET_RE = re.compile(r"\d\s*(?:ml|l|kg|g)(?![a-wyz])[^+]*\+[^+]{0,8}?\d\s*(?:ml|l|kg|g)(?![a-wyz])", re.I)
 
 
 def parse_total(name: str, kind: str) -> float | None:

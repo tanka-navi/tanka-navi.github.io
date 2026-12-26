@@ -1,21 +1,8 @@
 {
  "updated": "2026-12-26T14:39:38.534812+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 175,
+ "pool_size": 174,
  "items": [
-  {
-   "code": "package-marche_66011",
-   "name": "【1kgＸ4袋＋5L希釈容器 セット】マイソフトコンク ニイタカ 食器用洗剤 業務用 洗浄剤 洗剤 詰め替え用 1セット",
-   "shop": "パッケージ・マルシェ",
-   "price": 3710,
-   "total": 20000.0,
-   "unit_price": 185.5,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpackage-marche%2F66011.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/package-marche_66011",
-   "review_avg": 0.0,
-   "review_count": 1,
-   "point_rate": 1
-  },
   {
    "code": "fujix-sizai_4901329270975",
    "name": "カネヨ台所用洗剤 バック・イン・ボックス 18L 1個入 業務用 カネヨ石鹸【205062】",
@@ -395,7 +382,6 @@
   }
  ],
  "all_unit_prices": [
-  185.5,
   251.8,
   257.9,
   275.0,
@@ -573,19 +559,6 @@
  ],
  "sub": {
   "refill": [
-   {
-    "code": "package-marche_66011",
-    "name": "【1kgＸ4袋＋5L希釈容器 セット】マイソフトコンク ニイタカ 食器用洗剤 業務用 洗浄剤 洗剤 詰め替え用 1セット",
-    "shop": "パッケージ・マルシェ",
-    "price": 3710,
-    "total": 20000.0,
-    "unit_price": 185.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpackage-marche%2F66011.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/package-marche_66011",
-    "review_avg": 0.0,
-    "review_count": 1,
-    "point_rate": 1
-   },
    {
     "code": "sudareyosizu_10041735-4",
     "name": "同梱不可 花王 ワンダフル 4.5L × 4本 (1ケース) 業務用 大容量 詰め替え 原液タイプ 食器用洗剤",
@@ -965,19 +938,6 @@
    }
   ],
   "pro": [
-   {
-    "code": "package-marche_66011",
-    "name": "【1kgＸ4袋＋5L希釈容器 セット】マイソフトコンク ニイタカ 食器用洗剤 業務用 洗浄剤 洗剤 詰め替え用 1セット",
-    "shop": "パッケージ・マルシェ",
-    "price": 3710,
-    "total": 20000.0,
-    "unit_price": 185.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpackage-marche%2F66011.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/package-marche_66011",
-    "review_avg": 0.0,
-    "review_count": 1,
-    "point_rate": 1
-   },
    {
     "code": "fujix-sizai_4901329270975",
     "name": "カネヨ台所用洗剤 バック・イン・ボックス 18L 1個入 業務用 カネヨ石鹸【205062】",
