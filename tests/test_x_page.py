@@ -34,6 +34,8 @@ def test_three_posts_a_day_are_all_different(monkeypatch):
         assert len({slug for slug, _ in posts}) == 3 and all(t for _, t in posts)
         assert ["https://example.com/" in t for _, t in posts] == [True, True, False]
         assert "いくらなら安い？" in posts[1][1] and "いくらなら安い？" not in posts[0][1] + posts[2][1]
-        assert all("｜PR" in t.split("\n")[0] and x.weight(t) <= x.LIMIT + 40 for _, t in posts)
+        assert all(x.weight(t) <= x.LIMIT + 40 for _, t in posts)
+        for (_, t), slot in zip(posts, x.SLOTS):  # リンク付きの朝・昼には必ずPR。夜はリンクもPRもなし（D51）
+            assert ("｜PR" in t.split("\n")[0]) == ("https://" in t) == (slot != "evening")
         seen |= {slug for slug, _ in posts}
     assert len(seen) >= 12

@@ -82,7 +82,9 @@ def make_texts(cat: dict, data: dict, day: dt.date, slot: int = 0) -> list[str]:
 
     chart = [t for t in [chart_text(cat, data, src)] if t] if slot == 1 else []
     order = turn(talk) + turn(texts) if slot == 2 else chart + turn(texts) + turn(talk)
-    return [t for t in map(with_pr, order) if weight(t) + 1 + URL_WEIGHT <= LIMIT]
+    # 夜はリンクも特定の商品のすすめもないため「｜PR」を付けない。リンク付きの朝・昼には必ず付ける（D51）
+    order = order if slot == 2 else [with_pr(t) for t in order]
+    return [t for t in order if weight(t) + 1 + URL_WEIGHT <= LIMIT]
 
 
 def make_page(texts: list[str], url: str, day: dt.date) -> str:
