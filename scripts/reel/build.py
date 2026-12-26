@@ -24,7 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ig_build import pick_category  # noqa: E402
-from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total, price_chart, quiz, wakeari, with_pr  # noqa: E402
+from build import JST, OUT, ROOT, SEASONS, UNIT_LABEL, fmt_total, price_chart, quiz, season_of, wakeari, with_pr  # noqa: E402
 
 STYLE_ID = 3
 CREDIT = "VOICEVOX:ずんだもん"
@@ -140,19 +140,6 @@ def pick_format(day: dt.date) -> str:
 
 
 SEASON_START = dt.date(2026, 12, 26)
-SEASONS = json.loads((ROOT / "config/seasons.json").read_text(encoding="utf-8"))["seasons"]
-
-
-def season_of(day: dt.date) -> dict | None:
-    """その日の時期。12-26〜01-03 のように年をまたぐものもある。"""
-    d = day.strftime("%m-%d")
-    for s in SEASONS:
-        a, b = s["from"], s["to"]
-        if (a <= d <= b) if a <= b else (d >= a or d <= b):
-            return s
-    return None
-
-
 SERIES = "買う前の値段メモ"  # 12/26 を第1回とする続きもの（D48）
 
 

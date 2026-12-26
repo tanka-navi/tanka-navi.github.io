@@ -149,7 +149,7 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
   <p class="pr-note">このサイトはアフィリエイト広告を利用しています。</p>
   <p>価格・在庫・ポイント倍率は更新時点のものです。購入前に必ず販売ページでご確認ください。</p>
   <nav class="foot-cats" aria-label="カテゴリ">{"".join(f'<a href="{rel}{slug}/">{e(name)}</a>' for name, slug in NAV)}</nav>
-  <p><a href="{rel}sitemap/">サイトマップ</a> ／ <a href="{rel}about/">運営者情報・免責事項</a> ／ <a href="{rel}privacy/">プライバシーポリシー</a></p>
+  <p><a href="{rel}hayami/">値段の早見表</a> ／ <a href="{rel}sitemap/">サイトマップ</a> ／ <a href="{rel}about/">運営者情報・免責事項</a> ／ <a href="{rel}privacy/">プライバシーポリシー</a></p>
 </footer>
 <div class="credit">{M['credit']}</div>
 </body>
@@ -172,13 +172,14 @@ def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
         meta = [e(it["shop"][:24]), stars(it["review_avg"], it["review_count"])]
         if it["point_rate"] > 1:
             meta.append(f'ポイント{it["point_rate"]}倍')
+        wake = '<b class="wake">訳あり品</b>' if wakeari(it) else ""
         rows.append(
             f"""<li class="item">
   <span class="rank">{i}</span>
   <a class="thumb" href="{url}" target="_blank" rel="nofollow sponsored noopener" tabindex="-1" aria-hidden="true">{img}</a>
   <div class="body">
     <a class="name" href="{url}" target="_blank" rel="nofollow sponsored noopener">{e(calm_name(it['name'])[:90])}</a>
-    <p class="meta">{' ・ '.join(meta)}</p>
+    <p class="meta">{wake}{' ・ '.join(meta)}</p>
   </div>
   <div class="deal">
     <p class="slot"><span class="slot-label">{per}</span><span class="slot-num">{it['unit_price']:,.0f}<small>円</small></span><span class="meter" style="--w:{it['unit_price'] / highest:.3f}" aria-hidden="true"></span></p>
@@ -263,8 +264,55 @@ def price_chart(cat: dict, data: dict) -> dict | None:
         return None
     low, mid = prices[len(prices) // 4 - 1], statistics.median(prices)
     return {"low": low, "mid": mid, "rows": [
-        {"total": fmt_total(t, cat["unit"]), "low": int(low * t / 1000 // 10 * 10), "mid": round(mid * t / 1000 / 10) * 10}
+        {"g": t, "total": fmt_total(t, cat["unit"]), "low": int(low * t / 1000 // 10 * 10), "mid": round(mid * t / 1000 / 10) * 10}
         for t in sizes]}
+
+
+SEASONS = json.loads((ROOT / "config/seasons.json").read_text(encoding="utf-8"))["seasons"]
+
+
+def season_of(day: dt.date) -> dict | None:
+    """その日の時期。12-26〜01-03 のように年をまたぐものもある。"""
+    d = day.strftime("%m-%d")
+    for s in SEASONS:
+        a, b = s["from"], s["to"]
+        if (a <= d <= b) if a <= b else (d >= a or d <= b):
+            return s
+    return None
+
+
+def check_data(cat: dict, data: dict) -> dict | None:
+    """「その値段、安い？」の判定に使う数字。種類が混ざるカテゴリは、くらべると誤解を招くので出さない。"""
+    chart = None if cat.get("mixed") else price_chart(cat, data)
+    if not chart:
+        return None
+    g = chart["rows"][1]["g"]
+    # 飲み物は「2L×9本」のように1本の量と本数に分けて、最初の値を入れておく
+    one = next((b for b in (2000, 900, 500) if cat.get("group") == "drink" and cat["unit"] == "volume" and g % b == 0), g)
+    return {"n": cat["name"], "u": UNIT_LABEL[cat["unit"]][0], "d": one, "c": round(g / one), "p": sorted(data["all_unit_prices"])}
+
+
+def check_box(sets: dict[str, dict], up: str, self_page: bool = False) -> str:
+    """量と値段を入れると、比べた商品の中での位置が出る欄。JavaScript が動かないときは出さない。"""
+    if not sets:
+        return ""
+    options = "".join(f'<option value="{k}">{e(v["n"])}</option>' for k, v in sets.items())
+    cat_field = "" if self_page else f'<label class="chk-cat">商品<select name="cat">{options}</select></label>'
+    blob = json.dumps(sets, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    return (f'<form class="chk" data-up="{up}"{" data-self=1" if self_page else ""} autocomplete="off" hidden>'
+            f'<h2>{"手元の値段を入れてみる" if self_page else "その値段、安い？"}</h2><div class="chk-in">{cat_field}'
+            '<div class="chk-size"><label>1個の量<input name="amount" inputmode="decimal" enterkeyhint="done"></label>'
+            '<select name="unit" aria-label="量の単位"></select></div>'
+            '<label>個数<input name="count" inputmode="numeric" enterkeyhint="done"></label>'
+            '<label class="chk-price">値段（送料込み）<span><input name="price" inputmode="numeric" enterkeyhint="done">円</span></label></div>'
+            '<div class="chk-out" aria-live="polite"></div></form>'
+            f'<script type="application/json" id="chk-data">{blob}</script><script src="{up}check.js" defer></script>')
+
+
+def chart_table(cat: dict, chart: dict) -> str:
+    rows = "".join(f'<tr><th scope="row">{r["total"]}</th><td><b>{r["low"]:,}</b>円</td><td>{r["mid"]:,}円</td></tr>' for r in chart["rows"])
+    return (f'<table class="hayami cat-{cat["slug"]}"><caption class="vh">{e(cat["name"])}の値段の目安</caption><thead><tr><th scope="col">量</th><th scope="col">これ以下は安い</th>'
+            f'<th scope="col">中央値</th></tr></thead><tbody>{rows}</tbody></table>')
 
 
 def quiz(data: dict, day: dt.date, kinds: list[str] | None = None) -> dict | None:
@@ -372,6 +420,7 @@ def main() -> None:
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copy(ROOT / "static/style.css", OUT / "style.css")
+    shutil.copy(ROOT / "static/check.js", OUT / "check.js")
     shutil.copytree(ROOT / "static/fonts", OUT / "fonts")
     for name in ("og.png", "icon.png"):
         shutil.copy(ROOT / "static" / name, OUT / name)
@@ -390,6 +439,7 @@ def main() -> None:
     sitemap_groups = []
     pool_total = 0
     pairs = []
+    checks, charts, lows = {}, [], {}
     for cat in config["categories"]:
         data = load(ROOT / f"data/items/{cat['slug']}.json", {"updated": None, "items": [], "sub": {}})
         items = data["items"]
@@ -406,6 +456,18 @@ def main() -> None:
             s for s in site.get("rankings", []) + cat.get("subpages", [])
             if len(data.get("sub", {}).get(s["slug"], [])) >= MIN_ITEMS_FOR_PAGE
         ]
+
+        checked = check_data(cat, data)
+        if checked:
+            chart = price_chart(cat, data)
+            checks[cat["slug"]] = checked
+            charts.append((cat, chart, len(all_prices)))
+            check_fold = (f'<details class="fold chk-fold"><summary>その値段、安い？ 早見表で確かめる</summary>'
+                          f'{chart_table(cat, chart)}{check_box({cat["slug"]: checked}, "../", True)}</details>')
+        else:
+            check_fold = ""
+        if items and not cat.get("mixed"):
+            lows[cat["slug"]] = (cat, items[0])
 
         def related(up: str) -> str:
             links = "".join(
@@ -492,6 +554,7 @@ def main() -> None:
         body = f"""
 {band(crumb, f"{cat['name']}の{per}価格ランキング", items, len(all_prices))}
 {tabs(None)}
+{check_fold}
 <h2 class="list-head">単価の安い順<span>棒が短いほど安い</span></h2>
 {listing}
 {notes(cat['name'], items, all_prices, hist)}
@@ -520,7 +583,7 @@ def main() -> None:
                 f'<span class="cell-img">{img}</span>'
                 f'<span class="slot"><span class="slot-label">最安 {per}</span>'
                 f'<span class="slot-num">{top["unit_price"]:,.0f}<small>円</small></span></span>'
-                f'<span class="cell-note">{e(calm_name(top["name"])[:40])}</span>'
+                f'<span class="cell-note">{"<b class=wake>訳あり品</b>" if wakeari(top) else ""}{e(calm_name(top["name"])[:40])}</span>'
                 f'{badge(top["unit_price"], badge_median)}'
                 f'</a></li>'
             )
@@ -538,18 +601,37 @@ def main() -> None:
     )
     # 実例は日替わり（同じ日なら何度作っても同じ）
     hero = versus(*pairs[dt.datetime.now(JST).toordinal() % len(pairs)]) if pairs else ""
+    season = season_of(dt.datetime.now(JST).date())
+    picks = [lows[s] for s in (season or {}).get("slugs", []) if s in lows]
+    season_html = (f'<section class="season"><h2>{e(season["label"])}<span>1kg・1Lあたりの最安</span></h2><ul>' + "".join(
+        f'<li class="cat-{c["slug"]}"><a href="{c["slug"]}/"><span>{e(c["name"])}{wakeari(t)}</span>'
+        f'<b>{t["unit_price"]:,.0f}<small>円/{UNIT_LABEL[c["unit"]][0]}</small></b></a></li>' for c, t in picks) + "</ul></section>") if picks else ""
     index_body = f"""
 <section class="lede">
   <div><h1>送料無料の商品を、<br>1kg・1Lあたりの値段で比べる。</h1>
   {stat}</div>
-  {hero}
+  {check_box(checks, "./")}
+  {season_html}
 </section>
 <nav class="jump" aria-label="売り場へ移動">{jump}</nav>
 <div class="shelves">{shelves}</div>
+<section class="more"><h2>値札が安くても、割高なことがある</h2>{hero}</section>
+<p class="to-sitemap"><a href="hayami/">値段の早見表（{len(charts)}種類）</a></p>
 <p class="to-sitemap"><a href="sitemap/">すべてのランキング一覧</a></p>
 """
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"], **({"url": base + "/"} if base else {})}
     write("/", layout(site, f"{site['name']}｜{site['tagline']}", index_body, "/", site["tagline"], [web]))
+
+    if charts:
+        t = dt.datetime.now(JST)
+        body = (f'<h1>いくらなら安い？ 値段の早見表</h1><p>{M["name"]}の送料無料の商品を安い順に並べ、安いほうの4分の1に入る値段を「安い」の目安にしています。{t.month}月{t.day}日の値段で計算しました。</p>'
+                + check_box(checks, "../") + '<div class="hayami-list">'
+                + "".join(f'<section class="cat-{c["slug"]}"><h2><a href="../{c["slug"]}/">{e(c["name"])}</a></h2>{chart_table(c, ch)}'
+                          f'<p class="muted">{n}商品で計算。<a href="../{c["slug"]}/">安い順を見る</a></p></section>' for c, ch, n in charts) + "</div>")
+        names = "・".join(c["name"] for c, _, _ in charts[:5])
+        write("/hayami/", layout(site, f"いくらなら安い？ 値段の早見表【毎日更新】｜{site['name']}", body, "/hayami/",
+                                 f"{names}など{len(charts)}種類の「これ以下なら安い」の目安を、量ごとの早見表にしました。手元の値段が安いかどうかも計算できます。",
+                                 [ld_breadcrumb([("トップ", "/"), ("値段の早見表", "/hayami/")], base)]))
 
     static_pages = {
         "about": (
@@ -566,7 +648,7 @@ def main() -> None:
             "プライバシーポリシー",
             f"""<h1>プライバシーポリシー</h1>
 <p>当サイトは{M['affiliate']}を利用しています。{M['cookie_note']}</p>
-<p>当サイト自体は、お問い合わせなどで個人情報を収集していません。</p>""",
+<p>当サイト自体は、お問い合わせなどで個人情報を収集していません。「その値段、安い？」に入れた値段は、お使いの画面の中だけで計算し、どこにも送りません。</p>""",
         ),
     }
     static_pages["sitemap"] = (

@@ -12,7 +12,7 @@ const ROOT = resolve(new URL("..", import.meta.url).pathname, "site");
 const shotDir = process.argv.includes("--screenshots")
   ? process.argv[process.argv.indexOf("--screenshots") + 1]
   : null;
-const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".xml": "application/xml", ".txt": "text/plain" };
+const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".xml": "application/xml", ".txt": "text/plain" };
 
 const server = createServer(async (req, res) => {
   let p = join(ROOT, decodeURIComponent(new URL(req.url, "http://x").pathname));
@@ -59,6 +59,11 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
         .filter((a) => !a.closest(".credit"))
         .map((a) => ({ href: a.href, rel: a.rel })),
     }));
+    if (path === "/" || path === "/hayami/") { // 「その値段、安い？」が実際に答えを出すか
+      const box = page.locator(".chk");
+      await box.locator("[name=price]").fill("1980");
+      if (!(await box.locator(".chk-ans").count())) problems.push(`[${vp.name}] ${path}: 「その値段、安い？」の答えが出ません`);
+    }
     if (!info.title) problems.push(`${path}: title がありません`);
     if (!info.pr) problems.push(`${path}: PR表記（上部の印とフッターの文）がありません`);
     if (!info.credit) problems.push(`${path}: APIのクレジット表記がありません`);

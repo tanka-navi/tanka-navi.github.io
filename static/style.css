@@ -266,3 +266,73 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
 .site-footer a { color: var(--ink); }
 .foot-cats { gap: 4px 16px; margin-bottom: 10px; }
 .credit { text-align: center; padding: 0 16px 32px; }
+
+/* その値段、安い？（注文書の記入欄） */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.chk { margin-top: 18px; padding: 14px; background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--cat); }
+.chk h2 { margin: 0 0 10px; font-size: 1.15rem; line-height: 1.3; font-weight: 800; }
+.chk-in { display: grid; grid-template-columns: minmax(0, 1fr) 84px; gap: 10px; }
+.chk-cat, .chk-price { grid-column: 1 / -1; }
+.chk label { display: block; min-width: 0; font-size: .78rem; font-weight: 700; color: var(--muted); }
+.chk input, .chk select { display: block; width: 100%; height: 46px; padding: 0 10px; background: var(--paper); color: var(--ink);
+  border: 1.5px solid var(--muted); border-radius: 0; font: 700 1rem var(--jp); caret-color: var(--cat); }
+.chk input { font: 800 1.5rem var(--num); font-variant-numeric: tabular-nums; }
+.chk select { appearance: none; padding-right: 30px; background: var(--paper) linear-gradient(var(--ink), var(--ink)) no-repeat right 14px center / 0 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23545e59' stroke-width='2'/%3E%3C/svg%3E"); background-size: 12px 8px; }
+.chk-size { display: grid; grid-template-columns: minmax(0, 1fr) 78px; align-items: end; }
+.chk-size select { border-left: 0; }
+.chk-price span { display: flex; align-items: center; gap: 8px; color: var(--ink); font-size: 1rem; }
+.chk-price input { border: 2.5px solid var(--cat); height: 54px; font-size: 1.9rem; }
+.chk-out { min-height: 84px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: .9rem; }
+.chk-out p { margin: 0; }
+.chk-out p > b { font-weight: 800; }
+.chk-ans { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.chk-ans b { font-size: 1.7rem; line-height: 1.2; }
+.good .chk-ans b { color: var(--good); }
+.chk-ans i { font: 800 1.5rem/1 var(--num); }
+.chk-bar { position: relative; height: 12px; margin: 14px 0 6px; background: linear-gradient(90deg, var(--cat) 25%, var(--cat-soft) 25%); }
+.chk-bar::after { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: var(--muted); }
+.chk-bar i { position: absolute; z-index: 1; left: clamp(3px, var(--p), calc(100% - 3px)); top: -6px; bottom: -6px; width: 6px; margin-left: -3px; background: var(--ink); outline: 2px solid var(--paper); }
+.chk-out .chk-ends { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: .75rem; color: var(--muted); }
+.chk-go { display: inline-block; padding: 8px 0 4px; font-weight: 700; color: var(--shell); text-underline-offset: 4px; }
+.chk-fold .chk { margin: 0; border: 0; border-top: 1px solid var(--line); }
+.chk-fold .chk p { max-width: none; font-size: .9rem; margin: 0; }
+.chk-fold .chk .chk-ends { margin-bottom: 8px; font-size: .75rem; }
+
+/* 値段の早見表 */
+.hayami { width: 100%; border-collapse: collapse; background: var(--paper); font-variant-numeric: tabular-nums; }
+.hayami th, .hayami td { padding: 9px 12px; text-align: right; border-top: 1px solid var(--line); font-size: .92rem; }
+.hayami thead th { border-top: 0; background: var(--cat-soft); font-size: .78rem; font-weight: 700; }
+.hayami th:first-child { text-align: left; font-weight: 700; }
+.hayami b { font: 800 1.5rem/1 var(--num); color: var(--cat); }
+.hayami td:last-child { color: var(--muted); }
+.hayami-list { display: grid; gap: 28px 20px; margin-top: 28px; }
+.hayami-list h2 { margin: 0; font-size: 1.05rem; }
+.hayami-list h2 a { display: block; padding: 7px 12px; background: var(--cat); color: #fff; text-decoration: none; }
+.hayami-list p { margin: 6px 0 0; font-size: .8rem; color: var(--muted); }
+.hayami-list p a { color: var(--shell); font-weight: 700; }
+
+/* 時期の買い出し */
+.season { margin: 20px 0 0; }
+.season h2 span { font-size: .75rem; font-weight: 400; color: var(--muted); }
+.season h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin: 0 0 8px; font-size: 1.05rem; line-height: 1.3; font-weight: 800; }
+.season ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; border-top: 1px solid var(--line); }
+.season a { height: 100%; display: flex; justify-content: space-between; align-items: center; gap: 6px; min-height: 48px; padding: 9px 0; border-bottom: 1px solid var(--line);
+  color: var(--ink); text-decoration: none; font-size: .8rem; line-height: 1.35; }
+.season a span { min-width: 0; word-break: auto-phrase; }
+.season a:hover span { text-decoration: underline; text-underline-offset: 4px; }
+.season b { font: 800 1.35rem/1 var(--num); color: var(--cat); white-space: nowrap; }
+.season small { font: 700 .75rem var(--jp); }
+.more { margin-top: 36px; }
+.more h2 { margin: 0; font-size: 1.2rem; }
+.wake { display: inline-block; margin-right: 6px; padding: 0 5px; border: 1px solid currentColor; font-size: .75rem; line-height: 1.5; color: var(--ink); }
+@media (min-width: 760px) {
+  .chk { margin-top: 0; }
+  .lede { align-items: start; grid-template-rows: auto 1fr; } .lede .chk { grid-column: 2; grid-row: 1 / span 2; }
+  .season ul { gap: 0 28px; } .season a { font-size: .9rem; }
+  .hayami-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  main > .chk { max-width: 480px; }
+  .more .versus { max-width: 480px; margin-top: 12px; }
+  .chk-fold[open] { display: block; }
+}
+@media (max-width: 379px) { .vs-row { grid-template-columns: 64px minmax(0, 1fr) 74px; gap: 8px; } .vs-num { padding-left: 5px; font-size: 1.45rem; } }
