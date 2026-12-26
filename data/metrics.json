@@ -208,6 +208,13 @@
      "format": "chart",
      "likes": 0,
      "season": null
+    },
+    "2026-12-26-reel": {
+     "category": "water",
+     "comments": 0,
+     "format": "ranking",
+     "likes": 0,
+     "season": "年末年始の買い出しに"
     }
    }
   },
@@ -306,6 +313,19 @@
      "shares": 0,
      "totalTimeWatched": 1.08,
      "views": 26
+    },
+    "2026-12-26": {
+     "averageTimeWatched": 0,
+     "category": "water",
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "ranking",
+     "reach": 0,
+     "reactions": 0,
+     "season": "年末年始の買い出しに",
+     "shares": 0,
+     "totalTimeWatched": 0,
+     "views": 0
     }
    }
   },
@@ -383,6 +403,17 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "目安メモ",
+     "impressions": 0,
+     "reactions": 0,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-26-evening": {
+     "category": "coffee",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "2つの値段",
      "impressions": 0,
      "reactions": 0,
      "reposts": 0,
