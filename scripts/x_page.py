@@ -64,13 +64,13 @@ def make_texts(cat: dict, data: dict, day: dt.date, slot: int = 0) -> list[str]:
     low = f"{top[0]:,}円{wakeari(best[top[0]])}"
     ranks = "\n".join(f"{k}位 {p:,}円（{fmt_total(best[p]['total'], cat['unit'])}入り）{wakeari(best[p])}" for k, p in enumerate(top, 1))
     texts = [
-        f"{name}、1{u}いくらで買ってますか？\n\n送料無料の{n}商品を比べたら\n最安 {low}\n真ん中 {mid}\nでした。\n{src}",
-        f"{name}の{per}、安い順。\n\n{ranks}\n\n真ん中は{mid}です。\n{src}",
+        f"{name}、1{u}いくらで買ってますか？\n\n送料無料の{n}商品を比べたら\n最安 {low}\n中央値 {mid}\nでした。\n{src}",
+        f"{name}の{per}、安い順。\n\n{ranks}\n\n中央値は{mid}です。\n{src}",
         f"{name}の値段の目安。\n\n1{u}で{mid}より安ければ、送料無料の{n}商品の中で安いほうの半分に入ります。\n最安は{low}でした。\n{src}",
     ]
     talk = []
     if top[0] < statistics.median(prices) * 0.95:  # 差が小さい日は使わない
-        talk.append(f"{low}と{mid}。\n\nどちらも{name}1{u}の値段です。\n前が最安、後ろが送料無料の{n}商品の真ん中。\n\nいつもの{name}はどちらに近いですか？\n{src}")
+        talk.append(f"{low}と{mid}。\n\nどちらも{name}1{u}の値段です。\n前が最安、後ろが送料無料の{n}商品の中央値。\n\nいつもの{name}はどちらに近いですか？\n{src}")
     if q := quiz(data, day, cat.get("kinds")):
         a, b = q["A"], q["B"]
         talk.append(

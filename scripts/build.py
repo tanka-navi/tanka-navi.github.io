@@ -255,7 +255,7 @@ def with_pr(text: str) -> str:
 
 
 def price_chart(cat: dict, data: dict) -> dict | None:
-    """早見表。よく売られている量3つについて、安いほうから4分の1の境目と、真ん中の値段を出す。"""
+    """早見表。よく売られている量3つについて、安いほうから4分の1の境目と、中央値を出す。"""
     prices = sorted(data.get("all_unit_prices") or [])
     listed = {i["url"]: i["total"] for part in [data.get("items") or [], *data.get("sub", {}).values()] for i in part if i.get("url")}
     sizes = sorted(t for t, n in Counter(listed.values()).most_common(3) if n >= 3)

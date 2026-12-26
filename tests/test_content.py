@@ -90,3 +90,17 @@ def test_opening_uses_a_real_price(cat):
         assert all(f"{q['side'][k]['pay']}円" in q["lines"][0]["say"] for k in "AB")
     if c:
         assert f"{c['rows'][0]['mid']}円" in c["lines"][0]["say"] and c["rows"][0]["low"] < c["rows"][0]["mid"]
+
+
+def test_series_and_wording():
+    assert reel.series_no(dt.date(2026, 12, 25)) is None and reel.series_no(dt.date(2026, 12, 26)) == 1 and reel.series_no(dt.date(2027, 1, 4)) == 10
+    cat = next(c for c in CATS if c["slug"] == "water")
+    data = json.loads((ROOT / "data/items/water.json").read_text(encoding="utf-8"))
+    text = reel.make_caption({**reel.make_script(cat, data), "series": "買う前の値段メモ 第1回", "next": "お米"})
+    assert "第1回" in text and "次回は「お米」です。" in text and "｜PR" in text.split("\n")[0]
+    for cat in CATS:
+        data = json.loads((ROOT / f"data/items/{cat['slug']}.json").read_text(encoding="utf-8"))
+        texts = [threads_publish.make_text(cat, data, DAY + dt.timedelta(days=i)) or "" for i in range(7)]
+        texts += [t for s in range(3) for t in x_page.make_texts(cat, data, DAY, s)]
+        texts += [str(r["lines"]) + reel.make_caption(r) for r in (reel.make_script(cat, data), reel.make_quiz(cat, data, DAY), reel.make_chart(cat, data)) if r]
+        assert not any("真ん中" in t for t in texts)

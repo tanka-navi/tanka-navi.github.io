@@ -67,7 +67,7 @@ def make_script(cat: dict, data: dict) -> dict | None:
         ("r3", f"3位、{top[2]['price']}円。", f"3位は {top[2]['price']:,}円{nl(top[2])}"),
         ("r2", f"2位、{top[1]['price']}円。", f"2位は {top[1]['price']:,}円{nl(top[1])}"),
         ("r1", f"いちばん安かったのは、{'訳あり品で、' if top[0]['note'] else ''}{top[0]['price']}円！", f"いちばん安かったのは {top[0]['price']:,}円{nl(top[0])}"),
-        ("bar", f"真ん中の値段より、{off}パーセント安い計算なのだ。", f"真ん中の値段 {med:,}円より\n{off}%安い計算です"),
+        ("bar", f"中央値より、{off}パーセント安い計算なのだ。", f"中央値 {med:,}円より\n{off}%安い計算です"),
         ENDING,
     ]
     return {"category": cat["slug"], "name": name, "unit": unit, "per": per, "count": n, "median": med, "off": off,
@@ -105,7 +105,7 @@ def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
 
 
 def make_chart(cat: dict, data: dict) -> dict | None:
-    """約10秒の「早見表」の台本。よく売られている量ごとに、安い値段と真ん中の値段を1画面で見せる。"""
+    """約10秒の「早見表」の台本。よく売られている量ごとに、安い値段と中央値を1画面で見せる。"""
     base = make_script(cat, data)
     if not base:
         return None
@@ -116,7 +116,7 @@ def make_chart(cat: dict, data: dict) -> dict | None:
     name = base["name"]
     lines = [
         ("hook", f"{READING.get(name, name)}{_spoken_size(rows[0]['total'])}、{rows[0]['mid']}円。これ、安い？", ""),
-        ("sheet", f"じつは、真ん中の値段。{_spoken_size(rows[0]['total'])}なら{rows[0]['low']}円、"
+        ("sheet", f"じつは、中央値。{_spoken_size(rows[0]['total'])}なら{rows[0]['low']}円、"
                   f"{_spoken_size(rows[1]['total'])}なら{rows[1]['low']}円までが、安い目安なのだ。", ""),
         ("save", "保存して、買う前に見てほしいのだ。", ""),
         ENDING,
@@ -151,6 +151,14 @@ def season_of(day: dt.date) -> dict | None:
         if (a <= d <= b) if a <= b else (d >= a or d <= b):
             return s
     return None
+
+
+SERIES = "買う前の値段メモ"  # 12/26 を第1回とする続きもの（D48）
+
+
+def series_no(day: dt.date) -> int | None:
+    n = (day - SEASON_START).days + 1
+    return n if n >= 1 else None
 
 
 def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
@@ -198,11 +206,11 @@ def make_quiz_caption(r: dict, sns: str) -> str:
 
 def make_chart_caption(r: dict, sns: str) -> str:
     tag = r["name"].replace("豆・粉", "")
-    table = "\n".join(f"{x['total']}　安い {x['low']:,}円／真ん中 {x['mid']:,}円" for x in r["rows"])
+    table = "\n".join(f"{x['total']}　安い {x['low']:,}円／中央値 {x['mid']:,}円" for x in r["rows"])
     return with_pr(
-        f"{tag}{r['rows'][0]['total']}、{r['rows'][0]['mid']:,}円は安い？\n\nじつは真ん中の値段です。安い目安はこちら。\n\n{table}\n\n"
+        f"{tag}{r['rows'][0]['total']}、{r['rows'][0]['mid']:,}円は安い？\n\nじつは中央値です。安い目安はこちら。\n\n{table}\n\n"
         f"「安い」は、送料無料の{r['count']}商品を安い順に並べて、前から4分の1に入る値段です。"
-        f"{r['per']}{r['low']:,}円、真ん中は{r['median']:,}円として量をかけました（{r['date']}時点・Yahoo!ショッピング）。\n\n"
+        f"{r['per']}{r['low']:,}円、中央値は{r['median']:,}円として量をかけました（{r['date']}時点・Yahoo!ショッピング）。\n\n"
         "保存しておくと、買う前に見返せます。\n\n"
         f"{ASK}{WHERE[sns]}\n価格は変わるので、購入前に販売ページで確認してください。\n\n"
         f"音声：{r['credit']}\n\n#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #節約"
@@ -211,10 +219,13 @@ def make_chart_caption(r: dict, sns: str) -> str:
 
 def make_caption(r: dict, sns: str = "instagram") -> str:
     text = _caption(r, sns)
-    if not r.get("season"):
+    if r.get("next"):
+        text = text.replace(ASK, f"次回は「{r['next']}」です。{ASK}")
+    head = "\n".join(filter(None, [r.get("series"), r.get("season") and f"{r['season']}、値段の目安をまとめました。"]))
+    if not head:
         return text
     first, _, rest = text.partition("\n")
-    return f"{first}\n\n{r['season']}、値段の目安をまとめました。\n{rest}"
+    return f"{first}\n\n{head}\n{rest}"
 
 
 def _caption(r: dict, sns: str) -> str:
@@ -227,7 +238,7 @@ def _caption(r: dict, sns: str) -> str:
     return with_pr(
         f"{tag}、1{u}{r['median']:,}円で買ってない？\n\n"
         f"Yahoo!ショッピングの送料無料の{r['count']}商品を{r['per']}の値段で比べると、{r['date']}時点の最安は"
-        f"{top['price']:,}円/{u}（{top['total']}・{top['pay']:,}円）{top['note']}。真ん中の値段（中央値）{r['median']:,}円/{u}より{r['off']}%安い計算です。\n\n"
+        f"{top['price']:,}円/{u}（{top['total']}・{top['pay']:,}円）{top['note']}。中央値{r['median']:,}円/{u}より{r['off']}%安い計算です。\n\n"
         f"{ASK}{WHERE[sns]}\n"
         "価格は変わるので、購入前に販売ページで確認してください。\n"
         "\n"
@@ -276,7 +287,8 @@ def main() -> int:
         return publish(out)
     day = dt.datetime.now(JST).date()
     cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
-    cat = pick_reel_category(cats, day) if slug == "--daily" else next(c for c in cats if c["slug"] == slug)
+    slug_daily = slug == "--daily"
+    cat = pick_reel_category(cats, day) if slug_daily else next(c for c in cats if c["slug"] == slug)
     if not cat:
         print("reel: 今日は投稿日ではありません")
         return 0
@@ -292,6 +304,9 @@ def main() -> int:
     from voicevox_core.blocking import Onnxruntime, OpenJtalk, Synthesizer, VoiceModelFile
 
     reel["day"] = day.isoformat()
+    if slug_daily and (n := series_no(day)):
+        reel["series"] = f"{SERIES} 第{n}回"
+        reel["next"] = pick_reel_category(cats, day + dt.timedelta(days=1))["name"].replace("豆・粉", "")
     s = season_of(day)
     reel["season"] = s["label"] if s and slug in s["slugs"] else ""
     out.mkdir(parents=True, exist_ok=True)

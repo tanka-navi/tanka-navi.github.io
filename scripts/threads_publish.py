@@ -49,12 +49,12 @@ def make_text(cat: dict, data: dict, day: dt.date) -> str | None:
     low, mid, n = f"{top['unit_price']:,.0f}円{wakeari(top)}", f"{med:,.0f}円", len(prices)
     size = f"{fmt_total(top['total'], cat['unit'])}で{top['price']:,}円"
     bodies = [
-        f"{name}、1{u}いくらで買ってますか？\n\n送料無料の{n}商品を{per}で比べたら\n・いちばん安い：{low}\n・真ん中：{mid}\nでした。\n\nみなさんの家はどのくらい？",
-        f"{name}は量がバラバラで、値札だけ見てもどれが安いか分かりにくい。\n\nなので{per}に直して{n}商品を並べてみました。\n\nいちばん安かったのは{low}（{size}）。\n真ん中の値段は{mid}でした。",
-        f"{name}を買うときの目安メモ。\n\n{per}で{mid}が、送料無料の{n}商品の真ん中。\nこれより安ければ、安いほうの半分に入ります。\n\nちなみに最安は{low}でした。",
+        f"{name}、1{u}いくらで買ってますか？\n\n送料無料の{n}商品を{per}で比べたら\n・いちばん安い：{low}\n・中央値：{mid}\nでした。\n\nみなさんの家はどのくらい？",
+        f"{name}は量がバラバラで、値札だけ見てもどれが安いか分かりにくい。\n\nなので{per}に直して{n}商品を並べてみました。\n\nいちばん安かったのは{low}（{size}）。\n中央値は{mid}でした。",
+        f"{name}を買うときの目安メモ。\n\n{per}で{mid}が、送料無料の{n}商品の中央値。\nこれより安ければ、安いほうの半分に入ります。\n\nちなみに最安は{low}でした。",
     ]
     bodies += [
-        f"{low}と{mid}。\n\nどちらも{name}1{u}の値段です。前がいちばん安い商品、後ろが送料無料の{n}商品の真ん中。\n\nいつもの{name}がどちらに近いか、値段を容量で割ると分かります。",
+        f"{low}と{mid}。\n\nどちらも{name}1{u}の値段です。前がいちばん安い商品、後ろが送料無料の{n}商品の中央値。\n\nいつもの{name}がどちらに近いか、値段を容量で割ると分かります。",
         f"{name}を1{u}{mid}より安く買えていたら、送料無料の{n}商品の中で安いほうの半分です。\n\nいちばん安い商品は{low}（{size}）でした。\n\nふだんどのサイズを買っていますか？",
     ]
     if q := quiz(data, day, cat.get("kinds")):  # 意外性・共感・問いかけの型（team/rules/sns-principles.md）

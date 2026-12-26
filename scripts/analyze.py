@@ -40,7 +40,7 @@ def verdict(g: dict[str, list[dict]]) -> str:
     top, last = order[0], order[-1]
     if ready[top] < 1.5 * max(ready[last], 1):
         return "型による差は、まだはっきりしません。"
-    return f"見られている型は「{top}」（真ん中の値 {ready[top]:,.0f}回）、少ない型は「{last}」（{ready[last]:,.0f}回）。本数が少ないので目安です。"
+    return f"見られている型は「{top}」（中央値 {ready[top]:,.0f}回）、少ない型は「{last}」（{ready[last]:,.0f}回）。本数が少ないので目安です。"
 
 
 def report(log: dict) -> str:
@@ -63,7 +63,7 @@ def report(log: dict) -> str:
             continue
         g = groups(posts, today)
         if g:
-            out += ["", "| 型 | 本数 | 見られた回数（真ん中） | いいね | 保存 |", "|---|---|---|---|---|"]
+            out += ["", "| 型 | 本数 | 見られた回数（中央値） | いいね | 保存 |", "|---|---|---|---|---|"]
             for k, rows in sorted(g.items(), key=lambda x: -statistics.median(_get(r, VIEW) for r in x[1])):
                 saves = [s for r in rows if (s := _get(r, SAVE)) is not None]
                 out.append(f"| {k} | {len(rows)} | {num(statistics.median(_get(r, VIEW) for r in rows))} | "
@@ -72,5 +72,5 @@ def report(log: dict) -> str:
         out.append("判断: " + verdict(g))
         if any(r.get("season") for r in posts.values()):
             t = groups(posts, today, lambda r: "時期に合う商品" if r.get("season") else "ほかの商品")
-            out.append("テーマ: " + "、".join(f"{k} {len(v)}本・真ん中 {num(statistics.median(_get(r, VIEW) for r in v))}回" for k, v in t.items()) + "。" + verdict(t))
+            out.append("テーマ: " + "、".join(f"{k} {len(v)}本・中央値 {num(statistics.median(_get(r, VIEW) for r in v))}回" for k, v in t.items()) + "。" + verdict(t))
     return "\n".join(out) + "\n"
