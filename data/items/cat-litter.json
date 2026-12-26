@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T05:54:27.087256+09:00",
+ "updated": "2026-12-26T14:39:38.534812+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 265,
+ "pool_size": 262,
  "items": [
   {
    "code": "tanomail_5659867",
@@ -38,8 +38,8 @@
    "unit_price": 69.6,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F55101982ku02.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/kurosu_55101982ku02",
-   "review_avg": 4.37,
-   "review_count": 79,
+   "review_avg": 4.38,
+   "review_count": 80,
    "point_rate": 1
   },
   {
@@ -586,6 +586,7 @@
   160.0,
   160.0,
   160.0,
+  160.0,
   161.2,
   162.0,
   162.1,
@@ -617,7 +618,6 @@
   189.8,
   198.0,
   199.0,
-  199.3,
   199.5,
   199.5,
   199.5,
@@ -635,7 +635,6 @@
   257.0,
   279.5,
   292.5,
-  293.3,
   294.2,
   295.3,
   296.0,
@@ -643,11 +642,9 @@
   315.0,
   324.5,
   324.5,
-  325.3,
   327.8,
   327.8,
   328.9,
-  331.7,
   332.7,
   333.1,
   341.6,
@@ -1050,7 +1047,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1906047.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1906047",
     "review_avg": 4.52,
-    "review_count": 689,
+    "review_count": 690,
     "point_rate": 1
    }
   ],
@@ -1298,8 +1295,8 @@
     "unit_price": 117.9,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4952667436424.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4952667436424",
-    "review_avg": 4.57,
-    "review_count": 7,
+    "review_avg": 4.63,
+    "review_count": 8,
     "point_rate": 1
    },
    {
@@ -1665,7 +1662,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F1523533.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_1523533",
     "review_avg": 4.42,
-    "review_count": 156,
+    "review_count": 157,
     "point_rate": 1
    },
    {
@@ -1821,7 +1818,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fweimall%2Fcasn020l.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/weimall_casn020l",
     "review_avg": 4.62,
-    "review_count": 377,
+    "review_count": 378,
     "point_rate": 1
    },
    {
@@ -1861,8 +1858,8 @@
     "unit_price": 69.6,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F55101982ku02.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kurosu_55101982ku02",
-    "review_avg": 4.37,
-    "review_count": 79,
+    "review_avg": 4.38,
+    "review_count": 80,
     "point_rate": 1
    },
    {
@@ -2371,7 +2368,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4903351011250.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4903351011250",
     "review_avg": 4.83,
-    "review_count": 706,
+    "review_count": 707,
     "point_rate": 1
    },
    {
@@ -2384,7 +2381,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1906047.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1906047",
     "review_avg": 4.52,
-    "review_count": 689,
+    "review_count": 690,
     "point_rate": 1
    },
    {
@@ -2514,7 +2511,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fweimall%2Fcasn020l.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/weimall_casn020l",
     "review_avg": 4.62,
-    "review_count": 377,
+    "review_count": 378,
     "point_rate": 1
    },
    {
@@ -2645,8 +2642,8 @@
     "unit_price": 69.6,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F55101982ku02.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kurosu_55101982ku02",
-    "review_avg": 4.37,
-    "review_count": 79,
+    "review_avg": 4.38,
+    "review_count": 80,
     "point_rate": 1
    },
    {

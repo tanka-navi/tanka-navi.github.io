@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T05:54:27.087256+09:00",
+ "updated": "2026-12-26T14:39:38.534812+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 177,
+ "pool_size": 178,
  "items": [
   {
    "code": "sheepwingten_save-s5",
@@ -195,7 +195,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
    "review_avg": 4.52,
-   "review_count": 636,
+   "review_count": 639,
    "point_rate": 1
   },
   {
@@ -210,6 +210,19 @@
    "review_avg": 4.44,
    "review_count": 140,
    "point_rate": 10
+  },
+  {
+   "code": "sheepwingten_save-pi1",
+   "name": "ピー プロテイン (1kg) SAVE ピープロテイン ナチュラル エンドウ豆 1kg",
+   "shop": "シープウイング ヤフー店",
+   "price": 1980,
+   "total": 1000.0,
+   "unit_price": 1980.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsheepwingten%2Fsave-pi1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sheepwingten_save-pi1",
+   "review_avg": 4.53,
+   "review_count": 60,
+   "point_rate": 1
   },
   {
    "code": "healthy-c_1-190",
@@ -260,7 +273,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faemotion%2Fchocopro500-6.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/aemotion_chocopro500-6",
    "review_avg": 4.56,
-   "review_count": 728,
+   "review_count": 731,
    "point_rate": 1
   },
   {
@@ -312,7 +325,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fasbodywing0103.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/bodywings_asbodywing0103",
    "review_avg": 4.57,
-   "review_count": 1110,
+   "review_count": 1111,
    "point_rate": 1
   },
   {
@@ -338,7 +351,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-715",
    "review_avg": 4.4,
-   "review_count": 808,
+   "review_count": 810,
    "point_rate": 1
   },
   {
@@ -379,19 +392,6 @@
    "review_avg": 4.47,
    "review_count": 205,
    "point_rate": 1
-  },
-  {
-   "code": "alpron_alsoy3k-ch",
-   "name": "ソイプロテイン 3kg アルプロン ダブルリッチチョコレート風味 送料無料 置き換え ダイエット 女性 大豆 公式",
-   "shop": "アルプロンYahoo!ショップ",
-   "price": 8480,
-   "total": 3000.0,
-   "unit_price": 2826.7,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falpron%2Falsoy3k-ch.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/alpron_alsoy3k-ch",
-   "review_avg": 4.37,
-   "review_count": 54,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -410,6 +410,7 @@
   1860.0,
   1880.0,
   1926.7,
+  1980.0,
   1980.0,
   2050.0,
   2093.3,
@@ -484,8 +485,7 @@
   5300.0,
   5326.7,
   5400.0,
-  5480.0,
-  5544.4,
+  5532.2,
   5590.0,
   5680.0,
   5700.0,
@@ -493,6 +493,7 @@
   5900.0,
   5930.0,
   5933.3,
+  5980.0,
   5980.0,
   5980.0,
   5980.0,
@@ -676,7 +677,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fbwepch01.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bodywings_bwepch01",
     "review_avg": 4.21,
-    "review_count": 126,
+    "review_count": 127,
     "point_rate": 1
    },
    {
@@ -727,8 +728,8 @@
     "unit_price": 4593.3,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsheepwingten%2Fsave04-3.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sheepwingten_save04-3",
-    "review_avg": 4.62,
-    "review_count": 90,
+    "review_avg": 4.63,
+    "review_count": 91,
     "point_rate": 1
    },
    {
@@ -741,7 +742,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_wpcfl-ch",
     "review_avg": 4.65,
-    "review_count": 3255,
+    "review_count": 3256,
     "point_rate": 1
    },
    {
@@ -844,8 +845,8 @@
     "unit_price": 4999.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch-ge-1-pkorg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_wpcfl-ch-ge-1-pkorg",
-    "review_avg": 4.56,
-    "review_count": 59,
+    "review_avg": 4.57,
+    "review_count": 60,
     "point_rate": 1
    },
    {
@@ -927,25 +928,12 @@
     "point_rate": 5
    },
    {
-    "code": "cheriebrin_naturalmode-whey",
-    "name": "ホエイプロテイン 1kg グラスフェッドホエイプロテイン オールインワン 人工甘味料不使用（植物由来ステビア）着色料・乳化剤不使用 NATURALMODE",
-    "shop": "NATURALMODE",
-    "price": 5480,
-    "total": 1000.0,
-    "unit_price": 5480.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcheriebrin%2Fnaturalmode-whey.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cheriebrin_naturalmode-whey",
-    "review_avg": 4.38,
-    "review_count": 48,
-    "point_rate": 1
-   },
-   {
     "code": "litotis_4902777314624-1",
     "name": "ザバス リッチショコラ味 1800g ホエイプロテイン100 SAVAS",
     "shop": "リトティス",
-    "price": 9980,
+    "price": 9958,
     "total": 1800.0,
-    "unit_price": 5544.4,
+    "unit_price": 5532.2,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flitotis%2F4902777314624-1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/litotis_4902777314624-1",
     "review_avg": 4.82,
@@ -963,6 +951,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nichiga_scuhoei-1000",
     "review_avg": 4.53,
     "review_count": 80,
+    "point_rate": 1
+   },
+   {
+    "code": "cscjp_8600hu13503",
+    "name": "ホエイプロテイン 3kg 1kg×3袋 ハルクファクター たんぱく質 WPC ダイエット おいしい 美味しい うまい パウダー 女性 男性 国内製造",
+    "shop": "シーエスシーYahoo!ショッピング店",
+    "price": 17040,
+    "total": 3000.0,
+    "unit_price": 5680.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcscjp%2F8600hu13503.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/cscjp_8600hu13503",
+    "review_avg": 4.72,
+    "review_count": 64,
     "point_rate": 1
    }
   ],
@@ -1133,7 +1134,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
     "review_avg": 4.52,
-    "review_count": 636,
+    "review_count": 639,
     "point_rate": 1
    },
    {
@@ -1198,7 +1199,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faemotion%2Fchocopro500-6.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aemotion_chocopro500-6",
     "review_avg": 4.56,
-    "review_count": 728,
+    "review_count": 731,
     "point_rate": 1
    },
    {
@@ -1250,7 +1251,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fasbodywing0103.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bodywings_asbodywing0103",
     "review_avg": 4.57,
-    "review_count": 1110,
+    "review_count": 1111,
     "point_rate": 1
    },
    {
@@ -1276,7 +1277,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-715",
     "review_avg": 4.4,
-    "review_count": 808,
+    "review_count": 810,
     "point_rate": 1
    },
    {
@@ -1315,7 +1316,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fasbodywing0101.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bodywings_asbodywing0101",
     "review_avg": 4.41,
-    "review_count": 950,
+    "review_count": 951,
     "point_rate": 1
    },
    {
@@ -1499,7 +1500,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
     "review_avg": 4.52,
-    "review_count": 636,
+    "review_count": 639,
     "point_rate": 1
    },
    {
@@ -1538,7 +1539,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faemotion%2Fchocopro500-6.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aemotion_chocopro500-6",
     "review_avg": 4.56,
-    "review_count": 728,
+    "review_count": 731,
     "point_rate": 1
    },
    {
@@ -1551,7 +1552,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fasbodywing0103.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bodywings_asbodywing0103",
     "review_avg": 4.57,
-    "review_count": 1110,
+    "review_count": 1111,
     "point_rate": 1
    },
    {
@@ -1642,7 +1643,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fmxpfl-ch.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_mxpfl-ch",
     "review_avg": 4.63,
-    "review_count": 121,
+    "review_count": 122,
     "point_rate": 1
    },
    {
@@ -1787,7 +1788,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_wpcfl-ch",
     "review_avg": 4.65,
-    "review_count": 3255,
+    "review_count": 3256,
     "point_rate": 1
    },
    {
@@ -1891,7 +1892,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6664565.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_6664565",
     "review_avg": 4.77,
-    "review_count": 1403,
+    "review_count": 1405,
     "point_rate": 1
    },
    {
@@ -1956,7 +1957,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-596.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-596",
     "review_avg": 4.45,
-    "review_count": 1117,
+    "review_count": 1119,
     "point_rate": 1
    },
    {
@@ -1969,7 +1970,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fasbodywing0103.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bodywings_asbodywing0103",
     "review_avg": 4.57,
-    "review_count": 1110,
+    "review_count": 1111,
     "point_rate": 1
    },
    {
@@ -1982,7 +1983,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fasbodywing0101.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bodywings_asbodywing0101",
     "review_avg": 4.41,
-    "review_count": 950,
+    "review_count": 951,
     "point_rate": 1
    },
    {
@@ -2021,7 +2022,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-715",
     "review_avg": 4.4,
-    "review_count": 808,
+    "review_count": 810,
     "point_rate": 1
    },
    {
@@ -2125,7 +2126,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faemotion%2Fchocopro500-6.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aemotion_chocopro500-6",
     "review_avg": 4.56,
-    "review_count": 728,
+    "review_count": 731,
     "point_rate": 1
    },
    {
@@ -2283,7 +2284,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
     "review_avg": 4.52,
-    "review_count": 636,
+    "review_count": 639,
     "point_rate": 1
    },
    {
@@ -2298,6 +2299,19 @@
     "review_avg": 4.44,
     "review_count": 140,
     "point_rate": 10
+   },
+   {
+    "code": "sheepwingten_save-pi1",
+    "name": "ピー プロテイン (1kg) SAVE ピープロテイン ナチュラル エンドウ豆 1kg",
+    "shop": "シープウイング ヤフー店",
+    "price": 1980,
+    "total": 1000.0,
+    "unit_price": 1980.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsheepwingten%2Fsave-pi1.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sheepwingten_save-pi1",
+    "review_avg": 4.53,
+    "review_count": 60,
+    "point_rate": 1
    },
    {
     "code": "healthy-c_1-190",
@@ -2348,7 +2362,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faemotion%2Fchocopro500-6.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aemotion_chocopro500-6",
     "review_avg": 4.56,
-    "review_count": 728,
+    "review_count": 731,
     "point_rate": 1
    },
    {
@@ -2400,7 +2414,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fasbodywing0103.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bodywings_asbodywing0103",
     "review_avg": 4.57,
-    "review_count": 1110,
+    "review_count": 1111,
     "point_rate": 1
    },
    {
@@ -2426,7 +2440,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-715",
     "review_avg": 4.4,
-    "review_count": 808,
+    "review_count": 810,
     "point_rate": 1
    },
    {
@@ -2504,7 +2518,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fasbodywing0101.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bodywings_asbodywing0101",
     "review_avg": 4.41,
-    "review_count": 950,
+    "review_count": 951,
     "point_rate": 1
    },
    {
@@ -2518,19 +2532,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/virginbeautyshop_ta-the-prwg-3",
     "review_avg": 4.52,
     "review_count": 111,
-    "point_rate": 1
-   },
-   {
-    "code": "grong_grong-765",
-    "name": "12/27〜ポイント5%＋最大600円OFFクーポン｜ソイプロテイン 大豆プロテイン 植物由来甘味料 ステビア使用 ビタミン11種 ミネラル3種 3kg GronG 大容量 爆買",
-    "shop": "GronG Yahoo!店",
-    "price": 8980,
-    "total": 3000.0,
-    "unit_price": 2993.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-765.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-765",
-    "review_avg": 4.51,
-    "review_count": 123,
     "point_rate": 1
    }
   ]

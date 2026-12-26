@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T05:54:27.087256+09:00",
+ "updated": "2026-12-26T14:39:38.534812+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 217,
+ "pool_size": 216,
  "items": [
   {
    "code": "kohnan-eshop_452283103893003",
@@ -456,12 +456,12 @@
   1338.2,
   1363.4,
   1364.6,
+  1375.0,
   1406.0,
   1407.9,
   1418.4,
   1424.4,
   1428.6,
-  1437.3,
   1437.8,
   1442.4,
   1443.5,
@@ -489,7 +489,6 @@
   1565.6,
   1565.7,
   1565.7,
-  1587.5,
   1594.5,
   1594.5,
   1595.0,
@@ -811,19 +810,6 @@
     "point_rate": 1
    },
    {
-    "code": "1096dog_w-105176-00-00",
-    "name": "ロイヤルカナン インドア 10kg / 室内で生活する成猫用(生後12ヵ月齢から7歳まで) / ドライフード ジッパー有り[正規品]",
-    "shop": "モコペットチャリティストア",
-    "price": 14373,
-    "total": 10000.0,
-    "unit_price": 1437.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-105176-00-00.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/1096dog_w-105176-00-00",
-    "review_avg": 4.64,
-    "review_count": 97,
-    "point_rate": 1
-   },
-   {
     "code": "koji_3182550706940",
     "name": "ロイヤルカナン 猫 キャットフード インドア 10kg 室内で生活する猫専用フード 成猫用",
     "shop": "コジコジ",
@@ -1003,6 +989,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/sweet-pet_set0428ro",
     "review_avg": 4.76,
     "review_count": 123,
+    "point_rate": 1
+   },
+   {
+    "code": "familypet_52905128",
+    "name": "ロイヤルカナン FHN インドア ロングヘアー 室内で生活する長毛の成猫用 4kg (52905128) ※お一人様4個まで [猫 キャット ドライフード]",
+    "shop": "ペットファミリー アニマルボンズ",
+    "price": 6200,
+    "total": 4000.0,
+    "unit_price": 1550.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905128.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/familypet_52905128",
+    "review_avg": 4.79,
+    "review_count": 68,
     "point_rate": 1
    }
   ],
@@ -2353,19 +2352,6 @@
     "point_rate": 1
    },
    {
-    "code": "1096dog_w-105176-00-00",
-    "name": "ロイヤルカナン インドア 10kg / 室内で生活する成猫用(生後12ヵ月齢から7歳まで) / ドライフード ジッパー有り[正規品]",
-    "shop": "モコペットチャリティストア",
-    "price": 14373,
-    "total": 10000.0,
-    "unit_price": 1437.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-105176-00-00.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/1096dog_w-105176-00-00",
-    "review_avg": 4.64,
-    "review_count": 97,
-    "point_rate": 1
-   },
-   {
     "code": "koji_3182550706940",
     "name": "ロイヤルカナン 猫 キャットフード インドア 10kg 室内で生活する猫専用フード 成猫用",
     "shop": "コジコジ",
@@ -2571,6 +2557,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/petland_t313743",
     "review_avg": 4.49,
     "review_count": 89,
+    "point_rate": 1
+   },
+   {
+    "code": "wannyan_7185359",
+    "name": "ロイヤルカナン 猫 ステアライズド 4kg プレミアムフード キャットフード ドライフード 猫 避妊去勢 成猫 アダルト 太りやすい猫",
+    "shop": "Pet館 Yahoo!店",
+    "price": 6380,
+    "total": 4000.0,
+    "unit_price": 1595.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F7185359.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_7185359",
+    "review_avg": 4.84,
+    "review_count": 55,
     "point_rate": 1
    }
   ]

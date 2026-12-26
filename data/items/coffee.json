@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:54:27.087256+09:00",
+ "updated": "2026-12-26T14:39:38.534812+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 139,
  "items": [
@@ -12,8 +12,8 @@
    "unit_price": 1990.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8005.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8005",
-   "review_avg": 4.37,
-   "review_count": 68,
+   "review_avg": 4.34,
+   "review_count": 71,
    "point_rate": 1
   },
   {
@@ -161,7 +161,7 @@
   },
   {
    "code": "jyonetsubatake_60161-c1",
-   "name": "(ポイント2倍) コーヒー 豆 粉 2kg 名古屋 街角喫茶 珈琲 500g 4袋 ブレンドコーヒー 深煎り 中細挽き",
+   "name": "コーヒー 豆 粉 2kg 名古屋 街角喫茶 珈琲 500g 4袋 ブレンドコーヒー 深煎り 中細挽き",
    "shop": "情熱畑 Yahoo!店",
    "price": 5290,
    "total": 2000.0,
@@ -170,7 +170,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60161-c1",
    "review_avg": 4.49,
    "review_count": 183,
-   "point_rate": 2
+   "point_rate": 1
   },
   {
    "code": "sankuri_toku3teniceset",
@@ -196,7 +196,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_2619-03a",
    "review_avg": 4.54,
    "review_count": 16417,
-   "point_rate": 2
+   "point_rate": 1
   },
   {
    "code": "fujitacoffee_coffee-0176-12",
@@ -239,7 +239,7 @@
   },
   {
    "code": "jyonetsubatake_60160-c1",
-   "name": "(ポイント2倍) コーヒー 豆 粉 1.5kg 名古屋 街角喫茶 珈琲 500g 3袋 ブレンドコーヒー 深煎り 中細挽き",
+   "name": "コーヒー 豆 粉 1.5kg 名古屋 街角喫茶 珈琲 500g 3袋 ブレンドコーヒー 深煎り 中細挽き",
    "shop": "情熱畑 Yahoo!店",
    "price": 4180,
    "total": 1500.0,
@@ -248,7 +248,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60160-c1",
    "review_avg": 4.46,
    "review_count": 28,
-   "point_rate": 2
+   "point_rate": 1
   },
   {
    "code": "gaudi-bakery_coffee-420-1kg",
@@ -304,7 +304,7 @@
   },
   {
    "code": "jyonetsubatake_60159-c1",
-   "name": "(ポイント2倍) コーヒー 豆 粉 1kg 名古屋 街角喫茶 珈琲 500g 2袋 ブレンドコーヒー 深煎り 中細挽き",
+   "name": "コーヒー 豆 粉 1kg 名古屋 街角喫茶 珈琲 500g 2袋 ブレンドコーヒー 深煎り 中細挽き",
    "shop": "情熱畑 Yahoo!店",
    "price": 2890,
    "total": 1000.0,
@@ -313,7 +313,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60159-c1",
    "review_avg": 4.38,
    "review_count": 169,
-   "point_rate": 2
+   "point_rate": 1
   },
   {
    "code": "dripcoffee_ice-500-4",
@@ -381,17 +381,17 @@
    "point_rate": 1
   },
   {
-   "code": "cafe_8083",
-   "name": "コーヒー コーヒー豆 粉 コロンビアおトクセット 2kg (500g×4袋）",
-   "shop": "カフェ工房Yahoo!店",
-   "price": 6102,
-   "total": 2000.0,
-   "unit_price": 3051.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8083.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8083",
-   "review_avg": 4.49,
-   "review_count": 74,
-   "point_rate": 1
+   "code": "sawaicoffee_ac-sale-1960-300",
+   "name": "コーヒー 豆 粉 3kg 福袋 300杯 分入り超大入セット レギュラーコーヒー ビクトリーブレンド ブレンドフォルテシモ 【RD】【TS】",
+   "shop": "澤井珈琲",
+   "price": 9154,
+   "total": 3000.0,
+   "unit_price": 3051.3,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fac-sale-1960-300.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_ac-sale-1960-300",
+   "review_avg": 0.0,
+   "review_count": 1,
+   "point_rate": 2
   }
  ],
  "all_unit_prices": [
@@ -424,7 +424,6 @@
   2930.0,
   2970.0,
   2999.5,
-  3051.0,
   3051.3,
   3072.5,
   3098.3,
@@ -493,6 +492,7 @@
   4990.0,
   5010.0,
   5070.0,
+  5135.9,
   5184.0,
   5190.0,
   5290.0,
@@ -574,7 +574,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_2619-03a",
     "review_avg": 4.54,
     "review_count": 16417,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "gaudi-bakery_coffee-420-1kg",
@@ -938,8 +938,8 @@
     "unit_price": 1990.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8005.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8005",
-    "review_avg": 4.37,
-    "review_count": 68,
+    "review_avg": 4.34,
+    "review_count": 71,
     "point_rate": 1
    },
    {
@@ -1061,7 +1061,7 @@
    },
    {
     "code": "jyonetsubatake_60161-c1",
-    "name": "(ポイント2倍) コーヒー 豆 粉 2kg 名古屋 街角喫茶 珈琲 500g 4袋 ブレンドコーヒー 深煎り 中細挽き",
+    "name": "コーヒー 豆 粉 2kg 名古屋 街角喫茶 珈琲 500g 4袋 ブレンドコーヒー 深煎り 中細挽き",
     "shop": "情熱畑 Yahoo!店",
     "price": 5290,
     "total": 2000.0,
@@ -1070,7 +1070,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60161-c1",
     "review_avg": 4.49,
     "review_count": 183,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "sankuri_toku3teniceset",
@@ -1126,7 +1126,7 @@
    },
    {
     "code": "jyonetsubatake_60160-c1",
-    "name": "(ポイント2倍) コーヒー 豆 粉 1.5kg 名古屋 街角喫茶 珈琲 500g 3袋 ブレンドコーヒー 深煎り 中細挽き",
+    "name": "コーヒー 豆 粉 1.5kg 名古屋 街角喫茶 珈琲 500g 3袋 ブレンドコーヒー 深煎り 中細挽き",
     "shop": "情熱畑 Yahoo!店",
     "price": 4180,
     "total": 1500.0,
@@ -1135,7 +1135,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60160-c1",
     "review_avg": 4.46,
     "review_count": 28,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "dripcoffee_gc-500-4",
@@ -1178,7 +1178,7 @@
    },
    {
     "code": "jyonetsubatake_60159-c1",
-    "name": "(ポイント2倍) コーヒー 豆 粉 1kg 名古屋 街角喫茶 珈琲 500g 2袋 ブレンドコーヒー 深煎り 中細挽き",
+    "name": "コーヒー 豆 粉 1kg 名古屋 街角喫茶 珈琲 500g 2袋 ブレンドコーヒー 深煎り 中細挽き",
     "shop": "情熱畑 Yahoo!店",
     "price": 2890,
     "total": 1000.0,
@@ -1187,7 +1187,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60159-c1",
     "review_avg": 4.38,
     "review_count": 169,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "dripcoffee_ice-500-4",
@@ -1242,19 +1242,6 @@
     "point_rate": 1
    },
    {
-    "code": "cafe_8083",
-    "name": "コーヒー コーヒー豆 粉 コロンビアおトクセット 2kg (500g×4袋）",
-    "shop": "カフェ工房Yahoo!店",
-    "price": 6102,
-    "total": 2000.0,
-    "unit_price": 3051.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8083.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8083",
-    "review_avg": 4.49,
-    "review_count": 74,
-    "point_rate": 1
-   },
-   {
     "code": "sawaicoffee_ac-sale-1960-300",
     "name": "コーヒー 豆 粉 3kg 福袋 300杯 分入り超大入セット レギュラーコーヒー ビクトリーブレンド ブレンドフォルテシモ 【RD】【TS】",
     "shop": "澤井珈琲",
@@ -1277,7 +1264,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fesr1200.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_esr1200",
     "review_avg": 4.61,
-    "review_count": 153,
+    "review_count": 154,
     "point_rate": 2
    },
    {
@@ -1303,7 +1290,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffujitacoffee%2Fcoffee-0176.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fujitacoffee_coffee-0176",
     "review_avg": 4.54,
-    "review_count": 772,
+    "review_count": 773,
     "point_rate": 1
    },
    {
@@ -1318,6 +1305,19 @@
     "review_avg": 4.5,
     "review_count": 139,
     "point_rate": 1
+   },
+   {
+    "code": "fujitacoffee_coffee-0126",
+    "name": "アイスコーヒー豆 コーヒー粉 福袋 送料無料 珈琲豆 珈琲粉 アイスコーヒーブレンド500g×4袋 2kg 約200杯分 コーヒー 豆 アイス豆 コーヒー豆 深煎り 水出し",
+    "shop": "コーヒー屋さんの手造り藤田珈琲",
+    "price": 6284,
+    "total": 2000.0,
+    "unit_price": 3142.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffujitacoffee%2Fcoffee-0126.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/fujitacoffee_coffee-0126",
+    "review_avg": 4.62,
+    "review_count": 1031,
+    "point_rate": 1
    }
   ],
   "1kg": [
@@ -1330,8 +1330,8 @@
     "unit_price": 1990.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8005.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8005",
-    "review_avg": 4.37,
-    "review_count": 68,
+    "review_avg": 4.34,
+    "review_count": 71,
     "point_rate": 1
    },
    {
@@ -1479,7 +1479,7 @@
    },
    {
     "code": "jyonetsubatake_60161-c1",
-    "name": "(ポイント2倍) コーヒー 豆 粉 2kg 名古屋 街角喫茶 珈琲 500g 4袋 ブレンドコーヒー 深煎り 中細挽き",
+    "name": "コーヒー 豆 粉 2kg 名古屋 街角喫茶 珈琲 500g 4袋 ブレンドコーヒー 深煎り 中細挽き",
     "shop": "情熱畑 Yahoo!店",
     "price": 5290,
     "total": 2000.0,
@@ -1488,7 +1488,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60161-c1",
     "review_avg": 4.49,
     "review_count": 183,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "sankuri_toku3teniceset",
@@ -1514,7 +1514,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_2619-03a",
     "review_avg": 4.54,
     "review_count": 16417,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "fujitacoffee_coffee-0176-12",
@@ -1557,7 +1557,7 @@
    },
    {
     "code": "jyonetsubatake_60160-c1",
-    "name": "(ポイント2倍) コーヒー 豆 粉 1.5kg 名古屋 街角喫茶 珈琲 500g 3袋 ブレンドコーヒー 深煎り 中細挽き",
+    "name": "コーヒー 豆 粉 1.5kg 名古屋 街角喫茶 珈琲 500g 3袋 ブレンドコーヒー 深煎り 中細挽き",
     "shop": "情熱畑 Yahoo!店",
     "price": 4180,
     "total": 1500.0,
@@ -1566,7 +1566,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60160-c1",
     "review_avg": 4.46,
     "review_count": 28,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "gaudi-bakery_coffee-420-1kg",
@@ -1622,7 +1622,7 @@
    },
    {
     "code": "jyonetsubatake_60159-c1",
-    "name": "(ポイント2倍) コーヒー 豆 粉 1kg 名古屋 街角喫茶 珈琲 500g 2袋 ブレンドコーヒー 深煎り 中細挽き",
+    "name": "コーヒー 豆 粉 1kg 名古屋 街角喫茶 珈琲 500g 2袋 ブレンドコーヒー 深煎り 中細挽き",
     "shop": "情熱畑 Yahoo!店",
     "price": 2890,
     "total": 1000.0,
@@ -1631,7 +1631,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60159-c1",
     "review_avg": 4.38,
     "review_count": 169,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "dripcoffee_ice-500-4",
@@ -1699,17 +1699,17 @@
     "point_rate": 1
    },
    {
-    "code": "cafe_8083",
-    "name": "コーヒー コーヒー豆 粉 コロンビアおトクセット 2kg (500g×4袋）",
-    "shop": "カフェ工房Yahoo!店",
-    "price": 6102,
-    "total": 2000.0,
-    "unit_price": 3051.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8083.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8083",
-    "review_avg": 4.49,
-    "review_count": 74,
-    "point_rate": 1
+    "code": "sawaicoffee_ac-sale-1960-300",
+    "name": "コーヒー 豆 粉 3kg 福袋 300杯 分入り超大入セット レギュラーコーヒー ビクトリーブレンド ブレンドフォルテシモ 【RD】【TS】",
+    "shop": "澤井珈琲",
+    "price": 9154,
+    "total": 3000.0,
+    "unit_price": 3051.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fac-sale-1960-300.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_ac-sale-1960-300",
+    "review_avg": 0.0,
+    "review_count": 1,
+    "point_rate": 2
    }
   ],
   "popular": [
@@ -1737,7 +1737,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_2619-03a",
     "review_avg": 4.54,
     "review_count": 16417,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "sawaicoffee_s-o-sds-01-y2008-2011-p-100-gtm",
@@ -1749,7 +1749,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fs-o-sds-01-y2008-2011-p-100-gtm.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_s-o-sds-01-y2008-2011-p-100-gtm",
     "review_avg": 4.54,
-    "review_count": 15278,
+    "review_count": 15279,
     "point_rate": 2
    },
    {
@@ -1762,7 +1762,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fac-macha2011.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_ac-macha2011",
     "review_avg": 4.61,
-    "review_count": 3528,
+    "review_count": 3529,
     "point_rate": 2
    },
    {
@@ -1831,6 +1831,19 @@
     "point_rate": 2
    },
    {
+    "code": "sawaicoffee_dp-13drip90",
+    "name": "ドリップコーヒー 13g×90袋 濃い味 深煎り マグカップ用 13Drip オリジナル クラシック ヨーロピアン 3種 飲み比べ セット 【RD】【TS】",
+    "shop": "澤井珈琲",
+    "price": 6009,
+    "total": 1170.0,
+    "unit_price": 5135.9,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fdp-13drip90.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_dp-13drip90",
+    "review_avg": 4.71,
+    "review_count": 1543,
+    "point_rate": 2
+   },
+   {
     "code": "sawaicoffee_goldsilvermild",
     "name": "コーヒー コーヒー豆 1.6kg 珈琲 珈琲豆 コーヒー粉 粉 金と銀のブレンド 柔らか味 160杯 分 福袋 グルメ 【RD】【TS】",
     "shop": "澤井珈琲",
@@ -1879,7 +1892,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffujitacoffee%2Fcoffee-0176.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fujitacoffee_coffee-0176",
     "review_avg": 4.54,
-    "review_count": 772,
+    "review_count": 773,
     "point_rate": 1
    },
    {
@@ -2089,19 +2102,6 @@
     "review_avg": 4.58,
     "review_count": 242,
     "point_rate": 1
-   },
-   {
-    "code": "hiroshimacoffee_hiroshima-497-1kg",
-    "name": "珈琲 コーヒー 福袋 送料無料 コーヒー豆 至福のブルーマウンテンブレンド三昧コーヒー1kg福袋",
-    "shop": "広島珈琲",
-    "price": 6350,
-    "total": 1000.0,
-    "unit_price": 6350.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhiroshimacoffee%2Fhiroshima-497-1kg.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/hiroshimacoffee_hiroshima-497-1kg",
-    "review_avg": 4.35,
-    "review_count": 237,
-    "point_rate": 1
    }
   ],
   "toprated": [
@@ -2114,8 +2114,8 @@
     "unit_price": 1990.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8005.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8005",
-    "review_avg": 4.37,
-    "review_count": 68,
+    "review_avg": 4.34,
+    "review_count": 71,
     "point_rate": 1
    },
    {
@@ -2224,7 +2224,7 @@
    },
    {
     "code": "jyonetsubatake_60161-c1",
-    "name": "(ポイント2倍) コーヒー 豆 粉 2kg 名古屋 街角喫茶 珈琲 500g 4袋 ブレンドコーヒー 深煎り 中細挽き",
+    "name": "コーヒー 豆 粉 2kg 名古屋 街角喫茶 珈琲 500g 4袋 ブレンドコーヒー 深煎り 中細挽き",
     "shop": "情熱畑 Yahoo!店",
     "price": 5290,
     "total": 2000.0,
@@ -2233,7 +2233,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60161-c1",
     "review_avg": 4.49,
     "review_count": 183,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "gourmetcoffee_2619-03a",
@@ -2246,7 +2246,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_2619-03a",
     "review_avg": 4.54,
     "review_count": 16417,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "cafe_8022",
@@ -2315,7 +2315,7 @@
    },
    {
     "code": "jyonetsubatake_60159-c1",
-    "name": "(ポイント2倍) コーヒー 豆 粉 1kg 名古屋 街角喫茶 珈琲 500g 2袋 ブレンドコーヒー 深煎り 中細挽き",
+    "name": "コーヒー 豆 粉 1kg 名古屋 街角喫茶 珈琲 500g 2袋 ブレンドコーヒー 深煎り 中細挽き",
     "shop": "情熱畑 Yahoo!店",
     "price": 2890,
     "total": 1000.0,
@@ -2324,7 +2324,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60159-c1",
     "review_avg": 4.38,
     "review_count": 169,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "dripcoffee_ice-500-4",
@@ -2379,19 +2379,6 @@
     "point_rate": 1
    },
    {
-    "code": "cafe_8083",
-    "name": "コーヒー コーヒー豆 粉 コロンビアおトクセット 2kg (500g×4袋）",
-    "shop": "カフェ工房Yahoo!店",
-    "price": 6102,
-    "total": 2000.0,
-    "unit_price": 3051.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8083.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8083",
-    "review_avg": 4.49,
-    "review_count": 74,
-    "point_rate": 1
-   },
-   {
     "code": "sawaicoffee_esr1200",
     "name": "コーヒー 豆 粉 甘み香るコク深煎り 澤井珈琲 ヨーロピアンスイートロースト 1.2kg 400g×3袋 深煎り やさしい甘さ コク深い 苦味しっかり 【RD】【TS】",
     "shop": "澤井珈琲",
@@ -2401,7 +2388,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fesr1200.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_esr1200",
     "review_avg": 4.61,
-    "review_count": 153,
+    "review_count": 154,
     "point_rate": 2
    },
    {
@@ -2414,7 +2401,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffujitacoffee%2Fcoffee-0176.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fujitacoffee_coffee-0176",
     "review_avg": 4.54,
-    "review_count": 772,
+    "review_count": 773,
     "point_rate": 1
    },
    {
@@ -2493,6 +2480,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/goldcoffee_10000036",
     "review_avg": 4.53,
     "review_count": 74,
+    "point_rate": 1
+   },
+   {
+    "code": "fujitacoffee_coffee-0176-3",
+    "name": "【送料無料】エチオピアモカブレンド500g×3袋 コーヒー コーヒー豆 珈琲 こーひー 1.5kg",
+    "shop": "コーヒー屋さんの手造り藤田珈琲",
+    "price": 4982,
+    "total": 1500.0,
+    "unit_price": 3321.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffujitacoffee%2Fcoffee-0176-3.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/fujitacoffee_coffee-0176-3",
+    "review_avg": 4.46,
+    "review_count": 54,
     "point_rate": 1
    }
   ]

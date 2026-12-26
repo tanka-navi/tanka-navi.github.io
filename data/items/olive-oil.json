@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T05:54:27.087256+09:00",
+ "updated": "2026-12-26T14:39:38.534812+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 166,
+ "pool_size": 167,
  "items": [
   {
    "code": "kilat_s06733",
@@ -454,10 +454,13 @@
   1922.0,
   1922.0,
   1940.0,
+  1950.0,
   1952.8,
+  1954.5,
   1976.0,
   1980.0,
   1995.0,
+  1999.0,
   2052.0,
   2054.5,
   2069.3,
@@ -511,7 +514,6 @@
   3940.0,
   3968.0,
   3987.3,
-  3998.0,
   4040.0,
   4080.0,
   4104.0,
@@ -530,7 +532,6 @@
   5186.7,
   5240.0,
   5497.8,
-  5850.0,
   5900.0,
   6106.7,
   6480.0,
@@ -930,7 +931,7 @@
    },
    {
     "code": "sakeichi_952988-3",
-    "name": "12/25限定P5倍 (1L換算1,600円) コールドプレス製法 スペイン産 オリーブオイル エキストラバージン 5L×3本 ペットボトル ブエンエスパシオ 長S",
+    "name": "(1L換算1,600円) コールドプレス製法 スペイン産 オリーブオイル エキストラバージン 5L×3本 ペットボトル ブエンエスパシオ 長S",
     "shop": "焼酎専門店酒鮮市場Yahoo!店",
     "price": 24000,
     "total": 15000.0,
@@ -1758,8 +1759,8 @@
     "name": "（セール）オリーブオイル エキストラバージン 1L（1000ml）1セット（1本×2）大容量 ガルシア 富永貿易",
     "shop": "LOHACO by アスクル",
     "price": 3998,
-    "total": 1000.0,
-    "unit_price": 3998.0,
+    "total": 2000.0,
+    "unit_price": 1999.0,
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/4295710/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_4295710",
     "review_avg": 4.63,
@@ -1894,6 +1895,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_sol1000-2s",
     "review_avg": 4.79,
     "review_count": 52,
+    "point_rate": 1
+   },
+   {
+    "code": "soukai_8437000488729",
+    "name": "ガルシア エクストラバージン オリーブオイル ( 2000ml )/ ガルシア・デ・ラ・クルス ( オリーブ農家のオリーブ油 大容量 業務用 2L )",
+    "shop": "爽快ドラッグ",
+    "price": 3909,
+    "total": 2000.0,
+    "unit_price": 1954.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F8437000488729.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/soukai_8437000488729",
+    "review_avg": 4.38,
+    "review_count": 50,
     "point_rate": 1
    },
    {
@@ -2116,19 +2130,6 @@
     "review_avg": 4.83,
     "review_count": 18,
     "point_rate": 1
-   },
-   {
-    "code": "natuland_003ol-ol-0175-06",
-    "name": "【新商品】オリーブオイル エキストラバージン オリエティ 750ml ／ 687g 6本 セット olive oil エキストラバージンオリーブオイル",
-    "shop": "自然の恵み ナチュランド",
-    "price": 6380,
-    "total": 4500.0,
-    "unit_price": 1417.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnatuland%2F003ol-ol-0175-06.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/natuland_003ol-ol-0175-06",
-    "review_avg": 4.61,
-    "review_count": 18,
-    "point_rate": 1
    }
   ],
   "toprated": [
@@ -2211,6 +2212,32 @@
     "point_rate": 1
    },
    {
+    "code": "soukai_8437000488729",
+    "name": "ガルシア エクストラバージン オリーブオイル ( 2000ml )/ ガルシア・デ・ラ・クルス ( オリーブ農家のオリーブ油 大容量 業務用 2L )",
+    "shop": "爽快ドラッグ",
+    "price": 3909,
+    "total": 2000.0,
+    "unit_price": 1954.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F8437000488729.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/soukai_8437000488729",
+    "review_avg": 4.38,
+    "review_count": 50,
+    "point_rate": 1
+   },
+   {
+    "code": "rd-lohaco_4295710",
+    "name": "（セール）オリーブオイル エキストラバージン 1L（1000ml）1セット（1本×2）大容量 ガルシア 富永貿易",
+    "shop": "LOHACO by アスクル",
+    "price": 3998,
+    "total": 2000.0,
+    "unit_price": 1999.0,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/4295710/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_4295710",
+    "review_avg": 4.63,
+    "review_count": 274,
+    "point_rate": 1
+   },
+   {
     "code": "rd-lohaco_1415940",
     "name": "オリーブオイル 2L ガルシア エキストラバージンオリーブオイル 2000ml ペット 1本 大容量 油 スペイン産",
     "shop": "LOHACO by アスクル",
@@ -2247,19 +2274,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_sol1000-2s",
     "review_avg": 4.79,
     "review_count": 52,
-    "point_rate": 1
-   },
-   {
-    "code": "rd-lohaco_4295710",
-    "name": "（セール）オリーブオイル エキストラバージン 1L（1000ml）1セット（1本×2）大容量 ガルシア 富永貿易",
-    "shop": "LOHACO by アスクル",
-    "price": 3998,
-    "total": 1000.0,
-    "unit_price": 3998.0,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/4295710/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_4295710",
-    "review_avg": 4.63,
-    "review_count": 274,
     "point_rate": 1
    },
    {
