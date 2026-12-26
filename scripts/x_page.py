@@ -43,8 +43,8 @@ def chart_text(cat: dict, data: dict, src: str) -> str | None:
     if not c:
         return None
     rows = "\n".join(f"{r['total']} {r['low']:,}円" for r in c["rows"])
-    return (f"{cat['name'].replace('豆・粉', '')}、いくらなら安い？\n\n{rows}\n\n"
-            f"これ以下なら、送料無料の{len(data['all_unit_prices'])}商品で安いほうの4分の1に入る計算です。\n買う前の目安にどうぞ。\n{src}")
+    return (f"{cat['name'].replace('豆・粉', '')}{c['rows'][0]['total']}、いくらなら安い？\n\n{rows}\n\n"
+            f"これ以下なら、送料無料の{len(data['all_unit_prices'])}商品の中で安いほうの4分の1。\n買い物を頼むときの目安に。\n{src}")
 
 
 def make_texts(cat: dict, data: dict, day: dt.date, slot: int = 0) -> list[str]:
@@ -66,11 +66,11 @@ def make_texts(cat: dict, data: dict, day: dt.date, slot: int = 0) -> list[str]:
     texts = [
         f"{name}、{w}いくらで買ってますか？\n\n送料無料の{n}商品を比べたら\n最安 {low}\n中央値 {mid}\nでした。\n{src}",
         f"{name}の{per}、安い順。\n\n{ranks}\n\n中央値は{mid}です。\n{src}",
-        f"{name}の値段の目安。\n\n{w}で{mid}より安ければ、送料無料の{n}商品の中で安いほうの半分に入ります。\n最安は{low}でした。\n{src}",
+        f"{name}の値段の目安は、{w}{mid}。\n\nこれより安ければ、送料無料の{n}商品の中で安いほうの半分に入ります。\n最安は{low}でした。\n{src}",
     ]
     talk = []
     if top[0] < statistics.median(prices) * 0.95:  # 差が小さい日は使わない
-        talk.append(f"{low}と{mid}。\n\nどちらも{name}{w}の値段です。\n前が最安、後ろが送料無料の{n}商品の中央値。\n\nいつもの{name}はどちらに近いですか？\n{src}")
+        talk.append(f"{name}{w}、{low}と{mid}。\n\n前が最安、後ろが送料無料の{n}商品の中央値。\n\nいつもの{name}はどちらに近いですか？\n{src}")
     if q := quiz(data, day, cat.get("kinds")):
         a, b = q["A"], q["B"]
         talk.append(

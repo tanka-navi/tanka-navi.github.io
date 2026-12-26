@@ -39,3 +39,11 @@ def test_three_posts_a_day_are_all_different(monkeypatch):
             assert ("｜PR" in t.split("\n")[0]) == ("https://" in t) == (slot != "evening")
         seen |= {slug for slug, _ in posts}
     assert len(seen) >= 12
+
+
+def test_noon_is_always_the_price_chart():
+    """商品名が長くても文字数を超えず、昼は必ず早見表になる（実データ）。"""
+    for c in json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]:
+        data = json.loads((ROOT / f"data/items/{c['slug']}.json").read_text(encoding="utf-8"))
+        if not c.get("mixed") and x.price_chart(c, data):
+            assert "いくらなら安い？" in x.make_texts(c, data, dt.date(2026, 12, 28), 1)[0].split("\n")[0], c["slug"]

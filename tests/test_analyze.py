@@ -25,4 +25,10 @@ def test_new_posts_and_missing_numbers_are_not_judged():
 
 def test_kinds_ignore_product_name():
     assert measure.kind("お米、1kgあたりで安いのはどっち？｜PR") == measure.kind("お茶、1Lあたりで安いのはどっち？｜PR") == "クイズ"
-    assert measure.kind("【PR】1,990円と3,877円。") == "2つの値段" and measure.kind(None) == "その他"
+    assert measure.kind("コーヒー1kg、1,990円と3,877円。") == measure.kind("【PR】1,990円と3,877円。") == "2つの値段" and measure.kind(None) == "その他"
+
+
+def test_x_first_lines_keep_their_kind():
+    """1行目を変えても、前の投稿と同じ型として比べられる（D52）。"""
+    assert measure.kind("鶏むね肉の値段の目安は、1kg1,495円。") == measure.kind("鶏むね肉の値段の目安。｜PR") == "目安メモ"
+    assert measure.kind("洗濯洗剤4kg、いくらなら安い？") == "早見表"
