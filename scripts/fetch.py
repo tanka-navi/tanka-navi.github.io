@@ -8,17 +8,20 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import re
 import statistics
 import sys
 import time
 from pathlib import Path
 
 import providers
-from unitparse import normalize, parse_total
+from unitparse import normalize, parse_total, piece_label
 
 ROOT = Path(__file__).resolve().parents[1]
 JST = dt.timezone(dt.timedelta(hours=9))
 RANK_SIZE = 30
+# 1つだけ買うと送料がかかる・ほかの商品と一緒でないと買えない商品。送料無料の値段として比べられない
+CONDITIONAL = re.compile("円以上で(?:送料|注文|購入)|(?:あわせ|合わせ|合せ)買い|条件付き?送料")
 OUTLIER_RATIO = 0.2  # カテゴリごとに config の outlier_ratio で変更できる（0で無効）
 
 
@@ -36,6 +39,9 @@ def build_ranking(cat: dict, items: list[dict]) -> tuple[list[dict], dict]:
         norm = normalize(name)
         if any(normalize(w) in norm for w in cat["ng_words"]):
             stats["ng"] += 1
+            continue
+        if CONDITIONAL.search(norm):
+            stats["conditional"] = stats.get("conditional", 0) + 1
             continue
         # カテゴリ外の商品（例：お米の検索に出てくる鳥の餌）を除くため、必須の語を含むものだけにする
         if cat.get("must_include") and not any(normalize(w) in norm for w in cat["must_include"]):
@@ -68,6 +74,7 @@ def build_ranking(cat: dict, items: list[dict]) -> tuple[list[dict], dict]:
                 "shop": it.get("shop", ""),
                 "price": price,
                 "total": total,
+                **({"label": label} if (label := piece_label(name, cat["unit"])) else {}),
                 "unit_price": round(price / (total / 1000.0), 1),  # 円/kg または 円/L
                 "url": it["url"],
                 "image": it.get("image", ""),
@@ -94,6 +101,11 @@ def build_ranking(cat: dict, items: list[dict]) -> tuple[list[dict], dict]:
             stats["outliers"] = len(outliers)
             stats["outlier_samples"] = [f'{x["unit_price"]:.0f}円 {x["name"][:100]}' for x in outliers[:10]]
             deduped = [x for x in deduped if x["unit_price"] >= med * ratio]
+    # 日用品は「パック数の読み落とし」で高く出ることがあるので、中央値から離れすぎたものも外す
+    if (high := cat.get("outlier_high")) and len(deduped) >= 10:
+        med = statistics.median(x["unit_price"] for x in deduped)
+        stats["outliers_high"] = [f'{x["unit_price"]:.0f}円 {x["name"][:100]}' for x in deduped if x["unit_price"] > med * high][:20]
+        deduped = [x for x in deduped if x["unit_price"] <= med * high]
     return deduped, stats
 
 

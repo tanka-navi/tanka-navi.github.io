@@ -37,6 +37,8 @@ def normalize(text: str) -> str:
     t = unicodedata.normalize("NFKC", text).lower()
     t = t.replace("✕", "×").replace("✖", "×").replace("ｘ", "x")
     t = t.replace(",", "")
+    # 「1セット（1個×6）」は6個のこと
+    t = re.sub(r"1セット\s*\(\s*1[個袋本箱]\s*[×x]\s*(\d+)\s*[個袋本箱]?\s*\)", r" \1個 ", t)
     # 「1・5kg」のように「・」を小数点として使う書き方
     t = re.sub(r"(\d)・(\d)", r"\1.\2", t)
     # 「お一人様2袋限り」「3個まで」などの購入制限は数量ではないので消す
@@ -77,10 +79,10 @@ PIECES = {
 _PIECE_COUNTER = r"(?:ロール|巻(?!き)|r(?![a-z])|個|コ|パック|pk?(?![a-z])|袋|箱|ケース|セット|冊|束|本)"
 
 
-def _parse_pieces(t: str, kind: str) -> float | None:
-    """「50m×12ロール×8パック（96ロール）」のような商品名から総量を返す。
+def _parse_pieces(t: str, kind: str) -> tuple[float, int] | None:
+    """「50m×12ロール×8パック（96ロール）」のような商品名から（1つ分の量, 個数）を返す。
     個数どうしの関係が商品名の中で確かめられないとき（「12ロール 6パック」など）は None。"""
-    word, factor, (lo, hi) = PIECES[kind]
+    word, _, (lo, hi) = PIECES[kind]
     token = re.compile(rf"(?P<n>\d+(?:\.\d+)?)\s*(?:(?P<size>{word})|(?P<cnt>{_PIECE_COUNTER}))?")
     chains: list[tuple[list[float], list[float]]] = []  # 「×」でつながった数のまとまり
     end = None
@@ -125,14 +127,21 @@ def _parse_pieces(t: str, kind: str) -> float | None:
     if len(sizes) != 1:
         return None
     size = sizes.pop()
-    return round(size * n * factor, 3) if lo <= size <= hi and n <= 2000 else None
+    return (size, n) if lo <= size <= hi and n <= 2000 else None
+
+
+def piece_label(name: str, kind: str) -> str:
+    """「75m×48ロール」のように、総量より分かりやすい書き方。"""
+    got = _parse_pieces(normalize(name), kind) if kind in ("length", "pair") else None
+    return f"{got[0]:g}{'m' if kind == 'length' else '組'}×{got[1]}{'ロール' if kind == 'length' else '個'}" if got else ""
 
 
 def parse_total(name: str, kind: str) -> float | None:
     """商品名から総量を返す（weight→g, volume→ml, それ以外は PIECES の内部の数）。読み取れなければ None。"""
     t = normalize(name)
     if kind in PIECES:
-        return _parse_pieces(t, kind)
+        got = _parse_pieces(t, kind)
+        return round(got[0] * got[1] * PIECES[kind][1], 3) if got else None
 
     # 1) 「計10kg」のように合計が明記されていれば最優先
     totals = set()

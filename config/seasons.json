@@ -4,10 +4,10 @@
   {"from": "12-26", "to": "01-03", "label": "年末年始の買い出しに", "slugs": ["water", "tea", "rice", "detergent", "coffee", "sparkling"]},
   {"from": "01-04", "to": "01-31", "label": "正月明けの節約に", "slugs": ["chicken", "pasta", "oatmeal", "rice", "vegetable-juice"]},
   {"from": "02-01", "to": "02-29", "label": "寒い時期の買い置きに", "slugs": ["coffee", "honey", "tea", "rice", "pasta"]},
-  {"from": "03-01", "to": "04-15", "label": "新生活の準備に", "slugs": ["rice", "detergent", "water", "pasta", "coffee"]},
+  {"from": "03-01", "to": "04-15", "label": "新生活の準備に", "slugs": ["rice", "detergent", "toilet-double", "tissue", "water", "pasta", "coffee"]},
   {"from": "06-01", "to": "08-24", "label": "暑い時期の買い置きに", "slugs": ["water", "tea", "sparkling", "vegetable-juice", "coffee"]},
-  {"from": "08-25", "to": "09-10", "label": "防災の備えに", "slugs": ["water", "rice", "pasta"]},
+  {"from": "08-25", "to": "09-10", "label": "防災の備えに", "slugs": ["water", "rice", "toilet-double", "tissue", "pasta"]},
   {"from": "09-11", "to": "10-31", "label": "秋の買い置きに", "slugs": ["rice", "coffee", "pasta", "olive-oil"]},
-  {"from": "11-01", "to": "12-25", "label": "年末に向けた買い置きに", "slugs": ["detergent", "rice", "tea", "water", "coffee"]}
+  {"from": "11-01", "to": "12-25", "label": "年末に向けた買い置きに", "slugs": ["detergent", "rice", "toilet-double", "tissue", "tea", "water", "coffee"]}
  ]
 }

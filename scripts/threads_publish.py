@@ -22,8 +22,8 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build import JST, ROOT, UNIT_LABEL, fmt_total, quiz, wakeari, with_pr  # noqa: E402
-from ig_build import pick_category  # noqa: E402
+from build import JST, ROOT, UNIT_LABEL, amount, one, quiz, size_of, wakeari, with_pr  # noqa: E402
+from ig_build import active, pick_category  # noqa: E402
 
 POSTED = ROOT / "data/threads_posted.json"
 API = "https://graph.threads.net/v1.0"
@@ -33,7 +33,7 @@ BAD_LINK = "4279047"  # Invalid Link Attachment
 
 def pick(cats: list[dict], day: dt.date) -> dict:
     """同じ日の Instagram と違うカテゴリを順番に選ぶ。"""
-    usable = [c for c in cats if not c.get("mixed") and c["slug"] != pick_category(cats, day)["slug"]]
+    usable = [c for c in active(cats, day) if c["slug"] != pick_category(cats, day)["slug"]]
     return usable[day.toordinal() % len(usable)]
 
 
@@ -41,28 +41,28 @@ def make_text(cat: dict, data: dict, day: dt.date) -> str | None:
     items, prices = data.get("items") or [], data.get("all_unit_prices") or []
     if len(items) < 3 or len(prices) < 5:
         return None
-    u, per = UNIT_LABEL[cat["unit"]]
+    per, w, amt = UNIT_LABEL[cat["unit"]][1], one(cat["unit"]), amount(cat["unit"])
     name = cat["name"].replace("豆・粉", "")
     up = dt.datetime.fromisoformat(data["updated"]).astimezone(JST)
     when = f"{up.month}/{up.day}時点・Yahoo!ショッピング"
     med, top = statistics.median(prices), items[0]
     low, mid, n = f"{top['unit_price']:,.0f}円{wakeari(top)}", f"{med:,.0f}円", len(prices)
-    size = f"{fmt_total(top['total'], cat['unit'])}で{top['price']:,}円"
+    size = f"{size_of(top, cat['unit'])}で{top['price']:,}円"
     bodies = [
-        f"{name}、1{u}いくらで買ってますか？\n\n送料無料の{n}商品を{per}で比べたら\n・いちばん安い：{low}\n・中央値：{mid}\nでした。\n\nみなさんの家はどのくらい？",
+        f"{name}、{w}いくらで買ってますか？\n\n送料無料の{n}商品を{per}で比べたら\n・いちばん安い：{low}\n・中央値：{mid}\nでした。\n\nみなさんの家はどのくらい？",
         f"{name}は量がバラバラで、値札だけ見てもどれが安いか分かりにくい。\n\nなので{per}に直して{n}商品を並べてみました。\n\nいちばん安かったのは{low}（{size}）。\n中央値は{mid}でした。",
         f"{name}を買うときの目安メモ。\n\n{per}で{mid}が、送料無料の{n}商品の中央値。\nこれより安ければ、安いほうの半分に入ります。\n\nちなみに最安は{low}でした。",
     ]
     bodies += [
-        f"{low}と{mid}。\n\nどちらも{name}1{u}の値段です。前がいちばん安い商品、後ろが送料無料の{n}商品の中央値。\n\nいつもの{name}がどちらに近いか、値段を容量で割ると分かります。",
-        f"{name}を1{u}{mid}より安く買えていたら、送料無料の{n}商品の中で安いほうの半分です。\n\nいちばん安い商品は{low}（{size}）でした。\n\nふだんどのサイズを買っていますか？",
+        f"{low}と{mid}。\n\nどちらも{name}{w}の値段です。前がいちばん安い商品、後ろが送料無料の{n}商品の中央値。\n\nいつもの{name}がどちらに近いか、値段を{amt}で割ると分かります。",
+        f"{name}を{w}{mid}より安く買えていたら、送料無料の{n}商品の中で安いほうの半分です。\n\nいちばん安い商品は{low}（{size}）でした。\n\nふだんどのサイズを買っていますか？",
     ]
     if q := quiz(data, day, cat.get("kinds")):  # 意外性・共感・問いかけの型（team/rules/sns-principles.md）
         a, b, ok, ng = q["A"], q["B"], q[q["answer"]], q[q["tag"]]
-        size_of = lambda x: f"{fmt_total(x['total'], cat['unit'])} {x['price']:,}円"  # noqa: E731
+        priced = lambda x: f"{size_of(x, cat['unit'])} {x['price']:,}円"  # noqa: E731
         bodies += [
-            f"{name}、{per}で安いのはどっち？\n\nA　{size_of(a)}\nB　{size_of(b)}\n\n値札だけ見ると{q['tag']}。\nでも答えは{q['answer']}でした。\n\n{per}にすると、{q['tag']}は{ng['unit_price']:,.0f}円、{q['answer']}は{ok['unit_price']:,.0f}円です。\n\n少しずつ買う派ですか？まとめ買い派ですか？",
-            f"安いと思って選んだ{name}、1{u}で割ると高いほうだった。そういうこと、ありませんか？\n\n・{size_of(ng)} → 1{u} {ng['unit_price']:,.0f}円\n・{size_of(ok)} → 1{u} {ok['unit_price']:,.0f}円\n\n値札が安いのは上、{per}で安いのは下です。\n\n買う前に「値段÷容量」。これだけで比べられます。",
+            f"{name}、{per}で安いのはどっち？\n\nA　{priced(a)}\nB　{priced(b)}\n\n値札だけ見ると{q['tag']}。\nでも答えは{q['answer']}でした。\n\n{per}にすると、{q['tag']}は{ng['unit_price']:,.0f}円、{q['answer']}は{ok['unit_price']:,.0f}円です。\n\n少しずつ買う派ですか？まとめ買い派ですか？",
+            f"安いと思って選んだ{name}、{w}で割ると高いほうだった。そういうこと、ありませんか？\n\n・{priced(ng)} → {w} {ng['unit_price']:,.0f}円\n・{priced(ok)} → {w} {ok['unit_price']:,.0f}円\n\n値札が安いのは上、{per}で安いのは下です。\n\n買う前に「値段÷{amt}」。これだけで比べられます。",
         ]
     text = with_pr(f"{bodies[day.toordinal() % len(bodies)]}\n\n（{when}。価格は変わります）")
     return text if len(text) <= LIMIT else None

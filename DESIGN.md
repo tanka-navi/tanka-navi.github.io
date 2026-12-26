@@ -1,6 +1,6 @@
 ---
 name: 単価ナビ
-description: 送料無料の商品を1kg・1Lあたりの値段で比べる、注文カタログ風の比較サイト
+description: 送料無料の商品を同じ量あたり（1kg・1L・100mなど）の値段で比べる、注文カタログ風の比較サイト
 colors:
   ink: "#17201c"
   muted: "#545e59"
@@ -29,6 +29,14 @@ colors:
   cat-dog-food: "#96502a"
   cat-cat-food: "#8a3d86"
   cat-cat-litter: "#46607a"
+  cat-toilet-double: "#2f6690"
+  cat-toilet-single: "#555b8f"
+  cat-tissue: "#a63f74"
+  cat-dish-soap: "#23753f"
+  cat-softener: "#8a4a9c"
+  cat-hand-soap: "#0b6f8a"
+  cat-body-soap: "#9a4a35"
+  cat-garbage-bag: "#4b5661"
 typography:
   body:
     fontFamily: "Hiragino Sans, Noto Sans JP, Yu Gothic, Meiryo, sans-serif"

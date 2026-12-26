@@ -23,8 +23,8 @@ import wave
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from ig_build import pick_category  # noqa: E402
-from build import JST, OUT, ROOT, SEASONS, UNIT_LABEL, fmt_total, price_chart, quiz, season_of, wakeari, with_pr  # noqa: E402
+from ig_build import active, pick_category  # noqa: E402
+from build import JST, OUT, ROOT, SEASONS, UNIT_LABEL, amount, price_chart, quiz, season_of, size_of, wakeari, with_pr  # noqa: E402
 
 STYLE_ID = 3
 CREDIT = "VOICEVOX:ずんだもん"
@@ -32,7 +32,7 @@ RATE = 48000
 REEL_START = dt.date(2026, 12, 23)  # 通し番号の起点。12/24 から毎日投稿
 READING = {"お米": "おこめ", "コーヒー豆・粉": "コーヒー", "鶏むね肉": "とりむねにく", "猫砂": "ねこずな",
            "野菜・トマトジュース": "野菜ジュースとトマトジュース"}  # 音声ソフトが読み間違える名前（お米→オベエ）
-SPOKEN = {"weight": "いちキロ", "volume": "いちリットル"}
+SPOKEN = {"weight": "いちキロ", "volume": "いちリットル", "length": "ひゃくメートル", "pair": "ひゃっくみ"}
 
 
 # 最後の呼びかけ（運営者の指示、D43）。どの型でも同じ
@@ -53,7 +53,7 @@ def make_script(cat: dict, data: dict) -> dict | None:
     say = SPOKEN[cat["unit"]]
     updated = dt.datetime.fromisoformat(data["updated"]).astimezone(JST)
     top = [
-        {"price": round(i["unit_price"]), "total": fmt_total(i["total"], cat["unit"]),
+        {"price": round(i["unit_price"]), "total": size_of(i, cat["unit"]),
          "pay": i["price"], "shop": ("訳あり品・" if wakeari(i) else "") + i["shop"], "note": wakeari(i)}
         for i in items[:3]
     ]
@@ -70,12 +70,15 @@ def make_script(cat: dict, data: dict) -> dict | None:
         ("bar", f"中央値より、{off}パーセント安い計算なのだ。", f"中央値 {med:,}円より\n{off}%安い計算です"),
         ENDING,
     ]
-    return {"category": cat["slug"], "name": name, "unit": unit, "per": per, "count": n, "median": med, "off": off,
+    return {"category": cat["slug"], "name": name, "unit": unit, "per": per, "amount": amount(cat["unit"]), "count": n, "median": med, "off": off,
             "top": top, "date": f"{updated.month}月{updated.day}日", "credit": CREDIT,
             "lines": [{"scene": s, "say": a, "sub": b} for s, a, b in lines]}
 
 
 def _spoken_size(size: str) -> str:
+    if "×" in size:  # 75m×48ロール
+        a, b = size.split("×")
+        return a.replace("m", "メートル").replace("組", "くみ") + b
     for a, b in (("kg", "キロ"), ("ml", "ミリリットル"), ("mL", "ミリリットル"), ("L", "リットル"), ("g", "グラム")):
         if size.endswith(a):
             return size[: -len(a)].replace(",", "") + b
@@ -89,7 +92,7 @@ def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
         return None
     unit, per, name, say = base["unit"], base["per"], base["name"], SPOKEN[cat["unit"]]
     kana = {"A": "エー", "B": "ビー"}
-    side = {k: {"price": round(q[k]["unit_price"]), "total": fmt_total(q[k]["total"], cat["unit"]),
+    side = {k: {"price": round(q[k]["unit_price"]), "total": size_of(q[k], cat["unit"]),
                 "pay": q[k]["price"], "shop": q[k]["shop"]} for k in "AB"}
     ok, ng = q["answer"], q["tag"]
     lines = [
@@ -97,7 +100,7 @@ def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
                  f"{say}で安いのは、どっち？", ""),
         ("think", f"値札だけなら、{kana[ng]}だけど？", f"値札だけ見ると{ng}を選びそう\n{per}で安いのはどっち？"),
         ("ans", f"正解は、{kana[ok]}！{say}、{side[ok]['price']}円なのだ。", f"正解は{ok}！\n{per}{side[ok]['price']:,}円"),
-        ("tip", "値段わる容量。これで比べられるのだ。", "買う前に「値段÷容量」\nこれだけで比べられます"),
+        ("tip", f"値段わる{base['amount']}。これで比べられるのだ。", f"買う前に「値段÷{base['amount']}」\nこれだけで比べられます"),
         ENDING,
     ]
     return {**base, "format": "quiz", "side": side, "answer": ok, "tag": ng,
@@ -153,12 +156,12 @@ def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
     k = reel_index(day)
     if k is None:
         return None
-    usable = [c for c in cats if not c.get("mixed")]
-    keep = min(5, len(usable) - 2)
     done: list[str] = []
     pairs = [("rice", "ranking")]  # 12/22 の1本目
     for n in range(k + 1):  # 直近が何だったかは、最初の回から順にたどって求める
         date = REEL_START + dt.timedelta(days=n)
+        usable = active(cats, date)
+        keep = min(5, len(usable) - 2)
         if date >= SEASON_START:
             rest = [usable[(n + i) % len(usable)]["slug"] for i in range(len(usable))]
             wish = [s for s in (season_of(date) or {}).get("slugs", []) if s in rest] + rest
@@ -169,7 +172,7 @@ def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
         avoid = {*done[-keep:], pick_category(cats, REEL_START + dt.timedelta(days=n))["slug"]}
         done.append(next(c["slug"] for i in range(len(usable)) if (c := usable[(n + i) % len(usable)])["slug"] not in avoid))
         pairs.append((done[-1], pick_format(date)))
-    return next(c for c in usable if c["slug"] == done[-1])
+    return next(c for c in cats if c["slug"] == done[-1])
 
 
 WHERE = {"instagram": "ほかの商品の値段は、プロフィールのリンク（単価ナビ）にのせています。",
@@ -182,12 +185,12 @@ def make_quiz_caption(r: dict, sns: str) -> str:
         f"{tag}、{r['per']}で安いのはどっち？\n\n"
         f"A　{s['A']['total']} {s['A']['pay']:,}円\nB　{s['B']['total']} {s['B']['pay']:,}円\n\n"
         f"値札が安いのは{ng}、{r['per']}で安いのは{ok}でした。\nA {s['A']['price']:,}円/{u}、B {s['B']['price']:,}円/{u}（{r['date']}時点）\n\n"
-        "買う前に「値段÷容量」。覚えておくと、お店でもそのまま使えます。あとで見返せるように保存しておくと便利です。\n\n"
+        f"買う前に「値段÷{r['amount']}」。覚えておくと、お店でもそのまま使えます。あとで見返せるように保存しておくと便利です。\n\n"
         "少しずつ買う派ですか？まとめ買い派ですか？コメントで教えてください。\n\n"
         f"{ASK}{WHERE[sns]}\n"
         "Yahoo!ショッピングの送料無料商品で計算しています。価格は変わるので、購入前に販売ページで確認してください。\n"
         "\n"
-        f"音声：{r['credit']}\n\n#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #節約"
+        f"音声：{r['credit']}\n\n#{tag.split()[0].replace('・', '')} #{tag.split()[0].replace('・', '')}比較 #節約"
     )
 
 
@@ -200,7 +203,7 @@ def make_chart_caption(r: dict, sns: str) -> str:
         f"{r['per']}{r['low']:,}円、中央値は{r['median']:,}円として量をかけました（{r['date']}時点・Yahoo!ショッピング）。\n\n"
         "保存しておくと、買う前に見返せます。\n\n"
         f"{ASK}{WHERE[sns]}\n価格は変わるので、購入前に販売ページで確認してください。\n\n"
-        f"音声：{r['credit']}\n\n#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #節約"
+        f"音声：{r['credit']}\n\n#{tag.split()[0].replace('・', '')} #{tag.split()[0].replace('・', '')}比較 #節約"
     )
 
 
@@ -223,14 +226,14 @@ def _caption(r: dict, sns: str) -> str:
     u, top = r["unit"], r["top"][0]
     tag = r["name"].replace("豆・粉", "")
     return with_pr(
-        f"{tag}、1{u}{r['median']:,}円で買ってない？\n\n"
+        f"{tag}、{r['per'].removesuffix('あたり')}{r['median']:,}円で買ってない？\n\n"
         f"Yahoo!ショッピングの送料無料の{r['count']}商品を{r['per']}の値段で比べると、{r['date']}時点の最安は"
         f"{top['price']:,}円/{u}（{top['total']}・{top['pay']:,}円）{top['note']}。中央値{r['median']:,}円/{u}より{r['off']}%安い計算です。\n\n"
         f"{ASK}{WHERE[sns]}\n"
         "価格は変わるので、購入前に販売ページで確認してください。\n"
         "\n"
         f"音声：{r['credit']}\n\n"
-        f"#{tag.replace('・', '')} #{tag.replace('・', '')}比較 #節約"
+        f"#{tag.split()[0].replace('・', '')} #{tag.split()[0].replace('・', '')}比較 #節約"
     )
 
 

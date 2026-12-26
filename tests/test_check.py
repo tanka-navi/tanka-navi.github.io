@@ -16,11 +16,11 @@ def test_check_data_matches_real_items():
             assert d is None
         elif d:
             n += 1
-            assert d["p"] == sorted(d["p"]) and len(d["p"]) >= 20 and d["d"] > 0 and d["c"] >= 1
+            assert d["p"] == sorted(d["p"]) and len(d["p"]) >= 20 and min(d["d"]) >= 1 and d["k"] and d["per"].endswith("あたり")
     assert n >= 10
 
 
 def test_check_box_escapes_and_hides_without_data():
     assert check_box({}, "./") == ""
-    html = check_box({"x": {"n": "</script><b>", "u": "kg", "d": 1000, "c": 1, "p": [1]}}, "./")
+    html = check_box({"x": {"n": "</script><b>", "p": [1]}}, "./")
     assert "</script><b>" not in html and "\\u003c/script>" in html

@@ -14,7 +14,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "site"
 JST = dt.timezone(dt.timedelta(hours=9))
-UNIT_LABEL = {"weight": ("kg", "1kgあたり"), "volume": ("L", "1Lあたり")}
+# 単価はどれも「内部の数 1000 あたり」。長さは100m、組は100組、枚は10枚がちょうど1000になる（unitparse.PIECES）
+UNIT_LABEL = {"weight": ("kg", "1kgあたり"), "volume": ("L", "1Lあたり"), "length": ("100m", "100mあたり"),
+              "pair": ("100組", "100組あたり"), "sheet": ("10枚", "10枚あたり")}
+# 「その値段、安い？」の入力欄。(1つ分の呼び方, 個数の呼び方, [(単位, 内部の数への倍率)], 個数につける言葉)
+CHECK_UNITS = {"weight": ("1個の量", "個数", [("kg", 1000), ("g", 1)], ""), "volume": ("1個の量", "個数", [("L", 1000), ("ml", 1)], ""),
+               "length": ("1ロールの長さ", "ロール数", [("m", 10)], "ロール"), "pair": ("1箱・1個の組数", "箱・個数", [("組", 10)], "個")}
 MIN_ITEMS_FOR_PAGE = 3
 # 販売先ごとの表記。クレジットは各社の規定のHTMLを改変せずに使う
 MARKETS = {
@@ -45,7 +50,23 @@ M = MARKETS["yahoo"]  # main() で設定に合わせて差し替える
 e = html.escape
 
 
+def one(unit: str) -> str:
+    """「1kg」「100m」など、単価の元になる量。"""
+    return UNIT_LABEL[unit][1].removesuffix("あたり")
+
+
+def amount(unit: str) -> str:
+    return "容量" if unit in ("weight", "volume") else "量"
+
+
+def size_of(it: dict, unit: str) -> str:
+    """商品の量。ロールや箱は「75m×48ロール」のほうが分かりやすいので、そちらを使う。"""
+    return it.get("label") or fmt_total(it["total"], unit)
+
+
 def fmt_total(total: float, unit: str) -> str:
+    if unit in ("length", "pair", "sheet"):
+        return f"{total / {'length': 10, 'pair': 10, 'sheet': 100}[unit]:,.0f}{ {'length': 'm', 'pair': '組', 'sheet': '枚'}[unit]}"
     if unit == "weight":
         return f"{total / 1000:g}kg" if total >= 1000 else f"{total:g}g"
     return f"{total / 1000:g}L" if total >= 1000 else f"{total:g}ml"
@@ -140,7 +161,7 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 <header class="bar"><div class="wrap">
   <a class="logo" href="{rel or './'}">{e(site['name'])}</a>
   <span class="pr-mark">広告を含みます</span>
-  <span class="tagline">送料無料の商品を、1kg・1Lあたりの値段で毎日比較</span>
+  <span class="tagline">送料無料の商品を、同じ量あたりの値段で毎日比較</span>
 </div></header>
 <main class="wrap" id="main">
 {body}
@@ -183,7 +204,7 @@ def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
   </div>
   <div class="deal">
     <p class="slot"><span class="slot-label">{per}</span><span class="slot-num">{it['unit_price']:,.0f}<small>円</small></span><span class="meter" style="--w:{it['unit_price'] / highest:.3f}" aria-hidden="true"></span></p>
-    <p class="total">{fmt_total(it['total'], unit)}　{it['price']:,}円{badge(it['unit_price'], median)}</p>
+    <p class="total">{size_of(it, unit)}　{it['price']:,}円{badge(it['unit_price'], median)}</p>
   </div>
   <a class="btn" href="{url}" target="_blank" rel="nofollow sponsored noopener">{M['button']}</a>
 </li>"""
@@ -260,9 +281,16 @@ def price_chart(cat: dict, data: dict) -> dict | None:
     prices = sorted(data.get("all_unit_prices") or [])
     listed = {i["url"]: i["total"] for part in [data.get("items") or [], *data.get("sub", {}).values()] for i in part if i.get("url")}
     sizes = sorted(t for t, n in Counter(listed.values()).most_common(3) if n >= 3)
-    if len(prices) < 20 or len(sizes) < 3:
+    fixed = cat.get("chart_sizes")  # ロールや箱は、よくある組み合わせを設定で決めておく
+    if len(prices) < 20 or (len(sizes) < 3 and not fixed):
         return None
     low, mid = prices[len(prices) // 4 - 1], statistics.median(prices)
+    if fixed:
+        sign, _, kinds, word = CHECK_UNITS[cat["unit"]]
+        sign, k = kinds[0]
+        return {"low": low, "mid": mid, "rows": [
+            {"g": a * n * k, "one": a, "count": n, "total": f"{a}{sign}×{n}{word}", "low": int(low * a * n * k / 1000 // 10 * 10), "mid": round(mid * a * n * k / 1000 / 10) * 10}
+            for a, n in fixed]}
     return {"low": low, "mid": mid, "rows": [
         {"g": t, "total": fmt_total(t, cat["unit"]), "low": int(low * t / 1000 // 10 * 10), "mid": round(mid * t / 1000 / 10) * 10}
         for t in sizes]}
@@ -286,10 +314,13 @@ def check_data(cat: dict, data: dict) -> dict | None:
     chart = None if cat.get("mixed") else price_chart(cat, data)
     if not chart:
         return None
-    g = chart["rows"][1]["g"]
+    row = chart["rows"][1]
+    g = row["g"]
     # 飲み物は「2L×9本」のように1本の量と本数に分けて、最初の値を入れておく
-    one = next((b for b in (2000, 900, 500) if cat.get("group") == "drink" and cat["unit"] == "volume" and g % b == 0), g)
-    return {"n": cat["name"], "u": UNIT_LABEL[cat["unit"]][0], "d": one, "c": round(g / one), "p": sorted(data["all_unit_prices"])}
+    first = next((b for b in (2000, 900, 500) if cat.get("group") == "drink" and cat["unit"] == "volume" and g % b == 0), g)
+    each, count, kinds, word = CHECK_UNITS[cat["unit"]]
+    first = [row["one"], row["count"]] if "one" in row else [first, round(g / first)]
+    return {"n": cat["name"], "per": UNIT_LABEL[cat["unit"]][1], "l": [each, count], "k": kinds, "w": word, "d": first, "p": sorted(data["all_unit_prices"])}
 
 
 def check_box(sets: dict[str, dict], up: str, self_page: bool = False) -> str:
@@ -301,9 +332,9 @@ def check_box(sets: dict[str, dict], up: str, self_page: bool = False) -> str:
     blob = json.dumps(sets, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     return (f'<form class="chk" data-up="{up}"{" data-self=1" if self_page else ""} autocomplete="off" hidden>'
             f'<h2>{"手元の値段を入れてみる" if self_page else "その値段、安い？"}</h2><div class="chk-in">{cat_field}'
-            '<div class="chk-size"><label>1個の量<input name="amount" inputmode="decimal" enterkeyhint="done"></label>'
+            '<div class="chk-size"><label><span class="l1">1個の量</span><input name="amount" inputmode="decimal" enterkeyhint="done"></label>'
             '<select name="unit" aria-label="量の単位"></select></div>'
-            '<label>個数<input name="count" inputmode="numeric" enterkeyhint="done"></label>'
+            '<label><span class="l2">個数</span><input name="count" inputmode="numeric" enterkeyhint="done"></label>'
             '<label class="chk-price">値段（送料込み）<span><input name="price" inputmode="numeric" enterkeyhint="done">円</span></label></div>'
             '<div class="chk-out" aria-live="polite"></div></form>'
             f'<script type="application/json" id="chk-data">{blob}</script><script src="{up}check.js" defer></script>')
@@ -331,7 +362,7 @@ def versus(cat: dict, pair: tuple[dict, dict]) -> str:
     _, per = UNIT_LABEL[cat["unit"]]
 
     def row(it: dict, mark: str, cls: str) -> str:
-        return (f'<div class="vs-row {cls}"><p class="vs-tag">{fmt_total(it["total"], cat["unit"])}<b>{it["price"]:,}円</b></p>'
+        return (f'<div class="vs-row {cls}"><p class="vs-tag">{size_of(it, cat["unit"])}<b>{it["price"]:,}円</b></p>'
                 f'<p class="vs-bar" style="--w:{it["unit_price"] / a["unit_price"]:.3f}"><span class="vs-num">{it["unit_price"]:,.0f}<small>円</small></span></p>'
                 f'<p class="vs-mark">{mark}</p></div>')
 
@@ -362,7 +393,7 @@ def summary_sentence(label: str, items: list[dict], prices: list[float], unit: s
     top = min(items, key=lambda x: x["unit_price"])
     s = (
         f"本日の{e(label)}の最安は<strong>{per}{top['unit_price']:,.0f}円</strong>"
-        f"（{e(top['shop'])}・{fmt_total(top['total'], unit)} {top['price']:,}円）です。"
+        f"（{e(top['shop'])}・{size_of(top, unit)} {top['price']:,}円）です。"
     )
     if len(prices) >= 5 and not mixed:
         med = statistics.median(prices)
@@ -509,7 +540,7 @@ def main() -> None:
             return f"""<section class="trend"><h2>最安単価の推移</h2>{f'<p>{trend}</p>' if trend else ''}{sparkline(hist)}</section>
 <details class="fold"><summary>{e(cat['name'])}の選び方</summary><p>{e(cat['guide'])}</p></details>
 <details class="fold"><summary>このランキングについて</summary>{summary_sentence(label, rows, prices, cat['unit'], bool(cat.get('mixed')))}{extra}
-<p>{M['name']}で販売中の送料無料の商品だけを対象に、商品名から容量を読み取って{per}の価格を計算しています。容量が読み取れない商品や「選べる」商品は除外しています。{mixed_note}</p></details>"""
+<p>{M['name']}で販売中の送料無料の商品だけを対象に、商品名から量を読み取って{per}の価格を計算しています。量が読み取れない商品や「選べる」商品は除外しています。{mixed_note}</p></details>"""
 
         for s in live_subs:
             sitems = data["sub"][s["slug"]]
@@ -603,12 +634,12 @@ def main() -> None:
     hero = versus(*pairs[dt.datetime.now(JST).toordinal() % len(pairs)]) if pairs else ""
     season = season_of(dt.datetime.now(JST).date())
     picks = [lows[s] for s in (season or {}).get("slugs", []) if s in lows]
-    season_html = (f'<section class="season"><h2>{e(season["label"])}<span>1kg・1Lあたりの最安</span></h2><ul>' + "".join(
+    season_html = (f'<section class="season"><h2>{e(season["label"])}<span>同じ量あたりの最安</span></h2><ul>' + "".join(
         f'<li class="cat-{c["slug"]}"><a href="{c["slug"]}/"><span>{e(c["name"])}{wakeari(t)}</span>'
         f'<b>{t["unit_price"]:,.0f}<small>円/{UNIT_LABEL[c["unit"]][0]}</small></b></a></li>' for c, t in picks) + "</ul></section>") if picks else ""
     index_body = f"""
 <section class="lede">
-  <div><h1>送料無料の商品を、<br>1kg・1Lあたりの値段で比べる。</h1>
+  <div><h1>送料無料の商品を、<br>同じ量あたりの値段で比べる。</h1>
   {stat}</div>
   {check_box(checks, "./")}
   {season_html}
@@ -638,11 +669,11 @@ def main() -> None:
             "運営者情報・免責事項",
             f"""<h1>運営者情報・免責事項</h1>
 <h2>このサイトについて</h2>
-<p>{e(site['name'])}は、{M['name']}の商品を単価（1kgあたり・1Lあたり）で比較するサイトです。商品情報は{M['api']}から取得し、毎日自動で更新しています。</p>
+<p>{e(site['name'])}は、{M['name']}の商品を単価（1kgあたり・1Lあたり・100mあたりなど）で比較するサイトです。商品情報は{M['api']}から取得し、毎日自動で更新しています。</p>
 <h2>広告について</h2>
 <p>当サイトは{M['affiliate']}に参加しています。商品リンクから購入された場合、運営者が報酬を受け取ることがあります。ランキングの順位は単価の計算結果だけで決まり、報酬の額によって変わることはありません。</p>
 <h2>免責事項</h2>
-<p>単価は商品名から容量を自動で読み取って計算しているため、誤りが含まれる可能性があります。価格・在庫・送料・ポイント倍率は更新時点の情報です。購入前に必ず販売ページで内容をご確認ください。当サイトの情報を利用したことで生じた損害について、運営者は責任を負いかねます。</p>""",
+<p>単価は商品名から量を自動で読み取って計算しているため、誤りが含まれる可能性があります。価格・在庫・送料・ポイント倍率は更新時点の情報です。購入前に必ず販売ページで内容をご確認ください。当サイトの情報を利用したことで生じた損害について、運営者は責任を負いかねます。</p>""",
         ),
         "privacy": (
             "プライバシーポリシー",

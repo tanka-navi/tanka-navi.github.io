@@ -31,3 +31,32 @@ def test_pieces_ok(name, kind, n):
 ])
 def test_pieces_reject(name, kind):
     assert parse_total(name, kind) is None
+
+
+def test_new_categories_start_later_and_keep_announced_order():
+    import datetime as dt
+    import importlib.util
+    import json
+    from build import ROOT
+    from ig_build import active
+    from unitparse import piece_label
+    spec = importlib.util.spec_from_file_location("reel_build", ROOT / "scripts/reel/build.py")
+    reel = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(reel)
+    cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
+    assert not any("since" in c for c in active(cats, dt.date(2026, 12, 26)))
+    got = [reel.pick_reel_category(cats, dt.date(2026, 12, 24) + dt.timedelta(days=i))["slug"] for i in range(8)]
+    assert got == ["sparkling", "vegetable-juice", "water", "rice", "detergent", "coffee", "tea", "sparkling"]  # 投稿済みと予告済み
+    assert piece_label("トイレットペーパー ダブル 75m 6ロール×8パック", "length") == "75m×48ロール"
+    assert piece_label("お米 5kg", "weight") == ""
+
+
+def test_conditional_shipping_is_excluded():
+    from fetch import CONDITIONAL
+    for bad in ("2980円以上で注文可能 洗剤", "(あわせ買い2999円以上で送料無料)洗剤", "洗剤【条件付送料無料】"):
+        assert CONDITIONAL.search(bad)
+    assert not CONDITIONAL.search("洗剤 送料無料(沖縄を除く) まとめ買い")
+
+
+def test_one_set_of_n():
+    assert parse_total("柔軟剤 超特大 1335mL 1セット(1個×6)", "volume") == 8010

@@ -38,6 +38,14 @@
 .cat-detergent { --cat: #2a55b8; --cat-soft: #e6ecfa; }
 .cat-dog-food  { --cat: #96502a; --cat-soft: #f7ebe4; }
 .cat-cat-food  { --cat: #8a3d86; --cat-soft: #f6e8f5; }
+.cat-toilet-double { --cat: #2f6690; --cat-soft: #e5eef5; }
+.cat-toilet-single { --cat: #555b8f; --cat-soft: #eaebf5; }
+.cat-tissue { --cat: #a63f74; --cat-soft: #f9e8f0; }
+.cat-dish-soap { --cat: #23753f; --cat-soft: #e4f2e8; }
+.cat-softener { --cat: #8a4a9c; --cat-soft: #f4e9f7; }
+.cat-hand-soap { --cat: #0b6f8a; --cat-soft: #e1f1f5; }
+.cat-body-soap { --cat: #9a4a35; --cat-soft: #f8eae6; }
+.cat-garbage-bag { --cat: #4b5661; --cat-soft: #e9ecef; }
 .cat-cat-litter { --cat: #46607a; --cat-soft: #e8eef4; }
 
 * { box-sizing: border-box; }

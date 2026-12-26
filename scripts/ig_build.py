@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build import JST, OUT, ROOT, UNIT_LABEL, fmt_total  # noqa: E402
+from build import JST, OUT, ROOT, UNIT_LABEL, size_of  # noqa: E402
 
 e = html.escape
 W, H = 1080, 1350  # 4:5（Instagram のフィードで最も大きく表示される縦長）
@@ -57,9 +57,14 @@ def page(inner: str, date_label: str) -> str:
     )
 
 
+def active(categories: list[dict], day: dt.date) -> list[dict]:
+    """その日にSNSで使えるカテゴリ。種類が混ざり差が大きく出すぎるものと、since より前の日は使わない。"""
+    return [c for c in categories if not c.get("mixed") and c.get("since", "") <= day.isoformat()]
+
+
 def pick_category(categories: list[dict], day: dt.date) -> dict:
     """日付で順番に回す（同じカテゴリが続かない）。"""
-    usable = [c for c in categories if not c.get("mixed")]  # 種類が混ざり、差が大きく出すぎるものは投稿しない
+    usable = active(categories, day)
     return usable[day.toordinal() % len(usable)]
 
 
@@ -83,12 +88,12 @@ def make_post(cat: dict, data: dict, day: dt.date) -> dict | None:
 
         f'<div class="center"><div class="kicker">{date_label}時点の最安</div>'
         f'<div class="big">{top["unit_price"]:,.0f}<small>円/{u}</small></div>'
-        f'<p class="lead">{e(fmt_total(top["total"], cat["unit"]))}で{top["price"]:,}円<br>（{e(top["shop"][:20])}）</p>'
+        f'<p class="lead">{e(size_of(top, cat["unit"]))}で{top["price"]:,}円<br>（{e(top["shop"][:20])}）</p>'
         f'<div class="pill">中央値（{med:,.0f}円/{u}）より{off:.0f}%安い</div></div>',
 
         f'<h2>{per}が安い順 TOP5</h2><table>'
         + "".join(
-            f'<tr><td class="r">{i}</td><td>{e(fmt_total(it["total"], cat["unit"]))} {it["price"]:,}円'
+            f'<tr><td class="r">{i}</td><td>{e(size_of(it, cat["unit"]))} {it["price"]:,}円'
             f'<span class="m">{e(it["shop"][:22])}</span></td>'
             f'<td class="u">{it["unit_price"]:,.0f}円/{u}</td></tr>'
             for i, it in enumerate(items[:5], 1)
@@ -105,11 +110,11 @@ def make_post(cat: dict, data: dict, day: dt.date) -> dict | None:
         f"{name}、{per}でいちばん安いのはいくら？｜PR\n\n"
         f"Yahoo!ショッピングの送料無料の{name}{len(prices)}商品を{per}の価格に計算しなおすと、"
         f"{date_label}時点の最安は{top['unit_price']:,.0f}円/{u}でした"
-        f"（{fmt_total(top['total'], cat['unit'])}・{top['price']:,}円）。中央値の{med:,.0f}円/{u}より{off:.0f}%安い計算です。\n\n"
+        f"（{size_of(top, cat['unit'])}・{top['price']:,}円）。中央値の{med:,.0f}円/{u}より{off:.0f}%安い計算です。\n\n"
         "毎日更新の最新ランキングは、プロフィールのリンク（単価ナビ）から見られます。\n"
         "価格は変わるので、購入前に販売ページで確認してください。\n"
         "\n"
-        f"#{name.replace('・', '')} #{name.replace('・', '')}比較 #節約"
+        f"#{name.split()[0].replace('・', '')} #{name.split()[0].replace('・', '')}比較 #節約"
     )
     return {"date": day.isoformat(), "category": cat["slug"], "slides": [page(s, date_label) for s in slides],
             "caption": caption}
