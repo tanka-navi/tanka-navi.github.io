@@ -438,6 +438,7 @@
    "followers": 1,
    "posts": {
     "2026-12-22": {
+     "ask": null,
      "category": "coffee",
      "comments": 0,
      "format": "image",
@@ -445,6 +446,7 @@
      "season": null
     },
     "2026-12-22-reel": {
+     "ask": null,
      "category": "rice",
      "comments": 0,
      "format": "ranking",
@@ -452,6 +454,7 @@
      "season": null
     },
     "2026-12-23": {
+     "ask": null,
      "category": "water",
      "comments": 0,
      "format": "image",
@@ -459,6 +462,7 @@
      "season": null
     },
     "2026-12-24": {
+     "ask": null,
      "category": "tea",
      "comments": 0,
      "format": "image",
@@ -466,6 +470,7 @@
      "season": null
     },
     "2026-12-24-reel-redo": {
+     "ask": null,
      "category": "sparkling",
      "comments": 0,
      "format": "quiz",
@@ -473,6 +478,7 @@
      "season": null
     },
     "2026-12-25-reel": {
+     "ask": null,
      "category": "vegetable-juice",
      "comments": 0,
      "format": "chart",
@@ -480,6 +486,7 @@
      "season": null
     },
     "2026-12-26-reel": {
+     "ask": null,
      "category": "water",
      "comments": 0,
      "format": "ranking",
@@ -556,6 +563,7 @@
   "tiktok": {
    "posts": {
     "2026-12-24": {
+     "ask": null,
      "averageTimeWatched": 2.84,
      "category": "sparkling",
      "comments": 0,
@@ -569,6 +577,7 @@
      "views": 4
     },
     "2026-12-24-redo": {
+     "ask": null,
      "averageTimeWatched": 5.83,
      "category": "sparkling",
      "comments": 2,
@@ -582,6 +591,7 @@
      "views": 128
     },
     "2026-12-25": {
+     "ask": null,
      "averageTimeWatched": 2.39,
      "category": "vegetable-juice",
      "comments": 0,
@@ -595,6 +605,7 @@
      "views": 59
     },
     "2026-12-26": {
+     "ask": null,
      "averageTimeWatched": 1.36,
      "category": "water",
      "comments": 0,
@@ -612,6 +623,7 @@
   "x": {
    "posts": {
     "2026-12-22": {
+     "ask": null,
      "category": "sparkling",
      "clicks": 0,
      "comments": 0,
@@ -623,6 +635,7 @@
      "season": null
     },
     "2026-12-23": {
+     "ask": null,
      "category": "coffee",
      "clicks": 1,
      "comments": 0,
@@ -634,6 +647,7 @@
      "season": null
     },
     "2026-12-24": {
+     "ask": null,
      "category": "rice",
      "clicks": 0,
      "comments": 0,
@@ -645,6 +659,7 @@
      "season": null
     },
     "2026-12-25": {
+     "ask": null,
      "category": "pasta",
      "clicks": 0,
      "comments": 0,
@@ -656,6 +671,7 @@
      "season": null
     },
     "2026-12-25-evening": {
+     "ask": null,
      "category": "vegetable-juice",
      "clicks": 0,
      "comments": 0,
@@ -667,6 +683,7 @@
      "season": null
     },
     "2026-12-25-noon": {
+     "ask": null,
      "category": "detergent",
      "clicks": 0,
      "comments": 0,
@@ -678,6 +695,7 @@
      "season": null
     },
     "2026-12-26": {
+     "ask": null,
      "category": "chicken",
      "clicks": 0,
      "comments": 0,
@@ -689,6 +707,7 @@
      "season": null
     },
     "2026-12-26-evening": {
+     "ask": null,
      "category": "coffee",
      "clicks": 0,
      "comments": 0,
@@ -700,6 +719,7 @@
      "season": null
     },
     "2026-12-26-noon": {
+     "ask": null,
      "category": "cat-litter",
      "clicks": 0,
      "comments": 0,
@@ -711,6 +731,7 @@
      "season": null
     },
     "2026-12-27": {
+     "ask": null,
      "category": "hand-soap",
      "clicks": 0,
      "comments": 0,
@@ -722,6 +743,7 @@
      "season": null
     },
     "2026-12-27-noon": {
+     "ask": null,
      "category": "tea",
      "clicks": 0,
      "comments": 0,
