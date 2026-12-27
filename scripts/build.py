@@ -83,25 +83,24 @@ def sparkline(series: dict[str, float]) -> str:
     pts = sorted(series.items())[-60:]
     if len(pts) < 2:
         return '<p class="muted">価格推移は、データが2日分以上たまると表示されます。</p>'
-    w, h, pad = 600, 140, 24
     vals = [v for _, v in pts]
     lo, hi = min(vals), max(vals)
-    span = (hi - lo) or 1
+    if round(lo) == round(hi):
+        return ""  # 値段が動いていなければ、まっすぐな線は見せない（文だけで伝わる）
+    w, h, pad = 600, 100, 8
     xy = [
-        (pad + i * (w - 2 * pad) / (len(pts) - 1), h - pad - (v - lo) * (h - 2 * pad) / span)
+        (pad + i * (w - 2 * pad) / (len(pts) - 1), h - pad - (v - lo) * (h - 2 * pad) / (hi - lo))
         for i, (_, v) in enumerate(pts)
     ]
     path = " ".join(f"{'M' if i == 0 else 'L'}{x:.1f},{y:.1f}" for i, (x, y) in enumerate(xy))
     lx, ly = xy[-1]
+    first, last = (dt.date.fromisoformat(pts[i][0]) for i in (0, -1))
     return (
-        f'<svg class="spark" viewBox="0 0 {w} {h}" role="img" '
-        f'aria-label="最安単価の推移 {e(pts[0][0])}〜{e(pts[-1][0])}">'
-        f'<path d="{path}" fill="none" stroke="currentColor" stroke-width="2"/>'
-        f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="4" fill="currentColor"/>'
-        f'<text x="{pad}" y="20" class="ax">最高 {hi:,.0f}円</text>'
-        f'<text x="{pad}" y="{h - 4}" class="ax">最安 {lo:,.0f}円</text>'
-        f'<text x="{w - pad}" y="{h - 4}" text-anchor="end" class="ax">{e(pts[-1][0])}</text>'
-        "</svg>"
+        f'<div class="spark"><p>最高 <b>{hi:,.0f}</b>円</p>'
+        f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="最安単価の推移 {e(pts[0][0])}〜{e(pts[-1][0])}">'
+        f'<path d="{path}" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/>'
+        f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="5" fill="currentColor"/></svg>'
+        f'<p>最安 <b>{lo:,.0f}</b>円<span>{first.month}/{first.day}〜{last.month}/{last.day}</span></p></div>'
     )
 
 
@@ -110,15 +109,14 @@ def trend_sentence(series: dict[str, float], u: str) -> str:
     if len(pts) < 2:
         return ""
     today = pts[-1][1]
-    week = [v for d, v in pts[-8:-1]]
-    if not week:
-        return ""
-    ref = week[0]
+    day, ref = pts[-8:][0]
+    days = (dt.date.fromisoformat(pts[-1][0]) - dt.date.fromisoformat(day)).days
+    ago = "1週間前" if days == 7 else f"{days}日前"  # 記録が短いうちは、実際の日数で書く
     diff = today - ref
     if abs(diff) < 0.5:
-        return f"最安単価は1週間前とほぼ同じ水準です。"
+        return f"最安単価は{ago}とほぼ同じです。"
     word = "値下がり" if diff < 0 else "値上がり"
-    return f"最安単価は{len(week)}日前と比べて{abs(diff):,.0f}円/{u}（{abs(diff) / ref * 100:.1f}%）{word}しています。"
+    return f"最安単価は{ago}と比べて{abs(diff):,.0f}円/{u}（{abs(diff) / ref * 100:.1f}%）{word}しています。"
 
 
 def layout(site: dict, title: str, body: str, path: str, description: str, jsonld: list | None = None,
@@ -495,7 +493,7 @@ def main() -> None:
             checks[cat["slug"]] = checked
             charts.append((cat, chart, len(all_prices)))
             check_fold = (f'<details class="fold chk-fold"><summary>その値段、安い？ 早見表で確かめる</summary>'
-                          f'{chart_table(cat, chart)}{check_box({cat["slug"]: checked}, "../", True)}</details>')
+                          f'<div class="chk-pair">{chart_table(cat, chart)}{check_box({cat["slug"]: checked}, "../", True)}</div></details>')
         else:
             check_fold = ""
         if items and not cat.get("mixed"):
@@ -504,9 +502,11 @@ def main() -> None:
         def related(up: str) -> str:
             links = "".join(
                 f'<li class="cat-{c["slug"]}"><a href="{up}{c["slug"]}/">{e(c["name"])}</a></li>'
-                for c in sorted(config["categories"], key=lambda c: c.get("group") != cat.get("group")) if c is not cat
+                for c in config["categories"] if c is not cat and c.get("group") == cat.get("group")
             )
-            return f'<nav class="others" aria-label="ほかのカテゴリ"><h2>ほかのカテゴリ</h2><ul>{links}</ul></nav>'
+            # 全カテゴリはフッターにあるので、ここは同じ売り場だけにする
+            head = "ほかの" + next((g["name"] for g in site.get("groups", []) if g["slug"] == cat.get("group")), "カテゴリ")
+            return f'<nav class="others" aria-label="{e(head)}"><h2>{e(head)}</h2><ul>{links}</ul></nav>' if links else ""
 
         def tabs(current: str | None) -> str:
             if not live_subs:
@@ -519,11 +519,11 @@ def main() -> None:
                 out.append(f'<a href="{up}{s["slug"]}/"{cur}>{e(s["name"])}</a>')
             return f'<nav class="tabs" aria-label="条件で絞り込む">{"".join(out)}</nav>'
 
-        def band(crumb: str, h1: str, rows: list[dict], count: int) -> str:
+        def band(crumb: str, h1: str, rows: list[dict], count: int, low_label: str = "最安") -> str:
             facts = []
             if rows:
                 low = min(x["unit_price"] for x in rows)
-                facts.append(f'<div><dt>最安</dt><dd>{low:,.0f}<small>円/{u}</small></dd></div>')
+                facts.append(f'<div><dt>{low_label}</dt><dd>{low:,.0f}<small>円/{u}</small></dd></div>')
             if median:
                 facts.append(f'<div><dt>中央値</dt><dd>{median:,.0f}<small>円/{u}</small></dd></div>')
             if count:
@@ -563,7 +563,7 @@ def main() -> None:
             note = f'<p>{e(s["note"])}</p>' if s.get("note") else ""
             crumb = f'<a href="../../">トップ</a><a href="../">{e(cat["name"])}</a><span>{e(s["name"])}</span>'
             body = f"""
-{band(crumb, h1, sitems, len(sitems))}
+{band(crumb, h1, sitems, len(sitems), "この中の最安")}
 {tabs(s['slug'])}
 <h2 class="list-head">{e(heading)}<span>棒が短いほど安い</span></h2>
 <ol class="items">{item_rows(sitems, cat['unit'], badge_median)}</ol>
