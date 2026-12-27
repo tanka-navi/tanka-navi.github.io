@@ -131,7 +131,7 @@ def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
     lines = [
         ("hook", f"{READING.get(name, name)}、{_spoken_size(side['A']['total'])}で{side['A']['pay']}円と、{_spoken_size(side['B']['total'])}で{side['B']['pay']}円。"
                  f"{say}で安いのは、どっち？", ""),
-        ("think", f"値札だけなら、{kana[ng]}だけど？", f"値札だけ見ると{ng}を選びそう\n{per}で安いのはどっち？"),
+        ("think", "あなたなら、どっちを選ぶ？", f"値札が安いのは{ng}だけど…\nあなたなら、どっちを選ぶ？"),
         ("ans", f"正解は、{kana[ok]}！{say}、{side[ok]['price']}円です。", f"正解は{ok}！\n{per}{side[ok]['price']:,}円"),
         ("tip", f"値段わる{base['amount']}。これで比べられます。", f"買う前に「値段÷{base['amount']}」\nこれだけで比べられます"),
         ENDING,
@@ -151,8 +151,8 @@ def make_chart(cat: dict, data: dict) -> dict | None:
     rows, low, mid = c["rows"], c["low"], c["mid"]
     name = base["name"]
     lines = [
-        ("hook", f"{READING.get(name, name)}、{_spoken_size(rows[0]['total'])}で{rows[0]['mid']}円。これ、安い？", ""),
-        ("sheet", f"じつは、中央値。{_spoken_size(rows[0]['total'])}なら{rows[0]['low']}円、"
+        ("hook", f"{READING.get(name, name)}、{_spoken_size(rows[0]['total'])}で{rows[0]['mid']}円。あなたは、安いと思う？", ""),
+        ("sheet", f"じつはこれ、中央値。{_spoken_size(rows[0]['total'])}なら{rows[0]['low']}円、"
                   f"{_spoken_size(rows[1]['total'])}なら{rows[1]['low']}円までが、安い目安です。", ""),
         ("save", "保存して、買う前に見てくださいね。", ""),
         ENDING,
@@ -231,7 +231,7 @@ def make_chart_caption(r: dict, sns: str) -> str:
     tag = r["name"].replace("豆・粉", "")
     table = "\n".join(f"{x['total']}　安い {x['low']:,}円／中央値 {x['mid']:,}円" for x in r["rows"])
     return with_pr(
-        f"{tag}{r['rows'][0]['total']}、{r['rows'][0]['mid']:,}円は安い？\n\nじつは中央値です。安い目安はこちら。\n\n{table}\n\n"
+        f"{tag}{r['rows'][0]['total']}、{r['rows'][0]['mid']:,}円。あなたは安いと思いますか？\n\nじつはこれ、中央値です。安い目安はこちら。\n\n{table}\n\n"
         f"「安い」は、送料無料の{r['count']}商品を安い順に並べて、前から4分の1に入る値段です。"
         f"{r['per']}{r['low']:,}円、中央値は{r['median']:,}円として量をかけました（{r['date']}時点・Yahoo!ショッピング）。\n\n"
         "保存しておくと、買う前に見返せます。\n\n"
@@ -355,7 +355,8 @@ def main() -> int:
         print(ln["scene"], q.kana)
         track += _samples(syn.synthesis(q, STYLE_ID))
         ln["voice_end"] = round(len(track) / RATE, 3)
-        track += [0] * int(RATE * gap[ln["scene"]])
+        # 早見表は問いかけのあと、見た人が考える間を少しとる
+        track += [0] * int(RATE * (.8 if reel.get("format") == "chart" and ln["scene"] == "hook" else gap[ln["scene"]]))
         marks.append((ln["scene"], ln["start"]))
     for scene, start in marks:
         fx = {"r3": _pop([523], .10), "r2": _pop([659], .10), "r1": _pop([784, 1047, 1319], .10),
