@@ -85,3 +85,16 @@ def test_reel_script_uses_only_real_numbers():
     cap = reel.make_caption(r)
     assert "プロフィール" not in reel.make_caption(r, "tiktok") and "｜PR" in reel.make_caption(r, "tiktok").split("\n")[0]
     assert "｜PR" in cap.split("\n")[0] and "VOICEVOX:" in cap
+
+
+def test_accent_fixes_read_naturally():
+    """「安いのは」を切らない、「90円」は ジュ の後で下げる、12 はひと続き（D55）。"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("reel_build", ROOT / "scripts/reel/build.py")
+    reel = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(reel)
+    f = reel.fix_accent
+    assert f("ヤス'イ/ノワ'、ド'ッチ？") == "ヤス'イノワ、ド'ッチ？"
+    assert f("ゴヒャク'/キュウジュウ'エン") == "ゴヒャク'/キュウジュ'ウエン"
+    assert f("ジュウ'/ニリ'ットル") == "ジュウニリ'ットル" and f("ロクジュウ'/ヨ'エン") == "ロクジュ'ウ/ヨ'エン"
+    assert f("ト'リ/ムネ'ニ/ク'") == "トリムネ'ニク"

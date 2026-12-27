@@ -15,6 +15,7 @@ import io
 import json
 import math
 import os
+import re
 import shutil
 import statistics
 import struct
@@ -36,6 +37,24 @@ REEL_START = dt.date(2026, 12, 23)  # 通し番号の起点。12/24 から毎日
 READING = {"お米": "おこめ", "コーヒー豆・粉": "コーヒー", "鶏むね肉": "とりむねにく", "猫砂": "ねこずな",
            "野菜・トマトジュース": "野菜ジュースとトマトジュース"}  # 音声ソフトが読み間違える名前（お米→オベエ）
 SPOKEN = {"weight": "いちキロ", "volume": "いちリットル", "length": "ひゃくメートル", "pair": "ひゃっくみ"}
+
+# 音声ソフトが付けたアクセント（' の直前の音で下がる、/ は区切り）の直し。NHK式の読み方に合わせる（D55）
+ACCENT = [(re.compile(a), b) for a, b in (
+    (r"(イ|カッタ)/ノワ'", r"\1ノワ"),  # 「安い・のは」と切らない
+    (r"ジュウ'(?=エン|/)", "ジュ'ウ"), (r"キュウ'(?=エン|キロ)", "キュ'ウ"), (r"セン'エン", "セ'ンエン"),
+    (r"(?<![ァ-ヴー])ジュ'ウ/(?=[ニヨゴハロ])", "ジュウ"),  # 12・18 などをひと続きに読む
+    (r"ナ'ナジュウ", "ナナ'ジュウ"), (r"ヨン'キロ", "ヨ'ンキロ"), (r"ジュッ'キロ", "ジュ'ッキロ"), (r"ロッ'キロ", "ロ'ッキロ"),
+    (r"チュウオオチ'", "チュウオ'オチ"), (r"ト'リ/ムネ'ニ/ク'", "トリムネ'ニク"), (r"ネ'/コ'ズナ", "ネコズナ'"),
+    (r"ショッキ'ヨオ/センザイ'", "ショッキヨオセ'ンザイ"), (r"ジュウナン'ザイ", "ジュウナ'ンザイ"), (r"タンサン'スイ", "タンサ'ンスイ"),
+    (r"ワ'ケ/アリ'ヒンデ", "ワケアリヒンデ'"), (r"イチ'バン/", "イチバン'/"),
+    (r"_シテ'/イキマ'", "_シテイキマ'"), (r"_シテネ'", "_シテ'ネ"),
+)]
+
+
+def fix_accent(kana: str) -> str:
+    for a, b in ACCENT:
+        kana = a.sub(b, kana)
+    return kana
 
 
 # 最後の呼びかけ（運営者の指示、D43）。どの型でも同じ
@@ -88,6 +107,17 @@ def _spoken_size(size: str) -> str:
     return size
 
 
+def _short_pause(q, n: int, sec: float = .16) -> None:
+    """n 番目（0から）の「、」の間を sec 秒にする。"""
+    phrases = q.accent_phrases
+    a = [x for x in phrases if x.pause_mora][n]
+    if isinstance(a.pause_mora, dict):
+        a.pause_mora["vowel_length"] = sec * SPEED
+    else:
+        a.pause_mora.vowel_length = sec * SPEED
+    q.accent_phrases = phrases
+
+
 def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
     """「どっちが安い？」の台本。冒頭＝意外性、中盤＝共感と問いかけ、最後＝役立つ計算（team/rules/sns-principles.md）。"""
     base, q = make_script(cat, data), quiz(data, day, cat.get("kinds"))
@@ -99,7 +129,7 @@ def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
                 "pay": q[k]["price"], "shop": q[k]["shop"]} for k in "AB"}
     ok, ng = q["answer"], q["tag"]
     lines = [
-        ("hook", f"{READING.get(name, name)}、{_spoken_size(side['A']['total'])}{side['A']['pay']}円と、{_spoken_size(side['B']['total'])}{side['B']['pay']}円。"
+        ("hook", f"{READING.get(name, name)}、{_spoken_size(side['A']['total'])}で{side['A']['pay']}円と、{_spoken_size(side['B']['total'])}で{side['B']['pay']}円。"
                  f"{say}で安いのは、どっち？", ""),
         ("think", f"値札だけなら、{kana[ng]}だけど？", f"値札だけ見ると{ng}を選びそう\n{per}で安いのはどっち？"),
         ("ans", f"正解は、{kana[ok]}！{say}、{side[ok]['price']}円です。", f"正解は{ok}！\n{per}{side[ok]['price']:,}円"),
@@ -121,7 +151,7 @@ def make_chart(cat: dict, data: dict) -> dict | None:
     rows, low, mid = c["rows"], c["low"], c["mid"]
     name = base["name"]
     lines = [
-        ("hook", f"{READING.get(name, name)}{_spoken_size(rows[0]['total'])}、{rows[0]['mid']}円。これ、安い？", ""),
+        ("hook", f"{READING.get(name, name)}、{_spoken_size(rows[0]['total'])}で{rows[0]['mid']}円。これ、安い？", ""),
         ("sheet", f"じつは、中央値。{_spoken_size(rows[0]['total'])}なら{rows[0]['low']}円、"
                   f"{_spoken_size(rows[1]['total'])}なら{rows[1]['low']}円までが、安い目安です。", ""),
         ("save", "保存して、買う前に見てくださいね。", ""),
@@ -314,7 +344,9 @@ def main() -> int:
     track: list[int] = [0] * int(RATE * .15)
     marks = []
     for ln in reel["lines"]:
-        q = syn.create_audio_query(ln["say"], STYLE_ID)
+        q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(ln["say"], STYLE_ID).kana), STYLE_ID)
+        if reel.get("format") == "chart" and ln["scene"] == "hook":  # 商品名と量の間は、ほんの少しだけあける
+            _short_pause(q, READING.get(reel["name"], reel["name"]).count("、"))
         q.speed_scale, q.pitch_scale, q.intonation_scale = SPEED, PITCH, 1.0
         q.volume_scale = VOLUME
         q.output_sampling_rate, q.output_stereo = RATE, False
