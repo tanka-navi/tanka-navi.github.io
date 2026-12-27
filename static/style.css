@@ -324,18 +324,23 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
 .chk-fold .chk .chk-ends { margin-bottom: 8px; font-size: .75rem; }
 
 /* 値段の早見表 */
-.hayami { width: 100%; border-collapse: collapse; background: var(--paper); font-variant-numeric: tabular-nums; }
-.hayami th, .hayami td { padding: 9px 12px; text-align: right; border-top: 1px solid var(--line); font-size: .9375rem; }
+.hayami { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--paper); font-variant-numeric: tabular-nums; }
+.hayami th, .hayami td { padding: 9px 12px 9px 0; text-align: right; white-space: nowrap; border-top: 1px solid var(--line); font-size: .9375rem; }
 .hayami thead th { border-top: 0; background: var(--cat-soft); font-size: .8125rem; font-weight: 700; }
-.hayami th:first-child { text-align: left; font-weight: 700; }
+.hayami th:first-child { width: 40%; padding: 9px 0 9px 12px; text-align: left; font-weight: 700; }
+.hayami th:last-child { width: 26%; }
+.hayami th small { margin-left: 8px; font-size: .75rem; font-weight: 400; color: var(--muted); }
 .hayami b { font: 800 1.5rem/1 var(--num); }
 .hayami td:last-child { color: var(--muted); }
-.hayami-list { display: grid; gap: 28px 20px; margin-top: 28px; }
-.hayami-list h2 { margin: 0; font-size: 1.05rem; }
-.hayami-list h2 a { display: block; padding: 8px 12px; background: var(--paper); border-top: 4px solid var(--cat); color: var(--ink); text-decoration: none; }
-.hayami-list h2 a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.hayami-list p { margin: 6px 0 0; font-size: .8125rem; color: var(--muted); }
-.hayami-list p a { color: var(--shell); font-weight: 700; }
+.hayami-list { display: grid; gap: 24px 20px; }
+.hy-top { margin: 20px 0; }
+.hy-top h1 { margin: 0 0 8px; font-size: 1.45rem; line-height: 1.4; }
+.hy-top p { margin: 0 0 6px; font-size: .9375rem; }
+.hy-top .muted, .hy-note { font-size: .8125rem; color: var(--muted); }
+.hy-note { margin-top: 32px; }
+.hayami-list h3 { margin: 0; padding: 8px 12px; background: var(--paper); border-top: 4px solid var(--cat); font-size: 1.05rem; }
+.hayami-list p { margin: 0; font-size: .8125rem; color: var(--muted); }
+.hayami-list p a { display: inline-block; padding: 10px 0; color: var(--shell); font-weight: 700; text-underline-offset: 4px; }
 
 /* 時期の買い出し */
 .season { margin: 20px 0 0; }
@@ -356,7 +361,7 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
   .lede { align-items: start; grid-template-rows: auto 1fr; } .lede .chk { grid-column: 2; grid-row: 1 / span 2; }
   .season ul { gap: 0 28px; } .season a { font-size: .9375rem; }
   .hayami-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  main > .chk { max-width: 480px; }
+  .hy-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
   .more { display: grid; grid-template-columns: 480px minmax(0, 1fr); gap: 12px 32px; align-items: start; } .more h2 { grid-column: 1 / -1; } .more .versus, .guide { margin: 0; }
   .chk-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; border-top: 1px solid var(--line); }
   .chk-pair .chk { border-top: 0; border-left: 1px solid var(--line); }

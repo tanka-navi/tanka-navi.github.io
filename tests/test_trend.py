@@ -21,3 +21,16 @@ def test_trend_sentence_says_real_days():
 def test_sparkline_only_when_price_moved():
     assert sparkline(days([100, 100, 100])) == ""
     assert "最高 <b>120</b>円" in sparkline(days([120, 100]))
+
+
+def test_bottles_only_when_every_amount_divides():
+    from build import bottles
+    cat = {"group": "drink", "unit": "volume"}
+
+    def notes(*liters, c=cat):
+        return bottles(c, {"rows": [{"g": v * 1000} for v in liters]})
+
+    assert notes(12, 18, 24) == ["<small>2L×6本分</small>", "<small>2L×9本分</small>", "<small>2L×12本分</small>"]
+    assert notes(12, 15, 24)[1] == "<small>500ml×30本分</small>"
+    assert notes(9.6, 10.8, 19.2) == ["", "", ""]
+    assert notes(4, 8, 12, c={"group": "daily", "unit": "volume"}) == ["", "", ""]

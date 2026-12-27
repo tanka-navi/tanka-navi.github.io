@@ -339,8 +339,15 @@ def check_box(sets: dict[str, dict], up: str, self_page: bool = False) -> str:
             f'<script type="application/json" id="chk-data">{blob}</script><script src="{up}check.js" defer></script>')
 
 
+def bottles(cat: dict, chart: dict) -> list[str]:
+    """飲み物の「18L」を、見慣れた「2L×9本分」でも示す。同じ大きさで全部の量を割り切れるときだけ。"""
+    gs = [r["g"] for r in chart["rows"]]
+    size = next((b for b in (2000, 500) if cat.get("group") == "drink" and cat["unit"] == "volume" and all(g % b == 0 for g in gs)), None)
+    return [f'<small>{fmt_total(size, "volume")}×{g / size:.0f}本分</small>' if size else "" for g in gs]
+
+
 def chart_table(cat: dict, chart: dict) -> str:
-    rows = "".join(f'<tr><th scope="row">{r["total"]}</th><td><b>{r["low"]:,}</b>円</td><td>{r["mid"]:,}円</td></tr>' for r in chart["rows"])
+    rows = "".join(f'<tr><th scope="row">{r["total"]}{note}</th><td><b>{r["low"]:,}</b>円</td><td>{r["mid"]:,}円</td></tr>' for r, note in zip(chart["rows"], bottles(cat, chart)))
     return (f'<table class="hayami cat-{cat["slug"]}"><caption class="vh">{e(cat["name"])}の値段の目安</caption><thead><tr><th scope="col">量</th><th scope="col">これ以下は安い</th>'
             f'<th scope="col">中央値</th></tr></thead><tbody>{rows}</tbody></table>')
 
@@ -491,7 +498,7 @@ def main() -> None:
         if checked:
             chart = price_chart(cat, data)
             checks[cat["slug"]] = checked
-            charts.append((cat, chart, len(all_prices)))
+            charts.append((cat, chart, len(all_prices), data["updated"]))
             check_fold = (f'<details class="fold chk-fold"><summary>その値段、安い？ 早見表で確かめる</summary>'
                           f'<div class="chk-pair">{chart_table(cat, chart)}{check_box({cat["slug"]: checked}, "../", True)}</div></details>')
         else:
@@ -656,12 +663,21 @@ def main() -> None:
     write("/", layout(site, f"{site['name']}｜{site['tagline']}", index_body, "/", site["tagline"], [web]))
 
     if charts:
-        t = dt.datetime.now(JST)
-        body = (f'<h1>いくらなら安い？ 値段の早見表</h1><p>{M["name"]}の送料無料の商品を安い順に並べ、安いほうの4分の1に入る値段を「安い」の目安にしています。{t.month}月{t.day}日の値段で計算しました。</p>'
-                + check_box(checks, "../") + '<div class="hayami-list">'
-                + "".join(f'<section class="cat-{c["slug"]}"><h2><a href="../{c["slug"]}/">{e(c["name"])}</a></h2>{chart_table(c, ch)}'
-                          f'<p class="muted">{n}商品で計算。<a href="../{c["slug"]}/">安い順を見る</a></p></section>' for c, ch, n in charts) + "</div>")
-        names = "・".join(c["name"] for c, _, _ in charts[:5])
+        # 日付は、ページを作った日ではなく値段を集めた日
+        t = dt.datetime.fromisoformat(max(u for *_, u in charts)).astimezone(JST)
+        parts = [(g, [x for x in charts if x[0].get("group") == g["slug"]]) for g in groups]
+        parts = [(g, xs) for g, xs in parts if xs]
+        left_out = "・".join(c["name"] for c in config["categories"] if c.get("mixed"))
+        body = (f'<section class="hy-top"><div><h1>いくらなら安い？ 値段の早見表</h1><p>{M["name"]}の送料無料の商品を安い順に並べ、安いほうの4分の1に入る値段を「安い」の目安にしています。中央値は、ちょうどまん中の値段です。</p>'
+                f'<p class="muted">{t.month}月{t.day}日に集めた値段で計算しました。</p></div>'
+                + check_box(checks, "../") + '</section><nav class="jump" aria-label="売り場へ移動">'
+                + "".join(f'<a href="#{g["slug"]}">{e(g["name"])}</a>' for g, _ in parts) + "</nav>"
+                + "".join(f'<section class="shelf" id="{g["slug"]}"><h2>{e(g["name"])}</h2><div class="hayami-list">'
+                          + "".join(f'<section class="cat-{c["slug"]}"><h3>{e(c["name"])}</h3>{chart_table(c, ch)}'
+                                    f'<p><a href="../{c["slug"]}/">{e(c["name"])}の安い順を見る</a>（{n}商品で計算）</p></section>' for c, ch, n, _ in xs)
+                          + "</div></section>" for g, xs in parts)
+                + (f'<p class="muted hy-note">{e(left_out)}は、種類によって値段が大きく違うため、早見表に載せていません。</p>' if left_out else ""))
+        names = "・".join(c["name"] for c, *_ in charts[:5])
         write("/hayami/", layout(site, f"いくらなら安い？ 値段の早見表【毎日更新】｜{site['name']}", body, "/hayami/",
                                  f"{names}など{len(charts)}種類の「これ以下なら安い」の目安を、量ごとの早見表にしました。手元の値段が安いかどうかも計算できます。",
                                  [ld_breadcrumb([("トップ", "/"), ("値段の早見表", "/hayami/")], base)]))
