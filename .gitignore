@@ -3,3 +3,5 @@ node_modules/
 __pycache__/
 .pytest_cache/
 shots/
+graphify-out/
+egm_lite_*.md
