@@ -137,6 +137,8 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
     )
     gsv = site.get("google_site_verification", "")
     verify = f'<meta name="google-site-verification" content="{e(gsv)}">' if gsv else ""
+    # トップは見出しが同じ内容なので、帯では繰り返さない
+    tagline = "" if path == "/" else '  <span class="tagline">送料無料の商品を、同じ量あたりの値段で毎日比較</span>\n'
     ld = "".join(
         f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (jsonld or [])
     )
@@ -161,8 +163,7 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 <header class="bar"><div class="wrap">
   <a class="logo" href="{rel or './'}">{e(site['name'])}</a>
   <span class="pr-mark">広告を含みます</span>
-  <span class="tagline">送料無料の商品を、同じ量あたりの値段で毎日比較</span>
-</div></header>
+{tagline}</div></header>
 <main class="wrap" id="main">
 {body}
 </main>
@@ -200,11 +201,11 @@ def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
   <a class="thumb" href="{url}" target="_blank" rel="nofollow sponsored noopener" tabindex="-1" aria-hidden="true">{img}</a>
   <div class="body">
     <a class="name" href="{url}" target="_blank" rel="nofollow sponsored noopener">{e(calm_name(it['name'])[:90])}</a>
-    <p class="meta">{wake}{' ・ '.join(meta)}</p>
+    <p class="meta">{wake}{''.join(f'<span>{m}</span>' for m in meta)}</p>
   </div>
   <div class="deal">
     <p class="slot"><span class="slot-label">{per}</span><span class="slot-num">{it['unit_price']:,.0f}<small>円</small></span><span class="meter" style="--w:{it['unit_price'] / highest:.3f}" aria-hidden="true"></span></p>
-    <p class="total">{size_of(it, unit)}　{it['price']:,}円{badge(it['unit_price'], median)}</p>
+    <p class="total"><span>{size_of(it, unit)}　<b>{it['price']:,}円</b></span>{badge(it['unit_price'], median)}</p>
   </div>
   <a class="btn" href="{url}" target="_blank" rel="nofollow sponsored noopener">{M['button']}</a>
 </li>"""
@@ -648,9 +649,8 @@ def main() -> None:
 </section>
 <nav class="jump" aria-label="売り場へ移動">{jump}</nav>
 <div class="shelves">{shelves}</div>
-<section class="more"><h2>値札が安くても、割高なことがある</h2>{hero}</section>
-<p class="to-sitemap"><a href="hayami/">値段の早見表（{len(charts)}種類）</a></p>
-<p class="to-sitemap"><a href="sitemap/">すべてのランキング一覧</a></p>
+<section class="more"><h2>値札が安くても、割高なことがある</h2>{hero}
+<ul class="guide"><li><a href="hayami/">値段の早見表（{len(charts)}種類）</a></li><li><a href="sitemap/">すべてのランキング一覧</a></li></ul></section>
 """
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"], **({"url": base + "/"} if base else {})}
     write("/", layout(site, f"{site['name']}｜{site['tagline']}", index_body, "/", site["tagline"], [web]))
