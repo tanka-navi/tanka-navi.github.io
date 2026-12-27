@@ -47,6 +47,7 @@ ACCENT = [(re.compile(a), b) for a, b in (
     (r"チュウオオチ'", "チュウオ'オチ"), (r"ト'リ/ムネ'ニ/ク'", "トリムネ'ニク"), (r"ネ'/コ'ズナ", "ネコズナ'"),
     (r"ショッキ'ヨオ/センザイ'", "ショッキヨオセ'ンザイ"), (r"ジュウナン'ザイ", "ジュウナ'ンザイ"), (r"タンサン'スイ", "タンサ'ンスイ"),
     (r"ワ'ケ/アリ'ヒンデ", "ワケアリヒンデ'"), (r"イチ'バン/", "イチバン'/"),
+    (r"タ'ンカナビ", "タンカナ'ビ"),
     (r"_シテ'/イキマ'", "_シテイキマ'"), (r"_シテネ'", "_シテ'ネ"),
 )]
 
@@ -58,6 +59,8 @@ def fix_accent(kana: str) -> str:
 
 
 # 最後の呼びかけ（運営者の指示、D43）。どの型でも同じ
+# サイトへの案内（D57）。最安値は「比べた送料無料の商品の中で」なので、画面に必ずその注記を出す
+SITE = ("site", "いまの最安値は、単価ナビで見つかるよ！プロフィールから、見てね。", "")
 ENDING = ("cta", "これからも最安値を追求していきます。いいねと、フォローしてね！", "")
 ASK = "これからも最安値を追求していきます。参考になったら、いいねとフォローをお願いします。\n\n"
 
@@ -90,11 +93,25 @@ def make_script(cat: dict, data: dict) -> dict | None:
         ("r2", f"2位、{top[1]['price']}円。", f"2位は {top[1]['price']:,}円{nl(top[1])}"),
         ("r1", f"いちばん安かったのは、{'訳あり品で、' if top[0]['note'] else ''}{top[0]['price']}円！", f"いちばん安かったのは {top[0]['price']:,}円{nl(top[0])}"),
         ("bar", f"中央値より、{off}パーセント安い計算です。", f"中央値 {med:,}円より\n{off}%安い計算です"),
+        SITE,
         ENDING,
     ]
     return {"category": cat["slug"], "name": name, "unit": unit, "per": per, "amount": amount(cat["unit"]), "count": n, "median": med, "off": off,
             "top": top, "date": f"{updated.month}月{updated.day}日", "credit": CREDIT,
             "lines": [{"scene": s, "say": a, "sub": b} for s, a, b in lines]}
+
+
+def ask_variant(day: dt.date) -> str:
+    """ランキングの冒頭の言い方を、出す回ごとに交互に変えて比べる（D57）。a=買ってない？ b=いくらで買ってる？"""
+    return "b" if (reel_index(day) or 0) // 3 % 2 == 0 else "a"
+
+
+def with_ask(reel: dict, variant: str) -> dict:
+    if variant == "b":
+        name = READING.get(reel["name"], reel["name"])
+        say = reel["lines"][0]["say"].split("、")[-2].removesuffix(f"{reel['median']}円で")
+        reel["lines"][0]["say"] = f"{name}、{say}の中央値は{reel['median']}円。あなたは、いくらで買ってる？"
+    return {**reel, "ask": variant}
 
 
 def _spoken_size(size: str) -> str:
@@ -134,6 +151,7 @@ def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
         ("think", "あなたなら、どっちを選ぶ？", f"値札が安いのは{ng}だけど…\nあなたなら、どっちを選ぶ？"),
         ("ans", f"正解は、{kana[ok]}！{say}、{side[ok]['price']}円です。", f"正解は{ok}！\n{per}{side[ok]['price']:,}円"),
         ("tip", f"値段わる{base['amount']}。これで比べられます。", f"買う前に「値段÷{base['amount']}」\nこれだけで比べられます"),
+        SITE,
         ENDING,
     ]
     return {**base, "format": "quiz", "side": side, "answer": ok, "tag": ng,
@@ -155,6 +173,7 @@ def make_chart(cat: dict, data: dict) -> dict | None:
         ("sheet", f"じつはこれ、中央値。{_spoken_size(rows[0]['total'])}なら{rows[0]['low']}円、"
                   f"{_spoken_size(rows[1]['total'])}なら{rows[1]['low']}円までが、安い目安です。", ""),
         ("save", "保存して、買う前に見てくださいね。", ""),
+        SITE,
         ENDING,
     ]
     return {**base, "format": "chart", "rows": rows, "low": round(low), "median": round(mid),
@@ -208,8 +227,8 @@ def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
     return next(c for c in cats if c["slug"] == done[-1])
 
 
-WHERE = {"instagram": "ほかの商品の値段は、プロフィールのリンク（単価ナビ）にのせています。",
-         "tiktok": "ほかの商品の値段は、単価ナビ（tanka-navi.github.io）にのせています。"}  # TikTok はリンクを置けないことがある
+WHERE = {"instagram": "いまの最安値のお店は、プロフィールのリンク（単価ナビ）から見られます。",
+         "tiktok": "いまの最安値のお店は、単価ナビ（tanka-navi.github.io）で見られます。"}  # TikTok はリンクを置けないことがある
 
 
 def make_quiz_caption(r: dict, sns: str) -> str:
@@ -258,8 +277,10 @@ def _caption(r: dict, sns: str) -> str:
         return make_quiz_caption(r, sns)
     u, top = r["unit"], r["top"][0]
     tag = r["name"].replace("豆・粉", "")
+    size = r["per"].removesuffix("あたり")
+    first = f"{tag}、{size}いくらで買っていますか？中央値は{r['median']:,}円です。" if r.get("ask") == "b" else f"{tag}、{size}{r['median']:,}円で買ってない？"
     return with_pr(
-        f"{tag}、{r['per'].removesuffix('あたり')}{r['median']:,}円で買ってない？\n\n"
+        f"{first}\n\n"
         f"Yahoo!ショッピングの送料無料の{r['count']}商品を{r['per']}の値段で比べると、{r['date']}時点の最安は"
         f"{top['price']:,}円/{u}（{top['total']}・{top['pay']:,}円）{top['note']}。中央値{r['median']:,}円/{u}より{r['off']}%安い計算です。\n\n"
         f"{ASK}{WHERE[sns]}\n"
@@ -279,7 +300,7 @@ def publish(work: Path) -> int:
     base = os.environ["SITE_URL"].rstrip("/")  # 空だと動画のURLが壊れるので必須にする
     if not base.startswith("https://"):
         raise SystemExit("reel: SITE_URL が正しくありません")
-    meta = {"date": r["day"], "category": r["category"], "format": r.get("format", "ranking"), "season": r.get("season", ""), "caption": make_caption(r), "caption_tiktok": make_caption(r, "tiktok"),
+    meta = {"date": r["day"], "category": r["category"], "format": r.get("format", "ranking"), "season": r.get("season", ""), "ask": r.get("ask", ""), "caption": make_caption(r), "caption_tiktok": make_caption(r, "tiktok"),
             "video": f"{base}/ig/{r['day']}/reel.mp4"}
     (OUT / "ig/reel.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"reel: {r['day']} {r['category']} を公開用に置きました")
@@ -326,6 +347,8 @@ def main() -> int:
         return 0
     from voicevox_core.blocking import Onnxruntime, OpenJtalk, Synthesizer, VoiceModelFile
 
+    if reel.get("format", "ranking") == "ranking":
+        reel = with_ask(reel, next((v for v in "ab" if f"--ask-{v}" in sys.argv), None) or ask_variant(day))
     reel["day"] = day.isoformat()
     if slug_daily and (n := series_no(day)):
         reel["series"] = f"{SERIES} 第{n}回"
@@ -340,7 +363,7 @@ def main() -> int:
         syn.load_voice_model(m)
 
     gap = {"hook": .35, "count": .3, "r3": .35, "r2": .45, "r1": .7, "bar": .5, "cta": 1.4,
-           "qa": .2, "qb": .25, "think": 1.2, "ans": .9, "tip": .5, "sheet": .3, "save": .8}
+           "qa": .2, "qb": .25, "think": 1.2, "ans": .9, "tip": .5, "sheet": .3, "save": .8, "site": .7}
     track: list[int] = [0] * int(RATE * .15)
     marks = []
     for ln in reel["lines"]:

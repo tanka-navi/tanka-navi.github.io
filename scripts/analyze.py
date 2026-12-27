@@ -6,6 +6,7 @@ import statistics
 
 NAMES = {"x": "X", "instagram": "Instagram", "threads": "Threads", "tiktok": "TikTok"}
 FORMATS = {"ranking": "ランキング", "quiz": "クイズ", "chart": "早見表", "image": "画像"}
+ASKS = {"a": "買ってない？", "b": "いくらで買ってる？"}  # ランキングの冒頭の言い方（D57）
 VIEW, LIKE, SAVE = ("views", "impressions"), ("likes", "reactions"), ("saved",)
 MIN = 3  # 型ごとにこの本数がそろうまで比べない
 AGE = 2  # 投稿からこの日数がたった投稿だけを比べる（出したばかりは数字が少ないため）
@@ -73,4 +74,9 @@ def report(log: dict) -> str:
         if any(r.get("season") for r in posts.values()):
             t = groups(posts, today, lambda r: "時期に合う商品" if r.get("season") else "ほかの商品")
             out.append("テーマ: " + "、".join(f"{k} {len(v)}本・中央値 {num(statistics.median(_get(r, VIEW) for r in v))}回" for k, v in t.items()) + "。" + verdict(t))
+        ask = {k: r for k, r in posts.items() if r.get("ask") in ASKS}
+        if ask:
+            t = groups(ask, today, lambda r: ASKS[r["ask"]])
+            out.append("言い方の検証: " + "、".join(f"「{k}」{len(v)}本・中央値 {num(statistics.median(_get(r, VIEW) for r in v))}回・いいね {num(sum(_get(r, LIKE) or 0 for r in v))}"
+                                             for k, v in t.items()) + "。" + verdict(t))
     return "\n".join(out) + "\n"

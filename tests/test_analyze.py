@@ -32,3 +32,12 @@ def test_x_first_lines_keep_their_kind():
     """1行目を変えても、前の投稿と同じ型として比べられる（D52）。"""
     assert measure.kind("鶏むね肉の値段の目安は、1kg1,495円。") == measure.kind("鶏むね肉の値段の目安。｜PR") == "目安メモ"
     assert measure.kind("洗濯洗剤4kg、いくらなら安い？") == "早見表"
+
+
+def test_compares_the_two_ways_of_asking():
+    """ランキングの冒頭2種類を、3本ずつそろってから比べる（D57）。"""
+    def text(n):
+        posts = {f"2026-12-{i + 1:02d}": {"format": "ranking", "ask": "ab"[i % 2], "views": 300 if i % 2 else 100} for i in range(n)}
+        return analyze.report({"2026-12-25": {"tiktok": {"posts": posts}}})
+    assert "言い方の検証" in text(4) and "見られている型は「いくらで買ってる？」" not in text(4)
+    assert "見られている型は「いくらで買ってる？」" in text(6)
