@@ -575,7 +575,8 @@ def main() -> None:
             ]
             write(path, layout(site, title, body, path, desc, jsonld, theme))
 
-        title = f"{cat['name']}の{per}価格ランキング【毎日更新】｜{site['name']}"
+        # 実際の検索語（例「洗濯洗剤 安い」）に合わせ、「安い」をタイトルに入れる（D53）
+        title = f"{cat['name']}の安い順ランキング｜{per}の値段で比較【毎日更新】｜{site['name']}"
         hist = history.get(cat["slug"], {})
         if items:
             listing = f'<ol class="items">{item_rows(items, cat["unit"], badge_median)}</ol>'
@@ -591,7 +592,8 @@ def main() -> None:
 {notes(cat['name'], items, all_prices, hist)}
 {related("../")}
 """
-        desc = f"{M['name']}の{cat['name']}を{per}の価格で比較。送料無料の商品を単価の安い順に毎日自動更新。"
+        lead = f"いちばん安いのは{per}{items[0]['unit_price']:,.0f}円。" if items else ""
+        desc = f"{M['name']}で安い{cat['name']}を、{per}の値段で比較。{lead}送料無料の商品だけを安い順に並べ、毎日更新しています。"
         jsonld = [ld_breadcrumb([("トップ", "/"), (cat["name"], cat_path)], base)]
         if items:
             jsonld.append(ld_itemlist(items, base, cat_path))
