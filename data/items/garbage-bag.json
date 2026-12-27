@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T05:51:35.272916+09:00",
+ "updated": "2026-12-27T19:05:42.831705+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 122,
+ "pool_size": 115,
  "items": [
   {
    "code": "sundrugec_4974824132284x15",
@@ -303,19 +303,6 @@
    "point_rate": 1
   },
   {
-   "code": "bestexcel_7286999",
-   "name": "ゴミ袋 ごみ袋 45L 半透明 1000枚 (100枚×10個セット) HDPE 半透明ごみ袋 45リットル 0.012mm家庭用 業務用 まとめ買い DONGSHENG スマートエール",
-   "shop": "快適ホームライフ Yahoo!店",
-   "price": 9980,
-   "total": 100000.0,
-   "unit_price": 99.8,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestexcel%2F7286999.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/bestexcel_7286999",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
    "code": "poly-stadium_kn-43",
    "name": "ゴミ袋 45L 半透明 65x80cm 0.020mm厚 10枚x80冊 KN-43 サンキョウプラテック",
    "shop": "ポリスタジアムヤフー店",
@@ -392,6 +379,19 @@
    "review_avg": 4.68,
    "review_count": 22,
    "point_rate": 6
+  },
+  {
+   "code": "rd-lohaco_aa76757",
+   "name": "ゴミ袋 45L 乳白半透明 エコノミー 高密度（薄手 カサカサ）詰め替え用 100枚入×6 厚さ0.012mm アスクル オリジナル",
+   "shop": "LOHACO by アスクル",
+   "price": 6359,
+   "total": 60000.0,
+   "unit_price": 106.0,
+   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/aa76757/",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_aa76757",
+   "review_avg": 4.68,
+   "review_count": 38,
+   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -418,7 +418,6 @@
   89.8,
   92.7,
   99.8,
-  99.8,
   100.0,
   100.0,
   100.0,
@@ -431,11 +430,11 @@
   109.6,
   113.6,
   118.3,
+  118.8,
   119.3,
   120.0,
   121.3,
   124.0,
-  128.0,
   128.0,
   132.0,
   132.5,
@@ -454,8 +453,6 @@
   148.4,
   149.0,
   149.0,
-  149.0,
-  149.0,
   150.0,
   150.4,
   153.0,
@@ -463,7 +460,6 @@
   153.0,
   154.0,
   156.8,
-  157.1,
   157.1,
   158.0,
   159.6,
@@ -490,7 +486,6 @@
   208.0,
   211.3,
   215.4,
-  220.9,
   222.8,
   223.8,
   225.6,
@@ -502,11 +497,9 @@
   258.0,
   259.0,
   266.0,
-  270.2,
   272.1,
   277.8,
   289.4,
-  294.3,
   295.0,
   334.8,
   347.6,
@@ -794,19 +787,6 @@
     "point_rate": 1
    },
    {
-    "code": "bestexcel_7286999",
-    "name": "ゴミ袋 ごみ袋 45L 半透明 1000枚 (100枚×10個セット) HDPE 半透明ごみ袋 45リットル 0.012mm家庭用 業務用 まとめ買い DONGSHENG スマートエール",
-    "shop": "快適ホームライフ Yahoo!店",
-    "price": 9980,
-    "total": 100000.0,
-    "unit_price": 99.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestexcel%2F7286999.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/bestexcel_7286999",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "poly-stadium_kn-43",
     "name": "ゴミ袋 45L 半透明 65x80cm 0.020mm厚 10枚x80冊 KN-43 サンキョウプラテック",
     "shop": "ポリスタジアムヤフー店",
@@ -908,6 +888,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7287000",
     "review_avg": 0.0,
     "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "fujinamisquare_457126158019901",
+    "name": "ゴミ袋 e-style トラッシュバッグ 45L 半透明 100枚×12箱 1200枚 1ケース 業務用 送料無料",
+    "shop": "イーシザイ・マーケット",
+    "price": 13068,
+    "total": 120000.0,
+    "unit_price": 108.9,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffujinamisquare%2F457126158019901.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/fujinamisquare_457126158019901",
+    "review_avg": 4.4,
+    "review_count": 10,
     "point_rate": 1
    }
   ],
@@ -1092,6 +1085,19 @@
     "unit_price": 78.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpoly-life%2Fka-52.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-life_ka-52",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "atlife_101-x150-4580287294935",
+    "name": "(送料無料・まとめ買い×150個セット)GH57 業務用 ポリ袋 45L 厚み 0.012mm 黒 10枚組 ハウスホールドジャパン",
+    "shop": "日用品・生活雑貨の店 カットコ",
+    "price": 17820,
+    "total": 150000.0,
+    "unit_price": 118.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fatlife%2F101-x150-4580287294935.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/atlife_101-x150-4580287294935",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -1367,19 +1373,6 @@
     "unit_price": 157.1,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flivingut%2F327579set.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/livingut_327579set",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "colorfulbox_327579set",
-    "name": "ゴミ袋 取っ手付き 45L 80x65cm 50枚入 15個セット 厚さ0.015mm 半透明 コンパクト ボックス （ ポリ袋 ごみ袋 手提げ 45リットル 80cm 65cm ）",
-    "shop": "お弁当グッズのカラフルボックス",
-    "price": 11780,
-    "total": 75000.0,
-    "unit_price": 157.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcolorfulbox%2F327579set.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/colorfulbox_327579set",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1

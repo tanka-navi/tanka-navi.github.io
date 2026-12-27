@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T05:51:35.272916+09:00",
+ "updated": "2026-12-27T19:05:42.831705+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 138,
+ "pool_size": 137,
  "items": [
   {
    "code": "cafe_8005",
@@ -13,7 +13,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8005.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8005",
    "review_avg": 4.35,
-   "review_count": 72,
+   "review_count": 75,
    "point_rate": 1
   },
   {
@@ -78,7 +78,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdripcoffee%2Fgold-500-4.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/dripcoffee_gold-500-4",
    "review_avg": 4.59,
-   "review_count": 485,
+   "review_count": 486,
    "point_rate": 1
   },
   {
@@ -91,7 +91,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F9217.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/cafe_9217",
    "review_avg": 4.34,
-   "review_count": 181,
+   "review_count": 182,
    "point_rate": 1
   },
   {
@@ -103,8 +103,8 @@
    "unit_price": 2484.5,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliroha-store%2F4968820745609-2.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/liroha-store_4968820745609-2",
-   "review_avg": 4.78,
-   "review_count": 23,
+   "review_avg": 4.79,
+   "review_count": 24,
    "point_rate": 1
   },
   {
@@ -442,6 +442,7 @@
   3360.0,
   3386.0,
   3390.0,
+  3401.9,
   3402.0,
   3408.0,
   3432.0,
@@ -475,7 +476,6 @@
   4054.4,
   4056.0,
   4171.0,
-  4195.5,
   4275.0,
   4280.0,
   4319.0,
@@ -525,7 +525,6 @@
   7208.1,
   7257.0,
   7465.6,
-  7960.0,
   7990.0,
   8113.3,
   8640.0,
@@ -715,7 +714,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flucker%2F111624-37964704-co.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lucker_111624-37964704-co",
     "review_avg": 0.0,
-    "review_count": 1,
+    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -938,7 +937,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8005.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8005",
     "review_avg": 4.35,
-    "review_count": 72,
+    "review_count": 75,
     "point_rate": 1
    },
    {
@@ -1003,7 +1002,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdripcoffee%2Fgold-500-4.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/dripcoffee_gold-500-4",
     "review_avg": 4.59,
-    "review_count": 485,
+    "review_count": 486,
     "point_rate": 1
    },
    {
@@ -1016,7 +1015,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F9217.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cafe_9217",
     "review_avg": 4.34,
-    "review_count": 181,
+    "review_count": 182,
     "point_rate": 1
    },
    {
@@ -1028,8 +1027,8 @@
     "unit_price": 2484.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliroha-store%2F4968820745609-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/liroha-store_4968820745609-2",
-    "review_avg": 4.78,
-    "review_count": 23,
+    "review_avg": 4.79,
+    "review_count": 24,
     "point_rate": 1
    },
    {
@@ -1262,8 +1261,8 @@
     "unit_price": 3072.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fesr1200.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_esr1200",
-    "review_avg": 4.61,
-    "review_count": 155,
+    "review_avg": 4.62,
+    "review_count": 156,
     "point_rate": 2
    },
    {
@@ -1330,7 +1329,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8005.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8005",
     "review_avg": 4.35,
-    "review_count": 72,
+    "review_count": 75,
     "point_rate": 1
    },
    {
@@ -1395,7 +1394,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdripcoffee%2Fgold-500-4.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/dripcoffee_gold-500-4",
     "review_avg": 4.59,
-    "review_count": 485,
+    "review_count": 486,
     "point_rate": 1
    },
    {
@@ -1408,7 +1407,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F9217.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cafe_9217",
     "review_avg": 4.34,
-    "review_count": 181,
+    "review_count": 182,
     "point_rate": 1
    },
    {
@@ -1420,8 +1419,8 @@
     "unit_price": 2484.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliroha-store%2F4968820745609-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/liroha-store_4968820745609-2",
-    "review_avg": 4.78,
-    "review_count": 23,
+    "review_avg": 4.79,
+    "review_count": 24,
     "point_rate": 1
    },
    {
@@ -1722,7 +1721,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fac-sale-1960.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_ac-sale-1960",
     "review_avg": 4.62,
-    "review_count": 16490,
+    "review_count": 16491,
     "point_rate": 2
    },
    {
@@ -1943,7 +1942,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgurumekan%2Fmonthlyset.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/gurumekan_monthlyset",
     "review_avg": 4.69,
-    "review_count": 576,
+    "review_count": 577,
     "point_rate": 1
    },
    {
@@ -1969,7 +1968,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdripcoffee%2Fgold-500-4.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/dripcoffee_gold-500-4",
     "review_avg": 4.59,
-    "review_count": 485,
+    "review_count": 486,
     "point_rate": 1
    },
    {
@@ -2114,7 +2113,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8005.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8005",
     "review_avg": 4.35,
-    "review_count": 72,
+    "review_count": 75,
     "point_rate": 1
    },
    {
@@ -2153,7 +2152,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdripcoffee%2Fgold-500-4.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/dripcoffee_gold-500-4",
     "review_avg": 4.59,
-    "review_count": 485,
+    "review_count": 486,
     "point_rate": 1
    },
    {
@@ -2166,7 +2165,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F9217.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cafe_9217",
     "review_avg": 4.34,
-    "review_count": 181,
+    "review_count": 182,
     "point_rate": 1
    },
    {
@@ -2386,8 +2385,8 @@
     "unit_price": 3072.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fesr1200.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_esr1200",
-    "review_avg": 4.61,
-    "review_count": 155,
+    "review_avg": 4.62,
+    "review_count": 156,
     "point_rate": 2
    },
    {
@@ -2465,7 +2464,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fac-sale-1960.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_ac-sale-1960",
     "review_avg": 4.62,
-    "review_count": 16490,
+    "review_count": 16491,
     "point_rate": 2
    },
    {

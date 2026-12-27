@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T05:51:35.272916+09:00",
+ "updated": "2026-12-27T19:05:42.831705+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 159,
+ "pool_size": 158,
  "items": [
   {
    "code": "fujix-sizai_4901329500256",
@@ -64,19 +64,6 @@
    "unit_price": 560.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki%2F60000000023646.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki_60000000023646",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "kusuriaoki-2_60000000023646",
-   "name": "キレイキレイ 薬用 液体ハンドソープ 詰め替え 大容量 800ml シトラスフルーティの香り ハンドソープ 液体×12個",
-   "shop": "クスリのアオキ2号店ヤフー店",
-   "price": 5376,
-   "total": 9600.0,
-   "unit_price": 560.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-2%2F60000000023646.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki-2_60000000023646",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -181,19 +168,6 @@
    "unit_price": 595.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki%2F60000000016295.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki_60000000016295",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "kusuriaoki-2_60000000016295",
-   "name": "キレイキレイ 薬用 泡ハンドソープ 詰め替え 大容量 800ml シトラスフルーティの香り ハンドソープ 泡×12個",
-   "shop": "クスリのアオキ2号店ヤフー店",
-   "price": 5712,
-   "total": 9600.0,
-   "unit_price": 595.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-2%2F60000000016295.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki-2_60000000016295",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -342,19 +316,6 @@
    "point_rate": 1
   },
   {
-   "code": "fuxerisuhora_ub-mbcq-txa5",
-   "name": "キレイキレイ LION ライオン 薬用 キレイキレイ 泡ハンドソープ 詰め替え 4L 泡 ハンドソープ 業務用 シトラスフルーティの香り",
-   "shop": "HKライン",
-   "price": 2598,
-   "total": 4000.0,
-   "unit_price": 649.5,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuxerisuhora%2Fub-mbcq-txa5.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/fuxerisuhora_ub-mbcq-txa5",
-   "review_avg": 4.92,
-   "review_count": 13,
-   "point_rate": 1
-  },
-  {
    "code": "garden-square_4901301243935-3",
    "name": "ビオレu 泡ハンドソープ 薬用 詰め替え 2L 2000ml 3本セット 大容量 業務用 まとめ買い 殺菌 消毒 花王 送料無料",
    "shop": "ガーデンスクエア",
@@ -392,6 +353,45 @@
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
+  },
+  {
+   "code": "fuxerisuhora_ub-mbcq-txa5",
+   "name": "キレイキレイ LION ライオン 薬用 キレイキレイ 泡ハンドソープ 詰め替え 4L 泡 ハンドソープ 業務用 シトラスフルーティの香り",
+   "shop": "HKライン",
+   "price": 2680,
+   "total": 4000.0,
+   "unit_price": 670.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuxerisuhora%2Fub-mbcq-txa5.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/fuxerisuhora_ub-mbcq-txa5",
+   "review_avg": 4.92,
+   "review_count": 13,
+   "point_rate": 1
+  },
+  {
+   "code": "ak-leaf_20260510213339-00033",
+   "name": "業務用 大容量キレイキレイ 薬用 泡ハンドソープ 4L シトラスフルーティの香り (医薬部外品) 詰め替え",
+   "shop": "AK-leaf",
+   "price": 2690,
+   "total": 4000.0,
+   "unit_price": 672.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fak-leaf%2F20260510213339-00033.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ak-leaf_20260510213339-00033",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "sudareyosizu_10043448",
+   "name": "ライオン キレイキレイ 薬用 ハンドソープ 4L × 3個 1ケース 液体 シトラスフルーティ 業務用 大容量 詰め替え 医薬部外品 コック付き 注ぎ口付き",
+   "shop": "リビングプラザたく屋 Yahoo!店",
+   "price": 8090,
+   "total": 12000.0,
+   "unit_price": 674.2,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10043448.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_10043448",
+   "review_avg": 4.88,
+   "review_count": 16,
+   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -400,7 +400,6 @@
   550.0,
   551.0,
   560.0,
-  560.0,
   564.8,
   565.8,
   570.0,
@@ -408,7 +407,6 @@
   574.9,
   582.1,
   589.8,
-  595.0,
   595.0,
   597.9,
   600.4,
@@ -421,10 +419,10 @@
   645.7,
   647.5,
   648.3,
-  649.5,
   663.3,
   663.3,
   663.3,
+  670.0,
   672.5,
   674.2,
   677.8,
@@ -474,6 +472,7 @@
   825.0,
   840.0,
   840.9,
+  866.4,
   873.8,
   875.6,
   920.0,
@@ -511,7 +510,6 @@
   1215.0,
   1220.0,
   1220.0,
-  1220.0,
   1249.5,
   1249.5,
   1249.9,
@@ -542,6 +540,8 @@
   1798.2,
   1804.5,
   1825.6,
+  1920.0,
+  1992.0,
   1993.3,
   2032.7,
   2066.7,
@@ -552,8 +552,7 @@
   2328.3,
   2363.6,
   2417.3,
-  2560.0,
-  2573.3
+  2560.0
  ],
  "sub": {
   "foam": [
@@ -683,19 +682,6 @@
     "unit_price": 595.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki%2F60000000016295.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki_60000000016295",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "kusuriaoki-2_60000000016295",
-    "name": "キレイキレイ 薬用 泡ハンドソープ 詰め替え 大容量 800ml シトラスフルーティの香り ハンドソープ 泡×12個",
-    "shop": "クスリのアオキ2号店ヤフー店",
-    "price": 5712,
-    "total": 9600.0,
-    "unit_price": 595.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-2%2F60000000016295.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki-2_60000000016295",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -831,19 +817,6 @@
     "point_rate": 1
    },
    {
-    "code": "fuxerisuhora_ub-mbcq-txa5",
-    "name": "キレイキレイ LION ライオン 薬用 キレイキレイ 泡ハンドソープ 詰め替え 4L 泡 ハンドソープ 業務用 シトラスフルーティの香り",
-    "shop": "HKライン",
-    "price": 2598,
-    "total": 4000.0,
-    "unit_price": 649.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuxerisuhora%2Fub-mbcq-txa5.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/fuxerisuhora_ub-mbcq-txa5",
-    "review_avg": 4.92,
-    "review_count": 13,
-    "point_rate": 1
-   },
-   {
     "code": "garden-square_4901301243935-3",
     "name": "ビオレu 泡ハンドソープ 薬用 詰め替え 2L 2000ml 3本セット 大容量 業務用 まとめ買い 殺菌 消毒 花王 送料無料",
     "shop": "ガーデンスクエア",
@@ -880,6 +853,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/yamayoshi3_20261210-2",
     "review_avg": 0.0,
     "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "fuxerisuhora_ub-mbcq-txa5",
+    "name": "キレイキレイ LION ライオン 薬用 キレイキレイ 泡ハンドソープ 詰め替え 4L 泡 ハンドソープ 業務用 シトラスフルーティの香り",
+    "shop": "HKライン",
+    "price": 2680,
+    "total": 4000.0,
+    "unit_price": 670.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuxerisuhora%2Fub-mbcq-txa5.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/fuxerisuhora_ub-mbcq-txa5",
+    "review_avg": 4.92,
+    "review_count": 13,
     "point_rate": 1
    },
    {
@@ -943,6 +929,19 @@
     "unit_price": 685.4,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fseisen-online%2F53223-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/seisen-online_53223-2",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "bnet_4903301272144",
+    "name": "キレイキレイ 薬用 泡ハンドソープ プロ 無香料 4L 送料無料 手洗い せっけん ハンドソープ 業務用",
+    "shop": "ビネットshop",
+    "price": 2750,
+    "total": 4000.0,
+    "unit_price": 687.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbnet%2F4903301272144.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/bnet_4903301272144",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -1093,19 +1092,6 @@
     "point_rate": 1
    },
    {
-    "code": "fuxerisuhora_ub-mbcq-txa5",
-    "name": "キレイキレイ LION ライオン 薬用 キレイキレイ 泡ハンドソープ 詰め替え 4L 泡 ハンドソープ 業務用 シトラスフルーティの香り",
-    "shop": "HKライン",
-    "price": 2598,
-    "total": 4000.0,
-    "unit_price": 649.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuxerisuhora%2Fub-mbcq-txa5.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/fuxerisuhora_ub-mbcq-txa5",
-    "review_avg": 4.92,
-    "review_count": 13,
-    "point_rate": 1
-   },
-   {
     "code": "garden-square_4901301243935-3",
     "name": "ビオレu 泡ハンドソープ 薬用 詰め替え 2L 2000ml 3本セット 大容量 業務用 まとめ買い 殺菌 消毒 花王 送料無料",
     "shop": "ガーデンスクエア",
@@ -1116,6 +1102,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/garden-square_4901301243935-3",
     "review_avg": 4.86,
     "review_count": 22,
+    "point_rate": 1
+   },
+   {
+    "code": "fuxerisuhora_ub-mbcq-txa5",
+    "name": "キレイキレイ LION ライオン 薬用 キレイキレイ 泡ハンドソープ 詰め替え 4L 泡 ハンドソープ 業務用 シトラスフルーティの香り",
+    "shop": "HKライン",
+    "price": 2680,
+    "total": 4000.0,
+    "unit_price": 670.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuxerisuhora%2Fub-mbcq-txa5.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/fuxerisuhora_ub-mbcq-txa5",
+    "review_avg": 4.92,
+    "review_count": 13,
     "point_rate": 1
    },
    {
@@ -1511,19 +1510,6 @@
     "point_rate": 1
    },
    {
-    "code": "sake-premoa_4537130102572",
-    "name": "ミヨシ石鹸 無添加せっけん 泡のハンドソープ 詰め替え 業務用 大容量 4L",
-    "shop": "総合通販PREMOA Yahoo!店",
-    "price": 4880,
-    "total": 4000.0,
-    "unit_price": 1220.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4537130102572.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sake-premoa_4537130102572",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "rd-lohaco_ew59129",
     "name": "無添加せっけん 泡のハンドソープ 業務用 4L 1個 ミヨシ石鹸【泡タイプ】",
     "shop": "LOHACO by アスクル",
@@ -1727,6 +1713,19 @@
     "unit_price": 1631.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonline-3%2Ft0135-02.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/online-3_t0135-02",
+    "review_avg": 0.0,
+    "review_count": 2,
+    "point_rate": 1
+   },
+   {
+    "code": "tsuhan-okusuri_1758924559-2-d",
+    "name": "カウブランド 無添加泡のハンドソープ 詰め替え用 320mL 2個セット",
+    "shop": "通販できるみんなのお薬(みんなのお薬)",
+    "price": 1054,
+    "total": 640.0,
+    "unit_price": 1646.9,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuhan-okusuri%2F1758924559-2-d.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tsuhan-okusuri_1758924559-2-d",
     "review_avg": 0.0,
     "review_count": 2,
     "point_rate": 1
@@ -2049,9 +2048,9 @@
     "code": "fuxerisuhora_ub-mbcq-txa5",
     "name": "キレイキレイ LION ライオン 薬用 キレイキレイ 泡ハンドソープ 詰め替え 4L 泡 ハンドソープ 業務用 シトラスフルーティの香り",
     "shop": "HKライン",
-    "price": 2598,
+    "price": 2680,
     "total": 4000.0,
-    "unit_price": 649.5,
+    "unit_price": 670.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuxerisuhora%2Fub-mbcq-txa5.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fuxerisuhora_ub-mbcq-txa5",
     "review_avg": 4.92,

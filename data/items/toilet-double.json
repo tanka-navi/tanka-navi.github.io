@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T05:51:35.272916+09:00",
+ "updated": "2026-12-27T19:05:42.831705+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 82,
+ "pool_size": 77,
  "items": [
   {
    "code": "itoman_10200006",
@@ -102,20 +102,6 @@
    "point_rate": 1
   },
   {
-   "code": "alude_9q1851",
-   "name": "トイレットペーパー ダブル 芯なし 65m 60ロール 6ロール 10パック ロング コアレス 『送料無料（一部地域除く）』",
-   "shop": "ドラッグスーパー alude",
-   "price": 5588,
-   "total": 39000.0,
-   "label": "65m×60ロール",
-   "unit_price": 143.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falude%2F9q1851.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/alude_9q1851",
-   "review_avg": 0.0,
-   "review_count": 1,
-   "point_rate": 1
-  },
-  {
    "code": "ecjoyecj30_6549328",
    "name": "KASUGA 春日製紙工業 トイレットペーパー ソネット業務用パック ダブル96ロール 114mm×30m NS-60WX8 再生紙",
    "shop": "エクセレントショップ",
@@ -127,20 +113,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/ecjoyecj30_6549328",
    "review_avg": 4.54,
    "review_count": 41,
-   "point_rate": 1
-  },
-  {
-   "code": "ecjoyecj26_6549328",
-   "name": "KASUGA 春日製紙工業 トイレットペーパー ソネット業務用パック ダブル96ロール 114mm×30m NS-60WX8 再生紙",
-   "shop": "ライフアンドグッツ",
-   "price": 4217,
-   "total": 28800.0,
-   "label": "30m×96ロール",
-   "unit_price": 146.4,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj26%2F6549328.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/ecjoyecj26_6549328",
-   "review_avg": 4.67,
-   "review_count": 36,
    "point_rate": 1
   },
   {
@@ -196,7 +168,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7666919.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_7666919",
    "review_avg": 4.77,
-   "review_count": 567,
+   "review_count": 568,
    "point_rate": 1
   },
   {
@@ -238,7 +210,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9620775.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9620775",
    "review_avg": 4.78,
-   "review_count": 73,
+   "review_count": 74,
    "point_rate": 1
   },
   {
@@ -295,20 +267,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/maki-seishi_mori12rw8",
    "review_avg": 4.0,
    "review_count": 9,
-   "point_rate": 1
-  },
-  {
-   "code": "ebarabo_ebr-ppr-core-p2004",
-   "name": "トイレットペーパー ダブル 芯なし 細芯 60ロール ソフト 65m コアレス 6ロール×10パック入 芯棒 必要 再生紙 p2004 まとめ買い 業務用 箱買い 日本製",
-   "shop": "エバラボ8",
-   "price": 7251,
-   "total": 39000.0,
-   "label": "65m×60ロール",
-   "unit_price": 185.9,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febarabo%2Febr-ppr-core-p2004.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/ebarabo_ebr-ppr-core-p2004",
-   "review_avg": 4.8,
-   "review_count": 5,
    "point_rate": 1
   },
   {
@@ -422,6 +380,48 @@
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
+  },
+  {
+   "code": "ec-try_4902727000904",
+   "name": "トイレットペーパー 業務用 ペンギン 緑茶の力 35m巻 ダブル 紙芯あり 12ロールｘ6パック 1ケース 爆買",
+   "shop": "ECトライ Yahoo!店",
+   "price": 4980,
+   "total": 25200.0,
+   "label": "35m×72ロール",
+   "unit_price": 197.6,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fec-try%2F4902727000904.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ec-try_4902727000904",
+   "review_avg": 5.0,
+   "review_count": 5,
+   "point_rate": 1
+  },
+  {
+   "code": "nagomishop_t00027",
+   "name": "業務用トイレットペーパー 林製紙 バンビーナ ダブル32.5m 個包装100個 爆買",
+   "shop": "日用品・消耗品ショップなごみ",
+   "price": 6440,
+   "total": 32500.0,
+   "label": "32.5m×100ロール",
+   "unit_price": 198.2,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnagomishop%2Ft00027.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nagomishop_t00027",
+   "review_avg": 5.0,
+   "review_count": 4,
+   "point_rate": 1
+  },
+  {
+   "code": "tanomail_9620643",
+   "name": "【48ロール】トイレットペーパー ダブル まとめ買い 2倍 長持ち スコッティ フラワーパック 香り付き （50m×12ロール×4パック）",
+   "shop": "ぱーそなるたのめーる",
+   "price": 4853,
+   "total": 24000.0,
+   "label": "50m×48ロール",
+   "unit_price": 202.2,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9620643.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9620643",
+   "review_avg": 4.77,
+   "review_count": 135,
+   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -432,8 +432,6 @@
   135.4,
   135.7,
   143.3,
-  143.3,
-  146.4,
   146.4,
   155.6,
   160.8,
@@ -446,7 +444,6 @@
   181.2,
   181.7,
   183.7,
-  185.9,
   187.0,
   188.7,
   190.0,
@@ -498,10 +495,8 @@
   366.7,
   366.7,
   366.7,
-  366.7,
   377.9,
   385.3,
-  415.3,
   450.0,
   519.3,
   545.0,
@@ -605,7 +600,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7666919.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_7666919",
     "review_avg": 4.77,
-    "review_count": 567,
+    "review_count": 568,
     "point_rate": 1
    },
    {
@@ -619,7 +614,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9620775.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9620775",
     "review_avg": 4.78,
-    "review_count": 73,
+    "review_count": 74,
     "point_rate": 1
    },
    {
@@ -1003,20 +998,6 @@
     "point_rate": 1
    },
    {
-    "code": "alude_9q1851",
-    "name": "トイレットペーパー ダブル 芯なし 65m 60ロール 6ロール 10パック ロング コアレス 『送料無料（一部地域除く）』",
-    "shop": "ドラッグスーパー alude",
-    "price": 5588,
-    "total": 39000.0,
-    "label": "65m×60ロール",
-    "unit_price": 143.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falude%2F9q1851.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/alude_9q1851",
-    "review_avg": 0.0,
-    "review_count": 1,
-    "point_rate": 1
-   },
-   {
     "code": "tanomail_9697197",
     "name": "コアレックス トイレットペーパー チャコペロ ワンタッチコアレス ダブル 芯なし ６５ｍ １セット（６０ロール：６ロール×１０パック）",
     "shop": "ぱーそなるたのめーる",
@@ -1042,20 +1023,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong48rw-pulp-marutomi-2606",
     "review_avg": 4.61,
     "review_count": 80,
-    "point_rate": 1
-   },
-   {
-    "code": "ebarabo_ebr-ppr-core-p2004",
-    "name": "トイレットペーパー ダブル 芯なし 細芯 60ロール ソフト 65m コアレス 6ロール×10パック入 芯棒 必要 再生紙 p2004 まとめ買い 業務用 箱買い 日本製",
-    "shop": "エバラボ8",
-    "price": 7251,
-    "total": 39000.0,
-    "label": "65m×60ロール",
-    "unit_price": 185.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febarabo%2Febr-ppr-core-p2004.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/ebarabo_ebr-ppr-core-p2004",
-    "review_avg": 4.8,
-    "review_count": 5,
     "point_rate": 1
    },
    {
@@ -1299,20 +1266,6 @@
     "point_rate": 1
    },
    {
-    "code": "ecjoyecj26_6549328",
-    "name": "KASUGA 春日製紙工業 トイレットペーパー ソネット業務用パック ダブル96ロール 114mm×30m NS-60WX8 再生紙",
-    "shop": "ライフアンドグッツ",
-    "price": 4217,
-    "total": 28800.0,
-    "label": "30m×96ロール",
-    "unit_price": 146.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj26%2F6549328.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/ecjoyecj26_6549328",
-    "review_avg": 4.67,
-    "review_count": 36,
-    "point_rate": 1
-   },
-   {
     "code": "fujinamisquare_100013101",
     "name": "ユニバーサルペーパー リビィ トイレットペーパー40m ダブル 80ロール／簡易包装(20ロールパック×4パック) 業務用 送料無料",
     "shop": "イーシザイ・マーケット",
@@ -1338,20 +1291,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong48rw-pulp-marutomi-2606",
     "review_avg": 4.61,
     "review_count": 80,
-    "point_rate": 1
-   },
-   {
-    "code": "ebarabo_ebr-ppr-core-p2004",
-    "name": "トイレットペーパー ダブル 芯なし 細芯 60ロール ソフト 65m コアレス 6ロール×10パック入 芯棒 必要 再生紙 p2004 まとめ買い 業務用 箱買い 日本製",
-    "shop": "エバラボ8",
-    "price": 7251,
-    "total": 39000.0,
-    "label": "65m×60ロール",
-    "unit_price": 185.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febarabo%2Febr-ppr-core-p2004.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/ebarabo_ebr-ppr-core-p2004",
-    "review_avg": 4.8,
-    "review_count": 5,
     "point_rate": 1
    },
    {
@@ -1493,7 +1432,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7666919.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_7666919",
     "review_avg": 4.77,
-    "review_count": 567,
+    "review_count": 568,
     "point_rate": 1
    },
    {
@@ -1731,7 +1670,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9620775.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9620775",
     "review_avg": 4.78,
-    "review_count": 73,
+    "review_count": 74,
     "point_rate": 1
    },
    {
@@ -1774,20 +1713,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/ecjoyecj30_6549328",
     "review_avg": 4.54,
     "review_count": 41,
-    "point_rate": 1
-   },
-   {
-    "code": "ecjoyecj26_6549328",
-    "name": "KASUGA 春日製紙工業 トイレットペーパー ソネット業務用パック ダブル96ロール 114mm×30m NS-60WX8 再生紙",
-    "shop": "ライフアンドグッツ",
-    "price": 4217,
-    "total": 28800.0,
-    "label": "30m×96ロール",
-    "unit_price": 146.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj26%2F6549328.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/ecjoyecj26_6549328",
-    "review_avg": 4.67,
-    "review_count": 36,
     "point_rate": 1
    },
    {
@@ -1873,6 +1798,20 @@
     "review_avg": 4.83,
     "review_count": 18,
     "point_rate": 1
+   },
+   {
+    "code": "beisia_4901750282745-8",
+    "name": "【ポイント15倍！12/1 3:00-31迄】クリネックス 長持ちロール トイレットペーパー ダブル 8ロール×8袋セット(1ロール45m) | トイレットペーパー ダブル 長持ち",
+    "shop": "ベイシア ヤフーショップ",
+    "price": 5472,
+    "total": 28800.0,
+    "label": "45m×64ロール",
+    "unit_price": 190.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4901750282745-8.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4901750282745-8",
+    "review_avg": 4.79,
+    "review_count": 14,
+    "point_rate": 15
    }
   ],
   "toprated": [
@@ -1961,20 +1900,6 @@
     "point_rate": 1
    },
    {
-    "code": "ecjoyecj26_6549328",
-    "name": "KASUGA 春日製紙工業 トイレットペーパー ソネット業務用パック ダブル96ロール 114mm×30m NS-60WX8 再生紙",
-    "shop": "ライフアンドグッツ",
-    "price": 4217,
-    "total": 28800.0,
-    "label": "30m×96ロール",
-    "unit_price": 146.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj26%2F6549328.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/ecjoyecj26_6549328",
-    "review_avg": 4.67,
-    "review_count": 36,
-    "point_rate": 1
-   },
-   {
     "code": "fujinamisquare_100013101",
     "name": "ユニバーサルペーパー リビィ トイレットペーパー40m ダブル 80ロール／簡易包装(20ロールパック×4パック) 業務用 送料無料",
     "shop": "イーシザイ・マーケット",
@@ -2013,7 +1938,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7666919.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_7666919",
     "review_avg": 4.77,
-    "review_count": 567,
+    "review_count": 568,
     "point_rate": 1
    },
    {
@@ -2041,7 +1966,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9620775.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9620775",
     "review_avg": 4.78,
-    "review_count": 73,
+    "review_count": 74,
     "point_rate": 1
    },
    {

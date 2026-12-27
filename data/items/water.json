@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T05:51:35.272916+09:00",
+ "updated": "2026-12-27T19:05:42.831705+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 198,
+ "pool_size": 196,
  "items": [
   {
    "code": "petkan_310789",
@@ -13,7 +13,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310789.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310789",
    "review_avg": 4.65,
-   "review_count": 572,
+   "review_count": 573,
    "point_rate": 1
   },
   {
@@ -39,7 +39,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311615.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311615",
    "review_avg": 4.66,
-   "review_count": 3698,
+   "review_count": 3701,
    "point_rate": 1
   },
   {
@@ -208,7 +208,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-2000.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-2000",
    "review_avg": 4.65,
-   "review_count": 181,
+   "review_count": 182,
    "point_rate": 1
   },
   {
@@ -261,6 +261,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/sukusuku_7160187",
    "review_avg": 4.4,
    "review_count": 5,
+   "point_rate": 1
+  },
+  {
+   "code": "unidy-y_7160187",
+   "name": "水 ミネラルウォーター 2L×6本 天然水 まとめ買い LDC 自然の恵み天然水 水 非加熱 飲料水 ペットボトル ライフドリンクカンパニー 代引き不可",
+   "shop": "ゆにでのこづち Yahoo!店",
+   "price": 1000,
+   "total": 12000.0,
+   "unit_price": 83.3,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2F7160187.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/unidy-y_7160187",
+   "review_avg": 4.67,
+   "review_count": 3,
    "point_rate": 1
   },
   {
@@ -376,21 +389,8 @@
    "unit_price": 90.0,
    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9160/",
    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9160",
-   "review_avg": 4.32,
-   "review_count": 234,
-   "point_rate": 1
-  },
-  {
-   "code": "petkan_m310789",
-   "name": "水 2リットル 12本 ミネラルウォーター 2Lミネラルウォーター みず 天然水 2L 送料無料 セット 箱買い バナジウム 富士山の天然水 アイリスオーヤマ",
-   "shop": "メガストア Yahoo!店",
-   "price": 2160,
-   "total": 24000.0,
-   "unit_price": 90.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fm310789.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/petkan_m310789",
-   "review_avg": 4.69,
-   "review_count": 87,
+   "review_avg": 4.33,
+   "review_count": 235,
    "point_rate": 1
   }
  ],
@@ -412,6 +412,7 @@
   82.5,
   82.5,
   82.5,
+  83.3,
   83.3,
   83.3,
   83.3,
@@ -476,7 +477,6 @@
   124.2,
   124.2,
   124.2,
-  124.2,
   124.6,
   124.9,
   124.9,
@@ -501,7 +501,6 @@
   141.5,
   142.5,
   142.5,
-  142.5,
   146.7,
   147.9,
   148.0,
@@ -523,7 +522,6 @@
   167.4,
   169.0,
   172.5,
-  175.0,
   176.7,
   177.4,
   179.1,
@@ -606,7 +604,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310789.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310789",
     "review_avg": 4.65,
-    "review_count": 572,
+    "review_count": 573,
     "point_rate": 1
    },
    {
@@ -632,7 +630,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311615.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311615",
     "review_avg": 4.66,
-    "review_count": 3698,
+    "review_count": 3701,
     "point_rate": 1
    },
    {
@@ -801,7 +799,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-2000.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-2000",
     "review_avg": 4.65,
-    "review_count": 181,
+    "review_count": 182,
     "point_rate": 1
    },
    {
@@ -854,6 +852,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/sukusuku_7160187",
     "review_avg": 4.4,
     "review_count": 5,
+    "point_rate": 1
+   },
+   {
+    "code": "unidy-y_7160187",
+    "name": "水 ミネラルウォーター 2L×6本 天然水 まとめ買い LDC 自然の恵み天然水 水 非加熱 飲料水 ペットボトル ライフドリンクカンパニー 代引き不可",
+    "shop": "ゆにでのこづち Yahoo!店",
+    "price": 1000,
+    "total": 12000.0,
+    "unit_price": 83.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funidy-y%2F7160187.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/unidy-y_7160187",
+    "review_avg": 4.67,
+    "review_count": 3,
     "point_rate": 1
    },
    {
@@ -972,19 +983,6 @@
     "review_avg": 4.86,
     "review_count": 117,
     "point_rate": 1
-   },
-   {
-    "code": "irisplaza_7160188",
-    "name": "水 2l 12本 天然水 送料無料 水 ミネラルウォーター ナチュラルウォーター ペットボトル LDC 自然の恵み",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 2280,
-    "total": 24000.0,
-    "unit_price": 95.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7160188.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7160188",
-    "review_avg": 4.34,
-    "review_count": 332,
-    "point_rate": 1
    }
   ],
   "500ml": [
@@ -1036,8 +1034,8 @@
     "unit_price": 90.0,
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9160/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9160",
-    "review_avg": 4.32,
-    "review_count": 234,
+    "review_avg": 4.33,
+    "review_count": 235,
     "point_rate": 1
    },
    {
@@ -1076,7 +1074,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6825,
+    "review_count": 6827,
     "point_rate": 1
    },
    {
@@ -1088,8 +1086,8 @@
     "unit_price": 98.2,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyytakuhaibin-2%2F83004165.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/yytakuhaibin-2_83004165",
-    "review_avg": 4.52,
-    "review_count": 99,
+    "review_avg": 4.51,
+    "review_count": 100,
     "point_rate": 1
    },
    {
@@ -1115,7 +1113,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fpure-labelless50048.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_pure-labelless50048",
     "review_avg": 4.8,
-    "review_count": 4557,
+    "review_count": 4558,
     "point_rate": 1
    },
    {
@@ -1128,7 +1126,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
     "review_avg": 4.65,
-    "review_count": 8006,
+    "review_count": 8009,
     "point_rate": 1
    },
    {
@@ -1154,7 +1152,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6730,
+    "review_count": 6731,
     "point_rate": 1
    },
    {
@@ -1258,7 +1256,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
     "review_avg": 4.69,
-    "review_count": 1522,
+    "review_count": 1523,
     "point_rate": 1
    },
    {
@@ -1340,19 +1338,6 @@
     "point_rate": 1
    },
    {
-    "code": "kodawari-y_310999",
-    "name": "水 500ml 48本 ミネラルウォーター 天然水 アイリスオーヤマ ラベルレス 天然水 バナジウム アイリス 富士山の天然水 ペットボトル 送料無料",
-    "shop": "暮らし健康ネット館 Yahoo!店",
-    "price": 2980,
-    "total": 24000.0,
-    "unit_price": 124.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2F310999.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_310999",
-    "review_avg": 4.54,
-    "review_count": 581,
-    "point_rate": 1
-   },
-   {
     "code": "insdenki-y_310999",
     "name": "水 ミネラルウォーター 500ml 48本 天然水 みず お水 ラベルレス バナジウム アイリスオーヤマ アイリスフーズ 代引不可",
     "shop": "ウエノ電器 Yahoo!店",
@@ -1377,6 +1362,19 @@
     "review_avg": 4.79,
     "review_count": 206,
     "point_rate": 10
+   },
+   {
+    "code": "gardenliving-y_m311136",
+    "name": "天然水 500ml 48本 水 みず アイリスオーヤマ ラベルレス 天然水 バナジウム 国産 ミネラルウォーター バナジウム天然水 代引不可",
+    "shop": "DENDEN Yahoo!店",
+    "price": 2980,
+    "total": 24000.0,
+    "unit_price": 124.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgardenliving-y%2Fm311136.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/gardenliving-y_m311136",
+    "review_avg": 4.8,
+    "review_count": 46,
+    "point_rate": 1
    }
   ],
   "labelless": [
@@ -1390,7 +1388,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310789.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310789",
     "review_avg": 4.65,
-    "review_count": 572,
+    "review_count": 573,
     "point_rate": 1
    },
    {
@@ -1403,7 +1401,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311615.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311615",
     "review_avg": 4.66,
-    "review_count": 3698,
+    "review_count": 3701,
     "point_rate": 1
    },
    {
@@ -1506,8 +1504,8 @@
     "unit_price": 90.0,
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9160/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9160",
-    "review_avg": 4.32,
-    "review_count": 234,
+    "review_avg": 4.33,
+    "review_count": 235,
     "point_rate": 1
    },
    {
@@ -1546,7 +1544,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6825,
+    "review_count": 6827,
     "point_rate": 1
    },
    {
@@ -1598,7 +1596,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fpure-labelless50048.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_pure-labelless50048",
     "review_avg": 4.8,
-    "review_count": 4557,
+    "review_count": 4558,
     "point_rate": 1
    },
    {
@@ -1611,7 +1609,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
     "review_avg": 4.65,
-    "review_count": 8006,
+    "review_count": 8009,
     "point_rate": 1
    },
    {
@@ -1624,7 +1622,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6730,
+    "review_count": 6731,
     "point_rate": 1
    },
    {
@@ -1663,7 +1661,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
     "review_avg": 4.69,
-    "review_count": 1522,
+    "review_count": 1523,
     "point_rate": 1
    },
    {
@@ -1719,19 +1717,6 @@
     "point_rate": 1
    },
    {
-    "code": "kodawari-y_310999",
-    "name": "水 500ml 48本 ミネラルウォーター 天然水 アイリスオーヤマ ラベルレス 天然水 バナジウム アイリス 富士山の天然水 ペットボトル 送料無料",
-    "shop": "暮らし健康ネット館 Yahoo!店",
-    "price": 2980,
-    "total": 24000.0,
-    "unit_price": 124.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkodawari-y%2F310999.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kodawari-y_310999",
-    "review_avg": 4.54,
-    "review_count": 581,
-    "point_rate": 1
-   },
-   {
     "code": "insdenki-y_310999",
     "name": "水 ミネラルウォーター 500ml 48本 天然水 みず お水 ラベルレス バナジウム アイリスオーヤマ アイリスフーズ 代引不可",
     "shop": "ウエノ電器 Yahoo!店",
@@ -1768,6 +1753,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/gardenliving-y_m311136",
     "review_avg": 4.8,
     "review_count": 46,
+    "point_rate": 1
+   },
+   {
+    "code": "petkan_310787",
+    "name": "水 500ml 24本 天然水 ミネラルウォーター 軟水 ペットボトル ラベルレス アイリスオーヤマ 富士山の天然水 ラべルなし おすすめ 備蓄",
+    "shop": "メガストア Yahoo!店",
+    "price": 1499,
+    "total": 12000.0,
+    "unit_price": 124.9,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310787.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310787",
+    "review_avg": 4.62,
+    "review_count": 1172,
     "point_rate": 1
    }
   ],
@@ -1860,7 +1858,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-2000.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-2000",
     "review_avg": 4.65,
-    "review_count": 181,
+    "review_count": 182,
     "point_rate": 1
    },
    {
@@ -1950,8 +1948,8 @@
     "unit_price": 90.0,
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9160/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9160",
-    "review_avg": 4.32,
-    "review_count": 234,
+    "review_avg": 4.33,
+    "review_count": 235,
     "point_rate": 1
    },
    {
@@ -2003,7 +2001,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6825,
+    "review_count": 6827,
     "point_rate": 1
    },
    {
@@ -2068,7 +2066,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fpure-labelless50048.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_pure-labelless50048",
     "review_avg": 4.8,
-    "review_count": 4557,
+    "review_count": 4558,
     "point_rate": 1
    },
    {
@@ -2094,7 +2092,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6730,
+    "review_count": 6731,
     "point_rate": 1
    },
    {
@@ -2187,7 +2185,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
     "review_avg": 4.65,
-    "review_count": 8006,
+    "review_count": 8009,
     "point_rate": 1
    },
    {
@@ -2200,7 +2198,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6825,
+    "review_count": 6827,
     "point_rate": 1
    },
    {
@@ -2213,7 +2211,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6730,
+    "review_count": 6731,
     "point_rate": 1
    },
    {
@@ -2226,7 +2224,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500",
     "review_avg": 4.7,
-    "review_count": 6055,
+    "review_count": 6056,
     "point_rate": 1
    },
    {
@@ -2252,7 +2250,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fpure-labelless50048.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_pure-labelless50048",
     "review_avg": 4.8,
-    "review_count": 4557,
+    "review_count": 4558,
     "point_rate": 1
    },
    {
@@ -2265,7 +2263,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311615.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311615",
     "review_avg": 4.66,
-    "review_count": 3698,
+    "review_count": 3701,
     "point_rate": 1
    },
    {
@@ -2343,7 +2341,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
     "review_avg": 4.69,
-    "review_count": 1522,
+    "review_count": 1523,
     "point_rate": 1
    },
    {
@@ -2382,7 +2380,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzaihou%2F440-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/zaihou_440-c1",
     "review_avg": 4.81,
-    "review_count": 1380,
+    "review_count": 1382,
     "point_rate": 1
    },
    {
@@ -2566,7 +2564,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310789.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310789",
     "review_avg": 4.65,
-    "review_count": 572,
+    "review_count": 573,
     "point_rate": 1
    },
    {
@@ -2592,7 +2590,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh311615.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311615",
     "review_avg": 4.66,
-    "review_count": 3698,
+    "review_count": 3701,
     "point_rate": 1
    },
    {
@@ -2709,7 +2707,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-2000.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-2000",
     "review_avg": 4.65,
-    "review_count": 181,
+    "review_count": 182,
     "point_rate": 1
    },
    {
@@ -2825,8 +2823,8 @@
     "unit_price": 90.0,
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9160/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9160",
-    "review_avg": 4.32,
-    "review_count": 234,
+    "review_avg": 4.33,
+    "review_count": 235,
     "point_rate": 1
    },
    {
@@ -2878,7 +2876,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6825,
+    "review_count": 6827,
     "point_rate": 1
    },
    {
@@ -2916,8 +2914,8 @@
     "unit_price": 98.2,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyytakuhaibin-2%2F83004165.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/yytakuhaibin-2_83004165",
-    "review_avg": 4.52,
-    "review_count": 99,
+    "review_avg": 4.51,
+    "review_count": 100,
     "point_rate": 1
    },
    {
