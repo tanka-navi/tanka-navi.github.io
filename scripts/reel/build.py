@@ -4,9 +4,9 @@
   続けて node scripts/reel/render.mjs <作業フォルダ> で動画（reel.mp4）になる。
   --daily はその日の順番のカテゴリと型で作る（毎日）。
   最後に python scripts/reel/build.py --publish <作業フォルダ> で site/ig/ に置く（投稿は scripts/ig_publish.py --reel）。
-環境変数 VV_DIR: VOICEVOX CORE の置き場所（ort/, dic/, vvm/0.vvm）。voicevox_core が必要。
+環境変数 VV_DIR: VOICEVOX CORE の置き場所（ort/, dic/, vvm/<使う声のファイル>）。voicevox_core が必要。
 ルール: 数値はすべて data/ の実データ（D08）。PR表記を常に表示。商品画像は使わない。
-音声のクレジット「VOICEVOX:ずんだもん」を、動画とキャプションの両方に必ず書く（音声モデル利用規約）。
+音声のクレジット「VOICEVOX:名前」を、動画とキャプションの両方に必ず書く（音声モデル利用規約）。
 """
 from __future__ import annotations
 
@@ -26,8 +26,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ig_build import active, pick_category  # noqa: E402
 from build import JST, OUT, ROOT, SEASONS, UNIT_LABEL, amount, price_chart, quiz, season_of, size_of, wakeari, with_pr  # noqa: E402
 
-STYLE_ID = 3
-CREDIT = "VOICEVOX:ずんだもん"
+# 声の一覧: (音声モデル, スタイル番号, 話す速さ, 声の高さの調整, 音量, クレジットの名前)。VOICE を変えると動画と投稿文のクレジットも変わる。
+# どれも「VOICEVOX:名前」と書けば商用でも使える声だけ（音声モデル利用規約）。変えるときは daily.sh の vvm も同じ番号にする
+VOICES = {"himari": ("1.vvm", 14, 1.08, -0.02, 1.5, "冥鳴ひまり"), "ritsu": ("3.vvm", 9, 1.08, 0.0, 1.0, "波音リツ"),
+          "sora": ("2.vvm", 16, 1.5, -0.03, 1.1, "九州そら")}
+VOICE = os.environ.get("REEL_VOICE") or "himari"
+VVM, STYLE_ID, SPEED, PITCH, VOLUME, SPEAKER = VOICES[VOICE]
+CREDIT = f"VOICEVOX:{SPEAKER}"
 RATE = 48000
 REEL_START = dt.date(2026, 12, 23)  # 通し番号の起点。12/24 から毎日投稿
 READING = {"お米": "おこめ", "コーヒー豆・粉": "コーヒー", "鶏むね肉": "とりむねにく", "猫砂": "ねこずな",
@@ -36,7 +41,7 @@ SPOKEN = {"weight": "いちキロ", "volume": "いちリットル", "length": "�
 
 
 # 最後の呼びかけ（運営者の指示、D43）。どの型でも同じ
-ENDING = ("cta", "これからも最安値を追求していくのだ。いいねと、フォローしてね！", "")
+ENDING = ("cta", "これからも最安値を追求していきます。いいねと、フォローしてね！", "")
 ASK = "これからも最安値を追求していきます。参考になったら、いいねとフォローをお願いします。\n\n"
 
 
@@ -67,7 +72,7 @@ def make_script(cat: dict, data: dict) -> dict | None:
         ("r3", f"3位、{top[2]['price']}円。", f"3位は {top[2]['price']:,}円{nl(top[2])}"),
         ("r2", f"2位、{top[1]['price']}円。", f"2位は {top[1]['price']:,}円{nl(top[1])}"),
         ("r1", f"いちばん安かったのは、{'訳あり品で、' if top[0]['note'] else ''}{top[0]['price']}円！", f"いちばん安かったのは {top[0]['price']:,}円{nl(top[0])}"),
-        ("bar", f"中央値より、{off}パーセント安い計算なのだ。", f"中央値 {med:,}円より\n{off}%安い計算です"),
+        ("bar", f"中央値より、{off}パーセント安い計算です。", f"中央値 {med:,}円より\n{off}%安い計算です"),
         ENDING,
     ]
     return {"category": cat["slug"], "name": name, "unit": unit, "per": per, "amount": amount(cat["unit"]), "count": n, "median": med, "off": off,
@@ -99,8 +104,8 @@ def make_quiz(cat: dict, data: dict, day: dt.date) -> dict | None:
         ("hook", f"{READING.get(name, name)}、{_spoken_size(side['A']['total'])}{side['A']['pay']}円と、{_spoken_size(side['B']['total'])}{side['B']['pay']}円。"
                  f"{say}で安いのは、どっち？", ""),
         ("think", f"値札だけなら、{kana[ng]}だけど？", f"値札だけ見ると{ng}を選びそう\n{per}で安いのはどっち？"),
-        ("ans", f"正解は、{kana[ok]}！{say}、{side[ok]['price']}円なのだ。", f"正解は{ok}！\n{per}{side[ok]['price']:,}円"),
-        ("tip", f"値段わる{base['amount']}。これで比べられるのだ。", f"買う前に「値段÷{base['amount']}」\nこれだけで比べられます"),
+        ("ans", f"正解は、{kana[ok]}！{say}、{side[ok]['price']}円です。", f"正解は{ok}！\n{per}{side[ok]['price']:,}円"),
+        ("tip", f"値段わる{base['amount']}。これで比べられます。", f"買う前に「値段÷{base['amount']}」\nこれだけで比べられます"),
         ENDING,
     ]
     return {**base, "format": "quiz", "side": side, "answer": ok, "tag": ng,
@@ -120,8 +125,8 @@ def make_chart(cat: dict, data: dict) -> dict | None:
     lines = [
         ("hook", f"{READING.get(name, name)}{_spoken_size(rows[0]['total'])}、{rows[0]['mid']}円。これ、安い？", ""),
         ("sheet", f"じつは、中央値。{_spoken_size(rows[0]['total'])}なら{rows[0]['low']}円、"
-                  f"{_spoken_size(rows[1]['total'])}なら{rows[1]['low']}円までが、安い目安なのだ。", ""),
-        ("save", "保存して、買う前に見てほしいのだ。", ""),
+                  f"{_spoken_size(rows[1]['total'])}なら{rows[1]['low']}円までが、安い目安です。", ""),
+        ("save", "保存して、買う前に見てくださいね。", ""),
         ENDING,
     ]
     return {**base, "format": "chart", "rows": rows, "low": round(low), "median": round(mid),
@@ -303,7 +308,7 @@ def main() -> int:
     vv = Path(os.environ["VV_DIR"])
     ort = Onnxruntime.load_once(filename=str(next(vv.glob("ort/**/libvoicevox_onnxruntime.so*"))))
     syn = Synthesizer(ort, OpenJtalk(str(next(vv.glob("dic/open_jtalk_dic*")))))
-    with VoiceModelFile.open(str(vv / "vvm/0.vvm")) as m:
+    with VoiceModelFile.open(str(vv / "vvm" / VVM)) as m:
         syn.load_voice_model(m)
 
     gap = {"hook": .35, "count": .3, "r3": .35, "r2": .45, "r1": .7, "bar": .5, "cta": 1.4,
@@ -312,7 +317,8 @@ def main() -> int:
     marks = []
     for ln in reel["lines"]:
         q = syn.create_audio_query(ln["say"], STYLE_ID)
-        q.speed_scale, q.intonation_scale = 1.48 if reel.get("format") in ("quiz", "chart") else 1.38, 1.15
+        q.speed_scale, q.pitch_scale, q.intonation_scale = SPEED, PITCH, 1.0
+        q.volume_scale = VOLUME
         q.output_sampling_rate, q.output_stereo = RATE, False
         q.pre_phoneme_length = q.post_phoneme_length = 0.05
         ln["start"] = round(len(track) / RATE, 3)
