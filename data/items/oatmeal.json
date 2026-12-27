@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:05:42.831705+09:00",
+ "updated": "2026-12-28T05:51:48.023143+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 149,
  "items": [
@@ -79,7 +79,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/likaman_953783-12",
    "review_avg": 0.0,
    "review_count": 1,
-   "point_rate": 5
+   "point_rate": 1
   },
   {
    "code": "sakeichi_953783-12",
@@ -105,19 +105,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/gyy-shop_1736339-rolled-oats-4540g",
    "review_avg": 4.38,
    "review_count": 8,
-   "point_rate": 1
-  },
-  {
-   "code": "tokimekiya777_cos02906",
-   "name": "オートミール ロールドタイプ 2kg ロールドオーツ コストコ 大容量 オーツ麦 燕麦 食物繊維 86174",
-   "shop": "トキメキ屋",
-   "price": 1549,
-   "total": 2000.0,
-   "unit_price": 774.5,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokimekiya777%2Fcos02906.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/tokimekiya777_cos02906",
-   "review_avg": 5.0,
-   "review_count": 3,
    "point_rate": 1
   },
   {
@@ -157,7 +144,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/pricept_b8645120-001",
    "review_avg": 4.88,
    "review_count": 16,
-   "point_rate": 10
+   "point_rate": 1
   },
   {
    "code": "healthy-c_p000347",
@@ -213,7 +200,7 @@
   },
   {
    "code": "okinawangirls_alishan-quick2267",
-   "name": "【ポイント+5％！】 12/27(日)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+   "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
    "shop": "ダイエットラボ",
    "price": 19980,
    "total": 22670.0,
@@ -261,7 +248,20 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/blife_al-c35x",
    "review_avg": 0.0,
    "review_count": 0,
-   "point_rate": 5
+   "point_rate": 1
+  },
+  {
+   "code": "tokimekiya777_cos02906",
+   "name": "オートミール ロールドタイプ 2kg ロールドオーツ コストコ 大容量 オーツ麦 燕麦 食物繊維 86174",
+   "shop": "トキメキ屋",
+   "price": 1849,
+   "total": 2000.0,
+   "unit_price": 924.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokimekiya777%2Fcos02906.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tokimekiya777_cos02906",
+   "review_avg": 5.0,
+   "review_count": 3,
+   "point_rate": 1
   },
   {
    "code": "tomizawa_00203800",
@@ -300,7 +300,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/blife_dt-a1036-bu",
    "review_avg": 0.0,
    "review_count": 0,
-   "point_rate": 5
+   "point_rate": 1
   },
   {
    "code": "mmmshophonten_643808853653417984",
@@ -403,7 +403,6 @@
   583.3,
   583.3,
   696.0,
-  774.5,
   790.0,
   795.0,
   810.0,
@@ -415,6 +414,7 @@
   897.2,
   902.2,
   902.3,
+  924.5,
   937.1,
   970.0,
   981.7,
@@ -562,7 +562,7 @@
    },
    {
     "code": "okinawangirls_alishan-quick2267",
-    "name": "【ポイント+5％！】 12/27(日)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+    "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
     "shop": "ダイエットラボ",
     "price": 19980,
     "total": 22670.0,
@@ -597,7 +597,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/blife_al-c35x",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "blife_dt-a1036-bu",
@@ -610,7 +610,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/blife_dt-a1036-bu",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "vape-land_jn210926-3714",
@@ -730,16 +730,16 @@
     "point_rate": 1
    },
    {
-    "code": "soukai_598291",
-    "name": "日食 オーガニックピュアオートミール ( 800g×5セット )/ 日食",
+    "code": "soukai_598299",
+    "name": "日食 オーガニック ピュア トラディショナル オートミール ロールドタイプ ( 800g×5セット )",
     "shop": "爽快ドラッグ",
     "price": 4716,
     "total": 4000.0,
     "unit_price": 1179.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F598291.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/soukai_598291",
-    "review_avg": 4.67,
-    "review_count": 3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F598299.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/soukai_598299",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -844,7 +844,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/blife_al-c35l-2",
     "review_avg": 4.67,
     "review_count": 3,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "taiyou-megumi-kobo01_tmoom480-44412",
@@ -940,19 +940,6 @@
   ],
   "rolled": [
    {
-    "code": "tokimekiya777_cos02906",
-    "name": "オートミール ロールドタイプ 2kg ロールドオーツ コストコ 大容量 オーツ麦 燕麦 食物繊維 86174",
-    "shop": "トキメキ屋",
-    "price": 1549,
-    "total": 2000.0,
-    "unit_price": 774.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokimekiya777%2Fcos02906.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tokimekiya777_cos02906",
-    "review_avg": 5.0,
-    "review_count": 3,
-    "point_rate": 1
-   },
-   {
     "code": "mmmshophonten_d5808",
     "name": "Dan-D Pak 本格オートミール ロールドオーツ 1kg×12 ケース販売 大容量",
     "shop": "暮らし便利生活館",
@@ -989,7 +976,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/pricept_b8645120-001",
     "review_avg": 4.88,
     "review_count": 16,
-    "point_rate": 10
+    "point_rate": 1
    },
    {
     "code": "itemp-yh_ico4085y",
@@ -1002,6 +989,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itemp-yh_ico4085y",
     "review_avg": 0.0,
     "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "tokimekiya777_cos02906",
+    "name": "オートミール ロールドタイプ 2kg ロールドオーツ コストコ 大容量 オーツ麦 燕麦 食物繊維 86174",
+    "shop": "トキメキ屋",
+    "price": 1849,
+    "total": 2000.0,
+    "unit_price": 924.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokimekiya777%2Fcos02906.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tokimekiya777_cos02906",
+    "review_avg": 5.0,
+    "review_count": 3,
     "point_rate": 1
    },
    {
@@ -1161,6 +1161,19 @@
     "point_rate": 1
    },
    {
+    "code": "soukai_598299",
+    "name": "日食 オーガニック ピュア トラディショナル オートミール ロールドタイプ ( 800g×5セット )",
+    "shop": "爽快ドラッグ",
+    "price": 4716,
+    "total": 4000.0,
+    "unit_price": 1179.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F598299.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/soukai_598299",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "rose-rozario_cereal-500g",
     "name": "オートミール 大容量500g ロールドオーツ Melvit Secret ポーランド産",
     "shop": "roserozario",
@@ -1315,19 +1328,6 @@
     "review_avg": 0.0,
     "review_count": 1,
     "point_rate": 1
-   },
-   {
-    "code": "sasaokaya_alishan-oatmeal-01",
-    "name": "アリサン オーガニック オートミール 1kg 1袋 ロールドオーツ 有機 安い",
-    "shop": "S.a.s.a.o.k.a.ya ヤフー店",
-    "price": 1680,
-    "total": 1000.0,
-    "unit_price": 1680.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsasaokaya%2Falishan-oatmeal-01.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sasaokaya_alishan-oatmeal-01",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
    }
   ],
   "quick": [
@@ -1368,7 +1368,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_953783-12",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "sakeichi_953783-12",
@@ -1411,7 +1411,7 @@
    },
    {
     "code": "okinawangirls_alishan-quick2267",
-    "name": "【ポイント+5％！】 12/27(日)限定！オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
+    "name": "オートミール 有機 オーガニック アリサン 有機クイックオーツ 22.67kg 業務用 送料無料",
     "shop": "ダイエットラボ",
     "price": 19980,
     "total": 22670.0,
@@ -1628,7 +1628,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itempost_1-nuthyougo847-205",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "itempost_1-nuthyougo847-204",
@@ -1641,7 +1641,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itempost_1-nuthyougo847-204",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "esheland_s04-2901-1-s04-2901-1",
@@ -1680,7 +1680,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itempost_1-nuthyougo847-203",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "keyroom_keyroom-10000802",
@@ -2007,7 +2007,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/pricept_b8645120-001",
     "review_avg": 4.88,
     "review_count": 16,
-    "point_rate": 10
+    "point_rate": 1
    },
    {
     "code": "maedaya_muesligoro-1",

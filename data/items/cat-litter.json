@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:05:42.831705+09:00",
+ "updated": "2026-12-28T05:51:48.023143+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 247,
  "items": [
@@ -51,8 +51,8 @@
    "unit_price": 70.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmorepets%2F4582381440669.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/morepets_4582381440669",
-   "review_avg": 4.66,
-   "review_count": 428,
+   "review_avg": 4.67,
+   "review_count": 431,
    "point_rate": 1
   },
   {
@@ -209,7 +209,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/hcvalor_vh-2133902362650",
    "review_avg": 0.0,
    "review_count": 2,
-   "point_rate": 5
+   "point_rate": 1
   },
   {
    "code": "hcvalor_vh-2133902800008",
@@ -222,7 +222,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/hcvalor_vh-2133902800008",
    "review_avg": 4.69,
    "review_count": 32,
-   "point_rate": 5
+   "point_rate": 1
   },
   {
    "code": "rd-lohaco_x887589",
@@ -273,7 +273,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F523244.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_523244",
    "review_avg": 4.54,
-   "review_count": 820,
+   "review_count": 821,
    "point_rate": 1
   },
   {
@@ -390,7 +390,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F1906047.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_1906047",
    "review_avg": 4.59,
-   "review_count": 179,
+   "review_count": 180,
    "point_rate": 1
   }
  ],
@@ -434,7 +434,6 @@
   90.0,
   91.4,
   91.5,
-  92.4,
   92.7,
   94.0,
   94.1,
@@ -531,7 +530,6 @@
   124.6,
   124.6,
   124.8,
-  125.5,
   126.4,
   126.8,
   126.9,
@@ -541,6 +539,7 @@
   127.9,
   128.1,
   128.7,
+  129.5,
   130.3,
   130.9,
   131.4,
@@ -569,12 +568,9 @@
   153.0,
   157.1,
   157.1,
-  157.1,
-  159.0,
   159.5,
   159.5,
   159.8,
-  160.0,
   160.0,
   160.0,
   160.0,
@@ -599,13 +595,14 @@
   178.6,
   179.0,
   179.6,
+  180.0,
   180.7,
   184.0,
   188.0,
   189.8,
   198.0,
   199.0,
-  199.5,
+  199.3,
   199.5,
   199.5,
   199.5,
@@ -615,6 +612,7 @@
   205.0,
   205.0,
   211.7,
+  219.0,
   220.0,
   229.0,
   236.9,
@@ -629,7 +627,9 @@
   315.0,
   324.5,
   324.5,
+  327.8,
   328.9,
+  331.7,
   332.7,
   333.1,
   341.6,
@@ -667,8 +667,8 @@
     "unit_price": 70.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmorepets%2F4582381440669.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/morepets_4582381440669",
-    "review_avg": 4.66,
-    "review_count": 428,
+    "review_avg": 4.67,
+    "review_count": 431,
     "point_rate": 1
    },
    {
@@ -786,7 +786,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/hcvalor_vh-2133902800008",
     "review_avg": 4.69,
     "review_count": 32,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "rd-lohaco_x887589",
@@ -902,7 +902,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F1906047.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_1906047",
     "review_avg": 4.59,
-    "review_count": 179,
+    "review_count": 180,
     "point_rate": 1
    },
    {
@@ -1415,16 +1415,16 @@
     "point_rate": 1
    },
    {
-    "code": "wannyan_7265247",
-    "name": "猫砂 ライオン おから LION ニオイをとるおから砂 5L×6袋セット 6個セット",
-    "shop": "Pet館 Yahoo!店",
-    "price": 4800,
-    "total": 30000.0,
+    "code": "takuhaibin_9871991",
+    "name": "猫砂 おから クリーンビート トフカスタブ 7L×4袋セット ペグテック(D) JDA 猫砂 セット まとめ買い",
+    "shop": "ラクチーナ Yahoo!店",
+    "price": 4480,
+    "total": 28000.0,
     "unit_price": 160.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F7265247.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_7265247",
-    "review_avg": 4.79,
-    "review_count": 14,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F9871991.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/takuhaibin_9871991",
+    "review_avg": 4.71,
+    "review_count": 7,
     "point_rate": 1
    }
   ],
@@ -1439,7 +1439,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F523244.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_523244",
     "review_avg": 4.54,
-    "review_count": 820,
+    "review_count": 821,
     "point_rate": 1
    },
    {
@@ -1781,19 +1781,6 @@
     "point_rate": 1
    },
    {
-    "code": "weimall_casn020l",
-    "name": "猫砂 ベントナイト 固まる 鉱物系 20L 猫 トイレ ネコ砂 猫用 飛び散り防止 無香料 抗菌 消臭 ペレット 瞬間吸収 キャットトイレ トイレ 猫",
-    "shop": "WEIMALL公式ストア Yahoo!店",
-    "price": 2510,
-    "total": 20000.0,
-    "unit_price": 125.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fweimall%2Fcasn020l.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/weimall_casn020l",
-    "review_avg": 4.62,
-    "review_count": 379,
-    "point_rate": 1
-   },
-   {
     "code": "irisplaza_1523533",
     "name": "猫砂 鉱物系 木製 アイリスオーヤマ ウッディフレッシュ まとめ買い 消臭 抗菌 固まる猫砂 8L 3袋セット 木 ベントナイト ハイパーウッディフレッシュ HWF-80",
     "shop": "アイリスプラザ Yahoo!店",
@@ -1804,6 +1791,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1523533",
     "review_avg": 4.34,
     "review_count": 56,
+    "point_rate": 1
+   },
+   {
+    "code": "weimall_casn020l",
+    "name": "猫砂 ベントナイト 固まる 鉱物系 20L 猫 トイレ ネコ砂 猫用 飛び散り防止 無香料 抗菌 消臭 ペレット 瞬間吸収 キャットトイレ トイレ 猫",
+    "shop": "WEIMALL公式ストア Yahoo!店",
+    "price": 2590,
+    "total": 20000.0,
+    "unit_price": 129.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fweimall%2Fcasn020l.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/weimall_casn020l",
+    "review_avg": 4.62,
+    "review_count": 379,
     "point_rate": 1
    },
    {
@@ -1897,7 +1897,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/hcvalor_vh-2133902362650",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "wannyan_1533456",
@@ -2301,7 +2301,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F523244.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_523244",
     "review_avg": 4.54,
-    "review_count": 820,
+    "review_count": 821,
     "point_rate": 1
    },
    {
@@ -2469,8 +2469,8 @@
     "unit_price": 70.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmorepets%2F4582381440669.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/morepets_4582381440669",
-    "review_avg": 4.66,
-    "review_count": 428,
+    "review_avg": 4.67,
+    "review_count": 431,
     "point_rate": 1
    },
    {
@@ -2490,9 +2490,9 @@
     "code": "weimall_casn020l",
     "name": "猫砂 ベントナイト 固まる 鉱物系 20L 猫 トイレ ネコ砂 猫用 飛び散り防止 無香料 抗菌 消臭 ペレット 瞬間吸収 キャットトイレ トイレ 猫",
     "shop": "WEIMALL公式ストア Yahoo!店",
-    "price": 2510,
+    "price": 2590,
     "total": 20000.0,
-    "unit_price": 125.5,
+    "unit_price": 129.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fweimall%2Fcasn020l.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/weimall_casn020l",
     "review_avg": 4.62,
@@ -2640,8 +2640,8 @@
     "unit_price": 70.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmorepets%2F4582381440669.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/morepets_4582381440669",
-    "review_avg": 4.66,
-    "review_count": 428,
+    "review_avg": 4.67,
+    "review_count": 431,
     "point_rate": 1
    },
    {
@@ -2720,7 +2720,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/hcvalor_vh-2133902800008",
     "review_avg": 4.69,
     "review_count": 32,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "kilat_9p3458",
@@ -2745,7 +2745,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F523244.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_523244",
     "review_avg": 4.54,
-    "review_count": 820,
+    "review_count": 821,
     "point_rate": 1
    },
    {
@@ -2810,7 +2810,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F1906047.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_1906047",
     "review_avg": 4.59,
-    "review_count": 179,
+    "review_count": 180,
     "point_rate": 1
    },
    {

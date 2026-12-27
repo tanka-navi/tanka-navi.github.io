@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T19:05:42.831705+09:00",
+ "updated": "2026-12-28T05:51:48.023143+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 108,
+ "pool_size": 111,
  "items": [
   {
    "code": "liquor-boss1_7040bc6",
@@ -368,6 +368,19 @@
    "point_rate": 1
   },
   {
+   "code": "honey-house_romania-1000g",
+   "name": "ルーマニア産純粋百花はちみつ1000g 蜂蜜 送料無料 1kg はちみつ 非加熱【まとめ買い対象商品】 〔Honey House〕",
+   "shop": "はちみつ家",
+   "price": 2600,
+   "total": 1000.0,
+   "unit_price": 2600.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoney-house%2Fromania-1000g.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/honey-house_romania-1000g",
+   "review_avg": 4.36,
+   "review_count": 14,
+   "point_rate": 1
+  },
+  {
    "code": "hachibeikan_wo-fuku",
    "name": "福袋 2027 ハチミツ 蜂蜜 新春スーパープレミアムはちみつ福袋3.4kg 大容量 中身が見える お1人様6個限り レビュー記入で送料無料 年内発送可能",
    "shop": "はちみつガーデン 西澤養蜂場",
@@ -377,20 +390,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhachibeikan%2Fwo-fuku.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/hachibeikan_wo-fuku",
    "review_avg": 4.74,
-   "review_count": 2711,
-   "point_rate": 1
-  },
-  {
-   "code": "kanohachi_h-akasia-2",
-   "name": "はちみつ 蜂蜜 ハチミツ 大容量 業務用 ハンガリー産 アカシア蜂蜜 2kg 2000g はちみつ専門店 かの蜂 超PayPay祭",
-   "shop": "かの蜂",
-   "price": 5292,
-   "total": 2000.0,
-   "unit_price": 2646.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanohachi%2Fh-akasia-2.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/kanohachi_h-akasia-2",
-   "review_avg": 4.83,
-   "review_count": 99,
+   "review_count": 2712,
    "point_rate": 1
   }
  ],
@@ -423,6 +423,7 @@
   2475.0,
   2480.0,
   2600.0,
+  2600.0,
   2614.1,
   2646.0,
   2649.0,
@@ -430,12 +431,13 @@
   2650.0,
   2680.0,
   2690.0,
-  2690.0,
   2815.0,
   2825.3,
+  2905.0,
   2937.0,
   2950.0,
   2980.0,
+  2999.0,
   3005.0,
   3049.3,
   3179.5,
@@ -458,6 +460,7 @@
   4160.0,
   4212.0,
   4480.0,
+  4520.0,
   4552.0,
   4596.7,
   4650.0,
@@ -502,7 +505,7 @@
   12633.3,
   13288.9,
   13520.0,
-  14976.2
+  15735.7
  ],
  "sub": {
   "acacia": [
@@ -1016,6 +1019,19 @@
     "point_rate": 1
    },
    {
+    "code": "oimus725_20251229054647-01144",
+    "name": "国産純粋はちみつ 1000g 1kg 非加熱はちみつの恵",
+    "shop": "北村商会",
+    "price": 2905,
+    "total": 1000.0,
+    "unit_price": 2905.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foimus725%2F20251229054647-01144.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/oimus725_20251229054647-01144",
+    "review_avg": 0.0,
+    "review_count": 2,
+    "point_rate": 1
+   },
+   {
     "code": "peco1122_2022yr12mt18daywq069ic078z96f21",
     "name": "国産純粋はちみつ 1000g 1kg 非加熱【はちみつの恵】",
     "shop": "ぺこストア",
@@ -1274,19 +1290,6 @@
     "review_avg": 4.91,
     "review_count": 22,
     "point_rate": 1
-   },
-   {
-    "code": "musubi-ichiba_ygmy071",
-    "name": "特選アカシア蜂蜜(糖度81以上、純度95以上) 無添加 非加熱 全原材料国産 天然 純粋蜂蜜 山形県真室川町産 2026年採蜜 1.2kg 送料無料",
-    "shop": "産直 むすび",
-    "price": 11120,
-    "total": 1200.0,
-    "unit_price": 9266.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmusubi-ichiba%2Fygmy071.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/musubi-ichiba_ygmy071",
-    "review_avg": 4.93,
-    "review_count": 29,
-    "point_rate": 1
    }
   ],
   "1kg": [
@@ -1369,6 +1372,19 @@
     "point_rate": 1
    },
    {
+    "code": "honey-house_romania-1000g",
+    "name": "ルーマニア産純粋百花はちみつ1000g 蜂蜜 送料無料 1kg はちみつ 非加熱【まとめ買い対象商品】 〔Honey House〕",
+    "shop": "はちみつ家",
+    "price": 2600,
+    "total": 1000.0,
+    "unit_price": 2600.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoney-house%2Fromania-1000g.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/honey-house_romania-1000g",
+    "review_avg": 4.36,
+    "review_count": 14,
+    "point_rate": 1
+   },
+   {
     "code": "kichibei-0318_kitibeikh3g-ffk-j84",
     "name": "水谷養蜂園 松治郎の純粋はちみつ 1000g",
     "shop": "きちべい",
@@ -1421,16 +1437,16 @@
     "point_rate": 1
    },
    {
-    "code": "kanazawa8383bee_gd2008-b",
-    "name": "はちみつ 入り 非加熱 「養蜂場が美味しさにこだわった 純粋はちみつ 1000g」養蜂場厳選ブレンド 無添加 1kg 家庭用 自宅用 (蜂蜜 生はちみつ ハチミツ 通販 )",
-    "shop": "金澤やまぎし養蜂場 Yahoo!店",
-    "price": 2690,
+    "code": "oimus725_20251229054647-01144",
+    "name": "国産純粋はちみつ 1000g 1kg 非加熱はちみつの恵",
+    "shop": "北村商会",
+    "price": 2905,
     "total": 1000.0,
-    "unit_price": 2690.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanazawa8383bee%2Fgd2008-b.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kanazawa8383bee_gd2008-b",
-    "review_avg": 4.72,
-    "review_count": 423,
+    "unit_price": 2905.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foimus725%2F20251229054647-01144.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/oimus725_20251229054647-01144",
+    "review_avg": 0.0,
+    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -1457,6 +1473,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7255811",
     "review_avg": 4.38,
     "review_count": 13,
+    "point_rate": 1
+   },
+   {
+    "code": "kanazawa8383bee_gd2008-b",
+    "name": "はちみつ 入り 非加熱 「養蜂場が美味しさにこだわった 純粋はちみつ 1000g」養蜂場厳選ブレンド 無添加 1kg 家庭用 自宅用 (蜂蜜 生はちみつ ハチミツ 通販 )",
+    "shop": "金澤やまぎし養蜂場 Yahoo!店",
+    "price": 2999,
+    "total": 1000.0,
+    "unit_price": 2999.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanazawa8383bee%2Fgd2008-b.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kanazawa8383bee_gd2008-b",
+    "review_avg": 4.72,
+    "review_count": 424,
     "point_rate": 1
    },
    {
@@ -1577,6 +1606,19 @@
     "point_rate": 1
    },
    {
+    "code": "jarrah_rewa-500x2",
+    "name": "期間限定OFF価格 レワレワハニー 大容量 500g ×2本セット rewarewa honey ニュージーランド産 蜂蜜 非加熱 無添加 純粋生はちみつ",
+    "shop": "ジャラハニーMEDY-JARA",
+    "price": 4520,
+    "total": 1000.0,
+    "unit_price": 4520.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjarrah%2Frewa-500x2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/jarrah_rewa-500x2",
+    "review_avg": 4.68,
+    "review_count": 41,
+    "point_rate": 1
+   },
+   {
     "code": "peco1122_2022yr12mt18daywq069ic017trzuq0",
     "name": "はちみつ 専門店【かの蜂】 国産 百花 蜂蜜 1000g（1kg） 完熟 の 純粋 蜂蜜 （瓶容器）",
     "shop": "ぺこストア",
@@ -1640,45 +1682,6 @@
     "review_avg": 5.0,
     "review_count": 6,
     "point_rate": 1
-   },
-   {
-    "code": "daikichimiso_honey03",
-    "name": "国産 熊本県産 みかんはちみつ 1kg 非加熱 純粋はちみつ 送料無料",
-    "shop": "中山大吉商店",
-    "price": 6480,
-    "total": 1000.0,
-    "unit_price": 6480.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaikichimiso%2Fhoney03.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/daikichimiso_honey03",
-    "review_avg": 5.0,
-    "review_count": 6,
-    "point_rate": 1
-   },
-   {
-    "code": "kanjyukuya_hsm10001",
-    "name": "夏の伽藍山はちみつ １kgパウチ",
-    "shop": "完熟屋 BEEFRIENDSHIP",
-    "price": 6480,
-    "total": 1000.0,
-    "unit_price": 6480.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanjyukuya%2Fhsm10001.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kanjyukuya_hsm10001",
-    "review_avg": 5.0,
-    "review_count": 5,
-    "point_rate": 1
-   },
-   {
-    "code": "honey-shop_touritsu-500-2",
-    "name": "国産はちみつ 便利な倒立容器 500g×2本set 蜂蜜 ハチミツ 生はちみつ 非加熱 純粋",
-    "shop": "みつばち村・春日養蜂場",
-    "price": 6530,
-    "total": 1000.0,
-    "unit_price": 6530.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoney-shop%2Ftouritsu-500-2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/honey-shop_touritsu-500-2",
-    "review_avg": 5.0,
-    "review_count": 14,
-    "point_rate": 1
    }
   ],
   "popular": [
@@ -1692,7 +1695,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhachibeikan%2Fwo-fuku.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hachibeikan_wo-fuku",
     "review_avg": 4.74,
-    "review_count": 2711,
+    "review_count": 2712,
     "point_rate": 1
    },
    {
@@ -1764,13 +1767,13 @@
     "code": "kanazawa8383bee_gd2008-b",
     "name": "はちみつ 入り 非加熱 「養蜂場が美味しさにこだわった 純粋はちみつ 1000g」養蜂場厳選ブレンド 無添加 1kg 家庭用 自宅用 (蜂蜜 生はちみつ ハチミツ 通販 )",
     "shop": "金澤やまぎし養蜂場 Yahoo!店",
-    "price": 2690,
+    "price": 2999,
     "total": 1000.0,
-    "unit_price": 2690.0,
+    "unit_price": 2999.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanazawa8383bee%2Fgd2008-b.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kanazawa8383bee_gd2008-b",
     "review_avg": 4.72,
-    "review_count": 423,
+    "review_count": 424,
     "point_rate": 1
    },
    {
@@ -2214,7 +2217,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhachibeikan%2Fwo-fuku.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hachibeikan_wo-fuku",
     "review_avg": 4.74,
-    "review_count": 2711,
+    "review_count": 2712,
     "point_rate": 1
    },
    {
@@ -2270,19 +2273,6 @@
     "point_rate": 1
    },
    {
-    "code": "kanazawa8383bee_gd2008-b",
-    "name": "はちみつ 入り 非加熱 「養蜂場が美味しさにこだわった 純粋はちみつ 1000g」養蜂場厳選ブレンド 無添加 1kg 家庭用 自宅用 (蜂蜜 生はちみつ ハチミツ 通販 )",
-    "shop": "金澤やまぎし養蜂場 Yahoo!店",
-    "price": 2690,
-    "total": 1000.0,
-    "unit_price": 2690.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanazawa8383bee%2Fgd2008-b.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kanazawa8383bee_gd2008-b",
-    "review_avg": 4.72,
-    "review_count": 423,
-    "point_rate": 1
-   },
-   {
     "code": "bushu3838_4261-2",
     "name": "アカシアはちみつ 売れています 弊社人気No.1 花の露 キッチンボトル 500g×2本 送料無料 蜂蜜 ハチミツ 武州養蜂園 垂れない はちみつ 純粋はちみつ",
     "shop": "武州養蜂園Yahoo!店",
@@ -2306,6 +2296,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/38kumate_hangari",
     "review_avg": 4.68,
     "review_count": 425,
+    "point_rate": 1
+   },
+   {
+    "code": "kanazawa8383bee_gd2008-b",
+    "name": "はちみつ 入り 非加熱 「養蜂場が美味しさにこだわった 純粋はちみつ 1000g」養蜂場厳選ブレンド 無添加 1kg 家庭用 自宅用 (蜂蜜 生はちみつ ハチミツ 通販 )",
+    "shop": "金澤やまぎし養蜂場 Yahoo!店",
+    "price": 2999,
+    "total": 1000.0,
+    "unit_price": 2999.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanazawa8383bee%2Fgd2008-b.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kanazawa8383bee_gd2008-b",
+    "review_avg": 4.72,
+    "review_count": 424,
     "point_rate": 1
    },
    {

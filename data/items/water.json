@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T19:05:42.831705+09:00",
+ "updated": "2026-12-28T05:51:48.023143+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 196,
+ "pool_size": 197,
  "items": [
   {
    "code": "petkan_310789",
@@ -13,7 +13,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310789.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310789",
    "review_avg": 4.65,
-   "review_count": 573,
+   "review_count": 574,
    "point_rate": 1
   },
   {
@@ -464,9 +464,7 @@
   115.0,
   115.8,
   116.6,
-  116.6,
   117.1,
-  118.2,
   118.3,
   119.5,
   122.1,
@@ -477,12 +475,13 @@
   124.2,
   124.2,
   124.2,
+  124.2,
   124.6,
+  124.9,
   124.9,
   124.9,
   126.7,
   126.8,
-  127.6,
   128.0,
   129.0,
   131.2,
@@ -498,6 +497,7 @@
   140.0,
   140.4,
   140.8,
+  141.5,
   141.5,
   142.5,
   142.5,
@@ -517,11 +517,13 @@
   165.7,
   165.8,
   165.8,
+  165.8,
   165.9,
   167.0,
   167.4,
   169.0,
   172.5,
+  175.0,
   176.7,
   177.4,
   179.1,
@@ -578,7 +580,6 @@
   352.0,
   373.3,
   377.7,
-  378.0,
   378.5,
   381.7,
   399.2,
@@ -604,7 +605,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310789.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310789",
     "review_avg": 4.65,
-    "review_count": 573,
+    "review_count": 574,
     "point_rate": 1
    },
    {
@@ -1074,7 +1075,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6827,
+    "review_count": 6828,
     "point_rate": 1
    },
    {
@@ -1117,19 +1118,6 @@
     "point_rate": 1
    },
    {
-    "code": "irisplaza_310999",
-    "name": "水 500ml 48本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 ミネラルウォーター ペットボトル",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 2480,
-    "total": 24000.0,
-    "unit_price": 103.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
-    "review_avg": 4.65,
-    "review_count": 8009,
-    "point_rate": 1
-   },
-   {
     "code": "cliqle_vp50048",
     "name": "送料無料 国産 ミネラルウォーター ピュアの森 500ml 24本×2箱 計48本 天然水 軟水 ファスティング 断食 水断食 お水 みず",
     "shop": "クリックル",
@@ -1152,7 +1140,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6731,
+    "review_count": 6734,
     "point_rate": 1
    },
    {
@@ -1247,19 +1235,6 @@
     "point_rate": 1
    },
    {
-    "code": "irisplaza_h310787",
-    "name": "水 500ml 24本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 水 ミネラルウォーター ペットボトル",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1399,
-    "total": 12000.0,
-    "unit_price": 116.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
-    "review_avg": 4.69,
-    "review_count": 1523,
-    "point_rate": 1
-   },
-   {
     "code": "petkan_7159737",
     "name": "水 500ml 48本 ミネラルウォーター 500ml 48本 みず 天然水 500ml 48本 LDC 自然の恵み天然水 500ml ライフドリンクカンパニー (D) 代引不可 ポイント利用 飲料",
     "shop": "メガストア Yahoo!店",
@@ -1282,7 +1257,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7159367.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7159367",
     "review_avg": 4.57,
-    "review_count": 453,
+    "review_count": 454,
     "point_rate": 1
    },
    {
@@ -1309,6 +1284,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_km-4582480300451",
     "review_avg": 4.78,
     "review_count": 82,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_310999",
+    "name": "水 500ml 48本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 ミネラルウォーター ペットボトル",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 2980,
+    "total": 24000.0,
+    "unit_price": 124.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
+    "review_avg": 4.65,
+    "review_count": 8011,
     "point_rate": 1
    },
    {
@@ -1375,6 +1363,19 @@
     "review_avg": 4.8,
     "review_count": 46,
     "point_rate": 1
+   },
+   {
+    "code": "irisplaza_h310787",
+    "name": "水 500ml 24本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 水 ミネラルウォーター ペットボトル",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1499,
+    "total": 12000.0,
+    "unit_price": 124.9,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
+    "review_avg": 4.69,
+    "review_count": 1524,
+    "point_rate": 1
    }
   ],
   "labelless": [
@@ -1388,7 +1389,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310789.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310789",
     "review_avg": 4.65,
-    "review_count": 573,
+    "review_count": 574,
     "point_rate": 1
    },
    {
@@ -1544,7 +1545,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6827,
+    "review_count": 6828,
     "point_rate": 1
    },
    {
@@ -1600,19 +1601,6 @@
     "point_rate": 1
    },
    {
-    "code": "irisplaza_310999",
-    "name": "水 500ml 48本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 ミネラルウォーター ペットボトル",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 2480,
-    "total": 24000.0,
-    "unit_price": 103.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
-    "review_avg": 4.65,
-    "review_count": 8009,
-    "point_rate": 1
-   },
-   {
     "code": "mizuomoi_4571461293004",
     "name": "＼365日最短当日出荷／ 水 ナチュラルミネラルウォーター 天然水 ラベルレス 水想い 500ml 42本入り 軟水 国産 water 備蓄水 ローリングストック",
     "shop": "水想い 公式ストア",
@@ -1622,7 +1610,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6731,
+    "review_count": 6734,
     "point_rate": 1
    },
    {
@@ -1652,32 +1640,6 @@
     "point_rate": 1
    },
    {
-    "code": "irisplaza_h310787",
-    "name": "水 500ml 24本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 水 ミネラルウォーター ペットボトル",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1399,
-    "total": 12000.0,
-    "unit_price": 116.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
-    "review_avg": 4.69,
-    "review_count": 1523,
-    "point_rate": 1
-   },
-   {
-    "code": "softdrink_4909411090692",
-    "name": "キリン 自然が磨いた天然水 ラベルレス 2L ペットボトル 9本入 ミネラルウォーター 水 国産天然水 軟水 長期保存可能 防災 備蓄",
-    "shop": "いわゆるソフトドリンクのお店",
-    "price": 2128,
-    "total": 18000.0,
-    "unit_price": 118.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoftdrink%2F4909411090692.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/softdrink_4909411090692",
-    "review_avg": 5.0,
-    "review_count": 3,
-    "point_rate": 1
-   },
-   {
     "code": "cliqle_km-4582480300451",
     "name": "送料無料 1ケース ラベルレス くまモン 天然水 500ml 42本 シリカ水 阿蘇外輪山 水 国産 ミネラルウォーター 熊本 シリカウォーター シリカ",
     "shop": "クリックル",
@@ -1688,6 +1650,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_km-4582480300451",
     "review_avg": 4.78,
     "review_count": 82,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_310999",
+    "name": "水 500ml 48本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 ミネラルウォーター ペットボトル",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 2980,
+    "total": 24000.0,
+    "unit_price": 124.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
+    "review_avg": 4.65,
+    "review_count": 8011,
     "point_rate": 1
    },
    {
@@ -1756,6 +1731,19 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_h310787",
+    "name": "水 500ml 24本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 水 ミネラルウォーター ペットボトル",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 1499,
+    "total": 12000.0,
+    "unit_price": 124.9,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
+    "review_avg": 4.69,
+    "review_count": 1524,
+    "point_rate": 1
+   },
+   {
     "code": "petkan_310787",
     "name": "水 500ml 24本 天然水 ミネラルウォーター 軟水 ペットボトル ラベルレス アイリスオーヤマ 富士山の天然水 ラべルなし おすすめ 備蓄",
     "shop": "メガストア Yahoo!店",
@@ -1766,6 +1754,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310787",
     "review_avg": 4.62,
     "review_count": 1172,
+    "point_rate": 1
+   },
+   {
+    "code": "takuhaibin_310787",
+    "name": "水 500ml 24本 送料無料 アイリス 安い ラベルレス 天然水 ミネラルウォーター 国産 アイリスオーヤマ 日本製 ペットボトル",
+    "shop": "ラクチーナ Yahoo!店",
+    "price": 1499,
+    "total": 12000.0,
+    "unit_price": 124.9,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F310787.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/takuhaibin_310787",
+    "review_avg": 4.62,
+    "review_count": 547,
     "point_rate": 1
    }
   ],
@@ -2001,7 +2002,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6827,
+    "review_count": 6828,
     "point_rate": 1
    },
    {
@@ -2092,7 +2093,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6731,
+    "review_count": 6734,
     "point_rate": 1
    },
    {
@@ -2179,13 +2180,13 @@
     "code": "irisplaza_310999",
     "name": "水 500ml 48本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 ミネラルウォーター ペットボトル",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 2480,
+    "price": 2980,
     "total": 24000.0,
-    "unit_price": 103.3,
+    "unit_price": 124.2,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
     "review_avg": 4.65,
-    "review_count": 8009,
+    "review_count": 8011,
     "point_rate": 1
    },
    {
@@ -2198,7 +2199,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6827,
+    "review_count": 6828,
     "point_rate": 1
    },
    {
@@ -2211,7 +2212,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6731,
+    "review_count": 6734,
     "point_rate": 1
    },
    {
@@ -2224,7 +2225,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500",
     "review_avg": 4.7,
-    "review_count": 6056,
+    "review_count": 6059,
     "point_rate": 1
    },
    {
@@ -2264,19 +2265,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h311615",
     "review_avg": 4.66,
     "review_count": 3701,
-    "point_rate": 1
-   },
-   {
-    "code": "cliqle_kumamon50042",
-    "name": "送料無料 1ケース シリカ水 くまモンの天然水 （阿蘇外輪山）500ml 42本 シリカ 軟水 国産 シリカウォーター ミネラルウォーター ケイ素水 軟水",
-    "shop": "クリックル",
-    "price": 2680,
-    "total": 21000.0,
-    "unit_price": 127.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fkumamon50042.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_kumamon50042",
-    "review_avg": 4.75,
-    "review_count": 2206,
     "point_rate": 1
    },
    {
@@ -2335,13 +2323,13 @@
     "code": "irisplaza_h310787",
     "name": "水 500ml 24本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 水 ミネラルウォーター ペットボトル",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 1399,
+    "price": 1499,
     "total": 12000.0,
-    "unit_price": 116.6,
+    "unit_price": 124.9,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
     "review_avg": 4.69,
-    "review_count": 1523,
+    "review_count": 1524,
     "point_rate": 1
    },
    {
@@ -2380,7 +2368,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzaihou%2F440-c1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/zaihou_440-c1",
     "review_avg": 4.81,
-    "review_count": 1382,
+    "review_count": 1383,
     "point_rate": 1
    },
    {
@@ -2551,6 +2539,19 @@
     "review_avg": 4.69,
     "review_count": 1048,
     "point_rate": 1
+   },
+   {
+    "code": "rakushindenki_4902102139410-ccw2",
+    "name": "いろはす い・ろ・は・す ラベルレス 日本の天然水 ナチュラルミネラルウォーター 560ml ペットボトル 48本（24本入×2ケース）",
+    "shop": "東京生活館 Yahoo!店",
+    "price": 4176,
+    "total": 26880.0,
+    "unit_price": 155.4,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frakushindenki%2F4902102139410-ccw2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rakushindenki_4902102139410-ccw2",
+    "review_avg": 4.77,
+    "review_count": 1047,
+    "point_rate": 1
    }
   ],
   "toprated": [
@@ -2564,7 +2565,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310789.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310789",
     "review_avg": 4.65,
-    "review_count": 573,
+    "review_count": 574,
     "point_rate": 1
    },
    {
@@ -2876,7 +2877,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6827,
+    "review_count": 6828,
     "point_rate": 1
    },
    {

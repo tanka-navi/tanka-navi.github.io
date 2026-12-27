@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T19:05:42.831705+09:00",
+ "updated": "2026-12-28T05:51:48.023143+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 180,
+ "pool_size": 178,
  "items": [
   {
    "code": "calinuts_km-c-3kg",
@@ -169,7 +169,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2F3mix-1kg.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_3mix-1kg",
    "review_avg": 4.66,
-   "review_count": 417,
+   "review_count": 419,
    "point_rate": 1
   },
   {
@@ -182,7 +182,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftreemark2%2Fwake-3mixnuts-500g.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/treemark2_wake-3mixnuts-500g",
    "review_avg": 4.48,
-   "review_count": 890,
+   "review_count": 892,
    "point_rate": 1
   },
   {
@@ -247,7 +247,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2F3mx1kg.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_3mx1kg",
    "review_avg": 4.51,
-   "review_count": 22255,
+   "review_count": 22259,
    "point_rate": 1
   },
   {
@@ -299,7 +299,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2Fad1kg.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_ad1kg",
    "review_avg": 4.49,
-   "review_count": 16341,
+   "review_count": 16343,
    "point_rate": 1
   },
   {
@@ -448,7 +448,6 @@
   2290.0,
   2299.0,
   2300.0,
-  2308.0,
   2316.7,
   2320.0,
   2322.0,
@@ -476,6 +475,7 @@
   2490.0,
   2490.0,
   2490.0,
+  2500.0,
   2500.0,
   2510.0,
   2515.0,
@@ -528,7 +528,6 @@
   3480.0,
   3480.0,
   3600.0,
-  3621.9,
   3632.7,
   3650.0,
   3680.0,
@@ -562,7 +561,6 @@
   5400.0,
   5600.0,
   5781.2,
-  5971.4,
   5996.7,
   5996.7,
   6460.0,
@@ -640,7 +638,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2Fad1kg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_ad1kg",
     "review_avg": 4.49,
-    "review_count": 16341,
+    "review_count": 16343,
     "point_rate": 1
    },
    {
@@ -952,7 +950,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2Fkoad-box.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_koad-box",
     "review_avg": 4.54,
-    "review_count": 111,
+    "review_count": 112,
     "point_rate": 1
    },
    {
@@ -1071,7 +1069,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2F3mix-1kg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_3mix-1kg",
     "review_avg": 4.66,
-    "review_count": 417,
+    "review_count": 419,
     "point_rate": 1
    },
    {
@@ -1084,7 +1082,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftreemark2%2Fwake-3mixnuts-500g.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/treemark2_wake-3mixnuts-500g",
     "review_avg": 4.48,
-    "review_count": 890,
+    "review_count": 892,
     "point_rate": 1
    },
    {
@@ -1123,7 +1121,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2F3mx1kg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_3mx1kg",
     "review_avg": 4.51,
-    "review_count": 22255,
+    "review_count": 22259,
     "point_rate": 1
    },
    {
@@ -1335,19 +1333,6 @@
     "point_rate": 1
    },
    {
-    "code": "beisia_4549944099757",
-    "name": "ベイシア 素焼きミックスナッツ 500g×12袋 | ミックスナッツ 素焼き 無塩 大容量 まとめ買い おつまみ 健康 美容 食物繊維 ビタミン",
-    "shop": "ベイシア ヤフーショップ",
-    "price": 13848,
-    "total": 6000.0,
-    "unit_price": 2308.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4549944099757.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4549944099757",
-    "review_avg": 0.0,
-    "review_count": 1,
-    "point_rate": 1
-   },
-   {
     "code": "daigo0118_5mix-3",
     "name": "宅配便 無塩 5種類ミックスナッツ 1kg×3袋 (ピーカンナッツ.マカデミアナッツ.生くるみ. 素焼きアーモンド.素焼きカシュナッツ) 送料無料 爆買",
     "shop": "神戸のおつまみ屋メール便店",
@@ -1358,6 +1343,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/daigo0118_5mix-3",
     "review_avg": 4.5,
     "review_count": 4,
+    "point_rate": 1
+   },
+   {
+    "code": "nuthyogo_yahoo-item402",
+    "name": "ミックスナッツ 1kg オリジナルミックスナッツ ドライフルーツ ナッツ トレイルミックス 5種類ミックスナッツ アーモンド カシューナッツ くるみ",
+    "shop": "NUT HYOUGO 商店",
+    "price": 2330,
+    "total": 1000.0,
+    "unit_price": 2330.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnuthyogo%2Fyahoo-item402.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/nuthyogo_yahoo-item402",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    }
   ],
@@ -1579,8 +1577,8 @@
     "unit_price": 3100.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaigo0118%2Fsuyaki-kurumi-1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/daigo0118_suyaki-kurumi-1",
-    "review_avg": 4.8,
-    "review_count": 15,
+    "review_avg": 4.81,
+    "review_count": 16,
     "point_rate": 1
    },
    {
@@ -1620,19 +1618,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kurumi-alfarm_l-1000g",
     "review_avg": 4.67,
     "review_count": 6,
-    "point_rate": 1
-   },
-   {
-    "code": "shizennoyakata_almondwalnuts",
-    "name": "ナッツ 無添加 素焼きアーモンド 700g ＆ 生くるみ700g 爆買",
-    "shop": "美味しさは元気の源 自然の館",
-    "price": 4180,
-    "total": 700.0,
-    "unit_price": 5971.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshizennoyakata%2Falmondwalnuts.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/shizennoyakata_almondwalnuts",
-    "review_avg": 4.64,
-    "review_count": 146,
     "point_rate": 1
    }
   ],
@@ -1804,7 +1789,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itempost_1-nuthyougo847-229",
     "review_avg": 4.76,
     "review_count": 42,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "okfruit_nut-013",
@@ -1870,7 +1855,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2F3mx1kg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_3mx1kg",
     "review_avg": 4.51,
-    "review_count": 22255,
+    "review_count": 22259,
     "point_rate": 1
    },
    {
@@ -1896,7 +1881,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2Fad1kg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_ad1kg",
     "review_avg": 4.49,
-    "review_count": 16341,
+    "review_count": 16343,
     "point_rate": 1
    },
    {
@@ -1949,19 +1934,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/treemark2_cash-roast-001",
     "review_avg": 4.61,
     "review_count": 6076,
-    "point_rate": 1
-   },
-   {
-    "code": "yummy39_almondf002",
-    "name": "【12/25〜12/27開催★3日間限定セール】アーモンド小魚 320g おつまみ アーモンドフィッシュ おやつ 送料無料 カルシウム 小魚アーモンド 海と太陽 ナッツ",
-    "shop": "おいしいものショップ海と太陽",
-    "price": 1159,
-    "total": 320.0,
-    "unit_price": 3621.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyummy39%2Falmondf002.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/yummy39_almondf002",
-    "review_avg": 4.48,
-    "review_count": 4308,
     "point_rate": 1
    },
    {
@@ -2249,6 +2221,19 @@
     "review_avg": 4.5,
     "review_count": 1348,
     "point_rate": 1
+   },
+   {
+    "code": "shizennoyakata_megananako",
+    "name": "ミックスナッツ ハッピーセブンナッツ 7種のしあわせ 700g 無添加 無塩 無油 大容量 爆買",
+    "shop": "美味しさは元気の源 自然の館",
+    "price": 4960,
+    "total": 700.0,
+    "unit_price": 7085.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshizennoyakata%2Fmegananako.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/shizennoyakata_megananako",
+    "review_avg": 4.62,
+    "review_count": 1254,
+    "point_rate": 1
    }
   ],
   "toprated": [
@@ -2366,7 +2351,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2F3mix-1kg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_3mix-1kg",
     "review_avg": 4.66,
-    "review_count": 417,
+    "review_count": 419,
     "point_rate": 1
    },
    {
@@ -2379,7 +2364,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftreemark2%2Fwake-3mixnuts-500g.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/treemark2_wake-3mixnuts-500g",
     "review_avg": 4.48,
-    "review_count": 890,
+    "review_count": 892,
     "point_rate": 1
    },
    {
@@ -2418,7 +2403,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2F3mx1kg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_3mx1kg",
     "review_avg": 4.51,
-    "review_count": 22255,
+    "review_count": 22259,
     "point_rate": 1
    },
    {
@@ -2444,7 +2429,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2Fad1kg.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_ad1kg",
     "review_avg": 4.49,
-    "review_count": 16341,
+    "review_count": 16343,
     "point_rate": 1
    },
    {

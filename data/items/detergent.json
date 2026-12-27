@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:05:42.831705+09:00",
+ "updated": "2026-12-28T05:51:48.023143+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 152,
  "items": [
@@ -92,19 +92,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/kilat_3m9167",
    "review_avg": 0.0,
    "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "himawaridg_4987176396501-4",
-   "name": "「セット販売」「P&Gジャパン」アリエールジェル部屋干し＆スポーツ つめかえメガサイズ 1950g 4個セット",
-   "shop": "ひまわりの薬屋",
-   "price": 4178,
-   "total": 7800.0,
-   "unit_price": 535.6,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimawaridg%2F4987176396501-4.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/himawaridg_4987176396501-4",
-   "review_avg": 4.67,
-   "review_count": 3,
    "point_rate": 1
   },
   {
@@ -208,7 +195,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-use%2F20251223182244-00004.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00004",
    "review_avg": 4.72,
-   "review_count": 39,
+   "review_count": 40,
    "point_rate": 1
   },
   {
@@ -241,9 +228,9 @@
    "code": "shopearisu_es4221c5b90a",
    "name": "トップ 香りつづく 抗菌 plus 4kg 洗濯洗剤 詰め替え 液体 洗剤 ローズ フローラルの香り",
    "shop": "エアリスショップ",
-   "price": 2333,
+   "price": 2330,
    "total": 4000.0,
-   "unit_price": 583.2,
+   "unit_price": 582.5,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopearisu%2Fes4221c5b90a.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/shopearisu_es4221c5b90a",
    "review_avg": 5.0,
@@ -381,16 +368,29 @@
    "point_rate": 1
   },
   {
-   "code": "kiiroihachi_yahoo20250524-b08hncyhj3",
-   "name": "トップ 【業務用 大容量】 香りつづく 抗菌 plus 4kg 洗濯洗剤 詰め替え 液体 洗剤 ローズ &amp; フローラルの香り",
-   "shop": "黄色いハチ",
-   "price": 2497,
-   "total": 4000.0,
-   "unit_price": 624.2,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkiiroihachi%2Fyahoo20250524-b08hncyhj3.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/kiiroihachi_yahoo20250524-b08hncyhj3",
-   "review_avg": 0.0,
-   "review_count": 0,
+   "code": "wakeari_case4901301452443",
+   "name": "（1ケース販売）「ニュービーズ 大 ８００ｇ 花王 洗濯洗剤 粉洗剤 粉末」 8個の詰合せ",
+   "shop": "春かぜ千里 日用良品",
+   "price": 4032,
+   "total": 6400.0,
+   "unit_price": 630.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwakeari%2Fcase4901301452443.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wakeari_case4901301452443",
+   "review_avg": 4.87,
+   "review_count": 55,
+   "point_rate": 1
+  },
+  {
+   "code": "eckawa_attackjokin2770g-2",
+   "name": "アタック抗菌EX除菌アドバンス 洗濯洗剤 詰め替え 2.38kg つめかえ用 大容量 2個セット 除菌アドバンス",
+   "shop": "ECkawaストア",
+   "price": 3001,
+   "total": 4760.0,
+   "unit_price": 630.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feckawa%2Fattackjokin2770g-2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/eckawa_attackjokin2770g-2",
+   "review_avg": 4.9,
+   "review_count": 10,
    "point_rate": 1
   }
  ],
@@ -402,7 +402,6 @@
   508.8,
   519.2,
   521.1,
-  535.6,
   546.3,
   547.8,
   547.8,
@@ -413,7 +412,7 @@
   571.5,
   577.7,
   578.2,
-  583.2,
+  582.5,
   586.8,
   594.0,
   594.0,
@@ -424,7 +423,6 @@
   611.9,
   621.0,
   623.5,
-  624.2,
   630.0,
   630.5,
   631.7,
@@ -452,6 +450,7 @@
   768.2,
   773.4,
   779.8,
+  786.7,
   788.5,
   791.1,
   800.0,
@@ -490,12 +489,12 @@
   1052.2,
   1060.3,
   1066.7,
-  1066.7,
-  1070.4,
   1078.7,
   1097.4,
   1100.0,
+  1103.7,
   1107.1,
+  1107.4,
   1123.5,
   1126.2,
   1128.7,
@@ -530,6 +529,7 @@
   1353.8,
   1357.0,
   1372.4,
+  1388.9,
   1389.2,
   1392.1,
   1396.2,
@@ -560,7 +560,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-use%2F20251223182244-00004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00004",
     "review_avg": 4.72,
-    "review_count": 39,
+    "review_count": 40,
     "point_rate": 1
    },
    {
@@ -580,9 +580,9 @@
     "code": "shopearisu_es4221c5b90a",
     "name": "トップ 香りつづく 抗菌 plus 4kg 洗濯洗剤 詰め替え 液体 洗剤 ローズ フローラルの香り",
     "shop": "エアリスショップ",
-    "price": 2333,
+    "price": 2330,
     "total": 4000.0,
-    "unit_price": 583.2,
+    "unit_price": 582.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopearisu%2Fes4221c5b90a.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/shopearisu_es4221c5b90a",
     "review_avg": 5.0,
@@ -650,19 +650,6 @@
     "unit_price": 623.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4901301467416.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/try3_4901301467416",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "kiiroihachi_yahoo20250524-b08hncyhj3",
-    "name": "トップ 【業務用 大容量】 香りつづく 抗菌 plus 4kg 洗濯洗剤 詰め替え 液体 洗剤 ローズ &amp; フローラルの香り",
-    "shop": "黄色いハチ",
-    "price": 2497,
-    "total": 4000.0,
-    "unit_price": 624.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkiiroihachi%2Fyahoo20250524-b08hncyhj3.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kiiroihachi_yahoo20250524-b08hncyhj3",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -939,6 +926,19 @@
     "review_avg": 5.0,
     "review_count": 4,
     "point_rate": 1
+   },
+   {
+    "code": "zakkayawinwin_4063-002896",
+    "name": "さらさ 液体 無添加 大容量 1900g×6袋 植物由来の厳選成分配合 洗濯洗剤 詰め替え",
+    "shop": "悠々くらし館Yahoo!店",
+    "price": 11580,
+    "total": 11400.0,
+    "unit_price": 1015.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzakkayawinwin%2F4063-002896.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/zakkayawinwin_4063-002896",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
    }
   ],
   "powder": [
@@ -1122,7 +1122,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/daiyu8_4580241600017-12set",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 6
+    "point_rate": 1
    },
    {
     "code": "rd-lohaco_e337038",
@@ -1200,7 +1200,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/daiyu8_4580241600017-6set",
     "review_avg": 5.0,
     "review_count": 3,
-    "point_rate": 6
+    "point_rate": 1
    },
    {
     "code": "bakaure-onlineshop_k0548-4",
@@ -1239,7 +1239,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/daiyu8_4580241600017-3set",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 6
+    "point_rate": 1
    },
    {
     "code": "vape-land_b200819-2376",
@@ -1335,19 +1335,6 @@
   ],
   "refill": [
    {
-    "code": "himawaridg_4987176396501-4",
-    "name": "「セット販売」「P&Gジャパン」アリエールジェル部屋干し＆スポーツ つめかえメガサイズ 1950g 4個セット",
-    "shop": "ひまわりの薬屋",
-    "price": 4178,
-    "total": 7800.0,
-    "unit_price": 535.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimawaridg%2F4987176396501-4.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/himawaridg_4987176396501-4",
-    "review_avg": 4.67,
-    "review_count": 3,
-    "point_rate": 1
-   },
-   {
     "code": "fujix-sizai_4901301333513",
     "name": "花王 アタック 業務用 2.5kg×6小箱／ケース 花王プロシリーズ【衣料用洗剤/詰替】",
     "shop": "業務用消耗品通販.com Yahoo!店",
@@ -1422,7 +1409,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-use%2F20251223182244-00004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00004",
     "review_avg": 4.72,
-    "review_count": 39,
+    "review_count": 40,
     "point_rate": 1
    },
    {
@@ -1455,9 +1442,9 @@
     "code": "shopearisu_es4221c5b90a",
     "name": "トップ 香りつづく 抗菌 plus 4kg 洗濯洗剤 詰め替え 液体 洗剤 ローズ フローラルの香り",
     "shop": "エアリスショップ",
-    "price": 2333,
+    "price": 2330,
     "total": 4000.0,
-    "unit_price": 583.2,
+    "unit_price": 582.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopearisu%2Fes4221c5b90a.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/shopearisu_es4221c5b90a",
     "review_avg": 5.0,
@@ -1551,19 +1538,6 @@
     "unit_price": 623.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4901301467416.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/try3_4901301467416",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "kiiroihachi_yahoo20250524-b08hncyhj3",
-    "name": "トップ 【業務用 大容量】 香りつづく 抗菌 plus 4kg 洗濯洗剤 詰め替え 液体 洗剤 ローズ &amp; フローラルの香り",
-    "shop": "黄色いハチ",
-    "price": 2497,
-    "total": 4000.0,
-    "unit_price": 624.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkiiroihachi%2Fyahoo20250524-b08hncyhj3.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kiiroihachi_yahoo20250524-b08hncyhj3",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -1722,6 +1696,32 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_xp15071",
     "review_avg": 0.0,
     "review_count": 2,
+    "point_rate": 1
+   },
+   {
+    "code": "shopypp22_20260611-945-1",
+    "name": "アタック 抗菌EX 詰め替え 洗浄 洗濯洗剤 液体 じめじめ 密集干し 強力 消臭 抗菌 防カビ 花王 衣類 すすぎ ニオイ 黄ばみ 除去 大容量 メガジャンボ 2.5kg 25…",
+    "shop": "SHOPYPP2号店",
+    "price": 1900,
+    "total": 2500.0,
+    "unit_price": 760.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopypp22%2F20260611-945-1.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/shopypp22_20260611-945-1",
+    "review_avg": 5.0,
+    "review_count": 8,
+    "point_rate": 1
+   },
+   {
+    "code": "rd-lohaco_ew67875",
+    "name": "さらさ 洗濯洗剤 液体 ほのかでやさしい柑橘系の香り 詰め替え 1950g 1セット（1個×5） P＆G",
+    "shop": "LOHACO by アスクル",
+    "price": 7490,
+    "total": 9750.0,
+    "unit_price": 768.2,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ew67875/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_ew67875",
+    "review_avg": 4.73,
+    "review_count": 30,
     "point_rate": 1
    }
   ],
@@ -2091,6 +2091,19 @@
     "point_rate": 1
    },
    {
+    "code": "daily-use_20251223182244-00004",
+    "name": "トップ 業務用 大容量 クリアリキッド 抗菌 4kg 洗濯洗剤 詰め替え 蛍光剤無配合 部屋干し 洗剤 液体",
+    "shop": "デイリーユースストア",
+    "price": 2286,
+    "total": 4000.0,
+    "unit_price": 571.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-use%2F20251223182244-00004.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00004",
+    "review_avg": 4.72,
+    "review_count": 40,
+    "point_rate": 1
+   },
+   {
     "code": "jun-world_ecoplatz-joe-koukin3",
     "name": "善玉バイオ浄 JOE抗菌プラス エコプラッツ 粉末 エコ 洗濯洗剤 無香料 無リン 無蛍光 無漂白剤 1.3kg×3袋セット（詰替容器・スプーンあり）",
     "shop": "JUN WORLD Yahoo!店",
@@ -2101,19 +2114,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/jun-world_ecoplatz-joe-koukin3",
     "review_avg": 4.53,
     "review_count": 40,
-    "point_rate": 1
-   },
-   {
-    "code": "daily-use_20251223182244-00004",
-    "name": "トップ 業務用 大容量 クリアリキッド 抗菌 4kg 洗濯洗剤 詰め替え 蛍光剤無配合 部屋干し 洗剤 液体",
-    "shop": "デイリーユースストア",
-    "price": 2286,
-    "total": 4000.0,
-    "unit_price": 571.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-use%2F20251223182244-00004.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00004",
-    "review_avg": 4.72,
-    "review_count": 39,
     "point_rate": 1
    }
   ],
@@ -2141,7 +2141,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-use%2F20251223182244-00004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00004",
     "review_avg": 4.72,
-    "review_count": 39,
+    "review_count": 40,
     "point_rate": 1
    },
    {

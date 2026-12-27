@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T19:05:42.831705+09:00",
+ "updated": "2026-12-28T05:51:48.023143+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 77,
+ "pool_size": 79,
  "items": [
   {
    "code": "itoman_10200006",
@@ -488,6 +488,7 @@
   297.4,
   298.5,
   312.0,
+  315.0,
   326.7,
   327.7,
   340.0,
@@ -497,6 +498,7 @@
   366.7,
   377.9,
   385.3,
+  415.3,
   450.0,
   519.3,
   545.0,
@@ -866,7 +868,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7692741.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_7692741",
     "review_avg": 4.8,
-    "review_count": 1101,
+    "review_count": 1102,
     "point_rate": 1
    },
    {
@@ -922,7 +924,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7694349.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_7694349",
     "review_avg": 4.73,
-    "review_count": 168,
+    "review_count": 169,
     "point_rate": 5
    }
   ],
@@ -1079,7 +1081,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fujiyaku_4902727011856-8",
     "review_avg": 4.5,
     "review_count": 6,
-    "point_rate": 5
+    "point_rate": 1
    },
    {
     "code": "rd-lohaco_ep88182",
@@ -1418,7 +1420,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7692741.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_7692741",
     "review_avg": 4.8,
-    "review_count": 1101,
+    "review_count": 1102,
     "point_rate": 1
    },
    {
@@ -1530,7 +1532,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7694349.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_7694349",
     "review_avg": 4.73,
-    "review_count": 168,
+    "review_count": 169,
     "point_rate": 5
    },
    {
@@ -2078,7 +2080,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7692741.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_7692741",
     "review_avg": 4.8,
-    "review_count": 1101,
+    "review_count": 1102,
     "point_rate": 1
    },
    {
@@ -2120,7 +2122,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7694349.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_7694349",
     "review_avg": 4.73,
-    "review_count": 168,
+    "review_count": 169,
     "point_rate": 5
    },
    {

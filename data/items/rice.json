@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T19:05:42.831705+09:00",
+ "updated": "2026-12-28T05:51:48.023143+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 316,
+ "pool_size": 315,
  "items": [
   {
    "code": "ko-mura_hantenmai20kg",
@@ -40,19 +40,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/okaman_harenokuni5-4",
    "review_avg": 4.09,
    "review_count": 76,
-   "point_rate": 1
-  },
-  {
-   "code": "sunrice_1-830",
-   "name": "米 30kg お米 ブレンド米 安い 送料無料 まとめ買い 業務用米 最安値（北海道・九州+300円）沖縄・離島不可 米屋仕立て",
-   "shop": "さんらいす",
-   "price": 9350,
-   "total": 30000.0,
-   "unit_price": 311.7,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-830.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-830",
-   "review_avg": 4.3,
-   "review_count": 1009,
    "point_rate": 1
   },
   {
@@ -142,8 +129,8 @@
    "unit_price": 318.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fokaman%2Fharenokuni5-2.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/okaman_harenokuni5-2",
-   "review_avg": 3.96,
-   "review_count": 684,
+   "review_avg": 3.97,
+   "review_count": 686,
    "point_rate": 1
   },
   {
@@ -170,19 +157,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/okomeabe_man-30k-futu",
    "review_avg": 4.49,
    "review_count": 111,
-   "point_rate": 1
-  },
-  {
-   "code": "sunrice_1-820",
-   "name": "米 20kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円）米屋仕立て",
-   "shop": "さんらいす",
-   "price": 6390,
-   "total": 20000.0,
-   "unit_price": 319.5,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-820.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-820",
-   "review_avg": 4.3,
-   "review_count": 215,
    "point_rate": 1
   },
   {
@@ -235,6 +209,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/fukuikomeya_602-10k-2",
    "review_avg": 4.37,
    "review_count": 1687,
+   "point_rate": 1
+  },
+  {
+   "code": "sunrice_1-830",
+   "name": "米 30kg お米 ブレンド米 安い 送料無料 まとめ買い 業務用米 最安値（北海道・九州+300円）沖縄・離島不可 米屋仕立て",
+   "shop": "さんらいす",
+   "price": 9950,
+   "total": 30000.0,
+   "unit_price": 331.7,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-830.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-830",
+   "review_avg": 4.3,
+   "review_count": 1009,
    "point_rate": 1
   },
   {
@@ -300,6 +287,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/okomeabe_23",
    "review_avg": 4.42,
    "review_count": 128,
+   "point_rate": 1
+  },
+  {
+   "code": "sunrice_1-820",
+   "name": "米 20kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円）米屋仕立て",
+   "shop": "さんらいす",
+   "price": 6790,
+   "total": 20000.0,
+   "unit_price": 339.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-820.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-820",
+   "review_avg": 4.3,
+   "review_count": 215,
    "point_rate": 1
   },
   {
@@ -377,7 +377,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmanmayarice%2Ftonbo10.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/manmayarice_tonbo10",
    "review_avg": 4.25,
-   "review_count": 5993,
+   "review_count": 5994,
    "point_rate": 1
   },
   {
@@ -390,7 +390,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10000019.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10000019",
    "review_avg": 4.47,
-   "review_count": 334,
+   "review_count": 335,
    "point_rate": 1
   }
  ],
@@ -398,7 +398,6 @@
   264.0,
   290.8,
   299.0,
-  311.7,
   312.7,
   312.7,
   312.7,
@@ -408,16 +407,17 @@
   318.0,
   318.0,
   319.3,
-  319.5,
   324.0,
   324.0,
   326.0,
   329.0,
+  331.7,
   333.3,
   334.0,
   338.0,
   339.0,
   339.0,
+  339.5,
   339.9,
   339.9,
   345.0,
@@ -425,13 +425,13 @@
   348.0,
   348.0,
   348.0,
-  353.0,
   358.0,
   358.0,
   358.0,
   358.0,
   358.0,
   364.0,
+  373.0,
   374.0,
   376.0,
   376.0,
@@ -453,10 +453,8 @@
   408.0,
   409.9,
   409.9,
-  410.0,
   416.0,
   418.0,
-  420.0,
   428.0,
   430.0,
   430.0,
@@ -483,7 +481,6 @@
   460.0,
   460.0,
   465.0,
-  465.0,
   466.0,
   466.0,
   466.0,
@@ -500,6 +497,7 @@
   478.0,
   478.0,
   478.0,
+  478.0,
   479.0,
   479.0,
   479.8,
@@ -508,6 +506,7 @@
   480.0,
   483.6,
   485.3,
+  488.0,
   488.0,
   488.0,
   488.8,
@@ -539,7 +538,6 @@
   500.0,
   500.0,
   500.0,
-  502.3,
   503.0,
   504.0,
   505.5,
@@ -548,17 +546,18 @@
   508.0,
   510.0,
   512.0,
+  514.0,
   515.0,
   518.0,
   518.0,
   518.0,
   518.0,
   518.0,
-  518.0,
   519.0,
   519.0,
   519.9,
   519.9,
+  520.0,
   525.0,
   526.7,
   528.0,
@@ -617,7 +616,6 @@
   578.0,
   578.0,
   578.0,
-  578.0,
   579.9,
   580.0,
   580.0,
@@ -630,7 +628,6 @@
   589.9,
   594.0,
   594.0,
-  596.0,
   596.0,
   596.0,
   598.0,
@@ -647,9 +644,6 @@
   599.9,
   599.9,
   600.0,
-  600.0,
-  604.0,
-  608.0,
   608.0,
   608.0,
   614.0,
@@ -660,13 +654,11 @@
   628.0,
   628.0,
   628.0,
+  629.0,
   630.0,
-  634.0,
   635.0,
   636.0,
   638.0,
-  638.0,
-  648.0,
   648.0,
   648.0,
   650.0,
@@ -674,6 +666,9 @@
   657.0,
   658.0,
   658.0,
+  658.0,
+  658.0,
+  659.0,
   660.0,
   660.0,
   660.0,
@@ -682,10 +677,11 @@
   675.0,
   676.0,
   678.0,
-  678.0,
+  688.0,
   688.0,
   690.0,
   697.0,
+  698.0,
   698.0,
   698.0,
   698.0,
@@ -694,6 +690,9 @@
   716.0,
   718.0,
   728.0,
+  728.0,
+  750.0,
+  750.0,
   756.0,
   778.0,
   796.0,
@@ -723,8 +722,8 @@
     "unit_price": 318.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fokaman%2Fharenokuni5-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/okaman_harenokuni5-2",
-    "review_avg": 3.96,
-    "review_count": 684,
+    "review_avg": 3.97,
+    "review_count": 686,
     "point_rate": 1
    },
    {
@@ -815,7 +814,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmanmayarice%2Ftonbo10.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/manmayarice_tonbo10",
     "review_avg": 4.25,
-    "review_count": 5993,
+    "review_count": 5994,
     "point_rate": 1
    },
    {
@@ -828,20 +827,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10000019.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10000019",
     "review_avg": 4.47,
-    "review_count": 334,
-    "point_rate": 1
-   },
-   {
-    "code": "sunrice_1-8",
-    "name": "米 10kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円） 米屋仕立て",
-    "shop": "さんらいす",
-    "price": 3530,
-    "total": 10000.0,
-    "unit_price": 353.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-8.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-8",
-    "review_avg": 4.09,
-    "review_count": 539,
+    "review_count": 335,
     "point_rate": 1
    },
    {
@@ -867,7 +853,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fokomeabe%2F4.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/okomeabe_4",
     "review_avg": 4.15,
-    "review_count": 1273,
+    "review_count": 1274,
     "point_rate": 1
    },
    {
@@ -893,7 +879,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkome-toukoku%2Fsinbichiku10.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kome-toukoku_sinbichiku10",
     "review_avg": 4.17,
-    "review_count": 726,
+    "review_count": 727,
     "point_rate": 1
    },
    {
@@ -907,6 +893,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/yamanorice_mirukigai1",
     "review_avg": 4.29,
     "review_count": 35,
+    "point_rate": 1
+   },
+   {
+    "code": "sunrice_1-8",
+    "name": "米 10kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円） 米屋仕立て",
+    "shop": "さんらいす",
+    "price": 3730,
+    "total": 10000.0,
+    "unit_price": 373.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-8.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-8",
+    "review_avg": 4.09,
+    "review_count": 539,
     "point_rate": 1
    },
    {
@@ -1324,7 +1323,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faizu-crops%2F4562129937200.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aizu-crops_4562129937200",
     "review_avg": 4.56,
-    "review_count": 326,
+    "review_count": 327,
     "point_rate": 1
    },
    {
@@ -1401,8 +1400,8 @@
     "unit_price": 538.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurasikibeibei%2Fakita05.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kurasikibeibei_akita05",
-    "review_avg": 4.73,
-    "review_count": 22,
+    "review_avg": 4.74,
+    "review_count": 23,
     "point_rate": 1
    },
    {
@@ -2056,7 +2055,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faizu-crops%2F4562129938979-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aizu-crops_4562129938979-2",
     "review_avg": 4.66,
-    "review_count": 4968,
+    "review_count": 4970,
     "point_rate": 7
    },
    {
@@ -2283,32 +2282,6 @@
   ],
   "akitakomachi": [
    {
-    "code": "komachi-kodawarimai_white-30kg-o",
-    "name": "＼在庫一掃セール／【農家直送】秋田県大潟村産 令和７年産 特別栽培米あきたこまち 一等米 白米３０ｋｇ（５ｋｇ×６袋） 放射性物質・残留農薬不検出",
-    "shop": "秋田県こだわり農場Yahoo!店",
-    "price": 12300,
-    "total": 30000.0,
-    "unit_price": 410.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomachi-kodawarimai%2Fwhite-30kg-o.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/komachi-kodawarimai_white-30kg-o",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "komachi-kodawarimai_white-20kg-o",
-    "name": "＼在庫一掃セール／【農家直送】秋田県大潟村産 令和７年産 特別栽培米あきたこまち 一等米 白米２０ｋｇ（５ｋｇ×４袋） 放射性物質・残留農薬不検出",
-    "shop": "秋田県こだわり農場Yahoo!店",
-    "price": 8400,
-    "total": 20000.0,
-    "unit_price": 420.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomachi-kodawarimai%2Fwhite-20kg-o.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/komachi-kodawarimai_white-20kg-o",
-    "review_avg": 0.0,
-    "review_count": 2,
-    "point_rate": 1
-   },
-   {
     "code": "okaman_komachi20",
     "name": "新米1袋2,250円から！ 令和8年産 あきたこまち 20kg (5kg×4袋) 岡山県産 米 お米 送料無料",
     "shop": "ももたろう印の岡萬米市場",
@@ -2319,19 +2292,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/okaman_komachi20",
     "review_avg": 4.64,
     "review_count": 186,
-    "point_rate": 1
-   },
-   {
-    "code": "komachi-kodawarimai_white-10kg-o",
-    "name": "＼在庫一掃セール／【農家直送】秋田県大潟村産 令和７年産 特別栽培米あきたこまち 一等米 白米１０ｋｇ（５ｋｇ×２袋） 放射性物質・残留農薬不検出",
-    "shop": "秋田県こだわり農場Yahoo!店",
-    "price": 4650,
-    "total": 10000.0,
-    "unit_price": 465.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomachi-kodawarimai%2Fwhite-10kg-o.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/komachi-kodawarimai_white-10kg-o",
-    "review_avg": 0.0,
-    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -2348,6 +2308,19 @@
     "point_rate": 1
    },
    {
+    "code": "yamamotoyasuosaketen_akitakomachi10",
+    "name": "お米 新米 令和8年 岡山県産 あきたこまち 10kg (5kg×2袋) アキタコマチ 送料無料 安い",
+    "shop": "山本靖雄酒店",
+    "price": 4780,
+    "total": 10000.0,
+    "unit_price": 478.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamamotoyasuosaketen%2Fakitakomachi10.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/yamamotoyasuosaketen_akitakomachi10",
+    "review_avg": 4.36,
+    "review_count": 42,
+    "point_rate": 1
+   },
+   {
     "code": "yamamotoyasuosaketen_akitamusen10",
     "name": "お米 新米 無洗米 令和8年 岡山県産 あきたこまち 10kg (5kg×2袋) アキタコマチ 送料無料 安い",
     "shop": "山本靖雄酒店",
@@ -2358,6 +2331,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/yamamotoyasuosaketen_akitamusen10",
     "review_avg": 4.57,
     "review_count": 28,
+    "point_rate": 1
+   },
+   {
+    "code": "kometa_r-009",
+    "name": "【新米】令和8年 岡山県産 あきたこまち 10kg (5kg×2個) お米 こめた監修 お一人様1点限り",
+    "shop": "こめた Yahoo!ショップ",
+    "price": 4880,
+    "total": 10000.0,
+    "unit_price": 488.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkometa%2Fr-009.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kometa_r-009",
+    "review_avg": 4.58,
+    "review_count": 24,
     "point_rate": 1
    },
    {
@@ -2429,9 +2415,9 @@
     "code": "sunrice_akitakomati-30",
     "name": "米 30kg お米 あきたこまち 送料無料 新米 令和8年 まとめ買い 白米 千葉県産（北海道・九州+300円）沖縄・離島不可",
     "shop": "さんらいす",
-    "price": 15070,
+    "price": 15420,
     "total": 30000.0,
-    "unit_price": 502.3,
+    "unit_price": 514.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2Fakitakomati-30.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_akitakomati-30",
     "review_avg": 4.59,
@@ -2486,8 +2472,8 @@
     "unit_price": 538.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurasikibeibei%2Fakita05.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kurasikibeibei_akita05",
-    "review_avg": 4.73,
-    "review_count": 22,
+    "review_avg": 4.74,
+    "review_count": 23,
     "point_rate": 1
    },
    {
@@ -2671,22 +2657,22 @@
     "review_avg": 4.52,
     "review_count": 216,
     "point_rate": 1
+   },
+   {
+    "code": "komatiline_100000011",
+    "name": "新米！【お助け5ｋｇ】令和8年産 あきたこまち家計お助け米 農家直送便 5ｋｇ（5ｋｇ×1袋）",
+    "shop": "こまちライン",
+    "price": 3580,
+    "total": 5000.0,
+    "unit_price": 716.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomatiline%2F100000011.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/komatiline_100000011",
+    "review_avg": 4.65,
+    "review_count": 623,
+    "point_rate": 1
    }
   ],
   "blend": [
-   {
-    "code": "sunrice_1-830",
-    "name": "米 30kg お米 ブレンド米 安い 送料無料 まとめ買い 業務用米 最安値（北海道・九州+300円）沖縄・離島不可 米屋仕立て",
-    "shop": "さんらいす",
-    "price": 9350,
-    "total": 30000.0,
-    "unit_price": 311.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-830.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-830",
-    "review_avg": 4.3,
-    "review_count": 1009,
-    "point_rate": 1
-   },
    {
     "code": "ohnoshokuryou-shop_brend-30",
     "name": "新米を中心としたお米 30kg(5kg×6袋) 国産 白米 最短12/28(月)発送 送料無料 安い ブレンド米 たべよまい 訳あり うまい米ショップ",
@@ -2779,19 +2765,6 @@
     "point_rate": 1
    },
    {
-    "code": "sunrice_1-820",
-    "name": "米 20kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円）米屋仕立て",
-    "shop": "さんらいす",
-    "price": 6390,
-    "total": 20000.0,
-    "unit_price": 319.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-820.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-820",
-    "review_avg": 4.3,
-    "review_count": 215,
-    "point_rate": 1
-   },
-   {
     "code": "rs-takeo_10000020",
     "name": "送料無料 ブレンド米 20kg 国内産複数原料米 10kg×2袋 白米 爆買 超PayPay祭",
     "shop": "佐藤米穀商店",
@@ -2828,6 +2801,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fukuikomeya_602-10k-2",
     "review_avg": 4.37,
     "review_count": 1687,
+    "point_rate": 1
+   },
+   {
+    "code": "sunrice_1-830",
+    "name": "米 30kg お米 ブレンド米 安い 送料無料 まとめ買い 業務用米 最安値（北海道・九州+300円）沖縄・離島不可 米屋仕立て",
+    "shop": "さんらいす",
+    "price": 9950,
+    "total": 30000.0,
+    "unit_price": 331.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-830.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-830",
+    "review_avg": 4.3,
+    "review_count": 1009,
     "point_rate": 1
    },
    {
@@ -2880,6 +2866,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/okomeabe_23",
     "review_avg": 4.42,
     "review_count": 128,
+    "point_rate": 1
+   },
+   {
+    "code": "sunrice_1-820",
+    "name": "米 20kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円）米屋仕立て",
+    "shop": "さんらいす",
+    "price": 6790,
+    "total": 20000.0,
+    "unit_price": 339.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-820.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-820",
+    "review_avg": 4.3,
+    "review_count": 215,
     "point_rate": 1
    },
    {
@@ -2944,7 +2943,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmanmayarice%2Ftonbo10.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/manmayarice_tonbo10",
     "review_avg": 4.25,
-    "review_count": 5993,
+    "review_count": 5994,
     "point_rate": 1
    },
    {
@@ -2957,20 +2956,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10000019.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10000019",
     "review_avg": 4.47,
-    "review_count": 334,
-    "point_rate": 1
-   },
-   {
-    "code": "sunrice_1-8",
-    "name": "米 10kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円） 米屋仕立て",
-    "shop": "さんらいす",
-    "price": 3530,
-    "total": 10000.0,
-    "unit_price": 353.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-8.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-8",
-    "review_avg": 4.09,
-    "review_count": 539,
+    "review_count": 335,
     "point_rate": 1
    },
    {
@@ -2996,7 +2982,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fokomeabe%2F4.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/okomeabe_4",
     "review_avg": 4.15,
-    "review_count": 1273,
+    "review_count": 1274,
     "point_rate": 1
    },
    {
@@ -3022,7 +3008,20 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkome-toukoku%2Fsinbichiku10.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kome-toukoku_sinbichiku10",
     "review_avg": 4.17,
-    "review_count": 726,
+    "review_count": 727,
+    "point_rate": 1
+   },
+   {
+    "code": "sunrice_1-8",
+    "name": "米 10kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円） 米屋仕立て",
+    "shop": "さんらいす",
+    "price": 3730,
+    "total": 10000.0,
+    "unit_price": 373.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-8.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-8",
+    "review_avg": 4.09,
+    "review_count": 539,
     "point_rate": 1
    },
    {
@@ -3103,19 +3102,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/okaman_harenokuni5-4",
     "review_avg": 4.09,
     "review_count": 76,
-    "point_rate": 1
-   },
-   {
-    "code": "sunrice_1-830",
-    "name": "米 30kg お米 ブレンド米 安い 送料無料 まとめ買い 業務用米 最安値（北海道・九州+300円）沖縄・離島不可 米屋仕立て",
-    "shop": "さんらいす",
-    "price": 9350,
-    "total": 30000.0,
-    "unit_price": 311.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-830.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-830",
-    "review_avg": 4.3,
-    "review_count": 1009,
     "point_rate": 1
    },
    {
@@ -3210,19 +3196,6 @@
     "point_rate": 1
    },
    {
-    "code": "sunrice_1-820",
-    "name": "米 20kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円）米屋仕立て",
-    "shop": "さんらいす",
-    "price": 6390,
-    "total": 20000.0,
-    "unit_price": 319.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-820.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-820",
-    "review_avg": 4.3,
-    "review_count": 215,
-    "point_rate": 1
-   },
-   {
     "code": "kitaguniokome_gyoumu20",
     "name": "生活応援米！ 20kg 北国ライス 10kg×2袋 小分け 順次発送 青森県産 岩手県産 複合米 国産 送料無料",
     "shop": "北国お米ショップ Yahoo!店",
@@ -3275,6 +3248,19 @@
     "point_rate": 1
    },
    {
+    "code": "sunrice_1-830",
+    "name": "米 30kg お米 ブレンド米 安い 送料無料 まとめ買い 業務用米 最安値（北海道・九州+300円）沖縄・離島不可 米屋仕立て",
+    "shop": "さんらいす",
+    "price": 9950,
+    "total": 30000.0,
+    "unit_price": 331.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-830.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-830",
+    "review_avg": 4.3,
+    "review_count": 1009,
+    "point_rate": 1
+   },
+   {
     "code": "kome-toukoku_sinbichiku30",
     "name": "【新米入り】8年産ひとめぼれ50% + 7年産国産米50％使用 伊達なブレンド30kg 国産 米 精米 ブレンド米 複数原料米 令和8年産 5割 まとめ買い応援",
     "shop": "米・雑穀のみちのく農業研究所",
@@ -3324,6 +3310,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/okomeabe_23",
     "review_avg": 4.42,
     "review_count": 128,
+    "point_rate": 1
+   },
+   {
+    "code": "sunrice_1-820",
+    "name": "米 20kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円）米屋仕立て",
+    "shop": "さんらいす",
+    "price": 6790,
+    "total": 20000.0,
+    "unit_price": 339.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-820.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-820",
+    "review_avg": 4.3,
+    "review_count": 215,
     "point_rate": 1
    },
    {
@@ -3427,7 +3426,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faizu-crops%2F4562129938344-4.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aizu-crops_4562129938344-4",
     "review_avg": 4.8,
-    "review_count": 255,
+    "review_count": 256,
     "point_rate": 5
    },
    {
@@ -3444,16 +3443,16 @@
     "point_rate": 7
    },
    {
-    "code": "komachi-kodawarimai_white-30kg-o",
-    "name": "＼在庫一掃セール／【農家直送】秋田県大潟村産 令和７年産 特別栽培米あきたこまち 一等米 白米３０ｋｇ（５ｋｇ×６袋） 放射性物質・残留農薬不検出",
-    "shop": "秋田県こだわり農場Yahoo!店",
-    "price": 12300,
-    "total": 30000.0,
-    "unit_price": 410.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkomachi-kodawarimai%2Fwhite-30kg-o.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/komachi-kodawarimai_white-30kg-o",
-    "review_avg": 0.0,
-    "review_count": 0,
+    "code": "okaman_musen-o20",
+    "name": "【新米1袋2,150円から！】無洗米 令和8年産 岡山米 20kg (5kg×4袋) 米 お米 岡山県産 送料無料",
+    "shop": "ももたろう印の岡萬米市場",
+    "price": 8600,
+    "total": 20000.0,
+    "unit_price": 430.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fokaman%2Fmusen-o20.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/okaman_musen-o20",
+    "review_avg": 4.63,
+    "review_count": 19,
     "point_rate": 1
    }
   ],
@@ -3559,7 +3558,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmanmayarice%2Ftonbo10.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/manmayarice_tonbo10",
     "review_avg": 4.25,
-    "review_count": 5993,
+    "review_count": 5994,
     "point_rate": 1
    },
    {
@@ -3585,7 +3584,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faizu-crops%2F4562129938979-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aizu-crops_4562129938979-2",
     "review_avg": 4.66,
-    "review_count": 4968,
+    "review_count": 4970,
     "point_rate": 7
    },
    {
@@ -3598,7 +3597,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7342092.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7342092",
     "review_avg": 4.74,
-    "review_count": 4662,
+    "review_count": 4666,
     "point_rate": 1
    },
    {
@@ -3611,16 +3610,16 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faizu-crops%2F4562129938740-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aizu-crops_4562129938740-2",
     "review_avg": 4.7,
-    "review_count": 4270,
+    "review_count": 4271,
     "point_rate": 7
    },
    {
     "code": "yamatorice_008023-2",
-    "name": "【500円OFFセール】ななつぼし 10kg 米 お米 北海道産 5kg×2 白米 令和8年産 お歳暮 お中元",
+    "name": "ななつぼし 10kg 米 お米 北海道産 5kg×2 白米 令和8年産 お歳暮 お中元",
     "shop": "ヤマトライス Yahoo!ショッピング店",
-    "price": 6080,
+    "price": 6580,
     "total": 10000.0,
-    "unit_price": 608.0,
+    "unit_price": 658.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamatorice%2F008023-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/yamatorice_008023-2",
     "review_avg": 4.44,
@@ -3759,11 +3758,11 @@
    },
    {
     "code": "marukichikayano_33110",
-    "name": "SALE 新米 令和8年産 北海道産 ゆめぴりか 10kg 5kg×2袋 白米 お米 米 送料無料 鮮度保持パック変更可",
+    "name": "新米 令和8年産 北海道産 ゆめぴりか 10kg 5kg×2袋 白米 お米 米 送料無料 鮮度保持パック変更可",
     "shop": "丸吉 茅野商店 北海道",
-    "price": 6380,
+    "price": 6580,
     "total": 10000.0,
-    "unit_price": 638.0,
+    "unit_price": 658.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmarukichikayano%2F33110.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/marukichikayano_33110",
     "review_avg": 4.74,
@@ -3877,19 +3876,6 @@
     "point_rate": 1
    },
    {
-    "code": "sunrice_1-830",
-    "name": "米 30kg お米 ブレンド米 安い 送料無料 まとめ買い 業務用米 最安値（北海道・九州+300円）沖縄・離島不可 米屋仕立て",
-    "shop": "さんらいす",
-    "price": 9350,
-    "total": 30000.0,
-    "unit_price": 311.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-830.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-830",
-    "review_avg": 4.3,
-    "review_count": 1009,
-    "point_rate": 1
-   },
-   {
     "code": "ohnoshokuryou-shop_brend-30",
     "name": "新米を中心としたお米 30kg(5kg×6袋) 国産 白米 最短12/28(月)発送 送料無料 安い ブレンド米 たべよまい 訳あり うまい米ショップ",
     "shop": "うまい米ショップ",
@@ -3981,19 +3967,6 @@
     "point_rate": 1
    },
    {
-    "code": "sunrice_1-820",
-    "name": "米 20kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円）米屋仕立て",
-    "shop": "さんらいす",
-    "price": 6390,
-    "total": 20000.0,
-    "unit_price": 319.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-820.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-820",
-    "review_avg": 4.3,
-    "review_count": 215,
-    "point_rate": 1
-   },
-   {
     "code": "kitaguniokome_gyoumu20",
     "name": "生活応援米！ 20kg 北国ライス 10kg×2袋 小分け 順次発送 青森県産 岩手県産 複合米 国産 送料無料",
     "shop": "北国お米ショップ Yahoo!店",
@@ -4046,6 +4019,19 @@
     "point_rate": 1
    },
    {
+    "code": "sunrice_1-830",
+    "name": "米 30kg お米 ブレンド米 安い 送料無料 まとめ買い 業務用米 最安値（北海道・九州+300円）沖縄・離島不可 米屋仕立て",
+    "shop": "さんらいす",
+    "price": 9950,
+    "total": 30000.0,
+    "unit_price": 331.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-830.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-830",
+    "review_avg": 4.3,
+    "review_count": 1009,
+    "point_rate": 1
+   },
+   {
     "code": "manmayarice_tanbo20",
     "name": "20kg お米 白米 安い (10kg×2袋) 訳あり ブレンド米 送料無料 『国内産たんぼだより(白米10kg×2)』",
     "shop": "まんま屋",
@@ -4095,6 +4081,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/okomeabe_23",
     "review_avg": 4.42,
     "review_count": 128,
+    "point_rate": 1
+   },
+   {
+    "code": "sunrice_1-820",
+    "name": "米 20kg お米 ブレンド米 安い 送料無料 最安値 さんらいす（北海道・九州+300円）米屋仕立て",
+    "shop": "さんらいす",
+    "price": 6790,
+    "total": 20000.0,
+    "unit_price": 339.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunrice%2F1-820.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sunrice_1-820",
+    "review_avg": 4.3,
+    "review_count": 215,
     "point_rate": 1
    },
    {
@@ -4159,7 +4158,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmanmayarice%2Ftonbo10.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/manmayarice_tonbo10",
     "review_avg": 4.25,
-    "review_count": 5993,
+    "review_count": 5994,
     "point_rate": 1
    },
    {
@@ -4172,7 +4171,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frs-takeo%2F10000019.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/rs-takeo_10000019",
     "review_avg": 4.47,
-    "review_count": 334,
+    "review_count": 335,
     "point_rate": 1
    },
    {

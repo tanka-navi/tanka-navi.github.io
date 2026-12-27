@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T19:05:42.831705+09:00",
+ "updated": "2026-12-28T05:51:48.023143+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 210,
+ "pool_size": 212,
  "items": [
   {
    "code": "kohnan-eshop_452283103893003",
@@ -30,6 +30,19 @@
    "point_rate": 1
   },
   {
+   "code": "beisia_4970022023591-3",
+   "name": "スマック にゃんズ満足かつお味6.5kg ペット 3個セット | スマック にゃんズ満足 かつお味 6.5kg 猫 キャットフード ドライフード 大容量",
+   "shop": "ベイシア ヤフーショップ",
+   "price": 7740,
+   "total": 19500.0,
+   "unit_price": 396.9,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4970022023591-3.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4970022023591-3",
+   "review_avg": 0.0,
+   "review_count": 2,
+   "point_rate": 1
+  },
+  {
    "code": "beisia_4970022023638-4",
    "name": "スマック にゃんズ満足お魚ミックス6.5kg ×4個 ペット | キャットフード 大容量 お魚ミックス 猫 えさ ドライ まとめ買い 多頭飼い ペットフード カリカリ 国産",
    "shop": "ベイシア ヤフーショップ",
@@ -38,19 +51,6 @@
    "unit_price": 396.9,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4970022023638-4.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4970022023638-4",
-   "review_avg": 0.0,
-   "review_count": 2,
-   "point_rate": 1
-  },
-  {
-   "code": "beisia_4970022023607-3",
-   "name": "スマック にゃんズ満足まぐろ味6.5kg×3個 | にゃんズ満足 スマック キャットフード ドライフード カリカリ まぐろ味 6.5kg 3個 大容量 大袋 国産 総合栄養食 ま",
-   "shop": "ベイシア ヤフーショップ",
-   "price": 7740,
-   "total": 19500.0,
-   "unit_price": 396.9,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4970022023607-3.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4970022023607-3",
    "review_avg": 0.0,
    "review_count": 2,
    "point_rate": 1
@@ -432,10 +432,11 @@
   1067.9,
   1079.7,
   1093.3,
-  1126.7,
   1130.7,
   1136.7,
   1142.2,
+  1143.3,
+  1160.0,
   1160.0,
   1160.0,
   1175.9,
@@ -449,11 +450,11 @@
   1299.3,
   1302.4,
   1305.0,
+  1310.4,
   1330.1,
   1338.2,
   1363.4,
   1364.6,
-  1375.0,
   1406.0,
   1407.9,
   1424.4,
@@ -545,6 +546,7 @@
   2059.0,
   2064.0,
   2076.7,
+  2090.0,
   2101.0,
   2101.0,
   2196.0,
@@ -566,7 +568,6 @@
   2420.0,
   2475.0,
   2475.0,
-  2579.3,
   2618.0,
   2683.3,
   2750.0,
@@ -594,6 +595,7 @@
   3543.6,
   3624.0,
   3636.9,
+  3691.5,
   3812.0,
   3879.3,
   3882.4,
@@ -1432,6 +1434,19 @@
     "point_rate": 1
    },
    {
+    "code": "tksports82_tk0211",
+    "name": "ピュリナワン 猫 グレインフリー 白身魚 1.6kg×6袋セット キャットフード ドライ ネスレ 日本 賞味期限2027年6月以降",
+    "shop": "タカハマショップ",
+    "price": 12580,
+    "total": 9600.0,
+    "unit_price": 1310.4,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftksports82%2Ftk0211.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tksports82_tk0211",
+    "review_avg": 4.89,
+    "review_count": 9,
+    "point_rate": 1
+   },
+   {
     "code": "bestone1_yk26213-a2509",
     "name": "6個セット ピュリナワン キャット グレインフリー チキン 1.6kg 1歳から全ての年齢に",
     "shop": "ベストワン",
@@ -1638,19 +1653,6 @@
     "review_avg": 5.0,
     "review_count": 4,
     "point_rate": 10
-   },
-   {
-    "code": "irisplaza_7290545",
-    "name": "キャットフード グレインフリー アレルギー ダック 小粒 センシティブ シンプル 敏感 グローバルペットニュートリション GO！センシティブキャット 7.25kg [B]",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 18700,
-    "total": 7250.0,
-    "unit_price": 2579.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7290545.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7290545",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
    },
    {
     "code": "vetschoice_4541851007054",

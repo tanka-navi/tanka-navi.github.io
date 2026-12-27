@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:05:42.831705+09:00",
+ "updated": "2026-12-28T05:51:48.023143+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 232,
  "items": [
@@ -170,7 +170,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/morinaga-milk_ppswolml0302",
    "review_avg": 4.55,
    "review_count": 74,
-   "point_rate": 1
+   "point_rate": 6
   },
   {
    "code": "white-store-yafuu2_2024120531bm3",
@@ -277,19 +277,6 @@
    "point_rate": 1
   },
   {
-   "code": "murakami-shigeru_20260610134912-00185",
-   "name": "ビューティープロ ドッグフード 食物アレルゲンに配慮 10歳以上 国産米・魚 4.7kg 獣医師監修国産大容量",
-   "shop": "murakami-shigeru",
-   "price": 3670,
-   "total": 4700.0,
-   "unit_price": 780.9,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurakami-shigeru%2F20260610134912-00185.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/murakami-shigeru_20260610134912-00185",
-   "review_avg": 0.0,
-   "review_count": 2,
-   "point_rate": 1
-  },
-  {
    "code": "nanonel_dm004ckrc",
    "name": "ダイアモンドナチュラル 【正規品】 スモールブリード （小型犬） パピー （幼犬） チキン＆ライス 18.1kg 大容量 大袋 ブリーダーパック ドッグフード ミーミ",
    "shop": "MiiMI",
@@ -392,6 +379,19 @@
    "review_avg": 4.84,
    "review_count": 19,
    "point_rate": 1
+  },
+  {
+   "code": "nyanko_7103585",
+   "name": "ヒルズ サイエンスダイエット 12kg ドッグフード ドライ 小型犬 成犬 体重管理 アダルト 小粒 大容量 ヒルズ 総合栄養食",
+   "shop": "キャットランド Yahoo!店",
+   "price": 10970,
+   "total": 12000.0,
+   "unit_price": 914.2,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F7103585.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_7103585",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -416,7 +416,6 @@
   777.0,
   778.4,
   780.5,
-  780.9,
   790.1,
   801.1,
   808.8,
@@ -435,7 +434,6 @@
   1011.9,
   1036.0,
   1059.5,
-  1070.5,
   1094.5,
   1100.0,
   1106.7,
@@ -445,8 +443,6 @@
   1141.7,
   1181.7,
   1209.3,
-  1215.5,
-  1216.0,
   1222.8,
   1233.2,
   1240.0,
@@ -464,6 +460,7 @@
   1373.7,
   1375.0,
   1392.1,
+  1400.0,
   1411.1,
   1412.5,
   1412.5,
@@ -504,7 +501,6 @@
   1598.0,
   1601.6,
   1601.6,
-  1601.6,
   1620.0,
   1642.5,
   1671.8,
@@ -518,10 +514,12 @@
   1723.5,
   1723.5,
   1723.5,
+  1740.0,
   1745.0,
   1745.0,
   1745.3,
   1754.2,
+  1769.7,
   1770.3,
   1770.7,
   1774.4,
@@ -571,6 +569,7 @@
   2466.7,
   2493.3,
   2520.8,
+  2551.8,
   2593.3,
   2593.3,
   2645.9,
@@ -597,6 +596,7 @@
   3071.4,
   3147.2,
   3147.2,
+  3147.2,
   3153.3,
   3190.0,
   3266.7,
@@ -617,8 +617,8 @@
   3593.3,
   3593.3,
   3666.7,
-  3722.5,
   3788.9,
+  4098.8,
   4510.0,
   4533.3,
   4537.5,
@@ -683,19 +683,6 @@
     "point_rate": 1
    },
    {
-    "code": "chanet_307142",
-    "name": "ドッグフード サイエンスダイエット 小型犬用 アダルトライト １〜６歳 肥満傾向の成犬用 チキン ５ｋｇ×２ ヒルズ 犬",
-    "shop": "チャーム charm ヤフー店",
-    "price": 12160,
-    "total": 10000.0,
-    "unit_price": 1216.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F307142.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_307142",
-    "review_avg": 4.95,
-    "review_count": 20,
-    "point_rate": 1
-   },
-   {
     "code": "sweet-pet_set0096s",
     "name": "【2.5kg×2袋】ヒルズ サイエンス・ダイエット 減量サポート 小型犬用 1歳以上の成犬・高齢犬用/避妊去勢後にも チキン (犬・ドッグ)",
     "shop": "スイートペットYahoo!店",
@@ -704,8 +691,8 @@
     "unit_price": 1250.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2Fset0096s.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sweet-pet_set0096s",
-    "review_avg": 4.75,
-    "review_count": 65,
+    "review_avg": 4.76,
+    "review_count": 66,
     "point_rate": 1
    },
    {
@@ -756,8 +743,8 @@
     "unit_price": 1412.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F9214348.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_9214348",
-    "review_avg": 4.64,
-    "review_count": 185,
+    "review_avg": 4.65,
+    "review_count": 186,
     "point_rate": 1
    },
    {
@@ -1019,6 +1006,19 @@
     "review_avg": 4.77,
     "review_count": 553,
     "point_rate": 1
+   },
+   {
+    "code": "nutro-galenus_su-s-a-6",
+    "name": "ニュートロ シュプレモ 小型犬用 成犬用 (小粒) [６kg] 正規品 NS109",
+    "shop": "ペットスマイル ガレノス",
+    "price": 10341,
+    "total": 6000.0,
+    "unit_price": 1723.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnutro-galenus%2Fsu-s-a-6.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/nutro-galenus_su-s-a-6",
+    "review_avg": 4.71,
+    "review_count": 357,
+    "point_rate": 1
    }
   ],
   "senior": [
@@ -1244,19 +1244,6 @@
     "point_rate": 1
    },
    {
-    "code": "murakami-shigeru_20260610134912-00033",
-    "name": "ピュリナワン ドッグフード ドライ シニア犬用(7歳以上) ほぐし粒入り これからも健康ケア チキン 2.1kg(700g×3袋) ドッグフ",
-    "shop": "murakami-shigeru",
-    "price": 2248,
-    "total": 2100.0,
-    "unit_price": 1070.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmurakami-shigeru%2F20260610134912-00033.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/murakami-shigeru_20260610134912-00033",
-    "review_avg": 4.63,
-    "review_count": 8,
-    "point_rate": 1
-   },
-   {
     "code": "wannyan_9219212",
     "name": "ロイヤルカナン 犬 マキシ エイジング 8+ 15kg 大型犬 8歳以上の高齢犬用 ドッグフード ドライフード 犬用",
     "shop": "Pet館 Yahoo!店",
@@ -1291,8 +1278,8 @@
     "unit_price": 1250.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2Fset0096s.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sweet-pet_set0096s",
-    "review_avg": 4.75,
-    "review_count": 65,
+    "review_avg": 4.76,
+    "review_count": 66,
     "point_rate": 1
    },
    {
@@ -1411,6 +1398,19 @@
     "review_avg": 4.84,
     "review_count": 67,
     "point_rate": 6
+   },
+   {
+    "code": "chanet_210548",
+    "name": "ドッグフード サイエンスダイエット シニアプラス １０歳以上 小粒 高齢犬用 チキン ３．３ｋｇ×２袋 ヒルズ 犬",
+    "shop": "チャーム charm ヤフー店",
+    "price": 9620,
+    "total": 6600.0,
+    "unit_price": 1457.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F210548.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_210548",
+    "review_avg": 4.73,
+    "review_count": 30,
+    "point_rate": 1
    }
   ],
   "grain-free": [
@@ -1493,19 +1493,6 @@
     "point_rate": 1
    },
    {
-    "code": "vetschoice_4516950010052",
-    "name": "おまけ付き ウィッシュ Wish サーモン 1歳から 皮膚 毛艶 18.1kg ドッグフード 犬 グレインフリー 穀物不使用 アレルギー配慮 総合栄養食",
-    "shop": "ペッツチョイスショップ",
-    "price": 22000,
-    "total": 18100.0,
-    "unit_price": 1215.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvetschoice%2F4516950010052.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/vetschoice_4516950010052",
-    "review_avg": 0.0,
-    "review_count": 2,
-    "point_rate": 10
-   },
-   {
     "code": "chanet_292121",
     "name": "ドッグフード メディコートアドバンス グレインフリー １歳から チキン味 ６ｋｇ（５００ｇ×１２袋）",
     "shop": "チャーム charm ヤフー店",
@@ -1566,8 +1553,8 @@
     "unit_price": 1598.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fperromartjp%2F4582677440083.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/perromartjp_4582677440083",
-    "review_avg": 4.59,
-    "review_count": 46,
+    "review_avg": 4.57,
+    "review_count": 47,
     "point_rate": 1
    },
    {
@@ -1803,6 +1790,19 @@
     "review_avg": 4.86,
     "review_count": 64,
     "point_rate": 1
+   },
+   {
+    "code": "petoukoku_181",
+    "name": "ソルビダ グレインフリー チキン 3.6kg 室内飼育成犬用 正規品 オーガニック 無添加 成犬 ドッグフード SOLVIDA",
+    "shop": "pet oukoku premium",
+    "price": 11330,
+    "total": 3600.0,
+    "unit_price": 3147.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetoukoku%2F181.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/petoukoku_181",
+    "review_avg": 4.76,
+    "review_count": 33,
+    "point_rate": 1
    }
   ],
   "popular": [
@@ -1920,7 +1920,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2F77450118.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sweet-pet_77450118",
     "review_avg": 4.65,
-    "review_count": 758,
+    "review_count": 759,
     "point_rate": 1
    },
    {
@@ -2248,7 +2248,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/morinaga-milk_ppswolml0302",
     "review_avg": 4.55,
     "review_count": 74,
-    "point_rate": 1
+    "point_rate": 6
    },
    {
     "code": "tepec_4516950110509",
@@ -2493,8 +2493,8 @@
     "unit_price": 1250.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2Fset0096s.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sweet-pet_set0096s",
-    "review_avg": 4.75,
-    "review_count": 65,
+    "review_avg": 4.76,
+    "review_count": 66,
     "point_rate": 1
    },
    {
@@ -2576,16 +2576,16 @@
     "point_rate": 1
    },
    {
-    "code": "sakurasow-2_akana-12-ol",
-    "name": "【アウトレット賞味期限印字不良】アカナ シニアレシピ（シニア犬用）11.4kg【ドッグフード】【正規品】",
-    "shop": "サクラソーケンネルYahoo!ショッピング店",
-    "price": 16087,
-    "total": 11400.0,
-    "unit_price": 1411.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakurasow-2%2Fakana-12-ol.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sakurasow-2_akana-12-ol",
-    "review_avg": 4.63,
-    "review_count": 136,
+    "code": "familypet_52902038",
+    "name": "ロイヤルカナン BHN ダックスフンド 成犬用 7.5kg (52902038) ※お一人様5個まで [犬 ドッグ ドライフード]",
+    "shop": "ペットファミリー アニマルボンズ",
+    "price": 10500,
+    "total": 7500.0,
+    "unit_price": 1400.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52902038.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/familypet_52902038",
+    "review_avg": 4.87,
+    "review_count": 39,
     "point_rate": 1
    }
   ]
