@@ -68,6 +68,19 @@ def test_off_category_and_duplicates():
     assert stats["ng"] == 1 and stats["off_category"] == 1 and stats["duplicates"] == 1
 
 
+def test_same_product_from_other_shops_is_shown_once():
+    cat = {"unit": "weight", "ng_words": [], "min_total": 2000, "max_total": 60000}
+    raw = [
+        {**item("a", "パスタ 5kg『送料無料』", 2000, reviews=1), "shop": "A店"},
+        {**item("b", "パスタ  5kg 『送料無料』", 2000, reviews=8), "shop": "B店"},  # 空白だけ違う
+        {**item("c", "パスタ 5kg『送料無料』", 2100, reviews=9), "shop": "C店"},  # 値段が違う
+        {**item("d", "別のパスタ 5kg", 2000), "shop": "D店"},  # 商品名が違う
+    ]
+    ranked, stats = build_ranking(cat, raw)
+    assert [r["code"] for r in ranked] == ["b", "d", "c"]
+    assert stats["duplicates"] == 1
+
+
 def test_outlier_is_excluded():
     cat = {"unit": "weight", "ng_words": [], "min_total": 1000, "max_total": 60000}
     raw = [item(str(i), f"米 5kg 銘柄{i}", 2500 + i * 10) for i in range(12)]  # 約500円/kg

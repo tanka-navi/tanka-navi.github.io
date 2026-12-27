@@ -25,6 +25,15 @@ CONDITIONAL = re.compile("円以上で(?:送料|注文|購入)|(?:あわせ|合�
 OUTLIER_RATIO = 0.2  # カテゴリごとに config の outlier_ratio で変更できる（0で無効）
 
 
+def keep_most_reviewed(items: list[dict], key) -> list[dict]:
+    """key が同じ商品の中で、レビュー件数がいちばん多い1件だけを残す。並び順は変えない。"""
+    best: dict[tuple, dict] = {}
+    for x in items:
+        if (k := key(x)) not in best or x["review_count"] > best[k]["review_count"]:
+            best[k] = x
+    return [x for x in items if best[key(x)] is x]
+
+
 def build_ranking(cat: dict, items: list[dict]) -> tuple[list[dict], dict]:
     """共通形式の商品リストから、単価の安い順のランキングを作る。"""
     seen = set()
@@ -84,13 +93,9 @@ def build_ranking(cat: dict, items: list[dict]) -> tuple[list[dict], dict]:
             }
         )
     ranked.sort(key=lambda x: (x["unit_price"], -x["review_count"]))
-    # 同じ店・同じ価格・同じ容量の重複出品は、レビューの多い1件だけ残す
-    best: dict[tuple, dict] = {}
-    for x in ranked:
-        key = (x["shop"], x["price"], x["total"])
-        if key not in best or x["review_count"] > best[key]["review_count"]:
-            best[key] = x
-    deduped = [x for x in ranked if best[(x["shop"], x["price"], x["total"])] is x]
+    # 同じ店の同じ価格・容量の出品と、別の店の同じ商品名・価格・容量の出品（D56）は、レビューの多い1件だけ残す
+    deduped = keep_most_reviewed(ranked, lambda x: (x["shop"], x["price"], x["total"]))
+    deduped = keep_most_reviewed(deduped, lambda x: ("".join(normalize(x["name"]).split()), x["price"], x["total"]))
     stats["duplicates"] = len(ranked) - len(deduped)
     # 中央値の2割未満の単価は容量の読み間違いの可能性が高いので、載せずに記録だけ残す
     ratio = cat.get("outlier_ratio", OUTLIER_RATIO)

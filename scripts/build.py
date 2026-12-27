@@ -541,7 +541,7 @@ def main() -> None:
             return f"""<section class="trend"><h2>最安単価の推移</h2>{f'<p>{trend}</p>' if trend else ''}{sparkline(hist)}</section>
 <details class="fold"><summary>{e(cat['name'])}の選び方</summary><p>{e(cat['guide'])}</p></details>
 <details class="fold"><summary>このランキングについて</summary>{summary_sentence(label, rows, prices, cat['unit'], bool(cat.get('mixed')))}{extra}
-<p>{M['name']}で販売中の送料無料の商品だけを対象に、商品名から量を読み取って{per}の価格を計算しています。量が読み取れない商品や「選べる」商品は除外しています。{mixed_note}</p></details>"""
+<p>{M['name']}で販売中の送料無料の商品だけを対象に、商品名から量を読み取って{per}の価格を計算しています。量が読み取れない商品や「選べる」商品は除外しています。商品名・値段・量がすべて同じ商品は、レビュー件数の多い1店だけを載せています。{mixed_note}</p></details>"""
 
         for s in live_subs:
             sitems = data["sub"][s["slug"]]
