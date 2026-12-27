@@ -19,5 +19,12 @@
   "category": "water",
   "format": "ranking",
   "season": "年末年始の買い出しに"
+ },
+ "2026-12-27": {
+  "ask": "",
+  "buffer_post_id": "6b3101c2d0309689437e3c78",
+  "category": "rice",
+  "format": "quiz",
+  "season": "年末年始の買い出しに"
  }
 }
