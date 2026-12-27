@@ -26,12 +26,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ig_build import active, pick_category  # noqa: E402
 from build import JST, OUT, ROOT, SEASONS, UNIT_LABEL, amount, price_chart, quiz, season_of, size_of, wakeari, with_pr  # noqa: E402
 
-# 声の一覧: (音声モデル, スタイル番号, 話す速さ, 声の高さの調整, 音量, クレジットの名前)。VOICE を変えると動画と投稿文のクレジットも変わる。
-# どれも「VOICEVOX:名前」と書けば商用でも使える声だけ（音声モデル利用規約）。変えるときは daily.sh の vvm も同じ番号にする
-VOICES = {"himari": ("1.vvm", 14, 1.08, -0.02, 1.5, "冥鳴ひまり"), "ritsu": ("3.vvm", 9, 1.08, 0.0, 1.0, "波音リツ"),
-          "sora": ("2.vvm", 16, 1.5, -0.03, 1.1, "九州そら")}
-VOICE = os.environ.get("REEL_VOICE") or "himari"
-VVM, STYLE_ID, SPEED, PITCH, VOLUME, SPEAKER = VOICES[VOICE]
+# 動画の声（運営者が30種類から選んだ、D54）。クレジットは動画と投稿文の両方に出る。
+# 変えるときは「VOICEVOX:名前」と書けば商用で使える声だけにし（音声モデル利用規約）、daily.sh の vvm も同じ番号にする
+VVM, STYLE_ID, SPEAKER = "15.vvm", 46, "小夜/SAYO"
+SPEED, PITCH, VOLUME = 1.42, 0.0, 1.0
 CREDIT = f"VOICEVOX:{SPEAKER}"
 RATE = 48000
 REEL_START = dt.date(2026, 12, 23)  # 通し番号の起点。12/24 から毎日投稿
