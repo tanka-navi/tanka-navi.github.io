@@ -402,3 +402,5 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
   .sv-bars { padding: 16px 20px; }
 }
 @media (max-width: 379px) { .sv-bars .vs-row { grid-template-columns: 7.5em minmax(0, 1fr); } .sv dl div { grid-template-columns: 7em minmax(0, 1fr); } .sv .btn { padding: 8px 10px; text-align: center; } }
+.sv-link { margin: 16px 0 0; }
+.sv-link a { display: block; padding: 14px 16px; background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--cat); color: var(--shell); font-weight: 700; text-underline-offset: 4px; }

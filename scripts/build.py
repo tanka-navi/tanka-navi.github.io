@@ -493,6 +493,9 @@ def main() -> None:
             day = dt.datetime.fromisoformat(updated).astimezone(JST).strftime("%Y-%m-%d") if updated else None
             sitemap_urls.append((path, day))
 
+    servers = load(ROOT / "config/water-servers.json", {})
+    show_servers = bool(servers) and (not servers.get("draft") or bool(os.environ.get("DRAFTS")))
+    server_link = f'<p class="sv-link"><a href="..{server_page.PATH}">{e(server_page.TITLE)}</a></p>' if show_servers else ""
     cards: dict[str, list[str]] = {}
     pages: list[str] = []
     sitemap_urls: list[tuple[str, str | None]] = []
@@ -627,6 +630,7 @@ def main() -> None:
 {check_fold}
 <h2 class="list-head">単価の安い順<span>棒が短いほど安い</span></h2>
 {listing}
+{server_link if cat["slug"] == "water" else ""}
 {notes(cat['name'], summary_sentence(cat['name'], items, all_prices, cat['unit'], bool(cat.get('mixed'))), hist)}
 {related("../")}
 """
@@ -639,6 +643,7 @@ def main() -> None:
         sitemap_groups.append(
             f'<section class="cat-{cat["slug"]}"><h2><a href="../{cat["slug"]}/">{e(cat["name"])}</a></h2><ul class="sitemap">'
             + "".join(f'<li><a href="../{cat["slug"]}/{x["slug"]}/">{e(x["name"])}</a></li>' for x in live_subs)
+            + (f'<li><a href="..{server_page.PATH}">ウォーターサーバーと比べる</a></li>' if show_servers and cat["slug"] == "water" else "")
             + "</ul></section>"
         )
         if not cat.get("mixed") and (pair := pick_pair(data, cat.get("kinds"))):
@@ -714,9 +719,8 @@ def main() -> None:
                                  [ld_breadcrumb([("トップ", "/"), ("値段の早見表", "/hayami/")], base)]), max(u for *_, u in charts))
 
     # ウォーターサーバーとの比較。draft の間は公開せず、DRAFTS=1 のときだけ作る（見本の確認用）
-    servers = load(ROOT / "config/water-servers.json", {})
     water = load(ROOT / "data/items/water.json", {})
-    if servers and water.get("all_unit_prices") and (not servers.get("draft") or os.environ.get("DRAFTS")):
+    if show_servers and water.get("all_unit_prices"):
         body, desc = server_page.page(servers, water)
         write(server_page.PATH, layout(site, f"{server_page.TITLE}｜{site['name']}", body, server_page.PATH, desc,
               [ld_breadcrumb([("トップ", "/"), ("ミネラルウォーター", "/water/"), ("ウォーターサーバーと比べる", server_page.PATH)], base)],
