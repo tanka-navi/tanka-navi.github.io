@@ -123,6 +123,34 @@ def trend_sentence(series: dict[str, float], u: str) -> str:
     return f"最安単価は{ago}と比べて{abs(diff):,.0f}円/{u}（{abs(diff) / ref * 100:.1f}%）{word}しています。"
 
 
+BUY_MIN_DAYS = 30   # 記録がこれだけたまるまでは、買い時の目安を出さない
+BUY_WINDOW = 90     # 比べる期間（日）
+
+
+def buy_timing(series: dict[str, float], u: str) -> str:
+    """今日の最安単価を、過去90日（記録が短ければその日数）の記録と比べる。事実だけを書き、「買い時です」とは言い切らない。"""
+    pts = sorted(series.items())
+    if len(pts) < BUY_MIN_DAYS:
+        return f"買い時の目安は、記録が{BUY_MIN_DAYS}日分たまると出ます（いま{len(pts)}日分）。"
+    last = dt.date.fromisoformat(pts[-1][0])
+    window = [(d, v) for d, v in pts if (last - dt.date.fromisoformat(d)).days < BUY_WINDOW]
+    span = (last - dt.date.fromisoformat(window[0][0])).days + 1
+    period = f"過去{min(span, BUY_WINDOW)}日"
+    today = window[-1][1]
+    head = f"今日の最安単価（{today:,.0f}円/{u}）は、"
+    lo = min(v for _, v in window[:-1])
+    if today <= lo:
+        return f"{head}{period}でいちばん安い値段です。"
+    vals = sorted(v for _, v in window)
+    mid = len(vals) // 2
+    median = vals[mid] if len(vals) % 2 else (vals[mid - 1] + vals[mid]) / 2
+    pct = (today - median) / median * 100
+    tail = f"（この間の最安は{lo:,.0f}円/{u}）。"
+    if abs(pct) < 1:
+        return f"{head}{period}の中央値とほぼ同じです{tail}"
+    return f"{head}{period}の中央値より{abs(pct):.0f}%{'安い' if pct < 0 else '高い'}値段です{tail}"
+
+
 def ld_script(data: dict) -> str:
     """検索エンジン向けの説明書き（構造化データ）。種類は WebSite（サイト名）と BreadcrumbList（ページの場所）だけ。
     ItemList は、Google の対象が料理・映画などに限られ、リンク先も自サイト内という決まりなので使わない（D60）。"""
@@ -600,7 +628,7 @@ def main() -> None:
                     f'<dl class="facts">{"".join(facts)}</dl></section>')
 
         def notes(label: str, summary: str, hist: dict, extra: str = "") -> str:
-            trend = trend_sentence(hist, u)
+            trend = "".join(x for x in (trend_sentence(hist, u), buy_timing(hist, u) if hist else "") if x)
             mixed_note = (f"{e(cat['name'])}は種類によって値段が大きく違うため、同じ種類どうしで比べてください。" if cat.get("mixed")
                           else f"「中央値より○%安い」は、{e(cat['name'])}全体で比較した商品の単価の中央値との比較です。")
             return f"""<section class="trend"><h2>最安単価の推移</h2>{f'<p>{trend}</p>' if trend else ''}{sparkline(hist)}</section>
