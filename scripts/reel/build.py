@@ -180,6 +180,15 @@ def make_chart(cat: dict, data: dict) -> dict | None:
             "lines": [{"scene": s, "say": a, "sub": b} for s, a, b in lines]}
 
 
+def shorten_chart(reel: dict) -> dict:
+    """早見表の約15秒版。画面の表・注記はそのままで、読み上げだけを減らす（試作。--short を付けたときだけ使う）。"""
+    hook, rows = reel["lines"][0], reel["rows"]
+    lines = [("sheet", f"じつは、中央値。{rows[0]['low']}円までなら、安い目安です。"),
+             ("site", "いまの最安値は、プロフィールの単価ナビで！"),
+             ("cta", "これからも最安値を追求。いいねと、フォローしてね！")]
+    return {**reel, "short": True, "lines": [hook] + [{"scene": s, "say": a, "sub": ""} for s, a in lines]}
+
+
 def reel_index(day: dt.date) -> int | None:
     """投稿の通し番号。始める前の日は None。"""
     k = (day - REEL_START).days
@@ -349,6 +358,8 @@ def main() -> int:
 
     if reel.get("format", "ranking") == "ranking":
         reel = with_ask(reel, next((v for v in "ab" if f"--ask-{v}" in sys.argv), None) or ask_variant(day))
+    if "--short" in sys.argv and reel.get("format") == "chart":
+        reel = shorten_chart(reel)
     reel["day"] = day.isoformat()
     if slug_daily and (n := series_no(day)):
         reel["series"] = f"{SERIES} 第{n}回"
@@ -379,7 +390,9 @@ def main() -> int:
         track += _samples(syn.synthesis(q, STYLE_ID))
         ln["voice_end"] = round(len(track) / RATE, 3)
         # 早見表は問いかけのあと、見た人が考える間を少しとる
-        track += [0] * int(RATE * (.8 if reel.get("format") == "chart" and ln["scene"] == "hook" else gap[ln["scene"]]))
+        if reel.get("short"):
+            gap |= {"sheet": .25, "site": .25, "cta": .5}
+        track += [0] * int(RATE * ((.35 if reel.get("short") else .8) if reel.get("format") == "chart" and ln["scene"] == "hook" else gap[ln["scene"]]))
         marks.append((ln["scene"], ln["start"]))
     for scene, start in marks:
         fx = {"r3": _pop([523], .10), "r2": _pop([659], .10), "r1": _pop([784, 1047, 1319], .10),

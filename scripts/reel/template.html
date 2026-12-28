@@ -150,9 +150,9 @@ function render(t){
  if(R.format=='quiz')return renderQuiz(t);
  if(R.format=='chart'){ // 話している段だけ軽く色を付ける。表はずっと動かさない（読む時間を取るため）
   const c=t<S.sheet.start-.12?1:0;$('ch').style.opacity=c;$('cv').style.transform='';
-  const s=S.sheet,p=(t-s.start)/(s.voice_end-s.start),on=p<.32||p>1?-1:p<.6?0:1;
+  const s=S.sheet,p=(t-s.start)/(s.voice_end-s.start),on=p<.32||p>1?-1:p<.6||R.short?0:1;
   [...$('sb').children].forEach((el,i)=>el.style.background=i==on?'#ffe48a':'#fff');
-  const b=c01((t-S.save.start)/.35);const f=t>=S.cta.start-.12;$('sv').innerHTML=f?'いいねとフォローしてね！'+(R.next?`<i id="nx2">次回は「${R.next}」</i>`:''):'保存して、買う前に見る';$('sv').style.background=f?'var(--red)':'';
+  const b=S.save?c01((t-S.save.start)/.35):0;const f=t>=S.cta.start-.12;$('sv').innerHTML=f?'いいねとフォローしてね！'+(R.next?`<i id="nx2">次回は「${R.next}」</i>`:''):'保存して、買う前に見る';$('sv').style.background=f?'var(--red)':'';
   $('sv').style.transform=`scale(${1+.05*Math.sin(Math.PI*(f?c01((t-S.cta.start)/.35):b))})`;return}
  const at=k=>t-S[k].start+.12, g=(a,b)=>t>=S[a].start-.12&&(!b||t<S[b].start-.12)?1:0;
  show('hook',t<S.count.start-.12?1:0);show('count',g('count','r3'));show('rank',g('r3','bar'));show('bar',g('bar','site'));show('fw',g('cta'));
