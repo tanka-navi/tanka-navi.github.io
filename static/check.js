@@ -41,10 +41,13 @@
     const place = less === 0 ? `${n}商品のどれよりも安い、または同じ値段です。`
       : less === n ? `${n}商品のどれよりも高い値段です。` : `${n}商品とくらべて、安いほうから${less + 1}番目です。`;
     out.classList.add(k);
+    // もっと安い商品があるときは、同じ量に直した値段を見せて、その商品がある一覧へつなぐ
+    const best = p[0] * total / 1000;
+    const next = v > p[0] * 1.005 ? `<p>いちばん安い商品${d.a ? '（訳あり品）' : ''}は${d.per}<b>${yen(p[0])}円</b>。${size(d, total, amount, count)}に直すと約${yen(best)}円です。</p>` : '';
     out.innerHTML = `<p class="chk-ans"><b>${word}</b><span>${d.per} <i>${yen(v)}</i>円</span></p>`
       + `<div class="chk-bar" style="--p:${(less / n * 100).toFixed(1)}%" aria-hidden="true"><i></i></div>`
       + `<p class="chk-ends" aria-hidden="true"><span>安い ${yen(p[0])}円</span><span>中央値 ${yen(mid)}円</span><span>高い ${yen(p[n - 1])}円</span></p>`
-      + `<p>${place}</p>${link}`;
+      + `<p>${place}</p>${next}${link}`;
   };
   box.addEventListener('submit', (ev) => { ev.preventDefault(); document.activeElement.blur(); });
   box.addEventListener('input', (ev) => (ev.target.name === 'cat' ? pick() : show()));

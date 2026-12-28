@@ -210,7 +210,7 @@ def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
   </div>
   <div class="deal">
     <p class="slot"><span class="slot-label">{per}</span><span class="slot-num">{it['unit_price']:,.0f}<small>円</small></span><span class="meter" style="--w:{it['unit_price'] / highest:.3f}" aria-hidden="true"></span></p>
-    <p class="total"><span>{size_of(it, unit)}　<b>{it['price']:,}円</b></span>{badge(it['unit_price'], median)}</p>
+    <p class="total"><span>{size_of(it, unit)}　<b>{it['price']:,}円<small>送料無料</small></b></span>{badge(it['unit_price'], median)}</p>
   </div>
   <a class="btn" href="{url}" target="_blank" rel="nofollow sponsored noopener">{M['button']}</a>
 </li>"""
@@ -326,7 +326,8 @@ def check_data(cat: dict, data: dict) -> dict | None:
     first = next((b for b in (2000, 900, 500) if cat.get("group") == "drink" and cat["unit"] == "volume" and g % b == 0), g)
     each, count, kinds, word = CHECK_UNITS[cat["unit"]]
     first = [row["one"], row["count"]] if "one" in row else [first, round(g / first)]
-    return {"n": cat["name"], "per": UNIT_LABEL[cat["unit"]][1], "l": [each, count], "k": kinds, "w": word, "d": first, "p": sorted(data["all_unit_prices"])}
+    return {"n": cat["name"], "per": UNIT_LABEL[cat["unit"]][1], "l": [each, count], "k": kinds, "w": word, "d": first, "p": sorted(data["all_unit_prices"]),
+            "a": int(bool(wakeari(min(data["items"], key=lambda x: x["unit_price"]))))}  # いちばん安い商品が訳あり品か
 
 
 def check_box(sets: dict[str, dict], up: str, self_page: bool = False) -> str:
