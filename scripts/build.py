@@ -48,6 +48,7 @@ MARKETS = {
     },
 }
 NAV: list = []
+TOC: list = []  # 横の目次。[(売り場の名前, [(リンク名, パス, カテゴリ)])]。main() で作る
 M = MARKETS["yahoo"]  # main() で設定に合わせて差し替える
 
 e = html.escape
@@ -128,6 +129,20 @@ def ld_script(data: dict) -> str:
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
 
 
+def toc(rel: str, path: str) -> str:
+    """横の目次。広い画面では左に出したままにし、狭い画面では「目次」ボタンで開く（popover。JavaScript は使わない）。"""
+    def link(name: str, to: str, slug: str) -> str:
+        # 絞り込みのページでは、もとのカテゴリに印を付ける
+        cur = ' aria-current="page"' if path == to else ' aria-current="true"' if path.startswith(to) else ""
+        cls = f' class="cat-{slug}"' if slug else ""
+        return f'<li><a href="{rel}{to.strip("/")}/"{cls}{cur}>{e(name)}</a></li>'
+
+    parts = "".join(f"<h2>{e(name)}</h2><ul>{''.join(link(*x) for x in links)}</ul>" for name, links in TOC)
+    return (f'<nav id="toc" class="toc" aria-label="目次" popover><div class="toc-head"><b>目次</b>'
+            f'<button type="button" popovertarget="toc" popovertargetaction="hide">閉じる</button></div>'
+            f'<p><a href="{rel or "./"}"{" aria-current=page" if path == "/" else ""}>トップ</a></p>{parts}</nav>')
+
+
 def layout(site: dict, title: str, body: str, path: str, description: str, jsonld: list | None = None,
            theme: str = "", canonical_path: str | None = None, noindex: bool = False) -> str:
     base = site["base_url"].rstrip("/")
@@ -170,7 +185,11 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 <header class="bar"><div class="wrap">
   <a class="logo" href="{rel or './'}">{e(site['name'])}</a>
   <span class="pr-mark">広告を含みます</span>
+  <button type="button" class="toc-open" popovertarget="toc"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M1 3h14M1 8h14M1 13h14" stroke="currentColor" stroke-width="2"/></svg>目次</button>
 {tagline}</div></header>
+<div class="page">
+{toc(rel, path)}
+<div class="page-body">
 <main class="wrap" id="main">
 {body}
 </main>
@@ -181,6 +200,8 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
   <p><a href="{rel}hayami/">値段の早見表</a> ／ <a href="{rel}sitemap/">サイトマップ</a> ／ <a href="{rel}about/">運営者情報・免責事項</a> ／ <a href="{rel}privacy/">プライバシーポリシー</a></p>
 </footer>
 <div class="credit">{M['credit']}</div>
+</div>
+</div>
 </body>
 </html>
 """
@@ -496,6 +517,13 @@ def main() -> None:
     servers = load(ROOT / "config/water-servers.json", {})
     show_servers = bool(servers) and (not servers.get("draft") or bool(os.environ.get("DRAFTS")))
     server_link = f'<p class="sv-link"><a href="..{server_page.PATH}">{e(server_page.TITLE)}</a></p>' if show_servers else ""
+    global TOC
+    TOC = [(g["name"], [(c["name"], f"/{c['slug']}/", c["slug"]) for c in config["categories"] if c.get("group") == g["slug"]])
+           for g in site.get("groups", [])]
+    TOC = [(name, links) for name, links in TOC if links]
+    TOC.append(("くらべる・調べる", [("値段の早見表", "/hayami/", "")]
+                + ([("水とサーバーの比較", server_page.PATH, "")] if show_servers else [])
+                + [("サイトマップ", "/sitemap/", "")]))
     cards: dict[str, list[str]] = {}
     pages: list[str] = []
     sitemap_urls: list[tuple[str, str | None]] = []

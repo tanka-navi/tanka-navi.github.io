@@ -404,3 +404,37 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
 @media (max-width: 379px) { .sv-bars .vs-row { grid-template-columns: 7.5em minmax(0, 1fr); } .sv dl div { grid-template-columns: 7em minmax(0, 1fr); } .sv .btn { padding: 8px 10px; text-align: center; } }
 .sv-link { margin: 16px 0 0; }
 .sv-link a { display: block; padding: 14px 16px; background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--cat); color: var(--shell); font-weight: 700; text-underline-offset: 4px; }
+
+/* 横の目次。広い画面は左に固定、狭い画面は「目次」ボタンで左から開く */
+.toc-open { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; margin: -6px 0; padding: 0 12px; border: 1.5px solid var(--shell-soft); background: none; color: #fff; font: 700 .875rem var(--jp); cursor: pointer; }
+.bar .wrap:has(.toc-open) { align-items: center; }
+.toc { background: var(--paper); color: var(--ink); }
+.toc h2 { margin: 14px 0 2px; padding: 0 10px; font-size: .8125rem; line-height: 1.5; color: var(--muted); }
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc p { margin: 0; }
+.toc a { display: flex; align-items: center; min-height: 44px; padding: 0 10px; color: var(--ink); font-size: .9375rem; line-height: 1.4; text-decoration: none; }
+.toc a:hover { background: var(--ground); }
+.toc a[aria-current] { background: var(--cat-soft, var(--ground)); font-weight: 700; }
+.toc a[aria-current]::before { content: ""; flex: none; width: 8px; height: 8px; margin-right: 8px; background: var(--cat, var(--shell)); }
+.toc-head { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; min-height: 56px; padding-left: 10px; background: var(--paper); border-bottom: 1px solid var(--line); }
+.toc-head button { min-height: 44px; padding: 0 10px; border: 0; background: none; color: var(--shell); font: 700 .875rem var(--jp); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+@media (max-width: 1199px) {
+  .toc { position: fixed; inset: 0 auto 0 0; width: min(300px, 84vw); height: 100%; max-height: none; margin: 0; padding: 0 10px 32px; border: 0; overflow-y: auto; overscroll-behavior: contain; }
+  .toc::backdrop { background: rgb(23 32 28 / .55); }
+  body:has(.toc:popover-open) { overflow: hidden; }
+  /* popover に対応していない古いブラウザでは出さない（フッターに全カテゴリがある） */
+  @supports not selector(:popover-open) { .toc, .toc-open { display: none; } }
+  @media (prefers-reduced-motion: no-preference) {
+    .toc:popover-open { animation: toc-in 240ms var(--ease-out); }
+    @keyframes toc-in { from { transform: translateX(-100%); } }
+  }
+}
+@media (min-width: 1200px) {
+  .toc-open, .toc-head { display: none; }
+  .bar .wrap { max-width: 1184px; }
+  .page { display: grid; grid-template-columns: 208px minmax(0, 960px); gap: 16px; max-width: 1184px; margin: 0 auto; }
+  .toc { display: block; position: sticky; inset: 0 auto auto 0; align-self: start; width: auto; height: auto; max-height: 100vh; margin: 20px 0 0; padding: 8px 0 16px 16px; border: 0; background: none; overflow-y: auto; scrollbar-width: thin; }
+  .toc a { min-height: 28px; padding: 3px 8px; font-size: .8125rem; }
+  .toc a:hover { background: var(--paper); }
+  .toc h2 { margin: 10px 0 2px; padding: 0 8px; font-size: .75rem; }
+}

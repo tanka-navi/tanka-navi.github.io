@@ -74,6 +74,18 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
       await box.locator("[name=price]").fill("1980");
       if (!(await box.locator(".chk-ans").count())) problems.push(`[${vp.name}] ${path}: 「その値段、安い？」の答えが出ません`);
     }
+    if (path === "/") { // 目次：広い画面は最初から見え、狭い画面はボタンで開いて閉じられるか
+      const toc = page.locator("#toc");
+      if (vp.name === "mobile") {
+        if (await toc.isVisible()) problems.push(`[mobile] ${path}: 目次が最初から開いています`);
+        await page.locator(".toc-open").click();
+      }
+      if (!(await toc.isVisible())) problems.push(`[${vp.name}] ${path}: 目次が見えません`);
+      if (vp.name === "mobile") {
+        await toc.getByRole("button").click();
+        if (await toc.isVisible()) problems.push(`[mobile] ${path}: 目次が閉じません`);
+      }
+    }
     for (const x of info.ld) problems.push(`${path}: 構造化データ：${x}`);
     if (!info.title) problems.push(`${path}: title がありません`);
     if (!info.pr) problems.push(`${path}: PR表記（上部の印とフッターの文）がありません`);

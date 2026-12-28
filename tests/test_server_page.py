@@ -42,3 +42,12 @@ def test_verdict_follows_the_numbers():
     assert sp.verdict(100, 300, ranked).startswith("安いペットボトルを選べば")
     assert "サーバーのほうが安い" in sp.verdict(200, 300, ranked)
     assert not sp.is_stale(CONF, dt.date(2027, 1, 20)) and sp.is_stale(CONF, dt.date(2027, 3, 1))
+
+
+def test_side_toc_marks_the_current_category(monkeypatch):
+    import build
+    monkeypatch.setattr(build, "TOC", [("飲み物", [("水", "/water/", "water"), ("お茶", "/tea/", "tea")])])
+    page, sub, top = build.toc("../", "/water/"), build.toc("../../", "/water/2l/"), build.toc("", "/")
+    assert page.count("aria-current") == 1 and 'href="../water/" class="cat-water" aria-current="page"' in page
+    assert sub.count("aria-current") == 1 and 'href="../../water/" class="cat-water" aria-current="true"' in sub
+    assert 'href="./" aria-current=page' in top and "aria-current" not in build.toc("../", "/water-server/")
