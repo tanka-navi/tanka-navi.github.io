@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T05:51:48.023143+09:00",
+ "updated": "2026-12-29T01:29:31.886887+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 116,
+ "pool_size": 120,
  "items": [
   {
    "code": "sundrugec_4974824132284x15",
@@ -66,6 +66,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-50",
    "review_avg": 4.65,
    "review_count": 17,
+   "point_rate": 1
+  },
+  {
+   "code": "poly-life_ka-50",
+   "name": "ゴミ袋 45L 半透明 10枚×150冊x1ケース(1500枚) 0.012mm厚 HDPE素材 KA-50",
+   "shop": "業務用ポリ袋専門店 ポリライフ ヤフー店",
+   "price": 10200,
+   "total": 150000.0,
+   "unit_price": 68.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpoly-life%2Fka-50.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/poly-life_ka-50",
+   "review_avg": 0.0,
+   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -225,6 +238,19 @@
    "point_rate": 1
   },
   {
+   "code": "poly-stadium_06100540",
+   "name": "ゴミ袋 箱タイプ 45L 乳白半透明 65x80cm 0.015mm厚 100枚x8小箱 BX-540 サンキョウプラテック",
+   "shop": "ポリスタジアムヤフー店",
+   "price": 6240,
+   "total": 80000.0,
+   "unit_price": 78.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpoly-stadium%2F06100540.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_06100540",
+   "review_avg": 5.0,
+   "review_count": 4,
+   "point_rate": 1
+  },
+  {
    "code": "poly-life_ka-52",
    "name": "ゴミ袋 45L 黒 10枚×100冊x1ケース(1000枚) 0.015mm厚 HDPE素材 KA-52",
    "shop": "業務用ポリ袋専門店 ポリライフ ヤフー店",
@@ -233,19 +259,6 @@
    "unit_price": 78.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpoly-life%2Fka-52.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/poly-life_ka-52",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "akakabeshop_4991437803134-10",
-   "name": "【10個セット★送料無料】ケミカルジャパン 半透明 ゴミ袋 45L 50枚入り 抜群の強度 破れにくい",
-   "shop": "アカカベ公式オンラインショップ",
-   "price": 3980,
-   "total": 50000.0,
-   "unit_price": 79.6,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakakabeshop%2F4991437803134-10.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/akakabeshop_4991437803134-10",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -379,19 +392,6 @@
    "review_avg": 4.68,
    "review_count": 22,
    "point_rate": 1
-  },
-  {
-   "code": "rd-lohaco_aa76757",
-   "name": "ゴミ袋 45L 乳白半透明 エコノミー 高密度（薄手 カサカサ）詰め替え用 100枚入×6 厚さ0.012mm アスクル オリジナル",
-   "shop": "LOHACO by アスクル",
-   "price": 6359,
-   "total": 60000.0,
-   "unit_price": 106.0,
-   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/aa76757/",
-   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_aa76757",
-   "review_avg": 4.68,
-   "review_count": 38,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -400,6 +400,7 @@
   62.8,
   66.0,
   67.0,
+  68.0,
   69.6,
   72.7,
   73.1,
@@ -413,7 +414,7 @@
   76.6,
   78.0,
   78.0,
-  79.6,
+  78.0,
   79.8,
   89.8,
   92.7,
@@ -484,7 +485,10 @@
   205.3,
   206.0,
   208.0,
+  211.3,
   215.4,
+  219.5,
+  220.9,
   221.8,
   222.8,
   223.8,
@@ -501,13 +505,13 @@
   272.1,
   277.8,
   289.4,
+  294.3,
   295.0,
   334.8,
   347.6,
   367.0,
   377.0,
   389.7,
-  399.3,
   408.1,
   431.6,
   518.8
@@ -577,6 +581,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_kn-50",
     "review_avg": 4.65,
     "review_count": 17,
+    "point_rate": 1
+   },
+   {
+    "code": "poly-life_ka-50",
+    "name": "ゴミ袋 45L 半透明 10枚×150冊x1ケース(1500枚) 0.012mm厚 HDPE素材 KA-50",
+    "shop": "業務用ポリ袋専門店 ポリライフ ヤフー店",
+    "price": 10200,
+    "total": 150000.0,
+    "unit_price": 68.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpoly-life%2Fka-50.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/poly-life_ka-50",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -723,16 +740,16 @@
     "point_rate": 1
    },
    {
-    "code": "akakabeshop_4991437803134-10",
-    "name": "【10個セット★送料無料】ケミカルジャパン 半透明 ゴミ袋 45L 50枚入り 抜群の強度 破れにくい",
-    "shop": "アカカベ公式オンラインショップ",
-    "price": 3980,
-    "total": 50000.0,
-    "unit_price": 79.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakakabeshop%2F4991437803134-10.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/akakabeshop_4991437803134-10",
-    "review_avg": 0.0,
-    "review_count": 0,
+    "code": "poly-stadium_06100540",
+    "name": "ゴミ袋 箱タイプ 45L 乳白半透明 65x80cm 0.015mm厚 100枚x8小箱 BX-540 サンキョウプラテック",
+    "shop": "ポリスタジアムヤフー店",
+    "price": 6240,
+    "total": 80000.0,
+    "unit_price": 78.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpoly-stadium%2F06100540.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_06100540",
+    "review_avg": 5.0,
+    "review_count": 4,
     "point_rate": 1
    },
    {
@@ -890,19 +907,6 @@
     "review_avg": 4.4,
     "review_count": 10,
     "point_rate": 1
-   },
-   {
-    "code": "housoushizainoharu_0000401020",
-    "name": "スーパーバッグ ゴミ袋 半透明 45L 500枚入り（50枚×10冊） HDPE ビニール袋 ごみ袋 まとめ買い 大容量 業務用 飲食店 オフィス 店舗 家庭用",
-    "shop": "包装資材のHARU Yahoo!店",
-    "price": 5480,
-    "total": 50000.0,
-    "unit_price": 109.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhousoushizainoharu%2F0000401020.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/housoushizainoharu_0000401020",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
    }
   ],
   "clear": [
@@ -969,6 +973,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_un-68",
     "review_avg": 0.0,
     "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "cc-net_japacks-11b",
+    "name": "ジャパックス ケース販売 業務用 ゴミ袋 45L 透明 0.03mm 10枚入 x 60冊入(＠1冊あたり156.9円)P-43",
+    "shop": "CCnet 快適バリューSHOP",
+    "price": 9411,
+    "total": 60000.0,
+    "unit_price": 156.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcc-net%2Fjapacks-11b.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/cc-net_japacks-11b",
+    "review_avg": 0.0,
+    "review_count": 1,
     "point_rate": 1
    },
    {
@@ -1050,19 +1067,6 @@
     "point_rate": 1
    },
    {
-    "code": "housoushizainoharu_1111104040",
-    "name": "【出荷予定：2027/1/6以降】日本サニパック 業務用ポリ袋 Lシリーズ 45L 透明 300枚（10枚/冊×30冊） L43 0.05mm ゴミ袋",
-    "shop": "包装資材のHARU Yahoo!店",
-    "price": 11980,
-    "total": 30000.0,
-    "unit_price": 399.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhousoushizainoharu%2F1111104040.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/housoushizainoharu_1111104040",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "kenkoo-life_101-x008-4580287290074",
     "name": "(送料無料・まとめ買い×8個セット)GL48 業務用 ポリ袋 45L 透明 0.040mm 厚口 10枚組 ハウスホールドジャパン",
     "shop": "ケンコーライフ ヤフー店",
@@ -1130,19 +1134,6 @@
     "point_rate": 1
    },
    {
-    "code": "cc-net_japacks-34",
-    "name": "ジャパックス ケース販売 業務用 ゴミ袋 45L 黒 0.03mm 10枚入 x 60冊入(＠1冊あたり156.9円)P-42",
-    "shop": "CCnet 快適バリューSHOP",
-    "price": 9411,
-    "total": 60000.0,
-    "unit_price": 156.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcc-net%2Fjapacks-34.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cc-net_japacks-34",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "poly-stadium_hk-420eco",
     "name": "ゴミ袋 箱タイプ 45L 黒 65x80cm 0.030mm厚 100枚x6小箱 HK-420 サンキョウプラテック",
     "shop": "ポリスタジアムヤフー店",
@@ -1166,6 +1157,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/poly-stadium_ln-62-3",
     "review_avg": 0.0,
     "review_count": 1,
+    "point_rate": 1
+   },
+   {
+    "code": "housoushizainoharu_1111102160",
+    "name": "【出荷予定：2027/1/6以降】日本サニパック 業務用ポリ袋 Nシリーズ 45L 黒 600枚（10枚/冊×60冊） N42 0.03mm ゴミ袋",
+    "shop": "包装資材のHARU Yahoo!店",
+    "price": 12680,
+    "total": 60000.0,
+    "unit_price": 211.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhousoushizainoharu%2F1111102160.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/housoushizainoharu_1111102160",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1465,6 +1469,19 @@
     "unit_price": 204.1,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecommendo%2Fho-75660-012.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/recommendo_ho-75660-012",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "recommendo_ho-75660-010",
+    "name": "単品10個セット KF43 取っ手付きゴミ袋 45L半透明 ポリ袋 10枚 代引不可",
+    "shop": "リコメン堂",
+    "price": 2195,
+    "total": 10000.0,
+    "unit_price": 219.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecommendo%2Fho-75660-010.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/recommendo_ho-75660-010",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1

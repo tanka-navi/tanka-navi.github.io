@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T05:51:48.023143+09:00",
+ "updated": "2026-12-29T01:29:31.886887+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 111,
+ "pool_size": 110,
  "items": [
   {
    "code": "liquor-boss1_7040bc6",
-   "name": "12/27限定P5% 送料無料 食品 天長食品 純粋はちみつ 1kg×6個",
+   "name": "送料無料 食品 天長食品 純粋はちみつ 1kg×6個",
    "shop": "リカーBOSS",
    "price": 4289,
    "total": 6000.0,
@@ -14,7 +14,20 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss1_7040bc6",
    "review_avg": 4.63,
    "review_count": 8,
-   "point_rate": 5
+   "point_rate": 1
+  },
+  {
+   "code": "liquor-boss2_7040bc6",
+   "name": "送料無料 食品 天長食品 純粋はちみつ 1kg×6個",
+   "shop": "リカーBOSS 2号店",
+   "price": 4375,
+   "total": 6000.0,
+   "unit_price": 729.2,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fliquor-boss2%2F7040bc6.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/liquor-boss2_7040bc6",
+   "review_avg": 0.0,
+   "review_count": 1,
+   "point_rate": 1
   },
   {
    "code": "38kumate_gyomuyou-jun-12kg",
@@ -134,6 +147,19 @@
    "point_rate": 1
   },
   {
+   "code": "plusin_2002373-2",
+   "name": "明治ブルガリアヨーグルトあじわい芳醇 蜂蜜ブレンド 110g×24個/クール便 食べる ヨーグルト 蜂蜜 アカシアはちみつ れんげはちみつ ブルガリア",
+   "shop": "プラスイン",
+   "price": 4266,
+   "total": 2640.0,
+   "unit_price": 1615.9,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplusin%2F2002373-2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/plusin_2002373-2",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
    "code": "tokimekiya777_cos02801",
    "name": "カークランドシグネチャー はちみつ 2kg 1本 コストコ オーストラリア産 特大 大容量 1816719",
    "shop": "トキメキ屋",
@@ -148,7 +174,7 @@
   },
   {
    "code": "38kumate_ukraine-2",
-   "name": "はちみつ 業務用 ウクライナ産純粋蜂蜜 2ｋｇ 純粋蜂蜜 送料無料 ブラックフライデー",
+   "name": "はちみつ 業務用 ウクライナ産純粋蜂蜜 2ｋｇ 純粋蜂蜜 送料無料",
    "shop": "熊手のはちみつ",
    "price": 3480,
    "total": 2000.0,
@@ -199,19 +225,6 @@
    "point_rate": 1
   },
   {
-   "code": "tsutsu-uraura_qg-goma2500",
-   "name": "はちみつ 蜂蜜 純粋はちみつ ハチミツ クインビーガーデン ごまの花から採取した ごまはちみつ 2.5kg",
-   "shop": "にっぽん津々浦々",
-   "price": 4542,
-   "total": 2500.0,
-   "unit_price": 1816.8,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fqg-goma2500.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_qg-goma2500",
-   "review_avg": 5.0,
-   "review_count": 4,
-   "point_rate": 1
-  },
-  {
    "code": "38kumate_aruzennchin-2",
    "name": "はちみつ 業務用 アルゼンチン産蜂蜜 2kg ハチミツ 百花 送料無料 ブラックフライデー",
    "shop": "熊手のはちみつ",
@@ -222,19 +235,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/38kumate_aruzennchin-2",
    "review_avg": 4.53,
    "review_count": 198,
-   "point_rate": 1
-  },
-  {
-   "code": "hands_dh-ahc2",
-   "name": "はちみつ アカシア蜂蜜 デイリーハニー アカシア蜂蜜 1kg×2個セット 中国産 農薬検査済み アカシアはちみつ 蜂蜜",
-   "shop": "マヌカハニーと健康食品のハンズ",
-   "price": 3796,
-   "total": 2000.0,
-   "unit_price": 1898.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands%2Fdh-ahc2.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/hands_dh-ahc2",
-   "review_avg": 4.5,
-   "review_count": 4,
    "point_rate": 1
   },
   {
@@ -300,7 +300,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_5615",
    "review_avg": 4.86,
    "review_count": 166,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "honey-house_ukraine-1000g",
@@ -313,6 +313,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/honey-house_ukraine-1000g",
    "review_avg": 4.65,
    "review_count": 34,
+   "point_rate": 1
+  },
+  {
+   "code": "peco1122_2022yr12mt18daywq069ic09j7q16yw",
+   "name": "BeeWorks ルーマニア産 純粋はちみつ 500g 0.5kg",
+   "shop": "ぺこストア",
+   "price": 1181,
+   "total": 500.0,
+   "unit_price": 2362.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic09j7q16yw.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic09j7q16yw",
+   "review_avg": 0.0,
+   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -379,23 +392,11 @@
    "review_avg": 4.36,
    "review_count": 14,
    "point_rate": 1
-  },
-  {
-   "code": "hachibeikan_wo-fuku",
-   "name": "福袋 2027 ハチミツ 蜂蜜 新春スーパープレミアムはちみつ福袋3.4kg 大容量 中身が見える お1人様6個限り レビュー記入で送料無料 年内発送可能",
-   "shop": "はちみつガーデン 西澤養蜂場",
-   "price": 8888,
-   "total": 3400.0,
-   "unit_price": 2614.1,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhachibeikan%2Fwo-fuku.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/hachibeikan_wo-fuku",
-   "review_avg": 4.74,
-   "review_count": 2712,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
   714.8,
+  729.2,
   865.0,
   1046.0,
   1100.0,
@@ -405,20 +406,20 @@
   1550.0,
   1590.0,
   1614.0,
+  1615.9,
   1724.5,
   1740.0,
   1748.5,
   1798.0,
   1804.3,
-  1816.8,
   1890.0,
-  1898.0,
   1912.5,
   1914.0,
   1949.0,
   1990.0,
   2287.0,
   2300.0,
+  2362.0,
   2390.0,
   2475.0,
   2480.0,
@@ -438,11 +439,9 @@
   2950.0,
   2980.0,
   2999.0,
-  3005.0,
   3049.3,
   3179.5,
   3184.0,
-  3226.0,
   3235.0,
   3240.0,
   3257.1,
@@ -477,11 +476,11 @@
   5960.0,
   5980.0,
   6166.7,
+  6191.7,
   6283.8,
   6480.0,
   6480.0,
   6530.0,
-  6600.0,
   6600.0,
   6622.2,
   6960.0,
@@ -495,7 +494,7 @@
   8400.0,
   8558.1,
   8640.0,
-  9000.0,
+  9266.7,
   9266.7,
   9300.0,
   9600.0,
@@ -536,6 +535,19 @@
     "point_rate": 1
    },
    {
+    "code": "plusin_2002373-2",
+    "name": "明治ブルガリアヨーグルトあじわい芳醇 蜂蜜ブレンド 110g×24個/クール便 食べる ヨーグルト 蜂蜜 アカシアはちみつ れんげはちみつ ブルガリア",
+    "shop": "プラスイン",
+    "price": 4266,
+    "total": 2640.0,
+    "unit_price": 1615.9,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fplusin%2F2002373-2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/plusin_2002373-2",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "hands_dh-ab1000set",
     "name": "はちみつ アカシア蜂蜜 デイリーハニー アカシア蜂蜜＆百花蜂蜜 各1kg(合計2kg) 中国産 農薬検査済み 百花蜜 蜂蜜",
     "shop": "マヌカハニーと健康食品のハンズ",
@@ -562,19 +574,6 @@
     "point_rate": 1
    },
    {
-    "code": "hands_dh-ahc2",
-    "name": "はちみつ アカシア蜂蜜 デイリーハニー アカシア蜂蜜 1kg×2個セット 中国産 農薬検査済み アカシアはちみつ 蜂蜜",
-    "shop": "マヌカハニーと健康食品のハンズ",
-    "price": 3796,
-    "total": 2000.0,
-    "unit_price": 1898.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands%2Fdh-ahc2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/hands_dh-ahc2",
-    "review_avg": 4.5,
-    "review_count": 4,
-    "point_rate": 1
-   },
-   {
     "code": "bushu3838_5615",
     "name": "アカシアはちみつ 売れています アカシア 花の露キッチンボトル 500g×6本セット 送料無料 蜂蜜 ハチミツ はちみつ 武州養蜂園 純粋はちみつ",
     "shop": "武州養蜂園Yahoo!店",
@@ -585,7 +584,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_5615",
     "review_avg": 4.86,
     "review_count": 166,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "kanohachi_h-akasia-2",
@@ -624,7 +623,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_4261-3",
     "review_avg": 4.92,
     "review_count": 13,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "bushu3838_4261-2",
@@ -637,19 +636,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_4261-2",
     "review_avg": 4.55,
     "review_count": 527,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "38kumate_hangari",
-    "name": "ハンガリー産アカシア蜂蜜 2ｋｇ はちみつ 業務用 ハチミツ アカシアはちみつ 送料無料 ブラックフライデー",
+    "name": "ハンガリー産アカシア蜂蜜 2ｋｇ はちみつ 業務用 ハチミツ アカシアはちみつ 送料無料",
     "shop": "熊手のはちみつ",
     "price": 5900,
     "total": 2000.0,
     "unit_price": 2950.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F38kumate%2Fhangari.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/38kumate_hangari",
-    "review_avg": 4.68,
-    "review_count": 425,
+    "review_avg": 4.69,
+    "review_count": 426,
     "point_rate": 1
    },
    {
@@ -719,7 +718,7 @@
    },
    {
     "code": "38kumate_85-memorial-ac1",
-    "name": "アカシアはちみつ 1kg ポリ ルーマニア・ハンガリー・国産 85周年記念オリジナルブレンドアカシア 蜂蜜 はちみつ 送料無料 ブラックフライデー",
+    "name": "アカシアはちみつ 1kg ポリ ルーマニア・ハンガリー・国産 85周年記念オリジナルブレンドアカシア 蜂蜜 はちみつ 送料無料",
     "shop": "熊手のはちみつ",
     "price": 3380,
     "total": 1000.0,
@@ -805,8 +804,8 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbushu3838%2F4298-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_4298-2",
     "review_avg": 4.68,
-    "review_count": 218,
-    "point_rate": 1
+    "review_count": 219,
+    "point_rate": 5
    },
    {
     "code": "pacifina_0783-003923",
@@ -874,19 +873,6 @@
     "point_rate": 2
    },
    {
-    "code": "santelabo_m0260042set3",
-    "name": "3個セット はちみつ 蜂蜜 マイハニー 500g アカシアはちみつ ハチミツ からだに優しい 生はちみつ 非加熱 チューブボトル 大容量 返品交換不可",
-    "shop": "サンテラボ Yahoo!店",
-    "price": 9900,
-    "total": 1500.0,
-    "unit_price": 6600.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsantelabo%2Fm0260042set3.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/santelabo_m0260042set3",
-    "review_avg": 4.9,
-    "review_count": 10,
-    "point_rate": 5
-   },
-   {
     "code": "hands_cinnah450",
     "name": "シナモン シナモン＆アカシアハニー 450g セイロンシナモン はちみつ シナモン蜂蜜 シナモンハチミツ",
     "shop": "マヌカハニーと健康食品のハンズ",
@@ -897,6 +883,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/hands_cinnah450",
     "review_avg": 4.74,
     "review_count": 38,
+    "point_rate": 1
+   },
+   {
+    "code": "yoga-pi_myh-nyusan-500",
+    "name": "MYHONEY マイハニー はちみつ マイハニー アカシアはちみつ 毎日の乳酸菌はちみつ 500g 非加熱 生はちみつ 乳酸菌 国産 ハンガリー産アカシア蜂蜜 チューブ nano",
+    "shop": "Yoga-Pi!",
+    "price": 3480,
+    "total": 500.0,
+    "unit_price": 6960.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyoga-pi%2Fmyh-nyusan-500.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/yoga-pi_myh-nyusan-500",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    }
   ],
@@ -967,19 +966,6 @@
     "point_rate": 1
    },
    {
-    "code": "hands_dh-ahc2",
-    "name": "はちみつ アカシア蜂蜜 デイリーハニー アカシア蜂蜜 1kg×2個セット 中国産 農薬検査済み アカシアはちみつ 蜂蜜",
-    "shop": "マヌカハニーと健康食品のハンズ",
-    "price": 3796,
-    "total": 2000.0,
-    "unit_price": 1898.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhands%2Fdh-ahc2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/hands_dh-ahc2",
-    "review_avg": 4.5,
-    "review_count": 4,
-    "point_rate": 1
-   },
-   {
     "code": "reversalhouse_hatimitu1000-2set",
     "name": "2個セット 国産純粋 百花はちみつ 1kg はちみつの恵 | 1000g 非加熱 純粋はちみつ",
     "shop": "GANTS FOOD HOUSE",
@@ -1015,7 +1001,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoney-house%2Fj-honey-1000g-poly.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/honey-house_j-honey-1000g-poly",
     "review_avg": 4.71,
-    "review_count": 1258,
+    "review_count": 1259,
     "point_rate": 1
    },
    {
@@ -1029,19 +1015,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/oimus725_20251229054647-01144",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 1
-   },
-   {
-    "code": "peco1122_2022yr12mt18daywq069ic078z96f21",
-    "name": "国産純粋はちみつ 1000g 1kg 非加熱【はちみつの恵】",
-    "shop": "ぺこストア",
-    "price": 3005,
-    "total": 1000.0,
-    "unit_price": 3005.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic078z96f21.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic078z96f21",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1059,7 +1032,7 @@
    },
    {
     "code": "38kumate_85-memorial-ac1",
-    "name": "アカシアはちみつ 1kg ポリ ルーマニア・ハンガリー・国産 85周年記念オリジナルブレンドアカシア 蜂蜜 はちみつ 送料無料 ブラックフライデー",
+    "name": "アカシアはちみつ 1kg ポリ ルーマニア・ハンガリー・国産 85周年記念オリジナルブレンドアカシア 蜂蜜 はちみつ 送料無料",
     "shop": "熊手のはちみつ",
     "price": 3380,
     "total": 1000.0,
@@ -1085,7 +1058,7 @@
    },
    {
     "code": "38kumate_kokusan2",
-    "name": "はちみつ 国産はちみつ 業務用 2ｋｇ 送料無料 純粋蜂蜜 ブラックフライデー",
+    "name": "はちみつ 国産はちみつ 業務用 2ｋｇ 送料無料 純粋蜂蜜",
     "shop": "熊手のはちみつ",
     "price": 8100,
     "total": 2000.0,
@@ -1111,7 +1084,7 @@
    },
    {
     "code": "38kumate_kokusan-1",
-    "name": "国産はちみつ 百花蜂蜜 ハチミツ1ｋｇポリ容器タイプ 送料無料 ブラックフライデー",
+    "name": "国産はちみつ 百花蜂蜜 ハチミツ1ｋｇポリ容器タイプ 送料無料",
     "shop": "熊手のはちみつ",
     "price": 4480,
     "total": 1000.0,
@@ -1185,6 +1158,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/honey-shop_600-2set",
     "review_avg": 4.89,
     "review_count": 178,
+    "point_rate": 1
+   },
+   {
+    "code": "heartlandfarm_mamurogawahoney-yamafuji",
+    "name": "純粋はちみつ 山ふじ蜜 1.2kg 国産 山形県産 非加熱 無添加 純度90％以上 令和8年産 送料無料（一部地域を除く）",
+    "shop": "ハートランドファーム いちご一笑",
+    "price": 7430,
+    "total": 1200.0,
+    "unit_price": 6191.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fheartlandfarm%2Fmamurogawahoney-yamafuji.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/heartlandfarm_mamurogawahoney-yamafuji",
+    "review_avg": 4.17,
+    "review_count": 6,
     "point_rate": 1
    },
    {
@@ -1289,6 +1275,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kobeyohojyo_kobehoney-500-a",
     "review_avg": 4.91,
     "review_count": 22,
+    "point_rate": 1
+   },
+   {
+    "code": "musubi-ichiba_ygmy071",
+    "name": "特選アカシア蜂蜜(糖度81以上、純度95以上) 無添加 非加熱 全原材料国産 天然 純粋蜂蜜 山形県真室川町産 2026年採蜜 1.2kg 送料無料",
+    "shop": "産直 むすび",
+    "price": 11120,
+    "total": 1200.0,
+    "unit_price": 9266.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmusubi-ichiba%2Fygmy071.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/musubi-ichiba_ygmy071",
+    "review_avg": 4.93,
+    "review_count": 29,
     "point_rate": 1
    }
   ],
@@ -1433,7 +1432,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoney-house%2Fj-honey-1000g-poly.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/honey-house_j-honey-1000g-poly",
     "review_avg": 4.71,
-    "review_count": 1258,
+    "review_count": 1259,
     "point_rate": 1
    },
    {
@@ -1460,7 +1459,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_4261-2",
     "review_avg": 4.55,
     "review_count": 527,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "petkan_7255811",
@@ -1486,19 +1485,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kanazawa8383bee_gd2008-b",
     "review_avg": 4.72,
     "review_count": 424,
-    "point_rate": 1
-   },
-   {
-    "code": "peco1122_2022yr12mt18daywq069ic078z96f21",
-    "name": "国産純粋はちみつ 1000g 1kg 非加熱【はちみつの恵】",
-    "shop": "ぺこストア",
-    "price": 3005,
-    "total": 1000.0,
-    "unit_price": 3005.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic078z96f21.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic078z96f21",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1529,7 +1515,7 @@
    },
    {
     "code": "38kumate_85-memorial-ac1",
-    "name": "アカシアはちみつ 1kg ポリ ルーマニア・ハンガリー・国産 85周年記念オリジナルブレンドアカシア 蜂蜜 はちみつ 送料無料 ブラックフライデー",
+    "name": "アカシアはちみつ 1kg ポリ ルーマニア・ハンガリー・国産 85周年記念オリジナルブレンドアカシア 蜂蜜 はちみつ 送料無料",
     "shop": "熊手のはちみつ",
     "price": 3380,
     "total": 1000.0,
@@ -1594,7 +1580,7 @@
    },
    {
     "code": "38kumate_kokusan-1",
-    "name": "国産はちみつ 百花蜂蜜 ハチミツ1ｋｇポリ容器タイプ 送料無料 ブラックフライデー",
+    "name": "国産はちみつ 百花蜂蜜 ハチミツ1ｋｇポリ容器タイプ 送料無料",
     "shop": "熊手のはちみつ",
     "price": 4480,
     "total": 1000.0,
@@ -1667,8 +1653,8 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbushu3838%2F4298-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_4298-2",
     "review_avg": 4.68,
-    "review_count": 218,
-    "point_rate": 1
+    "review_count": 219,
+    "point_rate": 5
    },
    {
     "code": "hands_ahh500c-2",
@@ -1682,12 +1668,25 @@
     "review_avg": 5.0,
     "review_count": 6,
     "point_rate": 1
+   },
+   {
+    "code": "daikichimiso_honey03",
+    "name": "国産 熊本県産 みかんはちみつ 1kg 非加熱 純粋はちみつ 送料無料",
+    "shop": "中山大吉商店",
+    "price": 6480,
+    "total": 1000.0,
+    "unit_price": 6480.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaikichimiso%2Fhoney03.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/daikichimiso_honey03",
+    "review_avg": 5.0,
+    "review_count": 6,
+    "point_rate": 1
    }
   ],
   "popular": [
    {
     "code": "hachibeikan_wo-fuku",
-    "name": "福袋 2027 ハチミツ 蜂蜜 新春スーパープレミアムはちみつ福袋3.4kg 大容量 中身が見える お1人様6個限り レビュー記入で送料無料 年内発送可能",
+    "name": "福袋 2027 ハチミツ 蜂蜜 新春スーパープレミアムはちみつ福袋3.4kg 大容量 中身が見える お1人様6個限り レビュー記入で送料無料",
     "shop": "はちみつガーデン 西澤養蜂場",
     "price": 8888,
     "total": 3400.0,
@@ -1695,7 +1694,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhachibeikan%2Fwo-fuku.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hachibeikan_wo-fuku",
     "review_avg": 4.74,
-    "review_count": 2712,
+    "review_count": 2714,
     "point_rate": 1
    },
    {
@@ -1721,12 +1720,12 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoney-house%2Fj-honey-1000g-poly.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/honey-house_j-honey-1000g-poly",
     "review_avg": 4.71,
-    "review_count": 1258,
+    "review_count": 1259,
     "point_rate": 1
    },
    {
     "code": "38kumate_ukraine-2",
-    "name": "はちみつ 業務用 ウクライナ産純粋蜂蜜 2ｋｇ 純粋蜂蜜 送料無料 ブラックフライデー",
+    "name": "はちみつ 業務用 ウクライナ産純粋蜂蜜 2ｋｇ 純粋蜂蜜 送料無料",
     "shop": "熊手のはちみつ",
     "price": 3480,
     "total": 2000.0,
@@ -1748,19 +1747,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_4261-2",
     "review_avg": 4.55,
     "review_count": 527,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "38kumate_hangari",
-    "name": "ハンガリー産アカシア蜂蜜 2ｋｇ はちみつ 業務用 ハチミツ アカシアはちみつ 送料無料 ブラックフライデー",
+    "name": "ハンガリー産アカシア蜂蜜 2ｋｇ はちみつ 業務用 ハチミツ アカシアはちみつ 送料無料",
     "shop": "熊手のはちみつ",
     "price": 5900,
     "total": 2000.0,
     "unit_price": 2950.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F38kumate%2Fhangari.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/38kumate_hangari",
-    "review_avg": 4.68,
-    "review_count": 425,
+    "review_avg": 4.69,
+    "review_count": 426,
     "point_rate": 1
    },
    {
@@ -1791,7 +1790,7 @@
    },
    {
     "code": "38kumate_85-memorial-ac1",
-    "name": "アカシアはちみつ 1kg ポリ ルーマニア・ハンガリー・国産 85周年記念オリジナルブレンドアカシア 蜂蜜 はちみつ 送料無料 ブラックフライデー",
+    "name": "アカシアはちみつ 1kg ポリ ルーマニア・ハンガリー・国産 85周年記念オリジナルブレンドアカシア 蜂蜜 はちみつ 送料無料",
     "shop": "熊手のはちみつ",
     "price": 3380,
     "total": 1000.0,
@@ -1877,8 +1876,8 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbushu3838%2F4298-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_4298-2",
     "review_avg": 4.68,
-    "review_count": 218,
-    "point_rate": 1
+    "review_count": 219,
+    "point_rate": 5
    },
    {
     "code": "38kumate_aruzennchin-2",
@@ -1917,7 +1916,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_5615",
     "review_avg": 4.86,
     "review_count": 166,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "38kumate_om-h05o-srfu",
@@ -1934,7 +1933,7 @@
    },
    {
     "code": "38kumate_kokusan-1",
-    "name": "国産はちみつ 百花蜂蜜 ハチミツ1ｋｇポリ容器タイプ 送料無料 ブラックフライデー",
+    "name": "国産はちみつ 百花蜂蜜 ハチミツ1ｋｇポリ容器タイプ 送料無料",
     "shop": "熊手のはちみつ",
     "price": 4480,
     "total": 1000.0,
@@ -2038,7 +2037,7 @@
    },
    {
     "code": "38kumate_kokusan2",
-    "name": "はちみつ 国産はちみつ 業務用 2ｋｇ 送料無料 純粋蜂蜜 ブラックフライデー",
+    "name": "はちみつ 国産はちみつ 業務用 2ｋｇ 送料無料 純粋蜂蜜",
     "shop": "熊手のはちみつ",
     "price": 8100,
     "total": 2000.0,
@@ -2131,7 +2130,7 @@
    },
    {
     "code": "38kumate_ukraine-2",
-    "name": "はちみつ 業務用 ウクライナ産純粋蜂蜜 2ｋｇ 純粋蜂蜜 送料無料 ブラックフライデー",
+    "name": "はちみつ 業務用 ウクライナ産純粋蜂蜜 2ｋｇ 純粋蜂蜜 送料無料",
     "shop": "熊手のはちみつ",
     "price": 3480,
     "total": 2000.0,
@@ -2166,7 +2165,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_5615",
     "review_avg": 4.86,
     "review_count": 166,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "honey-house_ukraine-1000g",
@@ -2209,7 +2208,7 @@
    },
    {
     "code": "hachibeikan_wo-fuku",
-    "name": "福袋 2027 ハチミツ 蜂蜜 新春スーパープレミアムはちみつ福袋3.4kg 大容量 中身が見える お1人様6個限り レビュー記入で送料無料 年内発送可能",
+    "name": "福袋 2027 ハチミツ 蜂蜜 新春スーパープレミアムはちみつ福袋3.4kg 大容量 中身が見える お1人様6個限り レビュー記入で送料無料",
     "shop": "はちみつガーデン 西澤養蜂場",
     "price": 8888,
     "total": 3400.0,
@@ -2217,7 +2216,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhachibeikan%2Fwo-fuku.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/hachibeikan_wo-fuku",
     "review_avg": 4.74,
-    "review_count": 2712,
+    "review_count": 2714,
     "point_rate": 1
    },
    {
@@ -2269,7 +2268,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoney-house%2Fj-honey-1000g-poly.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/honey-house_j-honey-1000g-poly",
     "review_avg": 4.71,
-    "review_count": 1258,
+    "review_count": 1259,
     "point_rate": 1
    },
    {
@@ -2283,19 +2282,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_4261-2",
     "review_avg": 4.55,
     "review_count": 527,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "38kumate_hangari",
-    "name": "ハンガリー産アカシア蜂蜜 2ｋｇ はちみつ 業務用 ハチミツ アカシアはちみつ 送料無料 ブラックフライデー",
+    "name": "ハンガリー産アカシア蜂蜜 2ｋｇ はちみつ 業務用 ハチミツ アカシアはちみつ 送料無料",
     "shop": "熊手のはちみつ",
     "price": 5900,
     "total": 2000.0,
     "unit_price": 2950.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F38kumate%2Fhangari.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/38kumate_hangari",
-    "review_avg": 4.68,
-    "review_count": 425,
+    "review_avg": 4.69,
+    "review_count": 426,
     "point_rate": 1
    },
    {
@@ -2378,7 +2377,7 @@
    },
    {
     "code": "38kumate_85-memorial-ac1",
-    "name": "アカシアはちみつ 1kg ポリ ルーマニア・ハンガリー・国産 85周年記念オリジナルブレンドアカシア 蜂蜜 はちみつ 送料無料 ブラックフライデー",
+    "name": "アカシアはちみつ 1kg ポリ ルーマニア・ハンガリー・国産 85周年記念オリジナルブレンドアカシア 蜂蜜 はちみつ 送料無料",
     "shop": "熊手のはちみつ",
     "price": 3380,
     "total": 1000.0,
@@ -2400,7 +2399,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/bushu3838_4121-3",
     "review_avg": 4.67,
     "review_count": 48,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "tamachanshop_hyaka1000",
@@ -2443,7 +2442,7 @@
    },
    {
     "code": "38kumate_kokusan2",
-    "name": "はちみつ 国産はちみつ 業務用 2ｋｇ 送料無料 純粋蜂蜜 ブラックフライデー",
+    "name": "はちみつ 国産はちみつ 業務用 2ｋｇ 送料無料 純粋蜂蜜",
     "shop": "熊手のはちみつ",
     "price": 8100,
     "total": 2000.0,
