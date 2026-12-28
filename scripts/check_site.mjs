@@ -52,6 +52,16 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
         return el && el.textContent.includes("広告") && el.getClientRects().length > 0;
       }),
       credit: !!document.querySelector(".credit a[href]"),
+      // 構造化データ：壊れていないか、ページの場所が画面の表示と同じか、広告リンクが入っていないか
+      ld: [...document.querySelectorAll('script[type="application/ld+json"]')].map((s) => {
+        try {
+          const d = JSON.parse(s.textContent);
+          if (/valuecommerce|afl\.rakuten/.test(s.textContent)) return "広告リンクが入っています";
+          if (d["@type"] !== "BreadcrumbList") return "";
+          const seen = [...document.querySelectorAll(".crumb > *")].map((x) => x.textContent).join("/");
+          return d.itemListElement.map((x) => x.name).join("/") === seen ? "" : "ページの場所が画面の表示と違います";
+        } catch { return "形が壊れています"; }
+      }).filter(Boolean),
       overflow: document.documentElement.scrollWidth > window.innerWidth + 1,
       internal: [...document.querySelectorAll("a[href]")]
         .map((a) => a.getAttribute("href")).filter((h) => !/^(https?:|mailto:|#)/.test(h)),
@@ -64,6 +74,7 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
       await box.locator("[name=price]").fill("1980");
       if (!(await box.locator(".chk-ans").count())) problems.push(`[${vp.name}] ${path}: 「その値段、安い？」の答えが出ません`);
     }
+    for (const x of info.ld) problems.push(`${path}: 構造化データ：${x}`);
     if (!info.title) problems.push(`${path}: title がありません`);
     if (!info.pr) problems.push(`${path}: PR表記（上部の印とフッターの文）がありません`);
     if (!info.credit) problems.push(`${path}: APIのクレジット表記がありません`);

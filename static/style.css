@@ -334,7 +334,8 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
 .hayami td:last-child { color: var(--muted); }
 .hayami-list { display: grid; gap: 24px 20px; }
 .hy-top { margin: 20px 0; }
-.hy-top h1 { margin: 0 0 8px; font-size: 1.45rem; line-height: 1.4; }
+.hy-top .crumb :is(a, span) { color: var(--muted); opacity: 1; }
+.hy-top h1 { margin: 4px 0 8px; font-size: 1.45rem; line-height: 1.4; }
 .hy-top p { margin: 0 0 6px; font-size: .9375rem; }
 .hy-top .muted, .hy-note { font-size: .8125rem; color: var(--muted); }
 .hy-note { margin-top: 32px; }

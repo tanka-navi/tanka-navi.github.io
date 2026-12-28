@@ -120,6 +120,12 @@ def trend_sentence(series: dict[str, float], u: str) -> str:
     return f"最安単価は{ago}と比べて{abs(diff):,.0f}円/{u}（{abs(diff) / ref * 100:.1f}%）{word}しています。"
 
 
+def ld_script(data: dict) -> str:
+    """検索エンジン向けの説明書き（構造化データ）。種類は WebSite（サイト名）と BreadcrumbList（ページの場所）だけ。
+    ItemList は、Google の対象が料理・映画などに限られ、リンク先も自サイト内という決まりなので使わない（D60）。"""
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
+
+
 def layout(site: dict, title: str, body: str, path: str, description: str, jsonld: list | None = None,
            theme: str = "", canonical_path: str | None = None, noindex: bool = False) -> str:
     base = site["base_url"].rstrip("/")
@@ -140,9 +146,7 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
     verify = f'<meta name="google-site-verification" content="{e(gsv)}">' if gsv else ""
     # トップは見出しが同じ内容なので、帯では繰り返さない
     tagline = "" if path == "/" else '  <span class="tagline">送料無料の商品を、同じ量あたりの値段で毎日比較</span>\n'
-    ld = "".join(
-        f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (jsonld or [])
-    )
+    ld = "".join(ld_script(x) for x in (jsonld or []))
     return f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -436,19 +440,6 @@ def search_status(items: list[dict], parent: list[dict]) -> str:
     return "same" if {x["code"] for x in items} == {x["code"] for x in parent} else "ok"
 
 
-def ld_itemlist(items: list[dict], base: str, path: str) -> dict:
-    return {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "url": base + path if base else path,
-        "numberOfItems": len(items),
-        "itemListElement": [
-            {"@type": "ListItem", "position": i, "name": it["name"][:100], "url": it["url"]}
-            for i, it in enumerate(items, 1)
-        ],
-    }
-
-
 def ld_breadcrumb(crumbs: list[tuple[str, str]], base: str) -> dict:
     return {
         "@context": "https://schema.org",
@@ -613,7 +604,6 @@ def main() -> None:
 """
             jsonld = [
                 ld_breadcrumb([("トップ", "/"), (cat["name"], cat_path), (s["name"], path)], base),
-                ld_itemlist(sitems, base, path),
             ]
             status = search_status(sitems, items)
             write(path, layout(site, title, body, path, desc, jsonld, theme,
@@ -640,8 +630,6 @@ def main() -> None:
         lead = f"いちばん安いのは{per}{items[0]['unit_price']:,.0f}円。" if items else ""
         desc = f"{M['name']}で安い{cat['name']}を、{per}の値段で比較。{lead}送料無料の商品だけを安い順に並べ、毎日更新しています。"
         jsonld = [ld_breadcrumb([("トップ", "/"), (cat["name"], cat_path)], base)]
-        if items:
-            jsonld.append(ld_itemlist(items, base, cat_path))
         write(cat_path, layout(site, title, body, cat_path, desc, jsonld, theme), data["updated"])
 
         pool_total += data.get("pool_size", 0)
@@ -696,7 +684,8 @@ def main() -> None:
 <section class="more"><h2>値札が安くても、割高なことがある</h2>{hero}
 <ul class="guide"><li><a href="hayami/">値段の早見表（{len(charts)}種類）</a></li><li><a href="sitemap/">すべてのランキング一覧</a></li></ul></section>
 """
-    web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"], **({"url": base + "/"} if base else {})}
+    web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"],
+           **({"url": base + "/", "alternateName": base.split("://")[-1]} if base else {})}
     newest = max((x["updated"] for x in all_data if x["updated"]), default=None)
     write("/", layout(site, f"{site['name']}｜食品・日用品を1kg・1Lあたりの値段で比較【毎日更新】", index_body, "/",
                       f"{M['name']}の送料無料の商品を、同じ量あたりの値段で比べて安い順に並べています。お米・水・洗剤・トイレットペーパーなど{len(config['categories'])}種類を毎日更新。", [web]), newest)
@@ -707,7 +696,7 @@ def main() -> None:
         parts = [(g, [x for x in charts if x[0].get("group") == g["slug"]]) for g in groups]
         parts = [(g, xs) for g, xs in parts if xs]
         left_out = "・".join(c["name"] for c in config["categories"] if c.get("mixed"))
-        body = (f'<section class="hy-top"><div><h1>いくらなら安い？ 値段の早見表</h1><p>{M["name"]}の送料無料の商品を安い順に並べ、安いほうの4分の1に入る値段を「安い」の目安にしています。中央値は、ちょうどまん中の値段です。</p>'
+        body = (f'<section class="hy-top"><div><nav class="crumb"><a href="../">トップ</a><span>値段の早見表</span></nav><h1>いくらなら安い？ 値段の早見表</h1><p>{M["name"]}の送料無料の商品を安い順に並べ、安いほうの4分の1に入る値段を「安い」の目安にしています。中央値は、ちょうどまん中の値段です。</p>'
                 f'<p class="muted">{t.month}月{t.day}日に集めた値段で計算しました。</p></div>'
                 + check_box(checks, "../") + '</section><nav class="jump" aria-label="売り場へ移動">'
                 + "".join(f'<a href="#{g["slug"]}">{e(g["name"])}</a>' for g, _ in parts) + "</nav>"
