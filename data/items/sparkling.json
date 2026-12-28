@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:29:31.886887+09:00",
+ "updated": "2026-12-29T05:57:23.669675+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 128,
  "items": [
@@ -144,6 +144,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_662441-02",
    "review_avg": 4.76,
    "review_count": 1283,
+   "point_rate": 1
+  },
+  {
+   "code": "sukoyaka-fuku-marche_662441-02",
+   "name": "イズミック SODA (ソーダ) 天然水 強炭酸水 ラベルレス 500ml 24本×2ケース (48本) ペットボトル 炭酸 炭酸水 飲料 ドリンク 爆買",
+   "shop": "すこやか福マルシェYahoo!店",
+   "price": 2774,
+   "total": 24000.0,
+   "unit_price": 115.6,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukoyaka-fuku-marche%2F662441-02.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sukoyaka-fuku-marche_662441-02",
+   "review_avg": 0.0,
+   "review_count": 1,
    "point_rate": 1
   },
   {
@@ -379,19 +392,6 @@
    "review_avg": 4.89,
    "review_count": 9,
    "point_rate": 1
-  },
-  {
-   "code": "insdenki-y_310791-cp",
-   "name": "炭酸水 500ml 24本 最安値 強炭酸水 炭酸 強炭酸 ラベルレス プレーン 国産 アイリスオーヤマ炭酸水 (代引き不可)",
-   "shop": "ウエノ電器 Yahoo!店",
-   "price": 1520,
-   "total": 12000.0,
-   "unit_price": 126.7,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsdenki-y%2F310791-cp.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/insdenki-y_310791-cp",
-   "review_avg": 4.29,
-   "review_count": 7,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -406,6 +406,7 @@
   111.6,
   111.7,
   111.7,
+  115.6,
   115.8,
   118.7,
   118.7,
@@ -458,7 +459,6 @@
   144.2,
   144.9,
   145.5,
-  147.2,
   148.7,
   148.7,
   151.2,
@@ -505,6 +505,7 @@
   203.3,
   203.4,
   208.3,
+  214.5,
   216.5,
   220.9,
   223.3,
@@ -518,7 +519,6 @@
   240.3,
   248.3,
   251.2,
-  253.3,
   254.8,
   280.1,
   301.7,
@@ -628,6 +628,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_662441-02",
     "review_avg": 4.76,
     "review_count": 1283,
+    "point_rate": 1
+   },
+   {
+    "code": "sukoyaka-fuku-marche_662441-02",
+    "name": "イズミック SODA (ソーダ) 天然水 強炭酸水 ラベルレス 500ml 24本×2ケース (48本) ペットボトル 炭酸 炭酸水 飲料 ドリンク 爆買",
+    "shop": "すこやか福マルシェYahoo!店",
+    "price": 2774,
+    "total": 24000.0,
+    "unit_price": 115.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukoyaka-fuku-marche%2F662441-02.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sukoyaka-fuku-marche_662441-02",
+    "review_avg": 0.0,
+    "review_count": 1,
     "point_rate": 1
    },
    {
@@ -901,19 +914,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310791",
     "review_avg": 4.62,
     "review_count": 1222,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_1922004-cp",
-    "name": "炭酸水 500ml 48本 強炭酸水 ラベルレス アイリスオーヤマ 炭酸飲料 アイリスフーズ クリスタルスパーク ラベルあり",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 3380,
-    "total": 24000.0,
-    "unit_price": 140.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1922004-cp.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1922004-cp",
-    "review_avg": 4.5,
-    "review_count": 670,
     "point_rate": 1
    }
   ],
@@ -1402,6 +1402,19 @@
     "point_rate": 1
    },
    {
+    "code": "sukoyaka-fuku-marche_662441-02",
+    "name": "イズミック SODA (ソーダ) 天然水 強炭酸水 ラベルレス 500ml 24本×2ケース (48本) ペットボトル 炭酸 炭酸水 飲料 ドリンク 爆買",
+    "shop": "すこやか福マルシェYahoo!店",
+    "price": 2774,
+    "total": 24000.0,
+    "unit_price": 115.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukoyaka-fuku-marche%2F662441-02.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sukoyaka-fuku-marche_662441-02",
+    "review_avg": 0.0,
+    "review_count": 1,
+    "point_rate": 1
+   },
+   {
     "code": "izmic-ec_674429-02",
     "name": "日本サンガリア 伊賀の天然水強炭酸水 ラベルレス 1L 1000ml×12本×2ケース (24本)",
     "shop": "イズミックワールド",
@@ -1686,19 +1699,6 @@
     "review_avg": 4.67,
     "review_count": 70,
     "point_rate": 1
-   },
-   {
-    "code": "insair-y_p312160",
-    "name": "炭酸水 1L 12本 レモン プレーン 強炭酸水 炭酸 ミネラルウォーター 天然水 無糖 割り材 まとめ買い アイリスオーヤマ CRYSTAL SPARK クリスタルスパーク *",
-    "shop": "照明とエアコン イエプロYahoo!店",
-    "price": 1580,
-    "total": 12000.0,
-    "unit_price": 131.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsair-y%2Fp312160.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/insair-y_p312160",
-    "review_avg": 4.76,
-    "review_count": 17,
-    "point_rate": 1
    }
   ],
   "labelless": [
@@ -1778,6 +1778,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_662441-02",
     "review_avg": 4.76,
     "review_count": 1283,
+    "point_rate": 1
+   },
+   {
+    "code": "sukoyaka-fuku-marche_662441-02",
+    "name": "イズミック SODA (ソーダ) 天然水 強炭酸水 ラベルレス 500ml 24本×2ケース (48本) ペットボトル 炭酸 炭酸水 飲料 ドリンク 爆買",
+    "shop": "すこやか福マルシェYahoo!店",
+    "price": 2774,
+    "total": 24000.0,
+    "unit_price": 115.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsukoyaka-fuku-marche%2F662441-02.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sukoyaka-fuku-marche_662441-02",
+    "review_avg": 0.0,
+    "review_count": 1,
     "point_rate": 1
    },
    {
@@ -2077,19 +2090,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/izmic-ec_662441-01",
     "review_avg": 4.79,
     "review_count": 90,
-    "point_rate": 1
-   },
-   {
-    "code": "soukaidrink_550073",
-    "name": "アイリス CRYSTAL SPARK 富士山の強炭酸水 ラベルレス ( 500ml×48本セット )/ CRYSTALSPARK ( 炭酸水 500ml ラベルレス )",
-    "shop": "爽快ドリンク専門店",
-    "price": 3639,
-    "total": 24000.0,
-    "unit_price": 151.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukaidrink%2F550073.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/soukaidrink_550073",
-    "review_avg": 4.86,
-    "review_count": 134,
     "point_rate": 1
    }
   ],

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T01:29:31.886887+09:00",
+ "updated": "2026-12-29T05:57:23.669675+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 187,
+ "pool_size": 190,
  "items": [
   {
    "code": "irisplaza_7350959",
@@ -77,8 +77,8 @@
    "unit_price": 424.7,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fi9414891.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_i9414891",
-   "review_avg": 4.62,
-   "review_count": 63,
+   "review_avg": 4.63,
+   "review_count": 64,
    "point_rate": 1
   },
   {
@@ -290,19 +290,6 @@
    "point_rate": 1
   },
   {
-   "code": "bisuta_naedfgre",
-   "name": "アジアンダウニー ミスティーク 4000ml 柔軟剤",
-   "shop": "ロンロゼ",
-   "price": 2120,
-   "total": 4000.0,
-   "unit_price": 530.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbisuta%2Fnaedfgre.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/bisuta_naedfgre",
-   "review_avg": 4.43,
-   "review_count": 7,
-   "point_rate": 1
-  },
-  {
    "code": "soukai_553589",
    "name": "ソフラン アロマリッチ 柔軟剤 ジュリエット 業務用 大容量 ( 4L*2個セット )/ ソフラン アロマリッチ",
    "shop": "爽快ドラッグ",
@@ -392,6 +379,19 @@
    "review_avg": 4.92,
    "review_count": 13,
    "point_rate": 1
+  },
+  {
+   "code": "sudareyosizu_aromarich-2",
+   "name": "ライオン ソフラン アロマリッチ 4L × 2個 大容量 詰め替え 業務用 ジュリエット コック付き 注ぎ口付き 柔軟剤",
+   "shop": "リビングプラザたく屋 Yahoo!店",
+   "price": 4486,
+   "total": 8000.0,
+   "unit_price": 560.8,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2Faromarich-2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_aromarich-2",
+   "review_avg": 4.79,
+   "review_count": 84,
+   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -417,7 +417,6 @@
   522.5,
   525.3,
   529.4,
-  530.0,
   539.6,
   540.0,
   545.4,
@@ -488,14 +487,18 @@
   791.4,
   793.3,
   796.5,
+  799.8,
   801.8,
+  802.2,
   805.3,
   807.7,
   817.5,
   831.6,
+  831.7,
   836.0,
   840.6,
   845.2,
+  852.6,
   857.9,
   863.6,
   874.1,
@@ -576,8 +579,8 @@
   1703.4,
   1886.5,
   1943.3,
-  2036.1,
   2055.2,
+  2067.1,
   2082.8,
   2200.0,
   2641.4,
@@ -1513,6 +1516,19 @@
     "point_rate": 1
    },
    {
+    "code": "gyy-shop_87706-lenor-deodorant-fresh-green-2500mlx2",
+    "name": "レノア 超消臭 抗菌 柔軟剤 みずみずしく香る フレッシュグリーンの香り 詰め替え 2500mlｘ2個",
+    "shop": "GYY",
+    "price": 3999,
+    "total": 5000.0,
+    "unit_price": 799.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgyy-shop%2F87706-lenor-deodorant-fresh-green-2500mlx2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/gyy-shop_87706-lenor-deodorant-fresh-green-2500mlx2",
+    "review_avg": 0.0,
+    "review_count": 1,
+    "point_rate": 1
+   },
+   {
     "code": "shop-ypp_3799-002871",
     "name": "レノア ハピネス 夢ふわタッチ 柔軟剤 アンティークローズ 詰め替え 1900mL×6袋",
     "shop": "SHOP YPP ヤフー店",
@@ -1539,6 +1555,19 @@
     "point_rate": 1
    },
    {
+    "code": "shop-ypp_3799-0071716",
+    "name": "レノア 超消臭 抗菌 SPORTS 柔軟剤 フレッシュシトラスの香り 詰め替え 2020ml x6袋 大容量",
+    "shop": "SHOP YPP ヤフー店",
+    "price": 10080,
+    "total": 12120.0,
+    "unit_price": 831.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-0071716.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/shop-ypp_3799-0071716",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "rd-lohaco_jjw0826",
     "name": "【期間限定】レノアハピネス さくらフローラルの香り 詰め替え 1280mL 1セット（1個×8） 柔軟剤 P＆G",
     "shop": "LOHACO by アスクル",
@@ -1562,6 +1591,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/gyy-shop_87704-lenor-happiness-antique-rose-2400mlx2",
     "review_avg": 0.0,
     "review_count": 1,
+    "point_rate": 1
+   },
+   {
+    "code": "shop-chamichami_cham588",
+    "name": "レノアハピネス 夢ふわタッチ 柔軟剤 ホワイトティー 詰め替え 1,900mL ４個セット",
+    "shop": "SHOP CHAMICHAMI",
+    "price": 6480,
+    "total": 7600.0,
+    "unit_price": 852.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-chamichami%2Fcham588.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/shop-chamichami_cham588",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1719,45 +1761,6 @@
     "review_avg": 4.71,
     "review_count": 7,
     "point_rate": 1
-   },
-   {
-    "code": "reuse-7_jgu176857687282152",
-    "name": "レノア Lenor まとめ買い大容量 ハピネス 夢ふわタッチ 柔軟剤 ホワイトティー 詰め替え 1,900mL×2袋",
-    "shop": "リユース店sevenswings",
-    "price": 3949,
-    "total": 3800.0,
-    "unit_price": 1039.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Freuse-7%2Fjgu176857687282152.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/reuse-7_jgu176857687282152",
-    "review_avg": 0.0,
-    "review_count": 2,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_7280620f",
-    "name": "柔軟剤 レノア 超消臭 レノア超消臭 詰め替え 1335ml 4個セット 超特大 フレッシュグリーン フローラルブーケ フレッシュシトラス おひさま シャボン ブロッサム",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 5550,
-    "total": 5340.0,
-    "unit_price": 1039.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7280620f.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7280620f",
-    "review_avg": 4.8,
-    "review_count": 5,
-    "point_rate": 1
-   },
-   {
-    "code": "shop-ypp_3799-0028672",
-    "name": "レノア ハピネス 夢ふわタッチ 柔軟剤 ホワイトムスク 詰め替え 1900mL×2袋",
-    "shop": "SHOP YPP ヤフー店",
-    "price": 3980,
-    "total": 3800.0,
-    "unit_price": 1047.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-0028672.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/shop-ypp_3799-0028672",
-    "review_avg": 4.67,
-    "review_count": 30,
-    "point_rate": 1
    }
   ],
   "downy": [
@@ -1783,8 +1786,8 @@
     "unit_price": 424.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fi9414891.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_i9414891",
-    "review_avg": 4.62,
-    "review_count": 63,
+    "review_avg": 4.63,
+    "review_count": 64,
     "point_rate": 1
    },
    {
@@ -1863,19 +1866,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/marusanstore_301917-2a",
     "review_avg": 4.83,
     "review_count": 24,
-    "point_rate": 1
-   },
-   {
-    "code": "bisuta_naedfgre",
-    "name": "アジアンダウニー ミスティーク 4000ml 柔軟剤",
-    "shop": "ロンロゼ",
-    "price": 2120,
-    "total": 4000.0,
-    "unit_price": 530.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbisuta%2Fnaedfgre.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/bisuta_naedfgre",
-    "review_avg": 4.43,
-    "review_count": 7,
     "point_rate": 1
    },
    {
@@ -2149,6 +2139,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/takuhaibin_9110652",
     "review_avg": 4.71,
     "review_count": 35,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_9590273f",
+    "name": "【並行輸入品】 柔軟剤 ダウニー 4L 濃縮 業務用 家庭用 大容量 アジアンダウニー Downy サンライズフレッシュ 液体 柔軟仕上げ 洗濯 衣料用 ボトル 本体",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 2830,
+    "total": 4000.0,
+    "unit_price": 707.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9590273f.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9590273f",
+    "review_avg": 4.46,
+    "review_count": 70,
     "point_rate": 1
    }
   ],
@@ -2500,8 +2503,8 @@
     "unit_price": 424.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fi9414891.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_i9414891",
-    "review_avg": 4.62,
-    "review_count": 63,
+    "review_avg": 4.63,
+    "review_count": 64,
     "point_rate": 1
    },
    {
@@ -2567,8 +2570,8 @@
     "unit_price": 424.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2Fi9414891.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_i9414891",
-    "review_avg": 4.62,
-    "review_count": 63,
+    "review_avg": 4.63,
+    "review_count": 64,
     "point_rate": 1
    },
    {
