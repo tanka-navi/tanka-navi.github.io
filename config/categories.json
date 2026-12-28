@@ -300,6 +300,7 @@
         {
           "slug": "tomato",
           "name": "トマトジュース",
+          "own_name": true,
           "keyword": "トマトジュース 食塩無添加 送料無料",
           "include": [
             "トマトジュース"
@@ -357,6 +358,7 @@
         {
           "slug": "beans",
           "name": "コーヒー豆",
+          "own_name": true,
           "keyword": "コーヒー豆 送料無料",
           "include": [
             "豆"
@@ -368,6 +370,7 @@
         {
           "slug": "ground",
           "name": "コーヒー粉",
+          "own_name": true,
           "keyword": "コーヒー 粉 送料無料",
           "include": [
             "粉"
@@ -731,6 +734,7 @@
         {
           "slug": "almond",
           "name": "アーモンド",
+          "own_name": true,
           "keyword": "素焼きアーモンド 送料無料",
           "include": [
             "アーモンド"
@@ -742,6 +746,7 @@
         {
           "slug": "mixed",
           "name": "ミックスナッツ",
+          "own_name": true,
           "keyword": "ミックスナッツ 無塩 送料無料",
           "include": [
             "ミックス"
@@ -750,6 +755,7 @@
         {
           "slug": "walnut",
           "name": "くるみ",
+          "own_name": true,
           "keyword": "くるみ 1kg 送料無料",
           "include": [
             "くるみ",
@@ -763,6 +769,7 @@
         {
           "slug": "cashew",
           "name": "カシューナッツ",
+          "own_name": true,
           "keyword": "カシューナッツ 1kg 送料無料",
           "include": [
             "カシュー"
@@ -939,6 +946,7 @@
         {
           "slug": "whey",
           "name": "ホエイプロテイン",
+          "own_name": true,
           "keyword": "ホエイプロテイン 送料無料",
           "include": [
             "ホエイ",
@@ -948,6 +956,7 @@
         {
           "slug": "soy",
           "name": "ソイプロテイン",
+          "own_name": true,
           "keyword": "ソイプロテイン 送料無料",
           "include": [
             "ソイ",

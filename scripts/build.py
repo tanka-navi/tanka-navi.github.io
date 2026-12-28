@@ -21,6 +21,7 @@ UNIT_LABEL = {"weight": ("kg", "1kgあたり"), "volume": ("L", "1Lあたり"), 
 CHECK_UNITS = {"weight": ("1個の量", "個数", [("kg", 1000), ("g", 1)], ""), "volume": ("1個の量", "個数", [("L", 1000), ("ml", 1)], ""),
                "length": ("1ロールの長さ", "ロール数", [("m", 10)], "ロール"), "pair": ("1箱・1個の組数", "箱・個数", [("組", 10)], "個")}
 MIN_ITEMS_FOR_PAGE = 3
+MIN_ITEMS_FOR_SEARCH = 5  # これより少ないページは、見られるが検索には出さない
 # 販売先ごとの表記。クレジットは各社の規定のHTMLを改変せずに使う
 MARKETS = {
     "yahoo": {
@@ -120,11 +121,13 @@ def trend_sentence(series: dict[str, float], u: str) -> str:
 
 
 def layout(site: dict, title: str, body: str, path: str, description: str, jsonld: list | None = None,
-           theme: str = "") -> str:
+           theme: str = "", canonical_path: str | None = None, noindex: bool = False) -> str:
     base = site["base_url"].rstrip("/")
     depth = path.strip("/").count("/") + 1 if path.strip("/") else 0
     rel = "../" * depth
-    canonical = f'<link rel="canonical" href="{e(base + path)}">' if base else ""
+    canonical = f'<link rel="canonical" href="{e(base + (canonical_path or path))}">' if base else ""
+    if noindex:
+        canonical = '<meta name="robots" content="noindex">'
     og = (
         f'<meta property="og:type" content="website"><meta property="og:title" content="{e(title)}">'
         f'<meta property="og:description" content="{e(description)}"><meta property="og:site_name" content="{e(site["name"])}">'
@@ -410,6 +413,29 @@ def summary_sentence(label: str, items: list[dict], prices: list[float], unit: s
     return f"<p class=\"summary\">{s}</p>"
 
 
+def sub_summary(name: str, label: str, items: list[dict], cat_low: float, cat_median: float | None, unit: str) -> str:
+    """条件別ページの要約文。載せているのは安い30件までで、その中央値は実際より安く出るため、カテゴリ全体とくらべる。"""
+    top = min(items, key=lambda x: x["unit_price"])
+    head = summary_sentence(label, items, [], unit)
+    if not cat_median:
+        return head
+    v, per = top["unit_price"], UNIT_LABEL[unit][1]
+    if v <= cat_low:
+        s = f"{e(name)}全体の中でも、いちばん安い値段です。"
+    else:
+        diff = round((v / cat_median - 1) * 100)
+        mid = "とほぼ同じ" if diff == 0 else f"より{abs(diff)}%{'高い' if diff > 0 else '安い'}"
+        s = f"{e(name)}全体の最安（{per}{cat_low:,.0f}円）より{(v / cat_low - 1) * 100:.0f}%高く、全体の中央値（{cat_median:,.0f}円）{mid}値段です。"
+    return head.replace("</p>", s + "</p>")
+
+
+def search_status(items: list[dict], parent: list[dict]) -> str:
+    """検索での扱い。thin＝商品が少なすぎる、same＝元のランキングと同じ商品ばかり、ok＝検索に出す。"""
+    if len(items) < MIN_ITEMS_FOR_SEARCH:
+        return "thin"
+    return "same" if {x["code"] for x in items} == {x["code"] for x in parent} else "ok"
+
+
 def ld_itemlist(items: list[dict], base: str, path: str) -> dict:
     return {
         "@context": "https://schema.org",
@@ -463,24 +489,31 @@ def main() -> None:
         shutil.copy(ROOT / "static" / name, OUT / name)
     (OUT / ".nojekyll").write_text("")
 
-    def write(path: str, html_text: str) -> None:
+    def write(path: str, html_text: str, updated: str | None = None, in_sitemap: bool = True) -> None:
         d = OUT / path.strip("/")
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(html_text, encoding="utf-8")
         pages.append(path)
+        if in_sitemap:
+            # 更新日は、値段を集めた日だけを書く（毎回きょうの日付にすると、検索エンジンに信用されなくなる）
+            day = dt.datetime.fromisoformat(updated).astimezone(JST).strftime("%Y-%m-%d") if updated else None
+            sitemap_urls.append((path, day))
 
     cards: dict[str, list[str]] = {}
     pages: list[str] = []
+    sitemap_urls: list[tuple[str, str | None]] = []
     global NAV
     NAV = [(c["name"], c["slug"]) for c in config["categories"]]
     sitemap_groups = []
     pool_total = 0
     pairs = []
     checks, charts, lows = {}, [], {}
+    all_data: list[dict] = []
     for cat in config["categories"]:
         data = load(ROOT / f"data/items/{cat['slug']}.json", {"updated": None, "items": [], "sub": {}})
         items = data["items"]
         u, per = UNIT_LABEL[cat["unit"]]
+        all_data.append(data)
         cat_path = f"/{cat['slug']}/"
         theme = cat["slug"]
         all_prices = data.get("all_unit_prices", [])
@@ -541,18 +574,19 @@ def main() -> None:
             return (f'<section class="band"><nav class="crumb">{crumb}</nav><h1>{e(h1)}</h1>'
                     f'<dl class="facts">{"".join(facts)}</dl></section>')
 
-        def notes(label: str, rows: list[dict], prices: list[float], hist: dict, extra: str = "") -> str:
+        def notes(label: str, summary: str, hist: dict, extra: str = "") -> str:
             trend = trend_sentence(hist, u)
             mixed_note = (f"{e(cat['name'])}は種類によって値段が大きく違うため、同じ種類どうしで比べてください。" if cat.get("mixed")
                           else f"「中央値より○%安い」は、{e(cat['name'])}全体で比較した商品の単価の中央値との比較です。")
             return f"""<section class="trend"><h2>最安単価の推移</h2>{f'<p>{trend}</p>' if trend else ''}{sparkline(hist)}</section>
 <details class="fold"><summary>{e(cat['name'])}の選び方</summary><p>{e(cat['guide'])}</p></details>
-<details class="fold"><summary>このランキングについて</summary>{summary_sentence(label, rows, prices, cat['unit'], bool(cat.get('mixed')))}{extra}
+<details class="fold"><summary>このランキングについて</summary>{summary}{extra}
 <p>{M['name']}で販売中の送料無料の商品だけを対象に、商品名から量を読み取って{per}の価格を計算しています。量が読み取れない商品や「選べる」商品は除外しています。商品名・値段・量がすべて同じ商品は、レビュー件数の多い1店だけを載せています。{mixed_note}</p></details>"""
 
         for s in live_subs:
             sitems = data["sub"][s["slug"]]
-            label = f"{cat['name']} {s['name']}"
+            # 「コーヒー豆・粉 コーヒー粉」のように言葉が重なるものは、条件の名前だけにする
+            label = s["name"] if s.get("own_name") else f"{cat['name']} {s['name']}"
             path = f"{cat_path}{s['slug']}/"
             hist = history.get(f"{cat['slug']}/{s['slug']}", {})
             low = min(x["unit_price"] for x in sitems)
@@ -574,14 +608,17 @@ def main() -> None:
 {tabs(s['slug'])}
 <h2 class="list-head">{e(heading)}<span>棒が短いほど安い</span></h2>
 <ol class="items">{item_rows(sitems, cat['unit'], badge_median)}</ol>
-{notes(label, sitems, [x['unit_price'] for x in sitems], hist, note)}
+{notes(label, sub_summary(cat['name'], label, sitems, min(all_prices), badge_median, cat['unit']), hist, note)}
 {related("../../")}
 """
             jsonld = [
                 ld_breadcrumb([("トップ", "/"), (cat["name"], cat_path), (s["name"], path)], base),
                 ld_itemlist(sitems, base, path),
             ]
-            write(path, layout(site, title, body, path, desc, jsonld, theme))
+            status = search_status(sitems, items)
+            write(path, layout(site, title, body, path, desc, jsonld, theme,
+                               canonical_path=cat_path if status == "same" else None, noindex=status == "thin"),
+                  data["updated"], in_sitemap=status == "ok")
 
         # 実際の検索語（例「洗濯洗剤 安い」）に合わせ、「安い」をタイトルに入れる（D53）
         title = f"{cat['name']}の安い順ランキング｜{per}の値段で比較【毎日更新】｜{site['name']}"
@@ -597,7 +634,7 @@ def main() -> None:
 {check_fold}
 <h2 class="list-head">単価の安い順<span>棒が短いほど安い</span></h2>
 {listing}
-{notes(cat['name'], items, all_prices, hist)}
+{notes(cat['name'], summary_sentence(cat['name'], items, all_prices, cat['unit'], bool(cat.get('mixed'))), hist)}
 {related("../")}
 """
         lead = f"いちばん安いのは{per}{items[0]['unit_price']:,.0f}円。" if items else ""
@@ -605,7 +642,7 @@ def main() -> None:
         jsonld = [ld_breadcrumb([("トップ", "/"), (cat["name"], cat_path)], base)]
         if items:
             jsonld.append(ld_itemlist(items, base, cat_path))
-        write(cat_path, layout(site, title, body, cat_path, desc, jsonld, theme))
+        write(cat_path, layout(site, title, body, cat_path, desc, jsonld, theme), data["updated"])
 
         pool_total += data.get("pool_size", 0)
         sitemap_groups.append(
@@ -660,7 +697,9 @@ def main() -> None:
 <ul class="guide"><li><a href="hayami/">値段の早見表（{len(charts)}種類）</a></li><li><a href="sitemap/">すべてのランキング一覧</a></li></ul></section>
 """
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"], **({"url": base + "/"} if base else {})}
-    write("/", layout(site, f"{site['name']}｜{site['tagline']}", index_body, "/", site["tagline"], [web]))
+    newest = max((x["updated"] for x in all_data if x["updated"]), default=None)
+    write("/", layout(site, f"{site['name']}｜食品・日用品を1kg・1Lあたりの値段で比較【毎日更新】", index_body, "/",
+                      f"{M['name']}の送料無料の商品を、同じ量あたりの値段で比べて安い順に並べています。お米・水・洗剤・トイレットペーパーなど{len(config['categories'])}種類を毎日更新。", [web]), newest)
 
     if charts:
         # 日付は、ページを作った日ではなく値段を集めた日
@@ -680,7 +719,7 @@ def main() -> None:
         names = "・".join(c["name"] for c, *_ in charts[:5])
         write("/hayami/", layout(site, f"いくらなら安い？ 値段の早見表【毎日更新】｜{site['name']}", body, "/hayami/",
                                  f"{names}など{len(charts)}種類の「これ以下なら安い」の目安を、量ごとの早見表にしました。手元の値段が安いかどうかも計算できます。",
-                                 [ld_breadcrumb([("トップ", "/"), ("値段の早見表", "/hayami/")], base)]))
+                                 [ld_breadcrumb([("トップ", "/"), ("値段の早見表", "/hayami/")], base)]), max(u for *_, u in charts))
 
     static_pages = {
         "about": (
@@ -711,8 +750,7 @@ def main() -> None:
         write(path, layout(site, f"{title}｜{site['name']}", body, path, title))
 
     if base:
-        today = dt.datetime.now(JST).strftime("%Y-%m-%d")
-        urls = "".join(f"<url><loc>{e(base + p)}</loc><lastmod>{today}</lastmod></url>" for p in pages)
+        urls = "".join(f"<url><loc>{e(base + p)}</loc>{f'<lastmod>{day}</lastmod>' if day else ''}</url>" for p, day in sitemap_urls)
         (OUT / "sitemap.xml").write_text(
             f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
             encoding="utf-8",
