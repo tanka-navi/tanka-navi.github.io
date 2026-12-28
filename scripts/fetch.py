@@ -184,7 +184,8 @@ def main() -> int:
         for kw in cat["keywords"]:
             items += search(kw, provider.main_combos)
         for sub in cat.get("subpages", []):
-            items += search(sub["keyword"], provider.sub_combos)
+            if sub.get("keyword"):  # ないものは、集めた商品から選ぶだけ
+                items += search(sub["keyword"], provider.sub_combos)
         ranked, stats = build_ranking(cat, items)
         subs = {sub["slug"]: select_sub(ranked, sub)
                 for sub in cat.get("subpages", []) + config["site"].get("rankings", [])}

@@ -29,3 +29,16 @@ def test_structured_data_cannot_close_the_script_tag():
     html = ld_script({"name": "</script><b>お米"})
     assert html.count("</script>") == 1
     assert json.loads(html.split(">", 1)[1].rsplit("</script>", 1)[0])["name"] == "</script><b>お米"
+
+
+def test_regular_pages_use_the_same_words_as_the_wakeari_mark():
+    import json
+    from build import WAKEARI, wakeari
+    from fetch import select_sub
+    config = json.loads((Path(__file__).resolve().parents[1] / "config/categories.json").read_text())
+    subs = [s for c in config["categories"] for s in c.get("subpages", []) if s["slug"] == "regular"]
+    assert len(subs) == 2
+    items = [{"name": f"{w} お米 10kg", "unit_price": 300, "total": 10000} for w in WAKEARI.pattern.split("|") + ["新米"]]
+    for s in subs:
+        assert s["exclude"] == WAKEARI.pattern.split("|")
+        assert [x["name"] for x in select_sub(items, s) if not wakeari(x)] == ["新米 お米 10kg"] == [x["name"] for x in select_sub(items, s)]

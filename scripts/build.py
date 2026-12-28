@@ -578,7 +578,7 @@ def main() -> None:
         for s in live_subs:
             sitems = data["sub"][s["slug"]]
             # 「コーヒー豆・粉 コーヒー粉」のように言葉が重なるものは、条件の名前だけにする
-            label = s["name"] if s.get("own_name") else f"{cat['name']} {s['name']}"
+            label = s.get("label") or (s["name"] if s.get("own_name") else f"{cat['name']} {s['name']}")
             path = f"{cat_path}{s['slug']}/"
             hist = history.get(f"{cat['slug']}/{s['slug']}", {})
             low = min(x["unit_price"] for x in sitems)
@@ -606,7 +606,7 @@ def main() -> None:
             jsonld = [
                 ld_breadcrumb([("トップ", "/"), (cat["name"], cat_path), (s["name"], path)], base),
             ]
-            status = search_status(sitems, items)
+            status = "thin" if s.get("noindex") else search_status(sitems, items)
             write(path, layout(site, title, body, path, desc, jsonld, theme,
                                canonical_path=cat_path if status == "same" else None, noindex=status == "thin"),
                   data["updated"], in_sitemap=status == "ok")
