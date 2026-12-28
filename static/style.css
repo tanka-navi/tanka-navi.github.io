@@ -375,7 +375,7 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
 @media (max-width: 379px) { .vs-row { grid-template-columns: 64px minmax(0, 1fr) 74px; gap: 8px; } .vs-num { padding-left: 5px; font-size: 1.45rem; } }
 
 /* ウォーターサーバーとの比較 */
-.sv-facts { grid-template-columns: repeat(3, max-content); }
+.facts.sv-facts { grid-template-columns: repeat(3, auto); column-gap: 12px; }
 .sv-top h2, .sv-fit h2 { margin: 28px 0 8px; font-size: 1.2rem; line-height: 1.45; text-wrap: balance; }
 .sv-top > p { margin: 0; max-width: 62ch; }
 .sv-bars { margin-top: 16px; }
@@ -388,8 +388,9 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
 .sv-fit ul { margin: 6px 0 0; padding-left: 1.2em; font-size: .9375rem; }
 .sv-fit p { margin: 6px 0 0; font-size: .875rem; }
 .sv-fit a { display: inline-block; padding: 8px 0; color: var(--shell); font-weight: 700; text-underline-offset: 4px; }
-.sv-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.sv-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .sv { display: flex; flex-direction: column; padding: 16px; background: var(--paper); border: 1px solid var(--line); }
+.sv .meta { overflow-wrap: anywhere; }
 .sv .slot { align-self: start; margin-top: 12px; }
 .sv dl { margin: 12px 0 16px; font-size: .875rem; }
 .sv dl div { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
@@ -400,3 +401,4 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
   .sv-fit > div, .sv-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sv-bars { padding: 16px 20px; }
 }
+@media (max-width: 379px) { .sv-bars .vs-row { grid-template-columns: 7.5em minmax(0, 1fr); } .sv dl div { grid-template-columns: 7em minmax(0, 1fr); } .sv .btn { padding: 8px 10px; text-align: center; } }
