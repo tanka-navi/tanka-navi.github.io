@@ -47,3 +47,20 @@ def test_noon_is_always_the_price_chart():
         data = json.loads((ROOT / f"data/items/{c['slug']}.json").read_text(encoding="utf-8"))
         if not c.get("mixed") and x.price_chart(c, data):
             assert "いくらなら安い？" in x.make_texts(c, data, dt.date(2026, 12, 28), 1)[0].split("\n")[0], c["slug"]
+
+
+def test_survey_text_matches_the_data():
+    """「○商品を調べたら」の割合と数が、実データの計算と合う。夜だけに出し、割合が小さいときは出さない。"""
+    import measure
+    seen = 0
+    for c in json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]:
+        data = json.loads((ROOT / f"data/items/{c['slug']}.json").read_text(encoding="utf-8"))
+        prices, day = data["all_unit_prices"], dt.date(2026, 12, 31)
+        assert not any("調べたら" in t for s in (0, 1) for t in x.make_texts(c, data, day, s))
+        over = sum(p >= min(prices) * 2 for p in prices)
+        for t in [t for t in x.make_texts(c, data, day, 2) if "調べたら" in t]:
+            seen += 1
+            assert over / len(prices) >= 0.25 and f"{len(prices)}商品を調べたら、約{over / len(prices) * 10:.0f}割が" in t
+            assert f"2倍以上 {over}商品" in t and "http" not in t and "PR" not in t and x.weight(t) <= x.LIMIT
+            assert measure.kind(t.split("\n")[0]) == "調べた結果"
+    assert seen >= 5

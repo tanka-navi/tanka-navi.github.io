@@ -71,6 +71,11 @@ def make_texts(cat: dict, data: dict, day: dt.date, slot: int = 0) -> list[str]:
     talk = []
     if top[0] < statistics.median(prices) * 0.95:  # 差が小さい日は使わない
         talk.append(f"{name}{w}、{low}と{mid}。\n\n前が最安、後ろが送料無料の{n}商品の中央値。\n\nいつもの{name}はどちらに近いですか？\n{src}")
+    over = sum(p >= min(prices) * 2 for p in prices)
+    if slot == 2 and 0.25 <= over / n < 0.95:  # 調べた数と割合。割合が小さい日は使わない（D64）
+        talk.append(f"{name}{n}商品を調べたら、約{over / n * 10:.0f}割が{per}で最安の2倍以上でした。\n\n"
+                    f"送料無料の商品どうしで比べた結果です。\n最安 {low}\n2倍以上 {over}商品\n\n"
+                    f"いつもの{name}、{w}いくらか知っていますか？\n{src}")
     if q := quiz(data, day, cat.get("kinds")):
         a, b = q["A"], q["B"]
         talk.append(

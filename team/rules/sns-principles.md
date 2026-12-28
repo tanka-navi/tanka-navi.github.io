@@ -26,5 +26,6 @@
 | 順位発表（リール） | 有益性 | scripts/reel/build.py `make_script`。比較のため交互に出す |
 | どっちが安い？・あるある（Threads） | 共感性・意外性・議論性 | scripts/threads_publish.py |
 | どっちが安い？（X） | 意外性・議論性 | scripts/x_page.py |
+| ○商品を調べたら（X、夜） | 意外性・共感性 | scripts/x_page.py |
 
 投稿記録（data/*_posted.json）の `format` で型ごとの反応を比べ、週次PDCAで割合を変える。
