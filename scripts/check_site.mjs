@@ -92,7 +92,8 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
     if (!info.credit) problems.push(`${path}: APIのクレジット表記がありません`);
     if (info.overflow) problems.push(`[${vp.name}] ${path}: 横にはみ出しています`);
     for (const x of info.external) {
-      if (!x.rel.includes("sponsored")) problems.push(`${path}: 広告リンクに rel=sponsored がありません: ${x.href}`);
+      // A8.net の広告コードは変更できないので、付いている nofollow のままでよい
+      if (!x.rel.includes("sponsored") && !(x.href.startsWith("https://px.a8.net/") && x.rel.includes("nofollow"))) problems.push(`${path}: 広告リンクに rel=sponsored がありません: ${x.href}`);
     }
     if (vp.name === "pc") {
       for (const h of info.internal) {

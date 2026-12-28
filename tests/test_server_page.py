@@ -21,10 +21,12 @@ def test_cost_matches_official_monthly_price():
 
 def test_order_ignores_ad_links():
     before = [s["id"] for s in sp.ranked(CONF)]
-    ads = {**CONF, "servers": [{**s, "link": "https://example.com/" if s["id"] == "aquaclara" else ""} for s in CONF["servers"]]}
+    code = '<a href="https://px.a8.net/svt/ejp?a8mat=TEST" rel="nofollow">テスト</a>\n<img border="0" width="1" height="1" src="https://www1.a8.net/0.gif?a8mat=TEST" alt="">'
+    ads = {**CONF, "servers": [{**s, "ad": code if s["id"] == "aquaclara" else ""} for s in CONF["servers"]]}
     assert [s["id"] for s in sp.ranked(ads)] == before
     body, _ = sp.page(ads, WATER)
-    assert body.count('rel="sponsored noopener"') == 1
+    assert body.count(code) == 1 and sp.has_ads(ads)  # 広告コードは1文字も変えない
+    assert body.count("btn source") == len(CONF["servers"]) - 1
 
 
 def test_conditions_and_sources_are_always_shown():

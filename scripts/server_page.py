@@ -22,6 +22,10 @@ def cost(s: dict, sets: int = 1) -> tuple[int, float, float]:
     return yen, litres, yen / litres
 
 
+def has_ads(conf: dict) -> bool:
+    return any(s["ad"] for s in conf.get("servers", []))
+
+
 def ranked(conf: dict) -> list[dict]:
     return sorted(conf["servers"], key=lambda s: cost(s)[2])
 
@@ -68,13 +72,14 @@ def page(conf: dict, water: dict) -> tuple[str, str]:
                 ("最低利用期間", s["term"]), ("途中でやめる費用", s["cancel"]), ("初期費用", s["initial"]),
                 ("電気代（月）", s["power"]), ("休むとき", s["skip"]), ("送料", s["ship"])]
         table = "".join(f'<div><dt>{k}</dt><dd>{e(v)}</dd></div>' for k, v in rows)
-        # 広告リンクがあるときだけ rel=sponsored。ないときは出典としての普通のリンク
-        go = (f'<a class="btn" href="{e(s["link"])}" target="_blank" rel="sponsored noopener">{e(s["name"])}の公式サイトを見る</a>' if s["link"]
+        # 広告コードは A8.net の決まりで1文字も変えない。ないときは出典としての普通のリンク
+        go = (f'<div class="sv-ad"><span>広告</span>{s["ad"]}</div>' if s["ad"]
               else f'<a class="btn source" href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}の公式サイトを見る</a>')
         return (f'<li class="sv" id="{s["id"]}"><h3>{e(s["name"])}</h3><p class="meta">{e(s["plan"])}</p>'
                 f'<p class="slot"><span class="slot-label">1Lあたり</span><span class="slot-num">{per:,.0f}<small>円</small></span></p>'
                 f'<dl>{table}</dl>{go}</li>')
 
+    sources = "、".join(f'<a class="source" href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}</a>' for s in servers)
     body = f"""
 <section class="band"><nav class="crumb"><a href="../">トップ</a><a href="../water/">ミネラルウォーター</a><span>ウォーターサーバーと比べる</span></nav><h1>{e(TITLE)}</h1>
 <dl class="facts sv-facts"><div><dt>ペットボトルの中央値</dt><dd>{mid:,.0f}<small>円/L</small></dd></div><div><dt>サーバーの最安</dt><dd>{best:,.0f}<small>円/L</small></dd></div><div><dt>料金の確認日</dt><dd>{day.month}/{day.day}</dd></div></dl></section>
@@ -87,7 +92,8 @@ def page(conf: dict, water: dict) -> tuple[str, str]:
 <h2 class="list-head">サーバー{len(servers)}社の料金と条件<span>1Lあたりの安い順</span></h2>
 <ol class="sv-list">{"".join(card(s) for s in servers)}</ol>
 <details class="fold"><summary>この比較について</summary><p>ペットボトルは、Yahoo!ショッピングの送料無料の{n}商品の値段から毎日計算しています。サーバーの料金は、{day.year}年{day.month}月{day.day}日に各社の公式ページで確認した税込の金額です。期間限定のキャンペーンや、子育て家庭だけの割引は入れていません。</p>
-<p>電気代は各社が公表している金額で、計算の条件がそろっていないため、順位には使っていません。載せているのは4社で、すべてのサーバーではありません。順位は1Lあたりの値段だけで決めています。料金は変わることがあるので、申し込む前に公式サイトで確かめてください。</p></details>
+<p>電気代は各社が公表している金額で、計算の条件がそろっていないため、順位には使っていません。載せているのは4社で、すべてのサーバーではありません。順位は1Lあたりの値段だけで決めています。料金は変わることがあるので、申し込む前に公式サイトで確かめてください。</p>
+<p>料金の出典（各社の公式ページ）：{sources}</p></details>
 """
     desc = f"水1Lあたりの値段は、ペットボトルの中央値が{mid:,.0f}円、ウォーターサーバーは最安で{best:,.0f}円。4社の月額・最低利用期間・途中でやめる費用も公式の料金で比べました。"
     return body, desc

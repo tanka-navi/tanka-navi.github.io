@@ -438,3 +438,9 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
   .toc a:hover { background: var(--paper); }
   .toc h2 { margin: 10px 0 2px; padding: 0 8px; font-size: .75rem; }
 }
+/* 広告コードは変えられないので、外側の囲みから見た目だけ整える */
+.sv-ad { margin-top: auto; }
+.sv-ad > span { display: block; margin-bottom: 4px; font-size: .75rem; line-height: 1.4; color: var(--muted); }
+.sv-ad a { display: flex; align-items: center; justify-content: center; min-height: 46px; padding: 8px 12px; background: var(--action); color: #fff; font-size: .9375rem; font-weight: 700; line-height: 1.4; text-align: center; text-decoration: none; }
+.sv-ad a:hover { background: var(--action-press); }
+.sv-ad img { position: absolute; }

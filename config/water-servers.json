@@ -1,6 +1,6 @@
 {
   "draft": false,
-  "_note": "料金は各社の公式ページで確認した税込の金額だけを書く。確認できないものは null か「公式ページで確認」と書き、推測で埋めない。link は提携後に広告リンクを入れる場所（空なら公式ページへの普通のリンクだけを出す）。",
+  "_note": "料金は各社の公式ページで確認した税込の金額だけを書く。確認できないものは null か「公式ページで確認」と書き、推測で埋めない。ad は提携後に A8.net の広告コードを貼る場所。1文字も変えずに入れる（文言や大きさの変更は禁止）。空なら公式ページへの普通のリンクを出す。",
   "checked": "2026-12-29",
   "servers": [
     {
@@ -10,7 +10,7 @@
       "initial": "登録事務手数料 3,300円", "power": "約1,060円",
       "skip": "60日以上続けて休むと880円",
       "ship": "無料。北海道・青森・秋田・岩手・沖縄は追加送料あり",
-      "url": "https://premium-water.net/price/motto/", "link": "",
+      "url": "https://premium-water.net/price/motto/", "ad": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BJ29W+CGBG2I+2NB4+5ZEMQ\" rel=\"nofollow\">女性にも人気のプレミアムウォーター</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4BJ29W+CGBG2I+2NB4+5ZEMQ\" alt=\"\">",
       "sources": ["https://premium-water.net/price/", "https://premium-water.net/price/motto/", "https://faq.premium-water.net/answer/5f4491ce7e6abc0012792c2e"]
     },
     {
@@ -20,7 +20,7 @@
       "initial": "なし（設置を頼む場合は6,600円）", "power": "約1,200円（エコ運転で約800円）",
       "skip": "2回以上続けて休むと1回1,100円",
       "ship": "水は東北・関東・甲信越・北陸・東海が無料。ほかの地域は送料あり",
-      "url": "https://www.fujizakurameisui.jp/plan/3year/", "link": "",
+      "url": "https://www.fujizakurameisui.jp/plan/3year/", "ad": "",
       "sources": ["https://www.fujizakurameisui.jp/plan/", "https://www.fujizakurameisui.jp/plan/3year/", "https://www.fujizakurameisui.jp/terms-3year/", "https://www.fujizakurameisui.jp/faq/"]
     },
     {
@@ -30,7 +30,7 @@
       "initial": "なし（木目調の限定カラーは2,200円）", "power": "709円（エコモードを1日2回使った場合）",
       "skip": "2か月続けて休むと880円",
       "ship": "無料。北海道は水1本につき216円",
-      "url": "https://www.cosmowater.com/waterserver/smartplus/", "link": "",
+      "url": "https://www.cosmowater.com/waterserver/smartplus/", "ad": "",
       "sources": ["https://www.cosmowater.com/fee/price/", "https://www.cosmowater.com/fee/cancellation/", "https://www.cosmowater.com/waterserver/smartplus/"]
     },
     {
@@ -40,7 +40,7 @@
       "initial": "設置とメンテナンスは月額に込み", "power": "機種ごとの金額は見つかりませんでした。同社は一般的な目安を月1,000円程度と説明",
       "skip": "注文ノルマなし",
       "ship": "水の代金に込み。離島など一部地域は対象外",
-      "url": "https://www.aquaclara.co.jp/service_price/", "link": "",
+      "url": "https://www.aquaclara.co.jp/service_price/", "ad": "",
       "sources": ["https://www.aquaclara.co.jp/service_price/", "https://www.aquaclara.co.jp/wiki/04/"]
     }
   ]
