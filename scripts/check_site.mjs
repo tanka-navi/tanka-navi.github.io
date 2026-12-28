@@ -66,7 +66,7 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
       internal: [...document.querySelectorAll("a[href]")]
         .map((a) => a.getAttribute("href")).filter((h) => !/^(https?:|mailto:|#)/.test(h)),
       external: [...document.querySelectorAll("a[href^='http']")]
-        .filter((a) => !a.closest(".credit"))
+        .filter((a) => !a.closest(".credit") && !a.classList.contains("source")) // source は広告ではない公式ページへのリンク
         .map((a) => ({ href: a.href, rel: a.rel })),
     }));
     if (path === "/" || path === "/hayami/") { // 「その値段、安い？」が実際に答えを出すか

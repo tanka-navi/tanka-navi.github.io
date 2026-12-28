@@ -11,6 +11,8 @@ import statistics
 from collections import Counter
 from pathlib import Path
 
+import server_page
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "site"
 JST = dt.timezone(dt.timedelta(hours=9))
@@ -710,6 +712,17 @@ def main() -> None:
         write("/hayami/", layout(site, f"いくらなら安い？ 値段の早見表【毎日更新】｜{site['name']}", body, "/hayami/",
                                  f"{names}など{len(charts)}種類の「これ以下なら安い」の目安を、量ごとの早見表にしました。手元の値段が安いかどうかも計算できます。",
                                  [ld_breadcrumb([("トップ", "/"), ("値段の早見表", "/hayami/")], base)]), max(u for *_, u in charts))
+
+    # ウォーターサーバーとの比較。draft の間は公開せず、DRAFTS=1 のときだけ作る（見本の確認用）
+    servers = load(ROOT / "config/water-servers.json", {})
+    water = load(ROOT / "data/items/water.json", {})
+    if servers and water.get("all_unit_prices") and (not servers.get("draft") or os.environ.get("DRAFTS")):
+        body, desc = server_page.page(servers, water)
+        write(server_page.PATH, layout(site, f"{server_page.TITLE}｜{site['name']}", body, server_page.PATH, desc,
+              [ld_breadcrumb([("トップ", "/"), ("ミネラルウォーター", "/water/"), ("ウォーターサーバーと比べる", server_page.PATH)], base)],
+              "water", noindex=bool(servers.get("draft"))), water["updated"], in_sitemap=not servers.get("draft"))
+        if server_page.is_stale(servers, dt.datetime.now(JST).date()):
+            print(f"注意: ウォーターサーバーの料金は {servers['checked']} の確認です。公式ページで確かめ直してください")
 
     static_pages = {
         "about": (

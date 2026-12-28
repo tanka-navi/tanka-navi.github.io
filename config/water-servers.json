@@ -1,0 +1,47 @@
+{
+  "draft": true,
+  "_note": "料金は各社の公式ページで確認した税込の金額だけを書く。確認できないものは null か「公式ページで確認」と書き、推測で埋めない。link は提携後に広告リンクを入れる場所（空なら公式ページへの普通のリンクだけを出す）。",
+  "checked": "2026-12-29",
+  "servers": [
+    {
+      "id": "premium", "name": "プレミアムウォーター", "plan": "もっとPREMIUMプラン（amadanaスタンダードサーバー）",
+      "bottle_l": 12.5, "bottles": 2, "set_price": 4082, "rental": 0,
+      "term": "5年", "cancel": "あり。金額は申込日と機種で変わるため、公式ページで確認してください",
+      "initial": "登録事務手数料 3,300円", "power": "約1,060円",
+      "skip": "60日以上続けて休むと880円",
+      "ship": "無料。北海道・青森・秋田・岩手・沖縄は追加送料あり",
+      "url": "https://premium-water.net/price/motto/", "link": "",
+      "sources": ["https://premium-water.net/price/", "https://premium-water.net/price/motto/", "https://faq.premium-water.net/answer/5f4491ce7e6abc0012792c2e"]
+    },
+    {
+      "id": "fujizakura", "name": "ふじざくら命水", "plan": "3年割プラン（11.5L）",
+      "bottle_l": 11.5, "bottles": 2, "set_price": 3132, "rental": 880,
+      "term": "3年", "cancel": "1年未満 18,700円、2年未満 16,500円、3年未満 14,300円",
+      "initial": "なし（設置を頼む場合は6,600円）", "power": "約1,200円（エコ運転で約800円）",
+      "skip": "2回以上続けて休むと1回1,100円",
+      "ship": "水は東北・関東・甲信越・北陸・東海が無料。ほかの地域は送料あり",
+      "url": "https://www.fujizakurameisui.jp/plan/3year/", "link": "",
+      "sources": ["https://www.fujizakurameisui.jp/plan/", "https://www.fujizakurameisui.jp/plan/3year/", "https://www.fujizakurameisui.jp/terms-3year/", "https://www.fujizakurameisui.jp/faq/"]
+    },
+    {
+      "id": "cosmo", "name": "コスモウォーター", "plan": "smartプラス",
+      "bottle_l": 12, "bottles": 2, "set_price": 4320, "rental": 0,
+      "term": "2年", "cancel": "2年未満 33,000円（サーバー引取手数料）",
+      "initial": "なし（木目調の限定カラーは2,200円）", "power": "709円（エコモードを1日2回使った場合）",
+      "skip": "2か月続けて休むと880円",
+      "ship": "無料。北海道は水1本につき216円",
+      "url": "https://www.cosmowater.com/waterserver/smartplus/", "link": "",
+      "sources": ["https://www.cosmowater.com/fee/price/", "https://www.cosmowater.com/fee/cancellation/", "https://www.cosmowater.com/waterserver/smartplus/"]
+    },
+    {
+      "id": "aquaclara", "name": "アクアクララ", "plan": "2年割プラン（アクアスリム・12L）",
+      "bottle_l": 12, "bottles": 2, "set_price": 3240, "rental": 1100,
+      "term": "2年（自動更新）", "cancel": "2年未満 12,980円",
+      "initial": "設置とメンテナンスは月額に込み", "power": "機種ごとの金額は見つかりませんでした。同社は一般的な目安を月1,000円程度と説明",
+      "skip": "注文ノルマなし",
+      "ship": "水の代金に込み。離島など一部地域は対象外",
+      "url": "https://www.aquaclara.co.jp/service_price/", "link": "",
+      "sources": ["https://www.aquaclara.co.jp/service_price/", "https://www.aquaclara.co.jp/wiki/04/"]
+    }
+  ]
+}
