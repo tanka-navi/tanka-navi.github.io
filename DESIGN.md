@@ -135,3 +135,12 @@ components:
 - Do：押下時 scale(.97)、prefers-reduced-motion を尊重。
 - Don't：根拠のない数字や「おすすめNo.1」などの表現を足さない。
 - Don't：外部CDN・重いWebフォント・ダークモード切替を足さない。
+
+## SNS・アイコン（D70）
+
+- 動画（`scripts/reel/template.html`）、投稿画像（`scripts/ig_build.py`）、アイコンとリンク用の画像（`scripts/brand.mjs`）も、サイトと同じ色と書体を使う。
+- 冒頭と案内の画面は黄色の面、途中の画面は明るい地、名札と帯は深緑。赤は「安い」の数字と札だけ（いいねのハートと順位の印は除く）。
+- 大きい見出しは Dela Gothic One、数字は Barlow Condensed。字幕・注記・店名は Noto Sans。
+- 投稿画像の2枚目はサイトと同じバーコード（1本が1商品）。アイコンの線は飾りで、値段を表さない。
+- SNS用の書体は `scripts/reel/dela-gothic-one-sns.woff2`。文言を変えたら `scripts/font_subset.py` で作り直す（足りないとテストが止める）。
+- 動画の型を直したら `node scripts/reel/render.mjs --check --shots <reel.json …>` で全部の型をまとめて確かめる。

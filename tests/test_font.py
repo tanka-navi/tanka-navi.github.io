@@ -3,12 +3,17 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from build import price_code  # noqa: E402
-from font_subset import CHARS, config_chars  # noqa: E402
+from font_subset import CHARS, SNS, SNS_CHARS, config_chars, sns_chars  # noqa: E402
 
 
 def test_heading_font_has_every_character():
     missing = config_chars() - set(CHARS.read_text(encoding="utf-8"))
     assert not missing, f"見出しの書体にない文字: {''.join(sorted(missing))}。scripts/font_subset.py を動かしてください"
+
+
+def test_sns_font_has_every_character():
+    missing = (config_chars() | sns_chars()) - set(SNS_CHARS.read_text(encoding="utf-8"))
+    assert SNS.exists() and not missing, f"SNS用の書体にない文字: {''.join(sorted(missing))}。scripts/font_subset.py を動かしてください"
 
 
 def test_price_code_draws_and_skips():

@@ -1,7 +1,9 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
 @font-face{font-family:Num;font-weight:800;src:url("../../static/fonts/barlow-condensed-800-latin.woff2")}
+@font-face{font-family:Dela;src:url("dela-gothic-one-sns.woff2")}
 *{box-sizing:border-box;margin:0}
-:root{--y:#ffd23f;--y2:#ffc61a;--red:#d3311c;--ink:#17201c;--cream:#fff6d6;--muted:#5c5646;--burst:#ffe48a}
+/* 色と書体はサイトと同じ（DESIGN.md）。黄色の面に、深緑の札 */
+:root{--y:#ffd91c;--red:#d9291c;--ink:#17201c;--shell:#0b4433;--cream:#f2f5ef;--muted:#545e59;--burst:#ffd91c}
 body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:var(--ink);font-family:"Noto Sans CJK JP","Noto Sans JP",sans-serif;font-weight:700;position:relative}
 /* Instagramの操作ボタンが重なる上220px・下400px・右110pxには大事なものを置かない */
 .n{font-family:Num;font-weight:800;line-height:.9;font-variant-numeric:tabular-nums}
@@ -14,7 +16,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:va
 .foot{position:absolute;left:90px;right:90px;top:1462px;font-size:27px;line-height:1.5;color:var(--muted);font-weight:400;text-align:center}
 .slot{background:#fff;display:inline-flex;align-items:baseline;justify-content:center;gap:12px;overflow:hidden}
 #hook{top:0;height:1920px;background:var(--burst);padding:430px 90px 0}
-#hook .chip{display:inline-block;background:var(--ink);color:#fff;font-size:110px;line-height:1.35;padding:0 44px 10px}
+#hook .chip{display:inline-block;background:var(--shell);color:#fff;font-size:110px;line-height:1.35;padding:0 44px 10px}
 #hook .hp{font-size:76px;line-height:1.2;margin-top:44px}#hook .slot i{font-style:normal;font-size:52px;line-height:1.3;margin-right:20px}
 #hook .big{display:flex;align-items:baseline;margin-top:22px;white-space:nowrap}
 #hook .big .n{font-size:300px;color:var(--red);letter-spacing:-6px}#hook .big b{font-size:104px;margin-left:20px}
@@ -28,69 +30,79 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:va
 .row{background:#fff;border:5px solid var(--ink);display:grid;grid-template-columns:180px minmax(0,1fr) 370px;align-items:center;height:184px;margin-bottom:22px}
 .row .r{justify-self:center;width:130px;display:block}.row .r svg{display:block;width:100%}
 .row .m{font-size:42px;line-height:1.35;white-space:nowrap}.row .m small{display:block;font-size:27px;font-weight:400;color:var(--muted);overflow:hidden;text-overflow:ellipsis;max-width:320px}
-.row .slot{height:100%;border-left:5px solid var(--ink);font-size:52px;align-items:center}.row .slot .n{font-size:140px}
+.row .m:has(br){line-height:1.25}.row .sz{display:inline-block}.row .slot{height:100%;border-left:5px solid var(--ink);font-size:52px;align-items:center}.row .slot .n{font-size:140px}
 .row.first{height:336px;border-width:10px;border-color:var(--red);background:var(--y);grid-template-columns:200px minmax(0,1fr) 390px;margin-left:-24px;margin-right:-24px;width:948px}
 .row.first .r{width:168px}.row.first .m{font-size:43px}.row.first .slot{background:var(--red);color:#fff;border:0;font-size:58px}.row.first .slot .n{font-size:182px}
 .long .row .slot .n{font-size:108px}.long .row.first .slot .n{font-size:134px}
 #bar{padding:70px 90px}
 .b{margin-bottom:46px}.b p{font-size:46px;margin-bottom:14px}.b .t{height:170px;display:flex;align-items:center;position:relative}
-.b .f{height:100%;transform-origin:left;background:#c9c2a6}.b.lo .f{background:var(--red)}
+.b .f{height:100%;transform-origin:left;background:#b9c4bc}.b.lo .f{background:var(--red)}
 .b .v{font-size:46px;white-space:nowrap;position:absolute}.b .v .n{font-size:136px}
-.off{display:inline-block;background:var(--ink);color:var(--y);font-size:90px;padding:16px 48px}.off .n{font-size:200px;margin-right:8px}
+.off{display:inline-block;background:var(--shell);color:var(--y);font-size:90px;padding:16px 48px}.off .n{font-size:200px;margin-right:8px}
 #fw{top:0;height:1920px;background:var(--burst);padding:340px 90px 0;text-align:center}
-#fw p{font-size:72px;line-height:1.4}#fw h1{display:inline-block;background:var(--ink);color:var(--y);font-size:134px;line-height:1.3;padding:0 40px 14px;margin:14px 0 10px;white-space:nowrap}
+#fw p{font-size:72px;line-height:1.4}#fw h1{display:inline-block;background:var(--shell);color:var(--y);font-size:134px;line-height:1.3;padding:0 40px 14px;margin:14px 0 10px;white-space:nowrap}
 #fw .ask{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}#fw .ask div{background:#fff;border:8px solid var(--ink);padding:28px 0 22px;font-size:76px;line-height:1.3}
-#fw .ask svg{display:block;height:120px;margin:0 auto 10px}#fw .end{font-size:92px;line-height:1.25;margin-top:14px}#fw #nx{display:inline-block;background:var(--ink);color:#fff;font-size:56px;padding:4px 36px 10px;margin-top:14px;white-space:nowrap}#fw #nx:empty{display:none}
+#fw .ask svg{display:block;height:120px;margin:0 auto 10px}#fw .end{font-size:92px;line-height:1.25;margin-top:14px}#fw #nx{display:inline-block;background:var(--shell);color:#fff;font-size:56px;padding:4px 36px 10px;margin-top:14px;white-space:nowrap}#fw #nx:empty{display:none}
 #fw small{display:block;margin-top:26px;font-size:30px;line-height:1.55;font-weight:400}
 /* どっちが安い？ */
 .quiz #rank,.quiz #count,.quiz #bar,.quiz #hook{display:none}
 #vh{top:0;height:1920px;background:var(--burst);padding:420px 90px 0}
-#vh .chip{display:inline-block;background:var(--ink);color:#fff;font-size:100px;line-height:1.35;padding:0 40px 10px;white-space:nowrap}
+#vh .chip{display:inline-block;background:var(--shell);color:#fff;font-size:100px;line-height:1.35;padding:0 40px 10px;white-space:nowrap}
 #vh h1{font-size:108px;line-height:1.28;margin-top:44px;white-space:nowrap}#vh h1 em{font-style:normal;color:var(--red)}
 .tags{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:64px}
 .tag{background:#fff;border:8px solid var(--ink);padding:20px 10px 26px;text-align:center;font-size:44px}.tag b{display:block;font-size:84px;line-height:1.2}.tag u{display:block;text-decoration:none;font-size:72px;line-height:1.3}.tag .n{font-size:150px}.tag span,.tag i{white-space:nowrap}.tag{white-space:nowrap}.tags.long .n{font-size:122px}.lt .tag u{font-size:52px;line-height:1.7}.lt .opt div{font-size:54px}#sh table.lt td:first-child{font-size:38px;width:290px}#sh table.lt td .n{font-size:100px}#sh table.lt td:last-child .n{font-size:68px}#sh table.lt td{font-size:34px}
 #vq{padding:40px 66px 0}#vq h2{font-size:58px;text-align:center;margin-bottom:28px}
 .opt{height:350px;background:#fff;border:8px solid var(--ink);display:grid;grid-template-columns:190px minmax(0,1fr);align-items:center;margin-bottom:26px}
-.opt>b{height:100%;display:flex;align-items:center;justify-content:center;background:var(--ink);color:var(--y);font-size:130px}
+.opt>b{height:100%;display:flex;align-items:center;justify-content:center;background:var(--shell);color:var(--y);font-size:130px}
 .opt div{padding:0 36px;font-size:64px;line-height:1.25;white-space:nowrap}.opt .n{font-size:190px}.opt small{display:block;font-size:28px;font-weight:400;color:var(--muted);overflow:hidden;text-overflow:ellipsis;margin-top:10px}
-#timer{height:18px;background:#e6dbb4}#timer i{display:block;height:100%;background:var(--red);transform-origin:left}
+#timer{height:18px;background:#d5dbd6}#timer i{display:block;height:100%;background:var(--red);transform-origin:left}
 #va{padding:30px 90px 0}#va h2{text-align:center;font-size:96px;line-height:1.2;margin-bottom:34px}#va h2 span{display:inline-block;background:var(--red);color:#fff;padding:0 44px 8px;font-size:120px}
 #va .b{margin-bottom:34px}#va .b p{font-size:44px}#va .ok .f{background:var(--red)}
-#vt{padding:110px 90px 0;text-align:center}#vt .fx{background:var(--ink);color:var(--y);font-size:130px;line-height:1.2;padding:34px 0 46px;white-space:nowrap}
+#vt{padding:110px 90px 0;text-align:center}#vt .fx{background:var(--shell);color:var(--y);font-size:130px;line-height:1.2;padding:34px 0 46px;white-space:nowrap}
 #vt .ex{margin-top:70px;font-size:60px;line-height:1.5}#vt .ex .n{font-size:230px;color:var(--red)}
 /* 早見表：最初のコマから全部読める1画面 */
 .chart .scene,.chart #sub,.chart #foot{display:none}#sh{display:none;top:0;height:1920px;background:var(--cream);padding:330px 110px 0 70px;opacity:1}
 .chart .head{padding-left:70px;padding-right:80px}
 .chart #sh{display:block}
 #ch{display:none}.chart #ch{display:block;top:0;height:1920px;background:var(--burst);padding:430px 90px 0}
-#ch .chip{display:inline-block;background:var(--ink);color:#fff;font-size:100px;line-height:1.35;padding:0 40px 10px;white-space:nowrap}#ch p{font-size:120px;line-height:1.2;margin-top:60px}
+#ch .chip{display:inline-block;background:var(--shell);color:#fff;font-size:100px;line-height:1.35;padding:0 40px 10px;white-space:nowrap}#ch p{font-size:120px;line-height:1.2;margin-top:60px}
 #ch .pr2{font-size:110px;white-space:nowrap}#ch .pr2 .n{font-size:350px;color:var(--red);letter-spacing:-6px}#ch .q{font-size:140px;line-height:1.2;margin-top:44px;white-space:nowrap}
-#sh .chip{display:inline-block;background:var(--ink);color:#fff;font-size:76px;line-height:1.35;padding:0 34px 8px}
+#sh .chip{display:inline-block;background:var(--shell);color:#fff;font-size:76px;line-height:1.35;padding:0 34px 8px}
 #sh h1{font-size:112px;line-height:1.25;margin:18px 0 34px;white-space:nowrap}
 #sh table{width:100%;border-collapse:collapse;background:#fff;border:6px solid var(--ink)}
 #sh th{font-size:42px;line-height:1.3;padding:14px 10px;background:var(--y);border-bottom:6px solid var(--ink)}
-#sh td{height:190px;text-align:center;border-top:3px solid #d9d2b8;white-space:nowrap;font-size:42px}
+#sh td{height:190px;text-align:center;border-top:3px solid #d5dbd6;white-space:nowrap;font-size:42px}
 #sh td:first-child{font-size:68px;width:230px}#sh td .n{font-size:128px;color:var(--red)}#sh td:last-child{color:var(--muted)}#sh td:last-child .n{font-size:84px;color:inherit}
 #sh .long .n{font-size:108px!important}#sh .long td:last-child .n{font-size:72px!important}
 #sh p{font-size:32px;line-height:1.55;margin-top:24px;font-weight:400}
-#sv{margin-top:26px;background:var(--ink);color:#fff;font-size:54px;line-height:1.3;padding:18px 0 22px;text-align:center}
+#sv{margin-top:26px;background:var(--shell);color:#fff;font-size:54px;line-height:1.3;padding:18px 0 22px;text-align:center}
 #sv i{display:block;font-style:normal;font-size:44px;margin-top:6px}
 /* サイトへの案内 */
 #st,.chart #st{display:block;top:0;height:1920px;background:var(--burst);padding:390px 90px 0;text-align:center}
-#st .chip{display:inline-block;background:var(--ink);color:#fff;font-size:76px;line-height:1.35;padding:0 34px 8px;white-space:nowrap}
+#st .chip{display:inline-block;background:var(--shell);color:#fff;font-size:76px;line-height:1.35;padding:0 34px 8px;white-space:nowrap}
 #st p{font-size:92px;line-height:1.3;margin-top:34px}#st .card{background:#fff;border:10px solid var(--ink);margin-top:34px;padding:34px 0 40px}
 #st .card b{display:block;font-size:170px;line-height:1.2;color:var(--red)}#st .card span{font-size:50px;white-space:nowrap}
-#st .go{background:var(--ink);color:var(--y);font-size:78px;line-height:1.3;padding:24px 0 32px;margin-top:40px}
+#st .go{background:var(--shell);color:var(--y);font-size:78px;line-height:1.3;padding:24px 0 32px;margin-top:40px}
 #st small{display:block;margin-top:30px;font-size:30px;line-height:1.55;font-weight:400}
 .askb #hook .q{font-size:104px}.askb #hook .slot{height:200px;margin-top:38px;font-size:76px}.askb #hook .slot .n{font-size:180px}.askb #hook .hp{font-size:68px}
 #sh small{display:block;margin-top:22px;font-size:27px;line-height:1.5;font-weight:400;color:var(--muted)}
+/* 見出しの書体。幅の広い文字なので、大きさはここでまとめて決める */
+.head span:first-child,#ser,.chip,#rank h2,#hook .hp,#hook .q,#fw h1,#fw .end,#fw p:not(#nx),#vh h1,#vq h2,#va h2,.tag b,.opt>b,#sh h1,#sv,#sh th,#ch p,#ch .q,#st p,#st .card b,#st .go,.off,#vt .fx,#count p{font-family:Dela,"Noto Sans CJK JP",sans-serif;font-weight:400;letter-spacing:-.03em}
+.chip,#fw h1{padding-top:8px!important;padding-bottom:12px!important}
+#hook .big .n,#ch .pr2 .n{color:var(--ink)}
+.row.first{border-color:var(--ink)}
+.head span:first-child,#ser,#rank h2,#sh th,#sv,.chip,#hook .hp,#fw p,.off{letter-spacing:.01em}
+/* 赤は「安い」の数字だけに使う */
+#count .n,#st .card b,#vh h1 em{color:var(--ink)}#sea{background:var(--shell)}#ser{border-color:var(--ink)}#timer i{background:var(--shell)}
+/* 値札の「安い」の札と同じ傾き */
+#fw h1{transform:rotate(-2deg)}
 </style></head><body>
 <div class="scene" id="count"><p>送料無料の</p><div class="n" id="cn"></div><p id="cp"></p></div>
 <div class="scene" id="rank"><h2 id="rh"></h2><div id="rows"></div></div>
 <div class="scene" id="bar"><div class="b"><p>中央値</p><div class="t"><div class="f" id="fm"></div><div class="v" id="vm"></div></div></div>
 <div class="b lo"><p>いちばん安い値段</p><div class="t"><div class="f" id="fl"></div><div class="v" id="vl"></div></div></div><div style="text-align:center"><div class="off" id="off"></div></div></div>
 <div class="scene" id="hook"><div class="chip" id="ht"></div><p class="hp" id="hp"></p><div class="big"><span class="n" id="hu"></span><b id="hb">円で</b></div><div class="q" id="hask">買ってない？</div><div class="slot"><i>いちばん<br>安いのは</i><span class="n" id="hq">?</span>円</div></div>
-<div class="scene" id="fw"><p>これからも</p><h1>最安値を追求</h1><p>していきます</p><div class="ask"><div><svg viewBox="-4 -4 108 100"><path d="M50 88 C18 62 5 46 5 27 A23 23 0 0 1 50 18 A23 23 0 0 1 95 27 C95 46 82 62 50 88 Z" fill="#d3311c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>いいね</div><div><svg viewBox="-4 -4 108 100"><path d="M39 6 H61 V35 H90 V57 H61 V86 H39 V57 H10 V35 H39 Z" fill="#ffd23f" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>フォロー</div></div><p class="end">してね！</p><p id="nx"></p><small id="fs"></small></div>
+<div class="scene" id="fw"><p>これからも</p><h1>最安値を追求</h1><p>していきます</p><div class="ask"><div><svg viewBox="-4 -4 108 100"><path d="M50 88 C18 62 5 46 5 27 A23 23 0 0 1 50 18 A23 23 0 0 1 95 27 C95 46 82 62 50 88 Z" fill="#d9291c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>いいね</div><div><svg viewBox="-4 -4 108 100"><path d="M39 6 H61 V35 H90 V57 H61 V86 H39 V57 H10 V35 H39 Z" fill="#ffd91c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>フォロー</div></div><p class="end">してね！</p><p id="nx"></p><small id="fs"></small></div>
 <div class="scene" id="vq"><h2 id="vqh"></h2><div class="opt" id="oA"></div><div class="opt" id="oB"></div><div id="timer"><i id="ti"></i></div></div>
 <div class="scene" id="va"><h2>正解は <span id="vw"></span></h2><div id="vb"></div></div>
 <div class="scene" id="vt"><div class="fx" id="vf">値段 ÷ 容量</div><div class="ex" id="ve"></div></div>
@@ -106,15 +118,16 @@ const $=i=>document.getElementById(i),c01=x=>Math.max(0,Math.min(1,x)),out=x=>1-
 const yen=n=>n.toLocaleString('ja-JP');let R,S={};
 // 順位の印（自作のSVG）。1位は王冠、2位・3位は銀と銅のメダル
 function medal(k){const num=(y,z,c)=>`<text x="50" y="${y}" text-anchor="middle" font-family="Num" font-weight="800" font-size="${z}" fill="${c}">${k}</text>`,ln='stroke="#17201c" stroke-width="4" stroke-linejoin="round"';
- if(k==1)return `<svg viewBox="0 0 100 100"><path d="M8 30 L29 50 L50 12 L71 50 L92 30 L84 90 L16 90 Z" fill="#f2a900" ${ln}/><circle cx="8" cy="28" r="6" fill="#d3311c" ${ln}/><circle cx="50" cy="11" r="7" fill="#d3311c" ${ln}/><circle cx="92" cy="28" r="6" fill="#d3311c" ${ln}/>${num(85,46,'#17201c')}</svg>`;
+ if(k==1)return `<svg viewBox="0 0 100 100"><path d="M8 30 L29 50 L50 12 L71 50 L92 30 L84 90 L16 90 Z" fill="#f2a900" ${ln}/><circle cx="8" cy="28" r="6" fill="#d9291c" ${ln}/><circle cx="50" cy="11" r="7" fill="#d9291c" ${ln}/><circle cx="92" cy="28" r="6" fill="#d9291c" ${ln}/>${num(85,46,'#17201c')}</svg>`;
  const [f,g]=k==2?['#cfd6da','#f1f4f5']:['#c9854a','#e9b98d'];
- return `<svg viewBox="0 0 100 112"><path d="M22 2 L44 2 L58 44 L36 50 Z" fill="#d3311c" ${ln}/><path d="M78 2 L56 2 L42 44 L64 50 Z" fill="#a8220f" ${ln}/><circle cx="50" cy="72" r="37" fill="${f}" ${ln}/><circle cx="50" cy="72" r="28" fill="${g}"/>${num(88,48,'#17201c')}</svg>`}
+ return `<svg viewBox="0 0 100 112"><path d="M22 2 L44 2 L58 44 L36 50 Z" fill="#d9291c" ${ln}/><path d="M78 2 L56 2 L42 44 L64 50 Z" fill="#a8220f" ${ln}/><circle cx="50" cy="72" r="37" fill="${f}" ${ln}/><circle cx="50" cy="72" r="28" fill="${g}"/>${num(88,48,'#17201c')}</svg>`}
 function init(r){R=r;document.body.className=r.category+(Math.max(...r.top.map(x=>x.price))>999?' long':'');r.lines.forEach(l=>S[l.scene]=l);
  const nm=r.name.replace('豆・粉','');
  $('ht').textContent=nm;if(nm.length>7)$('ht').style.fontSize=nm.length>11?'60px':nm.length>9?'70px':'88px';$('hu').textContent=yen(r.median);$('hp').textContent=r.per;
- $('cp').textContent=`商品を${r.per}で比較`;$('rh').textContent=`${nm}・${r.per}の安い順`;if(nm.length>7)$('rh').style.fontSize=nm.length>11?'38px':'43px';
+ $('cp').textContent=`商品を${r.per}で比較`;$('rh').textContent=`${nm}・${r.per}の安い順`;if(nm.length>7)$('rh').style.fontSize=nm.length>11?'36px':'43px';
  r.top.forEach((x,i)=>{const d=document.createElement('div');d.className='row'+(i?'':' first');d.id='row'+(i+1);
-  d.innerHTML=`<span class="r">${medal(i+1)}</span><span class="m">${x.total}で${yen(x.pay)}円<small></small></span><span class="slot"><span class="n" id="p${i+1}"></span>円</span>`;d.querySelector('small').textContent=x.shop;$('rows').append(d)});
+  d.innerHTML=`<span class="r">${medal(i+1)}</span><span class="m"><span class="sz">${x.total}で${x.total.length>7?'<br>':''}${yen(x.pay)}円</span><small></small></span><span class="slot"><span class="n" id="p${i+1}"></span>円</span>`;d.querySelector('small').textContent=x.shop;$('rows').append(d);
+  const z=d.querySelector('.sz'),m=z.parentNode;for(let s=43;s>26&&z.offsetWidth>m.clientWidth-14;)m.style.fontSize=--s+'px'}); // 長い量は、枠に収まるまで小さくする
  const w=900;$('fm').style.width=w+'px';$('fl').style.width=w*r.top[0].price/r.median+'px';
  $('off').innerHTML=`<span class="n">${r.off}</span>%安い`;
  $('sea').textContent=r.season||'';$('ser').textContent=r.series||'';$('nx').textContent=r.next?`次回は「${r.next}」`:'';if((r.next||'').length>10)$('nx').style.fontSize='44px';$('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品で計算<br>音声：${r.credit}`;
@@ -151,8 +164,8 @@ function render(t){
  if(R.format=='chart'){ // 話している段だけ軽く色を付ける。表はずっと動かさない（読む時間を取るため）
   const c=t<S.sheet.start-.12?1:0;$('ch').style.opacity=c;$('cv').style.transform='';
   const s=S.sheet,p=(t-s.start)/(s.voice_end-s.start),on=p<.32||p>1?-1:p<.6||R.short?0:1;
-  [...$('sb').children].forEach((el,i)=>el.style.background=i==on?'#ffe48a':'#fff');
-  const b=S.save?c01((t-S.save.start)/.35):0;const f=t>=S.cta.start-.12;$('sv').innerHTML=f?'いいねとフォローしてね！'+(R.next?`<i id="nx2">次回は「${R.next}」</i>`:''):'保存して、買う前に見る';$('sv').style.background=f?'var(--red)':'';
+  [...$('sb').children].forEach((el,i)=>el.style.background=i==on?'#fff0a3':'#fff');
+  const b=S.save?c01((t-S.save.start)/.35):0;const f=t>=S.cta.start-.12;$('sv').innerHTML=f?'いいねとフォローしてね！'+(R.next?`<i id="nx2">次回は「${R.next}」</i>`:''):'保存して、買う前に見る';$('sv').style.background=f?'var(--ink)':'';
   $('sv').style.transform=`scale(${1+.05*Math.sin(Math.PI*(f?c01((t-S.cta.start)/.35):b))})`;return}
  const at=k=>t-S[k].start+.12, g=(a,b)=>t>=S[a].start-.12&&(!b||t<S[b].start-.12)?1:0;
  show('hook',t<S.count.start-.12?1:0);show('count',g('count','r3'));show('rank',g('r3','bar'));show('bar',g('bar','site'));show('fw',g('cta'));
