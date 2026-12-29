@@ -561,4 +561,4 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
   .item:first-child .slot-num { font-size: 3.5rem; }
 }
 @media (min-width: 1300px) { .item:first-child .slot-num { font-size: 5.4rem; } }
-@media (max-width: 379px) { .code b { font-size: 1rem; } .code figcaption { font-size: .6875rem; } }
+@media (max-width: 429px) { .code b { font-size: 1rem; } .code figcaption { font-size: .6875rem; } }
