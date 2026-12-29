@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T05:57:23.669675+09:00",
+ "updated": "2026-12-30T05:58:32.651016+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 140,
+ "pool_size": 143,
  "items": [
   {
    "code": "kilat_s06733",
@@ -194,8 +194,8 @@
    "unit_price": 1417.8,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnatuland%2F003ol-ol-0175-06.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/natuland_003ol-ol-0175-06",
-   "review_avg": 4.61,
-   "review_count": 18,
+   "review_avg": 4.63,
+   "review_count": 19,
    "point_rate": 1
   },
   {
@@ -452,6 +452,7 @@
   2120.4,
   2195.0,
   2244.8,
+  2276.7,
   2280.0,
   2290.0,
   2320.2,
@@ -460,6 +461,7 @@
   2399.5,
   2580.0,
   2616.0,
+  2622.8,
   2672.0,
   2816.0,
   2835.0,
@@ -483,9 +485,9 @@
   3680.0,
   3774.5,
   3780.0,
+  3780.0,
   3840.0,
   3847.5,
-  3888.0,
   3916.0,
   3933.3,
   3940.0,
@@ -508,6 +510,7 @@
   4968.0,
   5186.7,
   5240.0,
+  5533.3,
   5900.0,
   6106.7,
   6480.0,
@@ -524,7 +527,6 @@
   7797.3,
   7961.3,
   7992.0,
-  8640.0,
   8647.5,
   8923.3,
   9720.0,
@@ -532,6 +534,7 @@
   9960.0,
   10080.0,
   10584.0,
+  10660.0,
   10920.0,
   12118.7,
   17712.0
@@ -677,8 +680,8 @@
     "unit_price": 1417.8,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnatuland%2F003ol-ol-0175-06.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/natuland_003ol-ol-0175-06",
-    "review_avg": 4.61,
-    "review_count": 18,
+    "review_avg": 4.63,
+    "review_count": 19,
     "point_rate": 1
    },
    {
@@ -1113,6 +1116,19 @@
     "point_rate": 1
    },
    {
+    "code": "shop-ypp_3799-006144",
+    "name": "ヴィラブランカ オーガニック エクストラバージンオリーブオイル コールドプレス製法 有機JAS認証 1.0リットル ｘ1本 【賞味期限27年3月】",
+    "shop": "SHOP YPP ヤフー店",
+    "price": 3780,
+    "total": 1000.0,
+    "unit_price": 3780.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-006144.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/shop-ypp_3799-006144",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "rd-lohaco_aa90609",
     "name": "オリーブオイル エキストラバージン ヴィラブランカ 有機JAS 1L（1000ml）3本 大容量 nakato",
     "shop": "LOHACO by アスクル",
@@ -1305,19 +1321,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/heartlandfukuoka_torelli-005",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "ryukyufront_8009004906723-3",
-    "name": "アルチェネロ 有機 エキストラヴァージン オリーブオイル ドルチェ 250ml ×3本セット 送料無料 オーガニック （※賞味27年11月〜）",
-    "shop": "琉球フロントWORLD SHOP ヤフー店",
-    "price": 4580,
-    "total": 750.0,
-    "unit_price": 6106.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fryukyufront%2F8009004906723-3.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/ryukyufront_8009004906723-3",
-    "review_avg": 4.73,
-    "review_count": 60,
     "point_rate": 1
    }
   ],
@@ -1513,8 +1516,8 @@
     "unit_price": 1417.8,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnatuland%2F003ol-ol-0175-06.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/natuland_003ol-ol-0175-06",
-    "review_avg": 4.61,
-    "review_count": 18,
+    "review_avg": 4.63,
+    "review_count": 19,
     "point_rate": 1
    },
    {
@@ -1962,6 +1965,19 @@
     "point_rate": 1
    },
    {
+    "code": "kitchen-garden_899774",
+    "name": "お買い得な２本セットフレスコバルディ・ラウデミオエキストラヴァージンオリーブオイル ５００ｍｌ Pick Up 輸入食品",
+    "shop": "Kitchen Garden Yahoo店",
+    "price": 10660,
+    "total": 1000.0,
+    "unit_price": 10660.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkitchen-garden%2F899774.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kitchen-garden_899774",
+    "review_avg": 5.0,
+    "review_count": 27,
+    "point_rate": 1
+   },
+   {
     "code": "tsutsu-uraura_sol1000-6s",
     "name": "オリーブオイル エキストラバージンオリーブオイル 1l ソル デル リマリ エクストラヴァージン 1000ml×6本 オリーボス・オリンポ S.A.",
     "shop": "にっぽん津々浦々",
@@ -2053,6 +2069,19 @@
     "point_rate": 1
    },
    {
+    "code": "natuland_003ol-ol-0175-06",
+    "name": "【新商品】オリーブオイル エキストラバージン オリエティ 750ml ／ 687g 6本 セット olive oil エキストラバージンオリーブオイル",
+    "shop": "自然の恵み ナチュランド",
+    "price": 6380,
+    "total": 4500.0,
+    "unit_price": 1417.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnatuland%2F003ol-ol-0175-06.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/natuland_003ol-ol-0175-06",
+    "review_avg": 4.63,
+    "review_count": 19,
+    "point_rate": 1
+   },
+   {
     "code": "kitchen-garden_10015141",
     "name": "ガルシア エキストラヴァージンオリーブオイル １０００ｍｌ ２本セット ＰＥＴ １リットル １Ｌ 輸入食品",
     "shop": "Kitchen Garden Yahoo店",
@@ -2076,32 +2105,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kilat_s06490",
     "review_avg": 4.83,
     "review_count": 18,
-    "point_rate": 1
-   },
-   {
-    "code": "natuland_003ol-ol-0175-06",
-    "name": "【新商品】オリーブオイル エキストラバージン オリエティ 750ml ／ 687g 6本 セット olive oil エキストラバージンオリーブオイル",
-    "shop": "自然の恵み ナチュランド",
-    "price": 6380,
-    "total": 4500.0,
-    "unit_price": 1417.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnatuland%2F003ol-ol-0175-06.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/natuland_003ol-ol-0175-06",
-    "review_avg": 4.61,
-    "review_count": 18,
-    "point_rate": 1
-   },
-   {
-    "code": "tucano_4537048408711-2",
-    "name": "オリーブオイル 1000ml(914g)×2本セット ACEITE DE ORUJO DE OLIVA 1L×2 食用オリーブ油 Green 揚げ物・炒め物にオススメ 送料無料(遠方除く)",
-    "shop": "TUCANOヤフーショッピング店",
-    "price": 2750,
-    "total": 2000.0,
-    "unit_price": 1375.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftucano%2F4537048408711-2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tucano_4537048408711-2",
-    "review_avg": 4.69,
-    "review_count": 16,
     "point_rate": 1
    }
   ],

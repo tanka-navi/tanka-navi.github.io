@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T05:57:23.669675+09:00",
+ "updated": "2026-12-30T05:58:32.651016+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 158,
+ "pool_size": 159,
  "items": [
   {
    "code": "kilat_sk8420",
@@ -181,8 +181,8 @@
    "unit_price": 571.5,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-use%2F20251223182244-00004.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00004",
-   "review_avg": 4.72,
-   "review_count": 40,
+   "review_avg": 4.73,
+   "review_count": 41,
    "point_rate": 1
   },
   {
@@ -222,6 +222,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/shopearisu_es4221c5b90a",
    "review_avg": 5.0,
    "review_count": 3,
+   "point_rate": 1
+  },
+  {
+   "code": "gyy-shop_82851-attack-antibacterial-ex-2000gx4p",
+   "name": "アタック抗菌EX 洗濯洗剤 詰替え 2,000g x 4個入り",
+   "shop": "GYY",
+   "price": 4680,
+   "total": 8000.0,
+   "unit_price": 585.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgyy-shop%2F82851-attack-antibacterial-ex-2000gx4p.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gyy-shop_82851-attack-antibacterial-ex-2000gx4p",
+   "review_avg": 0.0,
+   "review_count": 2,
    "point_rate": 1
   },
   {
@@ -379,19 +392,6 @@
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
-  },
-  {
-   "code": "wakeari_case4901301452443",
-   "name": "（1ケース販売）「ニュービーズ 大 ８００ｇ 花王 洗濯洗剤 粉洗剤 粉末」 8個の詰合せ",
-   "shop": "春かぜ千里 日用良品",
-   "price": 4032,
-   "total": 6400.0,
-   "unit_price": 630.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwakeari%2Fcase4901301452443.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/wakeari_case4901301452443",
-   "review_avg": 4.87,
-   "review_count": 55,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -412,6 +412,7 @@
   577.7,
   578.2,
   583.2,
+  585.0,
   586.8,
   594.0,
   594.0,
@@ -445,7 +446,6 @@
   718.0,
   718.5,
   735.9,
-  737.5,
   749.4,
   760.0,
   767.3,
@@ -504,6 +504,7 @@
   1147.8,
   1152.6,
   1153.7,
+  1158.8,
   1173.7,
   1188.8,
   1192.5,
@@ -529,6 +530,7 @@
   1311.0,
   1312.5,
   1319.2,
+  1322.7,
   1353.8,
   1353.8,
   1357.0,
@@ -538,7 +540,6 @@
   1392.1,
   1396.2,
   1412.0,
-  1448.3,
   1600.0,
   1633.3,
   1661.5,
@@ -565,8 +566,8 @@
     "unit_price": 571.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-use%2F20251223182244-00004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00004",
-    "review_avg": 4.72,
-    "review_count": 40,
+    "review_avg": 4.73,
+    "review_count": 41,
     "point_rate": 1
    },
    {
@@ -1427,8 +1428,8 @@
     "unit_price": 571.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-use%2F20251223182244-00004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00004",
-    "review_avg": 4.72,
-    "review_count": 40,
+    "review_avg": 4.73,
+    "review_count": 41,
     "point_rate": 1
    },
    {
@@ -1468,6 +1469,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/shopearisu_es4221c5b90a",
     "review_avg": 5.0,
     "review_count": 3,
+    "point_rate": 1
+   },
+   {
+    "code": "gyy-shop_82851-attack-antibacterial-ex-2000gx4p",
+    "name": "アタック抗菌EX 洗濯洗剤 詰替え 2,000g x 4個入り",
+    "shop": "GYY",
+    "price": 4680,
+    "total": 8000.0,
+    "unit_price": 585.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgyy-shop%2F82851-attack-antibacterial-ex-2000gx4p.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/gyy-shop_82851-attack-antibacterial-ex-2000gx4p",
+    "review_avg": 0.0,
+    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -1715,19 +1729,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_5333539",
     "review_avg": 4.5,
     "review_count": 14,
-    "point_rate": 1
-   },
-   {
-    "code": "shopsourire_1005-1434",
-    "name": "花王 アタック 抗菌EX 詰め替え 2000g 5袋 業務用 超特大 大容量 液体洗剤 ポイント消化",
-    "shop": "アイムロワ お菓子 カップ麺 詰め合わせ",
-    "price": 7180,
-    "total": 10000.0,
-    "unit_price": 718.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshopsourire%2F1005-1434.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/shopsourire_1005-1434",
-    "review_avg": 4.73,
-    "review_count": 11,
     "point_rate": 1
    }
   ],
@@ -2105,8 +2106,8 @@
     "unit_price": 571.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-use%2F20251223182244-00004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00004",
-    "review_avg": 4.72,
-    "review_count": 40,
+    "review_avg": 4.73,
+    "review_count": 41,
     "point_rate": 1
    },
    {
@@ -2146,8 +2147,8 @@
     "unit_price": 571.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaily-use%2F20251223182244-00004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00004",
-    "review_avg": 4.72,
-    "review_count": 40,
+    "review_avg": 4.73,
+    "review_count": 41,
     "point_rate": 1
    },
    {

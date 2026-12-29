@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T05:57:23.669675+09:00",
+ "updated": "2026-12-30T05:58:32.651016+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 113,
+ "pool_size": 112,
  "items": [
   {
    "code": "cocodecow_y287ec",
@@ -42,7 +42,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
    "review_avg": 4.69,
-   "review_count": 393,
+   "review_count": 394,
    "point_rate": 1
   },
   {
@@ -364,7 +364,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
    "review_avg": 4.34,
-   "review_count": 131,
+   "review_count": 132,
    "point_rate": 1
   },
   {
@@ -536,8 +536,7 @@
   141.5,
   141.6,
   144.0,
-  161.3,
-  239.4
+  161.3
  ],
  "sub": {
   "long": [
@@ -566,7 +565,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
     "review_avg": 4.69,
-    "review_count": 393,
+    "review_count": 394,
     "point_rate": 1
    },
    {
@@ -776,7 +775,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
     "review_avg": 4.34,
-    "review_count": 131,
+    "review_count": 132,
     "point_rate": 1
    },
    {
@@ -974,7 +973,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
     "review_avg": 4.69,
-    "review_count": 393,
+    "review_count": 394,
     "point_rate": 1
    },
    {
@@ -1240,7 +1239,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
     "review_avg": 4.34,
-    "review_count": 131,
+    "review_count": 132,
     "point_rate": 1
    },
    {
@@ -1337,8 +1336,8 @@
     "unit_price": 74.9,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7342206.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7342206",
-    "review_avg": 4.76,
-    "review_count": 33,
+    "review_avg": 4.74,
+    "review_count": 34,
     "point_rate": 1
    },
    {
@@ -1410,7 +1409,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
     "review_avg": 4.69,
-    "review_count": 393,
+    "review_count": 394,
     "point_rate": 1
    },
    {
@@ -1690,7 +1689,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
     "review_avg": 4.34,
-    "review_count": 131,
+    "review_count": 132,
     "point_rate": 1
    },
    {
@@ -1773,8 +1772,8 @@
     "unit_price": 74.9,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7342206.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7342206",
-    "review_avg": 4.76,
-    "review_count": 33,
+    "review_avg": 4.74,
+    "review_count": 34,
     "point_rate": 1
    },
    {
@@ -1902,7 +1901,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
     "review_avg": 4.69,
-    "review_count": 393,
+    "review_count": 394,
     "point_rate": 1
    },
    {
@@ -1916,7 +1915,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9620636.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9620636",
     "review_avg": 4.73,
-    "review_count": 349,
+    "review_count": 350,
     "point_rate": 1
    },
    {
@@ -2056,7 +2055,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
     "review_avg": 4.34,
-    "review_count": 131,
+    "review_count": 132,
     "point_rate": 1
    },
    {
@@ -2240,7 +2239,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
     "review_avg": 4.69,
-    "review_count": 393,
+    "review_count": 394,
     "point_rate": 1
    },
    {
@@ -2394,7 +2393,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
     "review_avg": 4.34,
-    "review_count": 131,
+    "review_count": 132,
     "point_rate": 1
    },
    {
@@ -2491,8 +2490,8 @@
     "unit_price": 74.9,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7342206.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7342206",
-    "review_avg": 4.76,
-    "review_count": 33,
+    "review_avg": 4.74,
+    "review_count": 34,
     "point_rate": 1
    },
    {

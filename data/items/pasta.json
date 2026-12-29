@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:57:23.669675+09:00",
+ "updated": "2026-12-30T05:58:32.651016+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 209,
  "items": [
@@ -445,14 +445,14 @@
   501.4,
   522.0,
   537.4,
-  538.4,
   539.9,
   544.0,
+  544.8,
   560.8,
   565.0,
   571.1,
   573.3,
-  576.6,
+  575.2,
   581.7,
   581.7,
   582.7,
@@ -460,7 +460,7 @@
   595.7,
   597.1,
   598.0,
-  615.2,
+  610.8,
   631.8,
   633.3,
   635.0,
@@ -468,6 +468,7 @@
   666.7,
   667.7,
   673.2,
+  677.2,
   684.0,
   728.3,
   741.0,
@@ -486,9 +487,9 @@
   801.0,
   809.0,
   809.3,
+  810.2,
   819.8,
   823.2,
-  824.0,
   828.0,
   831.7,
   832.0,
@@ -515,7 +516,6 @@
   945.2,
   950.3,
   950.4,
-  955.2,
   960.0,
   970.7,
   977.5,
@@ -525,7 +525,6 @@
   995.1,
   995.5,
   996.0,
-  997.6,
   1000.0,
   1012.5,
   1036.8,
@@ -537,7 +536,6 @@
   1078.3,
   1080.0,
   1089.0,
-  1100.0,
   1112.0,
   1118.2,
   1119.7,
@@ -568,7 +566,6 @@
   1463.3,
   1499.0,
   1533.3,
-  1548.8,
   1604.2,
   1608.1,
   1644.0,
@@ -580,6 +577,7 @@
   2156.0,
   2205.2,
   2272.0,
+  2276.7,
   2280.0,
   2284.7,
   2340.0,
@@ -589,6 +587,7 @@
   2454.7,
   2498.0,
   2593.3,
+  2624.0,
   2740.0,
   2750.0,
   2780.0,
@@ -599,6 +598,7 @@
   2950.0,
   2970.0,
   2995.0,
+  3077.0,
   3440.0,
   3578.0,
   4480.0,
@@ -767,9 +767,9 @@
     "code": "otogizakka_no5179c8584b",
     "name": "[ブランド]Happy Belly スパゲッティ 1.6mm5kg(7936)",
     "shop": "雑貨屋MelloMellow",
-    "price": 2692,
+    "price": 2724,
     "total": 5000.0,
-    "unit_price": 538.4,
+    "unit_price": 544.8,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fotogizakka%2Fno5179c8584b.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/otogizakka_no5179c8584b",
     "review_avg": 0.0,
@@ -946,6 +946,19 @@
     "point_rate": 1
    },
    {
+    "code": "rokusyoudo_2022yr12mt18daywq069ic07ytf4jjk",
+    "name": "Barilla(バリラ) BARILLAバリラ パスタ スパゲッティ No.4 (1.6mm) 5kg [正規輸入品] イタリア産",
+    "shop": "ろくしょう堂",
+    "price": 4051,
+    "total": 5000.0,
+    "unit_price": 810.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frokusyoudo%2F2022yr12mt18daywq069ic07ytf4jjk.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rokusyoudo_2022yr12mt18daywq069ic07ytf4jjk",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "petkan_7259037",
     "name": "【並行輸入品】 パスタ 麺 500g×24 スパゲッティ パスタ麺 1.6ｍｍ ディチェコ スパゲティ― デュラムセモリナ粉 太さ1.6ｍｍ No.11",
     "shop": "メガストア Yahoo!店",
@@ -982,19 +995,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/worldglobal2_20260322221625-02166",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "satosshi_20240806-3761",
-    "name": "Barilla バリラ BARILLAバリラ パスタ スパゲッティ No.4 1.6mm 5kg 正規輸入品 イタリア産",
-    "shop": "satosshi",
-    "price": 4233,
-    "total": 5000.0,
-    "unit_price": 846.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsatosshi%2F20240806-3761.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/satosshi_20240806-3761",
-    "review_avg": 0.0,
-    "review_count": 1,
     "point_rate": 1
    }
   ],
@@ -1221,19 +1221,6 @@
     "point_rate": 1
    },
    {
-    "code": "amairodou_2022yr12mt18daywq069ic005zntct2",
-    "name": "昭和 スパゲッティ1.4mm 1kg",
-    "shop": "あまいろ堂",
-    "price": 824,
-    "total": 1000.0,
-    "unit_price": 824.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Famairodou%2F2022yr12mt18daywq069ic005zntct2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/amairodou_2022yr12mt18daywq069ic005zntct2",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "e-felicity_20-barilla-no3-c2",
     "name": "パスタ バリラ Barilla No.3 スパゲッティ 1.4mm 500g 15個×2ケース（30個） 食品 包装不可 同梱不可",
     "shop": "酒類の総合専門店 フェリシティー",
@@ -1385,6 +1372,19 @@
     "unit_price": 1080.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffotune-luck%2F2603-18-492482.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/fotune-luck_2603-18-492482",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "quickfactory_9531",
+    "name": "送料無料 日清製粉ウェルナ マ・マー 早ゆで2分スパゲティ1.4mm チャック付結束タイプ 500g×4袋",
+    "shop": "クイックファクトリー",
+    "price": 2178,
+    "total": 2000.0,
+    "unit_price": 1089.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fquickfactory%2F9531.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/quickfactory_9531",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -1962,7 +1962,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9430302.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9430302",
     "review_avg": 4.63,
-    "review_count": 122,
+    "review_count": 123,
     "point_rate": 1
    },
    {
@@ -1979,19 +1979,6 @@
     "point_rate": 1
    },
    {
-    "code": "otogizakka_no5179c8584b",
-    "name": "[ブランド]Happy Belly スパゲッティ 1.6mm5kg(7936)",
-    "shop": "雑貨屋MelloMellow",
-    "price": 2692,
-    "total": 5000.0,
-    "unit_price": 538.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fotogizakka%2Fno5179c8584b.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/otogizakka_no5179c8584b",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "irisplaza_7049288",
     "name": "【並行輸入品】 バリラ No.3 スパゲッティ 1.4mm 5kg パスタ 業務用 スパゲティ 乾麺 大容量",
     "shop": "アイリスプラザ Yahoo!店",
@@ -2002,6 +1989,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7049288",
     "review_avg": 4.86,
     "review_count": 28,
+    "point_rate": 1
+   },
+   {
+    "code": "otogizakka_no5179c8584b",
+    "name": "[ブランド]Happy Belly スパゲッティ 1.6mm5kg(7936)",
+    "shop": "雑貨屋MelloMellow",
+    "price": 2724,
+    "total": 5000.0,
+    "unit_price": 544.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fotogizakka%2Fno5179c8584b.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/otogizakka_no5179c8584b",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -2018,14 +2018,14 @@
     "point_rate": 1
    },
    {
-    "code": "peco1122_2022yr12mt18daywq069ic00hs9eei0",
-    "name": "Barilla(バリラ) BARILLA パスタ スパゲッティ No.5 (1.85mm) 5kg [正規輸入品] イタリア産",
+    "code": "peco1122_2022yr12mt18daywq069ic00hsd2duw",
+    "name": "Barilla(バリラ) BARILLA パスタ スパゲッティ No.7 (1.95mm) 5kg [正規輸入品] イタリア産",
     "shop": "ぺこストア",
-    "price": 2883,
+    "price": 2876,
     "total": 5000.0,
-    "unit_price": 576.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic00hs9eei0.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic00hs9eei0",
+    "unit_price": 575.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic00hsd2duw.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic00hsd2duw",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -2047,11 +2047,24 @@
     "code": "amuza-butiko_20240806-12972",
     "name": "Barilla バリラ BARILLA パスタ スパゲッティ No.7 1.9mm 5kg 正規輸入品 イタリア産",
     "shop": "amuzabutiko",
-    "price": 3076,
+    "price": 3054,
     "total": 5000.0,
-    "unit_price": 615.2,
+    "unit_price": 610.8,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Famuza-butiko%2F20240806-12972.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/amuza-butiko_20240806-12972",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "peco1122_2022yr12mt18daywq069ic00hs9eei0",
+    "name": "Barilla(バリラ) BARILLA パスタ スパゲッティ No.5 (1.85mm) 5kg [正規輸入品] イタリア産",
+    "shop": "ぺこストア",
+    "price": 3386,
+    "total": 5000.0,
+    "unit_price": 677.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic00hs9eei0.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic00hs9eei0",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -2148,27 +2161,14 @@
     "point_rate": 1
    },
    {
-    "code": "tanomail_1682827",
-    "name": "日清製粉ウェルナ ディ・チェコ ＮＯ．１２ スパゲッティ ５ｋｇ １パック",
-    "shop": "ぱーそなるたのめーる",
-    "price": 4116,
+    "code": "rokusyoudo_2022yr12mt18daywq069ic07ytf4jjk",
+    "name": "Barilla(バリラ) BARILLAバリラ パスタ スパゲッティ No.4 (1.6mm) 5kg [正規輸入品] イタリア産",
+    "shop": "ろくしょう堂",
+    "price": 4051,
     "total": 5000.0,
-    "unit_price": 823.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F1682827.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_1682827",
-    "review_avg": 4.72,
-    "review_count": 18,
-    "point_rate": 15
-   },
-   {
-    "code": "worldglobal2_20260322221625-02166",
-    "name": "Barilla(バリラ) BARILLAバリラ パスタ スパゲッティ No.4 (1.6mm) 5kg 正規輸入品 イタリア産",
-    "shop": "木村流通",
-    "price": 4214,
-    "total": 5000.0,
-    "unit_price": 842.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fworldglobal2%2F20260322221625-02166.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/worldglobal2_20260322221625-02166",
+    "unit_price": 810.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frokusyoudo%2F2022yr12mt18daywq069ic07ytf4jjk.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rokusyoudo_2022yr12mt18daywq069ic07ytf4jjk",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -2199,19 +2199,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kilat_fm2162",
     "review_avg": 4.74,
     "review_count": 338,
-    "point_rate": 1
-   },
-   {
-    "code": "uehara-honten_pasta-30no",
-    "name": "こんにゃく麺 パスタ 140g × 30袋 麺のみ スープなし 糖質ゼロ 糖質オフ 糖質0 糖質OFF 業務用 ポイント消化 ポイント利用 送料無料 送料無 爆買 冬グルメ",
-    "shop": "老舗こんにゃく専門店上原本店",
-    "price": 4620,
-    "total": 4200.0,
-    "unit_price": 1100.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fuehara-honten%2Fpasta-30no.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/uehara-honten_pasta-30no",
-    "review_avg": 4.39,
-    "review_count": 251,
     "point_rate": 1
    },
    {
@@ -2250,7 +2237,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9430302.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9430302",
     "review_avg": 4.63,
-    "review_count": 122,
+    "review_count": 123,
     "point_rate": 1
    },
    {
@@ -2564,6 +2551,19 @@
     "review_avg": 4.92,
     "review_count": 13,
     "point_rate": 1
+   },
+   {
+    "code": "irisplaza_7259036",
+    "name": "【並行輸入品】 パスタ 麺 乾麺 ディチェコ スパゲッティーニ No.11 500g×6袋セット スパゲッティ 約1.6mm イタリア産 イタリア ロングパスタ *",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 3160,
+    "total": 3000.0,
+    "unit_price": 1053.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7259036.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7259036",
+    "review_avg": 3.62,
+    "review_count": 13,
+    "point_rate": 1
    }
   ],
   "toprated": [
@@ -2772,7 +2772,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9430302.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9430302",
     "review_avg": 4.63,
-    "review_count": 122,
+    "review_count": 123,
     "point_rate": 1
    },
    {
@@ -2812,19 +2812,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_3573554",
     "review_avg": 4.61,
     "review_count": 33,
-    "point_rate": 1
-   },
-   {
-    "code": "uehara-honten_pasta-30no",
-    "name": "こんにゃく麺 パスタ 140g × 30袋 麺のみ スープなし 糖質ゼロ 糖質オフ 糖質0 糖質OFF 業務用 ポイント消化 ポイント利用 送料無料 送料無 爆買 冬グルメ",
-    "shop": "老舗こんにゃく専門店上原本店",
-    "price": 4620,
-    "total": 4200.0,
-    "unit_price": 1100.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fuehara-honten%2Fpasta-30no.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/uehara-honten_pasta-30no",
-    "review_avg": 4.39,
-    "review_count": 251,
     "point_rate": 1
    },
    {
