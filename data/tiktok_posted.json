@@ -33,5 +33,12 @@
   "category": "detergent",
   "format": "chart",
   "season": "年末年始の買い出しに"
+ },
+ "2026-12-29": {
+  "ask": "b",
+  "buffer_post_id": "6b33a7a5bb8c93633816843e",
+  "category": "coffee",
+  "format": "ranking",
+  "season": "年末年始の買い出しに"
  }
 }
