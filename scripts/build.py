@@ -4,6 +4,7 @@ from __future__ import annotations
 import datetime as dt
 import html
 import json
+import math
 import os
 import re
 import shutil
@@ -203,12 +204,13 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 {verify}
 {og}
 <link rel="preload" href="{rel}fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{rel}fonts/dela-gothic-one-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="{rel}icon.png" type="image/png"><link rel="apple-touch-icon" href="{rel}icon.png">
 <link rel="preconnect" href="https://item-shopping.c.yimg.jp">
 <link rel="stylesheet" href="{rel}style.css">
 {ld}
 </head>
-<body{f' class="cat-{theme}"' if theme else ""}>
+<body class="{f"cat-{theme}" if theme else "top" if path == "/" else "plain"}">
 <a class="skip" href="#main">本文へ移動</a>
 <header class="bar"><div class="wrap">
   <a class="logo" href="{rel or './'}">{e(site['name'])}</a>
@@ -222,6 +224,7 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 {body}
 </main>
 <footer class="site-footer wrap">
+  <p class="foot-logo" aria-hidden="true">{e(site['name'])}</p>
   <p class="pr-note">このサイトはアフィリエイト広告を利用しています。</p>
   <p>価格・在庫・ポイント倍率は更新時点のものです。購入前に必ず販売ページでご確認ください。</p>
   <nav class="foot-cats" aria-label="カテゴリ">{"".join(f'<a href="{rel}{slug}/">{e(name)}</a>' for name, slug in NAV)}</nav>
@@ -422,18 +425,43 @@ def quiz(data: dict, day: dt.date, kinds: list[str] | None = None) -> dict | Non
     return {**ab, "answer": answer, "tag": "A" if answer == "B" else "B"}
 
 
-def versus(cat: dict, pair: tuple[dict, dict]) -> str:
+def price_cards(cat: dict, pair: tuple[dict, dict]) -> str:
+    """トップの主役。同じ2つの商品を「値札」と「単価」で見くらべる棚の値札。切り替えは CSS だけで動く。"""
     a, b = pair
     _, per = UNIT_LABEL[cat["unit"]]
 
-    def row(it: dict, mark: str, cls: str) -> str:
-        return (f'<div class="vs-row {cls}"><p class="vs-tag">{size_of(it, cat["unit"])}<b>{it["price"]:,}円</b></p>'
-                f'<p class="vs-bar" style="--w:{it["unit_price"] / a["unit_price"]:.3f}"><span class="vs-num">{it["unit_price"]:,.0f}<small>円</small></span></p>'
-                f'<p class="vs-mark">{mark}</p></div>')
+    def card(it: dict, cls: str) -> str:
+        img = f'<img src="{e(it["image"])}" alt="" width="112" height="112">' if it.get("image") else ""
+        return (f'<li class="pc {cls}" style="--c:{max(len(f'{it["price"]:,}'), len(f'{it["unit_price"]:,.0f}'))}"><span class="pc-img">{img}</span><b class="pc-size">{size_of(it, cat["unit"])}</b>'
+                f'<p class="pc-tag"><span>値札</span><b>{it["price"]:,}<small>円</small></b></p>'
+                f'<p class="pc-unit"><span>{per}</span><b>{it["unit_price"]:,.0f}<small>円</small></b></p>'
+                f'<i class="pc-win" aria-hidden="true">安い</i></li>')
 
-    return (f'<a class="versus cat-{cat["slug"]}" href="{cat["slug"]}/"><p class="vs-head"><b>{e(cat["name"])}で見くらべ</b><span>棒は{per}の値段</span></p>'
-            + row(a, "値札が安い", "vs-a") + row(b, f"{per}が安い", "vs-b")
-            + f'<p class="vs-go">{e(cat["name"])}のランキングを見る</p></a>')
+    return (f'<div class="duel"><fieldset class="flip"><legend class="vh">見る数字</legend>'
+            '<label><input type="radio" name="see" value="tag"><span>値札で見る</span></label>'
+            '<label><input type="radio" name="see" value="unit" checked><span>単価で見る</span></label></fieldset>'
+            f'<ul class="pcs">{card(a, "pc-a")}{card(b, "pc-b")}</ul>'
+            f'<p class="duel-go"><a href="{cat["slug"]}/">{e(cat["name"])}の安い順を見る</a></p></div>')
+
+
+def price_code(prices: list[float], low: float, median: float | None, u: str, rows: list[dict] | None = None, low_label: str = "最安") -> str:
+    """全商品の単価をバーコードのように並べる。線は1商品ごとの単価で、左ほど安い（目盛りは対数）。rows があれば、その商品だけ濃くする。"""
+    if len(prices) < 5 or min(prices) <= 0 or min(prices) == max(prices):
+        return ""
+    lo, hi = math.log(min(prices)), math.log(max(prices))
+
+    def x(v: float) -> int:
+        return round(4 + (math.log(min(max(v, min(prices)), max(prices))) - lo) / (hi - lo) * 992)
+
+    def lines(vals: list[float], top: int = 0) -> str:
+        return "".join(f"M{p} {top}V40" for p in sorted({x(v) for v in vals}))
+
+    own = [r["unit_price"] for r in rows or []]
+    mid = f'<span class="code-mid" style="--x:{min(max(x(median) / 10, 30), 70):.0f}%">中央値 <b>{median:,.0f}</b>円</span>' if median else ""
+    return (f'<figure class="code"><svg viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true">'
+            f'<path class="code-all{" dim" if own else ""}" d="{lines(prices)}"/>' + (f'<path class="code-own" d="{lines(own)}"/>' if own else "")
+            + (f'<path class="code-gap" d="M{x(median)} 0V40"/><path class="code-med" d="M{x(median)} 0V40"/>' if median else "") + f'<path class="code-low" d="M{x(low)} 0V40"/></svg>'
+            f'<figcaption><span>{low_label} <b>{low:,.0f}</b>円/{u}</span>{mid}<span>最高 <b>{max(prices):,.0f}</b>円</span></figcaption></figure>')
 
 
 def shelf_columns(n: int) -> int:
@@ -613,19 +641,18 @@ def main() -> None:
             return f'<nav class="tabs" aria-label="条件で絞り込む">{"".join(out)}</nav>'
 
         def band(crumb: str, h1: str, rows: list[dict], count: int, low_label: str = "最安") -> str:
-            facts = []
-            if rows:
-                low = min(x["unit_price"] for x in rows)
-                facts.append(f'<div><dt>{low_label}</dt><dd>{low:,.0f}<small>円/{u}</small></dd></div>')
-            if median:
-                facts.append(f'<div><dt>中央値</dt><dd>{median:,.0f}<small>円/{u}</small></dd></div>')
-            if count:
-                facts.append(f'<div><dt>比較</dt><dd>{count:,}<small>商品</small></dd></div>')
+            low = min((x["unit_price"] for x in rows), default=0)
+            code = price_code(all_prices, low, median, u, rows if low_label != "最安" else None, low_label) if rows else ""
+            facts = [(f"線は{len(all_prices):,}商品の単価。白い線がこの{count:,}商品" if low_label != "最安" else f"線は{count:,}商品それぞれの単価。左ほど安い")] if code else []
             if data["updated"]:
                 t = dt.datetime.fromisoformat(data["updated"]).astimezone(JST)
-                facts.append(f'<div><dt>更新</dt><dd>{t.month}/{t.day}<small> {t:%H:%M}</small></dd></div>')
-            return (f'<section class="band"><nav class="crumb">{crumb}</nav><h1>{e(h1)}</h1>'
-                    f'<dl class="facts">{"".join(facts)}</dl></section>')
+                facts.append(f"{t.month}/{t.day} {t:%H:%M}更新")
+            # 名前だけを大きく見せる。--n は1行に収めるための文字数（半角は0.8字）
+            head, rest = (h1.partition("の")[0], "の" + h1.partition("の")[2]) if f"の{per}" in h1 else (h1.removesuffix("ランキング"), "ランキング")
+            n = sum(.8 if c.isascii() else 1 for c in head)
+            return (f'<section class="band"><nav class="crumb">{crumb}</nav>'
+                    f'<h1 style="--n:{max(n, 3):.1f}"><span class="h1-name">{e(head)}</span><span class="h1-rest">{e(rest)}</span></h1>'
+                    f'{code}<p class="facts-line">{"　".join(facts)}</p></section>')
 
         def notes(label: str, summary: str, hist: dict, extra: str = "") -> str:
             trend = "".join(x for x in (trend_sentence(hist, u), buy_timing(hist, u) if hist else "") if x)
@@ -725,28 +752,29 @@ def main() -> None:
     groups = [g for g in site.get("groups", []) if cards.get(g["slug"])]
     jump = "".join(f'<a href="#{g["slug"]}">{e(g["name"])}</a>' for g in groups)
     shelves = "".join(
-        f'<section class="shelf{" part" if len(cards[g["slug"]]) < 4 else ""}" id="{g["slug"]}" '
+        f'<section class="shelf" id="{g["slug"]}" '
         f'style="--cols:{shelf_columns(len(cards[g["slug"]]))}"><h2>{e(g["name"])}</h2><ul class="catalog">{"".join(cards[g["slug"]])}</ul></section>'
         for g in groups
     )
     # 実例は日替わり（同じ日なら何度作っても同じ）
-    hero = versus(*pairs[dt.datetime.now(JST).toordinal() % len(pairs)]) if pairs else ""
+    hero = price_cards(*pairs[dt.datetime.now(JST).toordinal() % len(pairs)]) if pairs else ""
     season = season_of(dt.datetime.now(JST).date())
     picks = [lows[s] for s in (season or {}).get("slugs", []) if s in lows]
-    season_html = (f'<section class="season"><h2>{e(season["label"])}<span>同じ量あたりの最安</span></h2><ul>' + "".join(
+    season_html = (f'<section class="season"><h2>{e(season["label"])}</h2><ul>' + "".join(
         f'<li class="cat-{c["slug"]}"><a href="{c["slug"]}/"><span>{e(c["name"])}{wakeari(t)}</span>'
         f'<b>{t["unit_price"]:,.0f}<small>円/{UNIT_LABEL[c["unit"]][0]}</small></b></a></li>' for c, t in picks) + "</ul></section>") if picks else ""
     index_body = f"""
 <section class="lede">
-  <div><h1>送料無料の商品を、<br>同じ量あたりの値段で比べる。</h1>
+  <div class="lede-t"><h1>値札より、<br>単価。</h1>
+  <p>送料無料の商品を、同じ量あたりの値段で比べて、安い順に並べます。</p>
   {stat}</div>
-  {check_box(checks, "./")}
-  {season_html}
+  {hero}
 </section>
+{season_html}
+<section class="ask">{check_box(checks, "./")}</section>
 <nav class="jump" aria-label="売り場へ移動">{jump}</nav>
 <div class="shelves">{shelves}</div>
-<section class="more"><h2>値札が安くても、割高なことがある</h2>{hero}
-<ul class="guide"><li><a href="hayami/">値段の早見表（{len(charts)}種類）</a></li><li><a href="sitemap/">すべてのランキング一覧</a></li></ul></section>
+<ul class="guide"><li><a href="hayami/">値段の早見表（{len(charts)}種類）</a></li><li><a href="sitemap/">すべてのランキング一覧</a></li></ul>
 """
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"],
            **({"url": base + "/", "alternateName": base.split("://")[-1]} if base else {})}
@@ -760,7 +788,7 @@ def main() -> None:
         parts = [(g, [x for x in charts if x[0].get("group") == g["slug"]]) for g in groups]
         parts = [(g, xs) for g, xs in parts if xs]
         left_out = "・".join(c["name"] for c in config["categories"] if c.get("mixed"))
-        body = (f'<section class="hy-top"><div><nav class="crumb"><a href="../">トップ</a><span>値段の早見表</span></nav><h1>いくらなら安い？ 値段の早見表</h1><p>{M["name"]}の送料無料の商品を安い順に並べ、安いほうの4分の1に入る値段を「安い」の目安にしています。中央値は、ちょうどまん中の値段です。</p>'
+        body = (f'<section class="hy-top"><div><nav class="crumb"><a href="../">トップ</a><span>値段の早見表</span></nav><h1><span class="nb">いくらなら安い？</span> <span class="nb">値段の早見表</span></h1><p>{M["name"]}の送料無料の商品を安い順に並べ、安いほうの4分の1に入る値段を「安い」の目安にしています。中央値は、ちょうどまん中の値段です。</p>'
                 f'<p class="muted">{t.month}月{t.day}日に集めた値段で計算しました。</p></div>'
                 + check_box(checks, "../") + '</section><nav class="jump" aria-label="売り場へ移動">'
                 + "".join(f'<a href="#{g["slug"]}">{e(g["name"])}</a>' for g, _ in parts) + "</nav>"

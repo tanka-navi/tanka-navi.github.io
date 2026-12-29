@@ -74,6 +74,14 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
       await box.locator("[name=price]").fill("1980");
       if (!(await box.locator(".chk-ans").count())) problems.push(`[${vp.name}] ${path}: 「その値段、安い？」の答えが出ません`);
     }
+    if (path === "/" && (await page.locator(".flip").count())) { // 値札と単価の見くらべ：切り替えると大きい数字が入れ替わるか
+      const width = (s) => page.locator(s).first().evaluate((x) => new DOMMatrix(getComputedStyle(x).transform).a);
+      for (const [value, big, small] of [["tag", ".pc-tag", ".pc-unit"], ["unit", ".pc-unit", ".pc-tag"]]) {
+        await page.locator(`.flip [value=${value}]`).check();
+        await page.waitForTimeout(1600);
+        if (!((await width(big)) > (await width(small)))) problems.push(`[${vp.name}] ${path}: 値札と単価の切り替えが動きません`);
+      }
+    }
     if (path === "/") { // 目次：広い画面は最初から見え、狭い画面はボタンで開いて閉じられるか
       const toc = page.locator("#toc");
       if (vp.name === "mobile") {
