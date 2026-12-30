@@ -9,7 +9,9 @@ from __future__ import annotations
 import datetime as dt
 import importlib.util
 import json
+import math
 import os
+import random
 import re
 import shutil
 import struct
@@ -27,9 +29,10 @@ with_pr = rb.with_pr
 _pop, _samples, _spoken_size, fix_accent = rb._pop, rb._samples, rb._spoken_size, rb.fix_accent
 
 # 声はどれも 15.vvm の中。青山龍星は「個人」の利用なら、クレジットを書けば商用でも使える（音声モデル利用規約）
-VOICES = {"det": (82, "青山龍星", 1.42), "det!": (81, "青山龍星", 1.3), "small": (76, "ずんだもん", 1.5), "big": (80, "もち子さん", 1.6), "nar": (46, "小夜/SAYO", 1.5)}
+VOICES = {"det": (82, "青山龍星", 1.5), "det!": (81, "青山龍星", 1.3), "small": (76, "ずんだもん", 1.5), "big": (80, "もち子さん", 1.68), "nar": (46, "小夜/SAYO", 1.6)}
 CREDIT = "VOICEVOX:青山龍星・VOICEVOX:ずんだもん・VOICEVOX:もち子さん・VOICEVOX:小夜/SAYO"
-GAP = {"hook": .15, "deny": .15, "press": .35, "confess": .6, "next": .2, "reply": .6, "twist": 1.3, "site": .3, "cta": 1.0}
+GAP = {"hook": .15, "deny": .15, "press": .3, "confess": .55, "next": .15, "reply": .7, "twist": 1.5, "site": .2, "cta": .6}
+PAUSE = .55  # せりふの中の「、」の間を縮める（白状の「うう…」は縮めない）
 ENV_FPS = 30
 
 
@@ -90,7 +93,7 @@ def make_skit(cat: dict, data: dict, day: dt.date) -> dict | None:
     add("next", "det", "次。{pay}円？お前は高いな。", "お前は高いな。")
     add("reply", "big", f"いえ、{_spoken_size(b['total'])}で、{say}、{b['price']}円です。", f"いえ、{b['total']}で…")
     add("twist", "det!", twist, twist)
-    add("site", "nar", "いまの最安値は、プロフィールの単価ナビで！", "")
+    add("site", "nar", "最安値は、プロフィールの単価ナビで！", "")
     add("cta", "nar", "これからも最安値を追求していきます。いいねと、フォローしてね！", "")
     return {**base, "format": "skit", "template": "skit.html", "name": show, "side": side, "credit": CREDIT, "day": day.isoformat(), "no": n + 1,
             "shape": SHAPE.get(cat["slug"], "bottle" if cat["unit"] == "volume" else "bag"), "tint": TINT.get(cat["slug"], "#9ed6e8"), "lines": lines}
@@ -123,6 +126,47 @@ def publish(work: Path) -> int:
     return 0
 
 
+def _noise(sec: float, gain: float, decay: float, soft: float, rise: float = .002) -> list[int]:
+    """自作の雑音の効果音。soft が小さいほどこもった音になる。毎回同じ音になるよう種を固定する。"""
+    rnd, y, out = random.Random(7), 0.0, []
+    for i in range(int(RATE * sec)):
+        t = i / RATE
+        y += soft * (rnd.uniform(-1, 1) - y)
+        out.append(int(gain * 32767 * min(1, t / rise) * math.exp(-decay * t) * y))
+    return out
+
+
+def _tone(freqs: list[float], sec: float, gain: float, decay: float, drop: float = 0) -> list[int]:
+    out = []
+    for i in range(int(RATE * sec)):
+        t = i / RATE
+        v = sum(math.sin(2 * math.pi * f * (t - drop * t * t / 2)) + .3 * math.sin(4 * math.pi * f * (t - drop * t * t / 2)) for f in freqs) / len(freqs)
+        out.append(int(gain * 32767 * min(1, t / .006) * math.exp(-decay * t) * v))
+    return out
+
+
+def sounds(at: dict) -> list[tuple[float, list[int]]]:
+    """効果音と、取り調べ中の低い音の伴奏。どれも計算で作った音で、外部の音源は使わない。"""
+    slam = [(0, _noise(.3, .55, 22, .35)), (0, _tone([70, 140], .4, .5, 12, .9))]
+    ding = _pop([784, 1047, 1319], .12)
+    twist = at["twist"]["start"]
+    out = [(at["press"]["start"] - .02 + d, s) for d, s in slam]
+    out += [(at["confess"]["voice_end"] - .75, _tone([233, 277], .5, .16, 5, .35)),                       # 白状: 下がる音
+            (at["next"]["start"] + .1, _noise(.45, .22, 5, .12, .2)),                                    # 入れかわる風の音
+            (at["reply"]["voice_end"] - 1.0, ding),                                                       # 答えの金額
+            (twist - .02, _tone([110, 139, 165, 220], .9, .34, 4)), (twist - .02, _noise(.25, .3, 18, .5)),  # 驚き
+            (twist + 1.3, _noise(.14, .5, 34, .3)), (twist + 1.3, _tone([180], .14, .35, 26, 1.5)),         # 「安い」のはんこ
+            (at["site"]["start"] - .05, _pop([659, 988], .10)), (at["cta"]["voice_end"] - 1.0, _pop([1047, 1319], .08))]
+    line, step, t, i = [146.8, 174.6, 196.0, 207.7, 220.0, 207.7, 196.0, 174.6], .36, .0, 0  # 低い弦を歩くように。スマホのスピーカーで聞こえる高さにする
+    while t < twist - .5:  # 驚く直前に止めて、静けさを作る
+        if not at["press"]["voice_end"] < t < at["confess"]["start"] + .2:
+            out.append((t, _tone([line[i % 8]], .34, .09, 7)))
+            if i % 2:
+                out.append((t, _noise(.07, .05, 60, .9)))
+        t, i = t + step, i + 1
+    return out
+
+
 def voice(reel: dict, out: Path) -> None:
     from voicevox_core.blocking import Onnxruntime, OpenJtalk, Synthesizer, VoiceModelFile
 
@@ -135,6 +179,13 @@ def voice(reel: dict, out: Path) -> None:
         style, _, speed = VOICES[ln["voice"]]
         q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(ln["say"], style).kana), style)
         q.speed_scale, q.output_sampling_rate, q.output_stereo = speed, RATE, False
+        if ln["scene"] != "confess":
+            for ph in q.accent_phrases:
+                m = ph.pause_mora
+                if isinstance(m, dict):  # 音声ソフトの版によって、辞書のときと部品のときがある
+                    m["vowel_length"] *= PAUSE
+                elif m:
+                    m.vowel_length *= PAUSE
         q.pre_phoneme_length = q.post_phoneme_length = .05
         ln["start"] = round(len(track) / RATE, 3)
         print(ln["scene"], q.kana)
@@ -147,12 +198,12 @@ def voice(reel: dict, out: Path) -> None:
     env = [max(map(abs, track[i:i + step]), default=0) for i in range(0, len(track), step)]
     reel["env"] = [round(min(1, v / 16000), 2) for v in env]
     at = {ln["scene"]: ln for ln in reel["lines"]}
-    hits = [(at["press"]["start"], [98, 147], .26), (at["confess"]["voice_end"] - .1, [196, 233], .16), (at["reply"]["voice_end"] - .1, [784, 1047, 1319], .10), (at["twist"]["start"], [98, 147], .26)]
-    for sec, freqs, gain in hits:
-        for i, v in enumerate(_pop(freqs, gain)):
-            p = int(sec * RATE) + i
-            if p < len(track):
-                track[p] = max(-32768, min(32767, track[p] + v))
+    for sec, wav in sounds(at):
+        p0 = max(0, int(sec * RATE))
+        for i, v in enumerate(wav):
+            if p0 + i >= len(track):
+                break
+            track[p0 + i] = max(-32768, min(32767, track[p0 + i] + v))
     reel["duration"] = round(len(track) / RATE, 3)
     with wave.open(str(out / "voice.wav"), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)

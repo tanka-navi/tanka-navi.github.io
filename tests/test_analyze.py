@@ -86,6 +86,11 @@ def test_skit_uses_real_prices_and_credits_every_voice():
             c = skit.caption(r, sns)
             assert "PR" in c.split("\n")[0] and "VOICEVOX:青山龍星" in c and f"{s['price']:,}円" in c and "いいねとフォロー" in c and "イラスト" in c
     assert made >= 10
+    at = {x: {"start": i * 3.0 + .1, "voice_end": i * 3.0 + 2.5} for i, x in enumerate(("hook", "deny", "press", "confess", "next", "reply", "twist", "site", "cta"))}
+    snd = skit.sounds(at)
+    assert snd == skit.sounds(at) and all(max(map(abs, w)) < 22000 for _, w in snd)  # 毎回同じ音。声より大きくしない
+    quiet = [s for s, w in snd if at["twist"]["start"] - .5 < s < at["twist"]["start"] - .1]
+    assert not quiet  # 驚く直前は伴奏を止める
     cats = json.loads((root / "config/categories.json").read_text(encoding="utf-8"))["categories"]
 
     def load(c):
