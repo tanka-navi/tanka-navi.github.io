@@ -25,7 +25,7 @@ const pages = {
 .cs{position:absolute;right:56px;top:78px;display:flex;gap:16px}.c{position:relative;width:206px;height:336px;padding:22px 18px;background:#fff}.c small{display:block;font-size:21px;line-height:1.4}.c p{font-size:62px;color:#545e59;margin-bottom:26px}.c p{white-space:nowrap}.c .b{font-size:108px;color:#17201c;margin:4px 0 0}.c i{font:700 22px "Noto Sans CJK JP"}
 .w{position:absolute;right:-14px;bottom:16px;background:#d9291c;color:#fff;font-size:30px;padding:9px 16px 11px;transform:rotate(6deg);letter-spacing:0}
 .eg{position:absolute;right:56px;top:424px;font-size:20px;font-weight:400}</style>
-<h1 class="d">最安<b class="k">挑戦</b><br>レポ</h1><p class="t">送料無料の商品を毎朝集めて、<br>同じ量あたりの値段で、安い順に。</p>
+<h1 class="d">最安<b class="k">挑戦</b><br>ナビ</h1><p class="t">送料無料の商品を毎朝集めて、<br>同じ量あたりの値段で、安い順に。</p>
 <div class="cs">${card('2,400', '480')}${card('3,800', '380', true)}</div><p class="eg">5kg と 10kg を比べた計算の例です</p>
 <div class="bar"><b class="d">今日も、最安に挑戦。</b><span>広告を含みます</span></div>`],
 };

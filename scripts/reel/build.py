@@ -60,7 +60,7 @@ def fix_accent(kana: str) -> str:
 
 # 最後の呼びかけ（運営者の指示、D43）。どの型でも同じ
 # サイトへの案内（D57）。最安値は「比べた送料無料の商品の中で」なので、画面に必ずその注記を出す
-SITE = ("site", "いまの最安値は、最安挑戦レポで見つかるよ！プロフィールから、見てね。", "")
+SITE = ("site", "いまの最安値は、最安挑戦ナビで見つかるよ！プロフィールから、見てね。", "")
 ENDING = ("cta", "これからも最安値を追求していきます。いいねと、フォローしてね！", "")
 ASK = "これからも最安値を追求していきます。参考になったら、いいねとフォローをお願いします。\n\n"
 
@@ -184,7 +184,7 @@ def shorten_chart(reel: dict) -> dict:
     """早見表の約15秒版。画面の表・注記はそのままで、読み上げだけを減らす（試作。--short を付けたときだけ使う）。"""
     hook, rows = reel["lines"][0], reel["rows"]
     lines = [("sheet", f"じつは、中央値。{rows[0]['low']}円までなら、安い目安です。"),
-             ("site", "いまの最安値は、プロフィールの最安挑戦レポで！"),
+             ("site", "いまの最安値は、プロフィールの最安挑戦ナビで！"),
              ("cta", "これからも最安値を追求。いいねと、フォローしてね！")]
     return {**reel, "short": True, "lines": [hook] + [{"scene": s, "say": a, "sub": ""} for s, a in lines]}
 
@@ -236,8 +236,8 @@ def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
     return next(c for c in cats if c["slug"] == done[-1])
 
 
-WHERE = {"instagram": "いまの最安値のお店は、プロフィールのリンク（最安挑戦レポ）から見られます。",
-         "tiktok": "いまの最安値のお店は、最安挑戦レポ（tanka-navi.github.io）で見られます。"}  # TikTok はリンクを置けないことがある
+WHERE = {"instagram": "いまの最安値のお店は、プロフィールのリンク（最安挑戦ナビ）から見られます。",
+         "tiktok": "いまの最安値のお店は、最安挑戦ナビ（tanka-navi.github.io）で見られます。"}  # TikTok はリンクを置けないことがある
 
 
 def make_quiz_caption(r: dict, sns: str) -> str:

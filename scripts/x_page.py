@@ -100,14 +100,14 @@ def make_page(texts: list[str], url: str, day: dt.date) -> str:
     ) or "<section><p>今日はデータが足りないため、文章がありません。</p></section>"
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow"><title>X投稿ボタン | 最安挑戦レポ</title>
+<meta name="robots" content="noindex, nofollow"><title>X投稿ボタン | 最安挑戦ナビ</title>
 <link rel="icon" href="data:,"><style>
 *{{box-sizing:border-box}}body{{margin:0;background:#eef2ee;color:#17201c;font:16px/1.65 "Hiragino Sans","Noto Sans JP",sans-serif}}
 header{{background:#0f5a43;color:#fff;padding:14px 16px;font-weight:700}}main{{max-width:560px;margin:0 auto;padding:16px}}
 section{{background:#fff;border:1px solid #d5dbd6;padding:16px;margin:0 0 16px}}h1{{font-size:1.25rem;margin:0 0 4px}}h2{{font-size:1rem;margin:0 0 8px}}
 .t{{white-space:pre-line;margin:0 0 8px}}.u{{color:#1c60a3;font-size:.85rem;word-break:break-all;margin:0 0 14px}}.lead{{margin:0 0 16px;color:#545e59}}
 .btn{{display:flex;align-items:center;justify-content:center;min-height:52px;background:#17201c;color:#fff;font-weight:700;text-decoration:none}}
-</style></head><body><header>最安挑戦レポ（運営者用）</header><main>
+</style></head><body><header>最安挑戦ナビ（運営者用）</header><main>
 <h1>{day.month}月{day.day}日のX投稿</h1><p class="lead">1つ選んでボタンを押し、開いた画面で「ポストする」を押してください。自動投稿とは別に出したいときだけ使います。</p>
 {cards}</main></body></html>
 """

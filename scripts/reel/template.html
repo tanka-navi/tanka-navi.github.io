@@ -110,9 +110,9 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:va
 <div class="scene" id="vh"><div class="chip" id="vn"></div><h1><span id="vp"></span>で<br><em>安いのはどっち？</em></h1><div class="tags" id="vtags"></div></div>
 <div class="scene" id="sh"><div class="chip" id="sn"></div><h1>いくらなら安い？</h1><table><thead><tr><th>量</th><th>これ以下は安い</th><th>中央値</th></tr></thead><tbody id="sb"></tbody></table><p id="sp"></p><div id="sv">保存して、買う前に見る</div><small id="ss"></small></div>
 <div class="scene" id="ch"><div class="chip" id="cn1"></div><p id="ct"></p><div class="pr2"><span class="n" id="cv"></span>円</div><div class="q">あなたは、<br>安いと思う？</div></div>
-<div class="scene" id="st"><div class="chip" id="stn"></div><p>いまの最安値は</p><div class="card"><b>最安<em>挑戦</em>レポ</b><span>tanka-navi.github.io</span></div><p>で見つかる！</p><div class="go">プロフィールから見てね</div><small id="sts"></small></div>
+<div class="scene" id="st"><div class="chip" id="stn"></div><p>いまの最安値は</p><div class="card"><b>最安<em>挑戦</em>ナビ</b><span>tanka-navi.github.io</span></div><p>で見つかる！</p><div class="go">プロフィールから見てね</div><small id="sts"></small></div>
 <div id="ser"></div>
-<div class="head" id="head"><span>最安<em>挑戦</em>レポ</span><span id="sea"></span><span class="pr">PR</span></div>
+<div class="head" id="head"><span>最安<em>挑戦</em>ナビ</span><span id="sea"></span><span class="pr">PR</span></div>
 <div class="sub" id="sub"></div><div class="foot" id="foot"></div>
 <script>
 const $=i=>document.getElementById(i),c01=x=>Math.max(0,Math.min(1,x)),out=x=>1-Math.pow(1-c01(x),4);
@@ -132,7 +132,7 @@ function init(r){R=r;document.body.className=r.category+(Math.max(...r.top.map(x
  const w=900;$('fm').style.width=w+'px';$('fl').style.width=w*r.top[0].price/r.median+'px';
  $('off').innerHTML=`<span class="n">${r.off}</span>%安い`;
  $('sea').textContent=r.season||'';$('ser').textContent=r.series||'';$('nx').textContent=r.next?`次回は「${r.next}」`:'';if((r.next||'').length>10)$('nx').style.fontSize='44px';$('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品で計算<br>音声：${r.credit}`;
- $('fs').innerHTML=`最安挑戦レポが比べた送料無料の商品の中での値段です。<br>${r.date}時点。購入前に販売ページで確認してください。<br>音声：${r.credit}`;
+ $('fs').innerHTML=`最安挑戦ナビが比べた送料無料の商品の中での値段です。<br>${r.date}時点。購入前に販売ページで確認してください。<br>音声：${r.credit}`;
  $('stn').textContent=nm;if(nm.length>8)$('stn').style.fontSize='58px';$('sts').innerHTML=`Yahoo!ショッピングの送料無料${r.count}商品を比べた中での最安値<br>${r.date}時点。価格は変わります。音声：${r.credit}`;
  if(r.ask=='b'){document.body.classList.add('askb');$('hp').textContent=r.per+'の中央値';$('hb').textContent='円';$('hask').innerHTML='あなたは、<br>いくらで買ってる？'}
  if(r.format=='quiz')initQuiz(r,nm);

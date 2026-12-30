@@ -1,5 +1,5 @@
 ---
-name: 単価ナビ
+name: 最安挑戦ナビ
 description: 送料無料の商品を同じ量あたり（1kg・1L・100mなど）の値段で比べる、棚の値札をモチーフにした比較サイト
 colors:
   ink: "#17201c"
@@ -71,7 +71,7 @@ components:
     textColor: "{colors.ink}"
 ---
 
-# Design System: 単価ナビ
+# Design System: 最安挑戦ナビ
 
 ## Overview
 棚の値札が手本（D69）。値札は大きく、単価は小さく書かれている。このサイトはそれを入れ替えて、単価をいちばん大きく見せる。
@@ -88,7 +88,7 @@ components:
 
 ## Typography
 - 本文は日本語ゴシックのシステムフォント（外部CDNなし）。数字は Barlow Condensed（latin のみ自前配信）。
-- 大見出しと「単価ナビ」の文字は Dela Gothic One。使う文字だけに絞って自前配信する（約34KB、OFL）。カテゴリ名などに新しい漢字が増えるとテストが止めるので、`scripts/font_subset.py` を動かす。
+- 大見出しと「最安挑戦ナビ」の文字は Dela Gothic One。使う文字だけに絞って自前配信する（約34KB、OFL）。カテゴリ名などに新しい漢字が増えるとテストが止めるので、`scripts/font_subset.py` を動かす。
 ### Hierarchy
 - カテゴリの h1：名前だけを大きく（文字数から1行に収まる大きさを計算）、「の1kgあたり価格ランキング」は小さく添える。単価の数字は行の中で最大。小さい文字は 12・13・14・15px の4段だけ（.75／.8125／.875／.9375rem）。
 - 見出しと商品名は `word-break: auto-phrase` で文節改行。

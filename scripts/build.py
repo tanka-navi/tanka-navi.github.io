@@ -771,7 +771,7 @@ def main() -> None:
     index_body = f"""
 <section class="lede">
   <div class="lede-t"><h1>今日も、<br>最安に<br>挑戦。</h1>
-  <p>{M["name"]}の送料無料の商品を毎朝集めて、同じ量あたりの値段で安い順に報告します。</p>
+  <p>{M["name"]}の送料無料の商品を毎朝集めて、同じ量あたりの値段で安い順に並べます。</p>
   {stat}</div>
   {hero}
 </section>
