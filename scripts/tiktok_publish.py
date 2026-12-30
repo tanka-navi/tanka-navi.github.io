@@ -85,13 +85,14 @@ def main() -> int:
     if "--check" in sys.argv:
         print(f"tiktok: Buffer につながりました。投稿先: {channel['name']}")
         return 0
+    slot = os.environ.get("SLOT", "").strip()  # skit=昼の2本目（寸劇、D73）。空なら夜の動画
     redo, today = _redo(), dt.datetime.now(JST).date().isoformat()
-    key = f"{redo[0]['date']}-redo" if redo else today
+    key = f"{redo[0]['date']}-redo" if redo else today + (f"-{slot}" if slot else "")
     posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
     if key in posted:
         print(f"tiktok: {key} は投稿済みのためスキップ")
         return 0
-    meta = redo[0] if redo else json.loads(_fetch(f"{os.environ.get('SITE_URL', '').rstrip('/')}/ig/reel.json"))
+    meta = redo[0] if redo else json.loads(_fetch(f"{os.environ.get('SITE_URL', '').rstrip('/')}/ig/{slot or 'reel'}.json"))
     if not redo and meta["date"] != today:
         raise RuntimeError(f"今日（{today}）の動画がありません。最後に作られたのは {meta['date']} です")
     asset = upload(redo[1] if redo else _fetch(meta["video"]), channel["org"])

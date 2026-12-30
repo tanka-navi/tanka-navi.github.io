@@ -18,7 +18,8 @@ get $gh/r9y9/open_jtalk/releases/download/v1.11.1/open_jtalk_dic_utf_8-1.11.tar.
 command -v ffmpeg >/dev/null || sudo apt-get install -y -q ffmpeg >/dev/null
 python3 -m venv "$work/env"
 "$work/env/bin/pip" install -q --disable-pip-version-check "$VV_DIR/dl/$whl"
-"$work/env/bin/python" scripts/reel/build.py --daily "$work/out"
+make="scripts/reel/${1:-build}.py"  # 引数なし=夜の動画、skit=昼の寸劇
+"$work/env/bin/python" "$make" --daily "$work/out"
 [ -f "$work/out/reel.json" ] || exit 0
 node scripts/reel/render.mjs "$work/out"
-"$work/env/bin/python" scripts/reel/build.py --publish "$work/out"
+"$work/env/bin/python" "$make" --publish "$work/out"

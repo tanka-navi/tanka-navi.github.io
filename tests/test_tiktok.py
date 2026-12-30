@@ -97,3 +97,23 @@ def test_redo_posts_checked_file_once_and_keeps_todays_slot(env, monkeypatch, tm
     monkeypatch.setenv("REDO", "")
     assert t.main() == 0
     assert sent == [b"fixed", b"mp4"] and [p["text"] for p in made(calls)] == ["直した｜PR", "お米｜PR\n本文"]
+
+
+def test_skit_is_a_second_post_of_the_day(env, monkeypatch):
+    """昼の寸劇（SLOT=skit）と夜の動画は別の投稿として、それぞれ1回だけ出す（D73）。"""
+    calls, urls = env([TT]), []
+    real = t._fetch
+    monkeypatch.setattr(t, "_fetch", lambda u: urls.append(u) or real(u))
+    for slot in ("skit", "", "skit", ""):
+        monkeypatch.setenv("SLOT", slot)
+        assert t.main() == 0
+    today = dt.datetime.now(t.JST).date().isoformat()
+    assert len(made(calls)) == 2 and set(json.loads(t.POSTED.read_text())) == {today, f"{today}-skit"}
+    assert "https://e.com/ig/skit.json" in urls and "https://e.com/ig/reel.json" in urls
+
+
+def test_workflows_send_noon_run_to_skit():
+    for f in ("ig-reel", "tiktok-post"):
+        w = (ROOT / f".github/workflows/{f}.yml").read_text(encoding="utf-8")
+        cron = w.split("  # 毎日")[1].split('cron: "')[1].split('"')[0]
+        assert f"github.event.schedule == '{cron}' && 'skit'" in w

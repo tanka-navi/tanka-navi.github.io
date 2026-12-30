@@ -5,7 +5,7 @@ import datetime as dt
 import statistics
 
 NAMES = {"x": "X", "instagram": "Instagram", "threads": "Threads", "tiktok": "TikTok"}
-FORMATS = {"ranking": "ランキング", "quiz": "クイズ", "chart": "早見表", "image": "画像"}
+FORMATS = {"ranking": "ランキング", "quiz": "クイズ", "chart": "早見表", "skit": "寸劇", "image": "画像"}
 ASKS = {"a": "買ってない？", "b": "いくらで買ってる？"}  # ランキングの冒頭の言い方（D57）
 VIEW, LIKE, SAVE = ("views", "impressions"), ("likes", "reactions"), ("saved",)
 MIN = 3  # 型ごとにこの本数がそろうまで比べない

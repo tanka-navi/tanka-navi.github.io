@@ -135,10 +135,11 @@ def _redo() -> tuple[dict, bytes] | None:
 def post_reel() -> int:
     """site/ig/reel.json の動画をリールとして投稿する。今日の動画がなければ失敗にして気づけるようにする。"""
     base = os.environ.get("SITE_URL", "").rstrip("/")
+    slot = os.environ.get("SLOT", "").strip()  # skit=昼の2本目（寸劇、D73）。空なら夜の動画
     redo = _redo()
-    meta = redo[0] if redo else json.loads(_fetch(f"{base}/ig/reel.json"))
+    meta = redo[0] if redo else json.loads(_fetch(f"{base}/ig/{slot or 'reel'}.json"))
     today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 9 * 3600))
-    key = f"{meta['date']}-reel" + ("-redo" if redo else "")
+    key = f"{meta['date']}{'-' + slot if slot else ''}-reel" + ("-redo" if redo else "")
     posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
     if key in posted:
         print(f"instagram: {key} は投稿済みのためスキップ")

@@ -9,17 +9,17 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#08
 #stage{position:absolute;inset:0}
 .head{position:absolute;top:190px;left:0;right:0;height:86px;padding:0 80px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:40px}
 .head .pr{font-weight:500;font-size:36px}
-#title{position:absolute;top:290px;left:80px;background:var(--y);padding:14px 30px 18px;font-size:76px;transform:rotate(-2deg);border:6px solid var(--ink)}
+#title{position:absolute;top:290px;left:80px;background:var(--y);padding:14px 30px 18px;font-size:66px;transform:rotate(-2deg);border:6px solid var(--ink)}
 #say{position:absolute;left:80px;right:80px;top:1262px;min-height:200px;background:#fff;border:7px solid var(--ink);padding:26px 34px;font-size:58px;line-height:1.35;display:flex;align-items:center;white-space:pre-line}
 #say i{position:absolute;left:30px;top:-44px;font-style:normal;font-size:36px;background:var(--ink);color:#fff;padding:6px 20px}
 #foot{position:absolute;top:1500px;left:50px;right:50px;color:#cfe3da;font-weight:500;font-size:26px;line-height:1.5;text-align:center}
 #card{position:absolute;left:150px;right:150px;top:300px;background:var(--y);border:8px solid var(--ink);padding:14px 30px 24px;text-align:center;font-size:50px}
 #card .n{font-size:200px;color:var(--ink)}
 #cmp{position:absolute;left:70px;right:70px;top:300px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
-#cmp>div{background:#fff;border:7px solid var(--ink);padding:20px 10px 24px;text-align:center;font-size:38px;position:relative}
+#cmp>div{background:#fff;border:7px solid var(--ink);padding:20px 6px 24px;text-align:center;font-size:36px;position:relative}
 #cmp>div .n{font-size:170px;display:inline-block}
 #cmp .win{background:var(--y)}
-#cmp .st{position:absolute;right:-14px;bottom:-50px;background:var(--red);color:#fff;font-size:54px;padding:4px 22px 10px;transform:rotate(6deg);border:6px solid var(--ink)}
+#cmp .st{position:absolute;right:-14px;bottom:-78px;background:var(--red);color:#fff;font-size:54px;padding:4px 22px 10px;transform:rotate(6deg);border:6px solid var(--ink)}
 .full{position:absolute;inset:0;background:var(--y);text-align:center;opacity:0}
 .full .top{margin-top:330px}.full p{font-size:64px}
 .full .box{margin:36px 90px;background:#fff;border:8px solid var(--ink);padding:36px 10px 40px}
@@ -46,7 +46,17 @@ svg text{font-family:var(--jp);font-weight:700}
 <script>
 const $=i=>document.getElementById(i),c01=x=>Math.max(0,Math.min(1,x)),out=x=>1-Math.pow(1-c01(x),4),yen=n=>n.toLocaleString('ja-JP');
 const L='stroke="#17201c" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"';let R,S={};
-const placard=(s)=>`<g><path d="M-120 -250 L-60 -190 M120 -250 L60 -190" fill="none" ${L}/><rect x="-185" y="-200" width="370" height="185" fill="#fff" ${L}/><text x="0" y="-146" text-anchor="middle" font-size="40">${R.name}　${s.total}</text><text x="0" y="-44" text-anchor="middle" style="font-family:Num;font-weight:800;font-size:${s.pay>9999?104:118}px">${yen(s.pay)}<tspan style="font-family:'Noto Sans CJK JP';font-size:46px" dx="6">円</tspan></text></g>`;
+const wid=x=>[...x].reduce((w,c)=>w+(c.charCodeAt(0)<256?.62:1),0);
+// 札。商品名と量が長いとき（トイレットペーパーなど）は2段にして、文字が小さくなりすぎないようにする
+const placard=(s)=>{const one=R.name+'　'+s.total,long=wid(one)>12.5,row=(y,x,max)=>`<text x="${long?12:0}" y="${y}" text-anchor="middle" font-size="${Math.min(max,(long?316:340)/wid(x))}">${x}</text>`;
+ return `<g><path d="M-120 -250 L-60 -190 M120 -250 L60 -190" fill="none" ${L}/><rect x="-185" y="${long?-228:-200}" width="370" height="${long?213:185}" fill="#fff" ${L}/>${long?row(-190,R.name,34)+row(-146,s.total,38):row(-146,one,40)}<text x="0" y="-44" text-anchor="middle" style="font-family:Num;font-weight:800;font-size:${s.pay>9999?104:long?108:118}px">${yen(s.pay)}<tspan style="font-family:'Noto Sans CJK JP';font-size:46px" dx="6">円</tspan></text></g>`};
+const pale='#eef4f1',bub=[0,1,2,3].map(i=>`<circle id="bb${i}" cx="${[-60,40,-20,76][i]}" cy="-240" r="${[9,7,11,8][i]}" fill="#fff" opacity=".8"/>`).join('');
+// 取り調べを受ける商品。顔の位置はどれも同じ
+const body=r=>({
+ bottle:`<path d="M-46 -640 H46 V-560 C60 -510 122 -500 122 -430 V-20 Q122 10 92 10 H-92 Q-122 10 -122 -20 V-430 C-122 -500 -60 -510 -46 -560 Z" fill="${pale}" ${L}/><path d="M-116 -470 H116 V-20 Q116 4 92 4 H-92 Q-116 4 -116 -20Z" fill="${r.tint}"/><rect x="-58" y="-672" width="116" height="52" rx="8" fill="#0f7a56" ${L}/><path d="M-92 -440 V-300" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".8"/>${bub}`,
+ bag:`<path d="M-128 -560 L-104 -530 L-150 -470 C-172 -330 -168 -120 -150 10 H150 C168 -120 172 -330 150 -470 L104 -530 L128 -560 C60 -580 -60 -580 -128 -560Z" fill="${r.tint}" ${L}/><path d="M-104 -530 C-50 -512 50 -512 104 -530" fill="none" ${L}/><path d="M-124 -440 C-138 -360 -138 -300 -132 -240" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".7"/>`,
+ roll:`<path d="M-140 -500 V-20 C-140 24 140 24 140 -20 V-500Z" fill="#fff" ${L}/><ellipse cx="0" cy="-500" rx="140" ry="46" fill="#fff" ${L}/><ellipse cx="0" cy="-500" rx="48" ry="16" fill="#c99a5e" ${L}/>`,
+ tissue:`<path d="M-60 -470 C-90 -590 -20 -560 0 -610 C30 -560 90 -590 60 -470Z" fill="#fff" ${L}/><rect x="-165" y="-480" width="330" height="490" rx="10" fill="#8fc7dd" ${L}/><path d="M-80 -472 H80" ${L}/>`})[r.shape];
 const eyes=(id,y,dx,r)=>`<g id="${id}e"><ellipse cx="${-dx}" cy="${y}" rx="${r}" ry="${r*1.25}" fill="#17201c"/><ellipse cx="${dx}" cy="${y}" rx="${r}" ry="${r*1.25}" fill="#17201c"/><circle cx="${-dx+r*.35}" cy="${y-r*.5}" r="${r*.35}" fill="#fff"/><circle cx="${dx+r*.35}" cy="${y-r*.5}" r="${r*.35}" fill="#fff"/></g>`;
 const mouth=(id,y,w)=>`<ellipse id="${id}m" cx="0" cy="${y}" rx="${w}" ry="4" fill="#7a1712" stroke="#17201c" stroke-width="6"/>`;
 const sweat=(id)=>[[-128,-400],[132,-430],[118,-330]].map(([x,y],i)=>`<path id="${id}s${i}" d="M${x} ${y} q-16 26 0 36 q16 -10 0 -36Z" fill="#7cc7e8" stroke="#17201c" stroke-width="5"/>`).join('');
@@ -56,7 +66,7 @@ function init(r){R=r;r.lines.forEach(l=>S[l.scene]=l);const s=r.side.small,b=r.s
  <g opacity=".55"><rect x="60" y="560" width="250" height="210" fill="#0f5a43" stroke="#06261d" stroke-width="10"/>${[0,1,2,3,4].map(i=>`<path d="M60 ${600+i*36} H310" stroke="#06261d" stroke-width="7"/>`).join('')}</g>
  <g id="lamp"><path d="M540 -200 V420" stroke="#17201c" stroke-width="9"/><path d="M462 500 L618 500 L1040 1130 L40 1130 Z" fill="#ffd91c" opacity=".2"/><path d="M505 420 H575 L640 505 H440 Z" fill="#d9291c" ${L}/><ellipse cx="540" cy="508" rx="52" ry="20" fill="#fff6c4" ${L}/></g>
  <g id="big"><rect x="-190" y="-470" width="380" height="480" rx="10" fill="#cd9f63" ${L}/><path d="M-34 -470 h68 v90 l-17 -14 l-17 14 l-17 -14 l-17 14Z" fill="#ecd9b4" stroke="#17201c" stroke-width="6"/>${eyes('b',-335,62,17)}<path d="M-92 -376 q30 -16 58 0 M34 -376 q28 -16 58 0" fill="none" ${L}/>${mouth('b',-275,26)}<circle cx="-118" cy="-296" r="20" fill="#e88a6a" opacity=".7"/><circle cx="118" cy="-296" r="20" fill="#e88a6a" opacity=".7"/>${placard(b)}</g>
- <g id="small"><path d="M-46 -640 H46 V-560 C60 -510 122 -500 122 -430 V-20 Q122 10 92 10 H-92 Q-122 10 -122 -20 V-430 C-122 -500 -60 -510 -46 -560 Z" fill="#cdeaf3" ${L}/><path d="M-108 -470 H108 V-20 Q108 -2 88 -2 H-88 Q-108 -2 -108 -20Z" fill="#9ed6e8"/><rect x="-58" y="-672" width="116" height="52" rx="8" fill="#0f7a56" ${L}/><path d="M-92 -440 V-300" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".8"/>${[0,1,2,3].map(i=>`<circle id="bb${i}" cx="${[-60,40,-20,76][i]}" cy="-240" r="${[9,7,11,8][i]}" fill="#fff" opacity=".8"/>`).join('')}${eyes('s',-385,46,16)}<path id="sbrow" d="M-74 -424 L-28 -440 M74 -424 L28 -440" fill="none" ${L}/>${mouth('s',-318,22)}${sweat('s')}${placard(s)}</g>
+ <g id="small">${body(r)}${eyes('s',-385,46,16)}<path id="sbrow" d="M-74 -424 L-28 -440 M74 -424 L28 -440" fill="none" ${L}/>${mouth('s',-318,22)}${sweat('s')}${placard(s)}</g>
  <g id="det"><path d="M-205 30 C-215 -170 -170 -262 -78 -276 H78 C170 -262 215 -170 205 30 Z" fill="#c4955a" ${L}/><path d="M-60 -280 L0 -160 L60 -280" fill="#fff" ${L}/><path d="M-14 -236 h28 l12 150 l-26 34 l-26 -34Z" fill="#d9291c" ${L}/><path d="M-78 -276 L-104 -170 L-8 -110 L-60 -280Z M78 -276 L104 -170 L8 -110 L60 -280Z" fill="#a97a41" ${L}/>
   <g id="dh"><path d="M-98 -500 V-390 C-98 -320 -50 -276 0 -276 C50 -276 98 -320 98 -390 V-500 Z" fill="#f0c49a" ${L}/><path d="M-80 -350 C-60 -300 -30 -288 0 -288 C30 -288 60 -300 80 -350 C50 -330 -50 -330 -80 -350Z" fill="#7d5b41" opacity=".35"/>${eyes('d',-430,42,12)}<path id="dbrow" d="M-78 -474 L-20 -452 M78 -474 L20 -452" fill="none" stroke="#17201c" stroke-width="15" stroke-linecap="round"/><path d="M4 -424 q26 30 0 38" fill="none" stroke="#17201c" stroke-width="6" stroke-linecap="round"/>${mouth('d',-338,28)}
   <path d="M-108 -520 C-112 -660 -60 -672 0 -640 C60 -672 112 -660 108 -520Z" fill="#6b5138" ${L}/><path d="M-110 -548 H110 V-512 H-110Z" fill="#17201c"/><ellipse cx="0" cy="-508" rx="178" ry="26" fill="#6b5138" ${L}/></g>
@@ -65,9 +75,9 @@ function init(r){R=r;r.lines.forEach(l=>S[l.scene]=l);const s=r.side.small,b=r.s
  <g id="arm"><path id="a1" d="" fill="none" stroke="#17201c" stroke-width="78" stroke-linecap="round" stroke-linejoin="round"/><path id="a2" d="" fill="none" stroke="#c4955a" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/><g id="hand"><circle r="42" fill="#f0c49a" ${L}/><path id="finger" d="M20 -4 H84" fill="none" stroke="#17201c" stroke-width="34" stroke-linecap="round"/><path id="finger2" d="M20 -4 H84" fill="none" stroke="#f0c49a" stroke-width="19" stroke-linecap="round"/></g></g>
  <g id="burst" opacity="0">${[...Array(9)].map((_,i)=>{const a=Math.PI+i*Math.PI/8;return`<path d="M${Math.cos(a)*80} ${Math.sin(a)*60} L${Math.cos(a)*150} ${Math.sin(a)*120}" stroke="#ffd91c" stroke-width="16" stroke-linecap="round"/>`}).join('')}</g>`;
  const cr='音声：'+r.credit.split('・').slice(0,2).join('・')+'<br>'+r.credit.split('・').slice(2).join('・');$('cper').textContent=r.per;
- const box=(x,w)=>`<div class="${w?'win':''}">${w?'<span class="st d">安い</span>':''}${x.total}で${yen(x.pay)}円<br><span class="n">${yen(x.price)}</span>円<br>${r.per}</div>`;
+ const box=(x,w)=>`<div class="${w?'win':''}">${w?'<span class="st d">安い</span>':''}${x.total}で${x.total.length>7?'<br>':''}${yen(x.pay)}円<br><span class="n">${yen(x.price)}</span>円<br>${r.per}</div>`;
  $('cmp').innerHTML=box(s,0)+box(b,1);
- $('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品の値段。絵はイラストです。<br>${cr}`;
+ $('title').textContent=`値札の取り調べ 第${r.no}回`;$('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品の値段。絵はイラストです。<br>${cr}`;
  $('ssm').innerHTML=`Yahoo!ショッピングの送料無料${r.count}商品を比べた中での最安値<br>${r.date}時点。価格は変わります。`;$('csm').innerHTML=`${r.date}時点。購入前に販売ページで確認してください。<br>${cr}`;
 }
 const NAME={det:'刑事',small:'値札が安いほう',big:'値札が高いほう'};
@@ -98,7 +108,7 @@ function render(t){
  $('dbrow').setAttribute('d',sm?'M-78 -462 Q-50 -482 -20 -466 M78 -462 Q50 -482 20 -466':'M-78 -474 L-20 -452 M78 -474 L20 -452');
  for(const [id,w,m] of [['dm','det',30],['sm','small',24],['bm','big',24]])$(id).setAttribute('ry',4+talk(w)*m);
  [0,1,2].forEach(i=>{const q=((t*.9+i*.37)%1);$('ss'+i).setAttribute('transform',`translate(0 ${q*70})`);$('ss'+i).setAttribute('opacity',(k=='hook'?.0:1)*(1-q))});
- [0,1,2,3].forEach(i=>{const q=(t*.35+i*.27)%1;$('bb'+i).setAttribute('cy',-215-q*230);$('bb'+i).setAttribute('opacity',.85*(1-q))});
+ if(R.shape=='bottle')[0,1,2,3].forEach(i=>{const q=(t*.35+i*.27)%1;$('bb'+i).setAttribute('cy',-215-q*230);$('bb'+i).setAttribute('opacity',.85*(1-q))});
  // 刑事の腕：ふだんは指をさし、机をたたく場面では振り下ろす
  let hx=560,hy=880+talk('det')*-18,point=1;const q=at('press');
  if(k=='press'){const d=c01(q/.12);hx=500;hy=700+(1062-700)*d*d;point=0}
@@ -113,7 +123,7 @@ function render(t){
  $('card').style.opacity=cs&&ct>0?1:0;if(cs){$('cnum').textContent=yen(cs.price);$('card').style.transform=`scale(${1+.5*(1-out(ct/.22))}) rotate(-2deg)`}
  $('cmp').style.opacity=tw?1:0;$('cmp').style.transform=`translateY(${(1-out((at('twist')-1.05)/.25))*-60}px)`;
  const big=k=='site'||k=='cta';$('say').style.opacity=big?0:1;$('foot').style.opacity=big?0:1;
- document.querySelector('.head').style.cssText=big?'color:#17201c':'background:#082f24;color:#fff';if(!big){$('sub').textContent=l.sub;$('who').textContent=NAME[l.who];}
+ document.querySelector('.head').style.cssText=big?'color:#17201c':'background:#082f24;color:#fff';if(!big){$('sub').textContent=l.sub;$('sub').style.fontSize=Math.min(58,840/Math.max(...l.sub.split('\n').map(x=>[...x].reduce((w,c)=>w+(c.charCodeAt(0)<256?.6:1),0))))+'px';$('who').textContent=NAME[l.who];}
  $('site').style.opacity=k=='site'?1:0;$('cta').style.opacity=k=='cta'?1:0;
 }
 </script></body></html>

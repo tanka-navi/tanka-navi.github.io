@@ -13,14 +13,14 @@ const reel = process.argv.includes('--check') ? null : JSON.parse(fs.readFileSyn
 const FPS = 30;
 const total = reel && Math.ceil(reel.duration * FPS);
 const frames = reel && fs.mkdtempSync(path.join(os.tmpdir(), 'reel-'));
-const html = 'file://' + fileURLToPath(new URL(`./${reel?.template === 'skit.html' ? 'skit.html' : 'template.html'}`, import.meta.url));
+const htmlOf = (r) => 'file://' + fileURLToPath(new URL(`./${r.template === 'skit.html' ? 'skit.html' : 'template.html'}`, import.meta.url));
 
 // 各場面で、見えるべき文字が本当に見えているかを確かめる。隠れていたら動画を作らず止める（12/24に別の枠が全場面を覆ったまま投稿したため）
 const MUST = {
   ranking: { hook: ['#ht', '#hp', '#hu', '#hask', '#hq'], count: ['#cn'], r3: ['#p3', '#row3 .sz'], r2: ['#p2', '#p3', '#row2 .sz'], r1: ['#p1', '#p2', '#p3', '#row1 .sz'], bar: ['#vm .n', '#vl .n', '#off'], site: ['#stn', '#st .card b', '#st .card span', '#st .go', '#sts'], cta: ['#fw h1', '#fw .ask div', '#fw .end'] },
   quiz: { hook: ['#vn', '#vh h1', '#vtags u', '#vtags .n'], think: ['#oA .n', '#oB .n'], ans: ['#vw', '#vA .n', '#vB .n'], tip: ['#vt .fx', '#ve .n'], site: ['#stn', '#st .card b', '#st .card span', '#st .go', '#sts'], cta: ['#fw h1', '#fw .ask div', '#fw .end'] },
   chart: { hook: ['#cn1', '#ct', '#cv', '#ch .q'], sheet: ['#sn', '#sh h1', '#sb td .n', '#sv'], save: ['#sn', '#sb td .n', '#sv'], site: ['#stn', '#st .card b', '#st .card span', '#st .go', '#sts'], cta: ['#sn', '#sb td .n', '#sv'] },
-  skit: { hook: ['#title', '#sub'], deny: ['#sub'], press: ['#sub'], confess: ['#sub', '#cper', '#cnum'], next: ['#sub'], reply: ['#sub', '#cper', '#cnum'], twist: ['#sub'], site: ['#site .box b', '#site .box span', '#site .go', '#ssm'], cta: ['#cta h1', '#cta .ask div', '#csm'] },
+  skit: { hook: ['#title', '#sub', '#small text'], deny: ['#sub'], press: ['#sub'], confess: ['#sub', '#cper', '#cnum'], next: ['#sub', '#big text'], reply: ['#sub', '#cper', '#cnum'], twist: ['#sub'], site: ['#site .box b', '#site .box span', '#site .go', '#ssm'], cta: ['#cta h1', '#cta .ask div', '#csm'] },
 };
 async function verify(page, reel) {
   const must = MUST[reel.format || 'ranking'];
@@ -58,7 +58,7 @@ if (process.argv.includes('--check')) {
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
   for (const f of process.argv.slice(2).filter((x) => x.endsWith('.json'))) {
     const r = JSON.parse(fs.readFileSync(f, 'utf8'));
-    await page.goto(html);
+    await page.goto(htmlOf(r));
     await page.evaluate(async (x) => { await document.fonts.load('800 100px Num'); await document.fonts.load('100px Dela', '単'); init(x); await document.fonts.ready; }, r);
     try { await verify(page, r); } catch (e) { console.log(path.basename(f), e.message); process.exitCode = 1; }
     if (process.argv.includes('--shots')) for (const l of r.lines) { await page.evaluate((t) => render(t), l.voice_end); await page.screenshot({ path: f.replace(/\.json$/, `-${l.scene}.jpg`), type: 'jpeg', quality: 80 }); }
@@ -72,7 +72,7 @@ let next = 0;
 await Promise.all(Array.from({ length: workers }, async (_, n) => {
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
-  await page.goto(html);
+  await page.goto(htmlOf(reel));
   await page.evaluate(async (r) => { await document.fonts.load('800 100px Num'); await document.fonts.load('100px Dela', '単'); init(r); await document.fonts.ready; }, reel);
   if (n === 0) await verify(page, reel);
   while (next < total) {

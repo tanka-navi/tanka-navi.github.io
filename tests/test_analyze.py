@@ -81,7 +81,20 @@ def test_skit_uses_real_prices_and_credits_every_voice():
         assert all(f"VOICEVOX:{n}" in r["credit"] for _, n, _ in skit.VOICES.values())
         shops = {i["shop"] for i in data["items"]}
         assert not any(x in json.dumps(r["lines"], ensure_ascii=False) for x in shops)  # 店の名前は出さない
+        for sns in ("instagram", "tiktok"):
+            c = skit.caption(r, sns)
+            assert "PR" in c.split("\n")[0] and "VOICEVOX:青山龍星" in c and f"{s['price']:,}円" in c and "いいねとフォロー" in c and "イラスト" in c
     assert made >= 10
+    cats = json.loads((root / "config/categories.json").read_text(encoding="utf-8"))["categories"]
+
+    def load(c):
+        f = root / f"data/items/{c['slug']}.json"
+        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    days = [skit.START + dt.timedelta(days=i) for i in range(40)]
+    got = [skit.pick(cats, d, load) for d in days]
+    assert all(got) and all(g[0]["slug"] != skit.rb.pick_reel_category(cats, d)["slug"] for g, d in zip(got, days))  # 夜の動画と同じ商品にしない
+    assert len({g[0]["slug"] for g in got[:10]}) >= 9
+    assert len({tuple(x["say"] for x in g[1]["lines"][:3] if x) for g in got}) >= 30
 
 
 def test_publishers_have_every_name_they_use():
