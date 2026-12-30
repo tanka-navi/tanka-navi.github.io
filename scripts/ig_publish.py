@@ -9,6 +9,7 @@
 """
 from __future__ import annotations
 
+import datetime as dt
 import json
 import os
 import re
@@ -154,7 +155,7 @@ def post_reel() -> int:
     _upload(made.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{box}", video)
     _wait_finished(box)
     media_id = _call("POST", f"{user}/media_publish", {"creation_id": box})["id"]
-    posted[key] = {"category": meta["category"], "format": meta.get("format", "ranking"), "season": meta.get("season", ""), "ask": meta.get("ask", ""), "media_id": media_id}
+    posted[key] = {"category": meta["category"], "format": meta.get("format", "ranking"), "season": meta.get("season", ""), "ask": meta.get("ask", ""), "media_id": media_id, "at": dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="minutes")}
     POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"instagram: {key} {meta['category']} のリールを投稿しました")
     try:

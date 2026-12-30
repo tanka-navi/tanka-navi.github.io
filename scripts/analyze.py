@@ -80,3 +80,21 @@ def report(log: dict) -> str:
             out.append("言い方の検証: " + "、".join(f"「{k}」{len(v)}本・中央値 {num(statistics.median(_get(r, VIEW) for r in v))}回・いいね {num(sum(_get(r, LIKE) or 0 for r in v))}"
                                              for k, v in t.items()) + "。" + verdict(t))
     return "\n".join(out) + "\n"
+
+
+def settle(p: dict, share: float = .9, watch: float = 72) -> float | None:
+    """投稿から何時間で、見られた回数が「72時間後の数」の9割に届いたか。72時間たっていない投稿は None。"""
+    at = dt.datetime.fromisoformat(p["at"])
+    pts = [((dt.datetime.fromisoformat(t) - at).total_seconds() / 3600, v) for t, v in p["log"]]
+    if not pts or pts[-1][0] < watch:
+        return None
+    goal = next(v for h, v in pts if h >= watch)
+    return next(h for h, v in pts if v >= goal * share) if goal else None
+
+
+def settle_report(timeline: dict) -> str:
+    out = ["", "## 見られた回数が落ち着くまで", "投稿から72時間後の回数の9割に届くまでの時間。記録は約4時間ごとなので、その分の幅がある。X・TikTok の数字は Buffer 経由で、実際より遅れて届くことがある。"]
+    for name, label in NAMES.items():
+        h = [x for p in timeline.get(name, {}).values() if (x := settle(p)) is not None]
+        out.append(f"- {label}: " + (f"中央値 {statistics.median(h):.0f}時間（{len(h)}本）" if len(h) >= MIN else f"まだ計算できません（72時間たった投稿が{MIN}本必要。いま{len(h)}本）"))
+    return "\n".join(out) + "\n"

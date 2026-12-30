@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
+@font-face{font-family:Num;font-weight:800;src:url("../../static/fonts/barlow-condensed-800-latin.woff2")}
+@font-face{font-family:Dela;src:url("dela-gothic-one-sns.woff2")}
+*{box-sizing:border-box;margin:0}
+:root{--y:#ffd91c;--red:#d9291c;--ink:#17201c;--shell:#0b4433;--jp:"Noto Sans CJK JP",sans-serif}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#082f24;color:var(--ink);font-family:var(--jp);font-weight:700}
+.n{font-family:Num;font-weight:800;line-height:.9}
+.d{font-family:Dela,var(--jp);font-weight:400;letter-spacing:-.03em}
+#stage{position:absolute;inset:0}
+.head{position:absolute;top:190px;left:0;right:0;height:86px;padding:0 80px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:40px}
+.head .pr{font-weight:500;font-size:36px}
+#title{position:absolute;top:290px;left:80px;background:var(--y);padding:14px 30px 18px;font-size:76px;transform:rotate(-2deg);border:6px solid var(--ink)}
+#say{position:absolute;left:80px;right:80px;top:1262px;min-height:200px;background:#fff;border:7px solid var(--ink);padding:26px 34px;font-size:58px;line-height:1.35;display:flex;align-items:center;white-space:pre-line}
+#say i{position:absolute;left:30px;top:-44px;font-style:normal;font-size:36px;background:var(--ink);color:#fff;padding:6px 20px}
+#foot{position:absolute;top:1500px;left:50px;right:50px;color:#cfe3da;font-weight:500;font-size:26px;line-height:1.5;text-align:center}
+#card{position:absolute;left:150px;right:150px;top:300px;background:var(--y);border:8px solid var(--ink);padding:14px 30px 24px;text-align:center;font-size:50px}
+#card .n{font-size:200px;color:var(--ink)}
+#cmp{position:absolute;left:70px;right:70px;top:300px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+#cmp>div{background:#fff;border:7px solid var(--ink);padding:20px 10px 24px;text-align:center;font-size:38px;position:relative}
+#cmp>div .n{font-size:170px;display:inline-block}
+#cmp .win{background:var(--y)}
+#cmp .st{position:absolute;right:-14px;bottom:-50px;background:var(--red);color:#fff;font-size:54px;padding:4px 22px 10px;transform:rotate(6deg);border:6px solid var(--ink)}
+.full{position:absolute;inset:0;background:var(--y);text-align:center;opacity:0}
+.full .top{margin-top:330px}.full p{font-size:64px}
+.full .box{margin:36px 90px;background:#fff;border:8px solid var(--ink);padding:36px 10px 40px}
+.full .box b{display:block;font-size:150px;line-height:1.2}.full .box span{font-size:52px}
+.full .go{margin:36px 90px;background:var(--shell);color:var(--y);font-size:62px;padding:22px 0 28px}
+.full h1{font-size:118px;background:var(--shell);color:var(--y);margin:26px 80px;padding:18px 0 30px;transform:rotate(-2deg)}
+.ask{display:flex;gap:30px;margin:44px 90px 26px}.ask div{flex:1;background:#fff;border:8px solid var(--ink);padding:30px 0;font-size:68px}.ask svg{display:block;width:130px;height:120px;margin:0 auto 8px}
+.full small{display:block;margin:36px 70px 0;font-size:28px;font-weight:500;line-height:1.55}
+svg text{font-family:var(--jp);font-weight:700}
+</style></head><body>
+<svg id="stage" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#082f24"/>
+<g id="world"></g>
+<rect id="flash" width="1080" height="1920" fill="#fff" opacity="0"/>
+</svg>
+<div id="title" class="d">値札の取り調べ</div>
+<div id="card"><div id="cper"></div><span class="n" id="cnum"></span>円</div>
+<div id="cmp"></div>
+<div id="say"><i id="who"></i><span id="sub"></span></div>
+<div id="foot"></div>
+<div class="full" id="site"><p class="top d">値札だけじゃ、<br>わからない。</p><div class="box"><b class="d">単価ナビ</b><span>tanka-navi.github.io</span></div><p>いまの最安値を毎朝更新</p><div class="go d">プロフィールから見てね</div><small id="ssm"></small></div>
+<div class="full" id="cta"><p class="top d">これからも</p><h1 class="d">最安値を追求</h1><p class="d">していきます</p><div class="ask d"><div><svg viewBox="-4 -4 108 100"><path d="M50 88 C18 62 5 46 5 27 A23 23 0 0 1 50 18 A23 23 0 0 1 95 27 C95 46 82 62 50 88 Z" fill="#d9291c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>いいね</div><div><svg viewBox="-4 -4 108 100"><path d="M39 6 H61 V35 H90 V57 H61 V86 H39 V57 H10 V35 H39 Z" fill="#ffd91c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>フォロー</div></div><p class="d">してね！</p><small id="csm"></small></div>
+<div class="head"><span class="d">単価ナビ</span><span class="pr">PR</span></div>
+<script>
+const $=i=>document.getElementById(i),c01=x=>Math.max(0,Math.min(1,x)),out=x=>1-Math.pow(1-c01(x),4),yen=n=>n.toLocaleString('ja-JP');
+const L='stroke="#17201c" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"';let R,S={};
+const placard=(s)=>`<g><path d="M-120 -250 L-60 -190 M120 -250 L60 -190" fill="none" ${L}/><rect x="-185" y="-200" width="370" height="185" fill="#fff" ${L}/><text x="0" y="-146" text-anchor="middle" font-size="40">${R.name}　${s.total}</text><text x="0" y="-44" text-anchor="middle" style="font-family:Num;font-weight:800;font-size:${s.pay>9999?104:118}px">${yen(s.pay)}<tspan style="font-family:'Noto Sans CJK JP';font-size:46px" dx="6">円</tspan></text></g>`;
+const eyes=(id,y,dx,r)=>`<g id="${id}e"><ellipse cx="${-dx}" cy="${y}" rx="${r}" ry="${r*1.25}" fill="#17201c"/><ellipse cx="${dx}" cy="${y}" rx="${r}" ry="${r*1.25}" fill="#17201c"/><circle cx="${-dx+r*.35}" cy="${y-r*.5}" r="${r*.35}" fill="#fff"/><circle cx="${dx+r*.35}" cy="${y-r*.5}" r="${r*.35}" fill="#fff"/></g>`;
+const mouth=(id,y,w)=>`<ellipse id="${id}m" cx="0" cy="${y}" rx="${w}" ry="4" fill="#7a1712" stroke="#17201c" stroke-width="6"/>`;
+const sweat=(id)=>[[-128,-400],[132,-430],[118,-330]].map(([x,y],i)=>`<path id="${id}s${i}" d="M${x} ${y} q-16 26 0 36 q16 -10 0 -36Z" fill="#7cc7e8" stroke="#17201c" stroke-width="5"/>`).join('');
+function init(r){R=r;r.lines.forEach(l=>S[l.scene]=l);const s=r.side.small,b=r.side.big;
+ $('world').innerHTML=`
+ <rect x="-500" y="-700" width="2100" height="1830" fill="#0b4433"/>
+ <g opacity=".55"><rect x="60" y="560" width="250" height="210" fill="#0f5a43" stroke="#06261d" stroke-width="10"/>${[0,1,2,3,4].map(i=>`<path d="M60 ${600+i*36} H310" stroke="#06261d" stroke-width="7"/>`).join('')}</g>
+ <g id="lamp"><path d="M540 -200 V420" stroke="#17201c" stroke-width="9"/><path d="M462 500 L618 500 L1040 1130 L40 1130 Z" fill="#ffd91c" opacity=".2"/><path d="M505 420 H575 L640 505 H440 Z" fill="#d9291c" ${L}/><ellipse cx="540" cy="508" rx="52" ry="20" fill="#fff6c4" ${L}/></g>
+ <g id="big"><rect x="-190" y="-470" width="380" height="480" rx="10" fill="#cd9f63" ${L}/><path d="M-34 -470 h68 v90 l-17 -14 l-17 14 l-17 -14 l-17 14Z" fill="#ecd9b4" stroke="#17201c" stroke-width="6"/>${eyes('b',-335,62,17)}<path d="M-92 -376 q30 -16 58 0 M34 -376 q28 -16 58 0" fill="none" ${L}/>${mouth('b',-275,26)}<circle cx="-118" cy="-296" r="20" fill="#e88a6a" opacity=".7"/><circle cx="118" cy="-296" r="20" fill="#e88a6a" opacity=".7"/>${placard(b)}</g>
+ <g id="small"><path d="M-46 -640 H46 V-560 C60 -510 122 -500 122 -430 V-20 Q122 10 92 10 H-92 Q-122 10 -122 -20 V-430 C-122 -500 -60 -510 -46 -560 Z" fill="#cdeaf3" ${L}/><path d="M-108 -470 H108 V-20 Q108 -2 88 -2 H-88 Q-108 -2 -108 -20Z" fill="#9ed6e8"/><rect x="-58" y="-672" width="116" height="52" rx="8" fill="#0f7a56" ${L}/><path d="M-92 -440 V-300" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".8"/>${[0,1,2,3].map(i=>`<circle id="bb${i}" cx="${[-60,40,-20,76][i]}" cy="-240" r="${[9,7,11,8][i]}" fill="#fff" opacity=".8"/>`).join('')}${eyes('s',-385,46,16)}<path id="sbrow" d="M-74 -424 L-28 -440 M74 -424 L28 -440" fill="none" ${L}/>${mouth('s',-318,22)}${sweat('s')}${placard(s)}</g>
+ <g id="det"><path d="M-205 30 C-215 -170 -170 -262 -78 -276 H78 C170 -262 215 -170 205 30 Z" fill="#c4955a" ${L}/><path d="M-60 -280 L0 -160 L60 -280" fill="#fff" ${L}/><path d="M-14 -236 h28 l12 150 l-26 34 l-26 -34Z" fill="#d9291c" ${L}/><path d="M-78 -276 L-104 -170 L-8 -110 L-60 -280Z M78 -276 L104 -170 L8 -110 L60 -280Z" fill="#a97a41" ${L}/>
+  <g id="dh"><path d="M-98 -500 V-390 C-98 -320 -50 -276 0 -276 C50 -276 98 -320 98 -390 V-500 Z" fill="#f0c49a" ${L}/><path d="M-80 -350 C-60 -300 -30 -288 0 -288 C30 -288 60 -300 80 -350 C50 -330 -50 -330 -80 -350Z" fill="#7d5b41" opacity=".35"/>${eyes('d',-430,42,12)}<path id="dbrow" d="M-78 -474 L-20 -452 M78 -474 L20 -452" fill="none" stroke="#17201c" stroke-width="15" stroke-linecap="round"/><path d="M4 -424 q26 30 0 38" fill="none" stroke="#17201c" stroke-width="6" stroke-linecap="round"/>${mouth('d',-338,28)}
+  <path d="M-108 -520 C-112 -660 -60 -672 0 -640 C60 -672 112 -660 108 -520Z" fill="#6b5138" ${L}/><path d="M-110 -548 H110 V-512 H-110Z" fill="#17201c"/><ellipse cx="0" cy="-508" rx="178" ry="26" fill="#6b5138" ${L}/></g>
+ </g>
+ <path d="M-400 1080 H1480 V2000 H-400Z" fill="#8a5a34"/><path d="M-400 1080 H1480 V1116 H-400Z" fill="#b57b48"/><path d="M-400 1080 H1480 M-400 1118 H1480" stroke="#17201c" stroke-width="8"/>
+ <g id="arm"><path id="a1" d="" fill="none" stroke="#17201c" stroke-width="78" stroke-linecap="round" stroke-linejoin="round"/><path id="a2" d="" fill="none" stroke="#c4955a" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/><g id="hand"><circle r="42" fill="#f0c49a" ${L}/><path id="finger" d="M20 -4 H84" fill="none" stroke="#17201c" stroke-width="34" stroke-linecap="round"/><path id="finger2" d="M20 -4 H84" fill="none" stroke="#f0c49a" stroke-width="19" stroke-linecap="round"/></g></g>
+ <g id="burst" opacity="0">${[...Array(9)].map((_,i)=>{const a=Math.PI+i*Math.PI/8;return`<path d="M${Math.cos(a)*80} ${Math.sin(a)*60} L${Math.cos(a)*150} ${Math.sin(a)*120}" stroke="#ffd91c" stroke-width="16" stroke-linecap="round"/>`}).join('')}</g>`;
+ const cr='音声：'+r.credit.split('・').slice(0,2).join('・')+'<br>'+r.credit.split('・').slice(2).join('・');$('cper').textContent=r.per;
+ const box=(x,w)=>`<div class="${w?'win':''}">${w?'<span class="st d">安い</span>':''}${x.total}で${yen(x.pay)}円<br><span class="n">${yen(x.price)}</span>円<br>${r.per}</div>`;
+ $('cmp').innerHTML=box(s,0)+box(b,1);
+ $('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品の値段。絵はイラストです。<br>${cr}`;
+ $('ssm').innerHTML=`Yahoo!ショッピングの送料無料${r.count}商品を比べた中での最安値<br>${r.date}時点。価格は変わります。`;$('csm').innerHTML=`${r.date}時点。購入前に販売ページで確認してください。<br>${cr}`;
+}
+const NAME={det:'刑事',small:'値札が安いほう',big:'値札が高いほう'};
+const CAM={wide:[540,900,1,960],low:[540,840,1,960],det:[330,735,1.62,760],small:[700,705,1.18,785],big:[700,755,1.24,815]};
+const SHOT={hook:'wide',deny:'small',press:'det',confess:'small',next:'wide',reply:'big',twist:'det',site:'wide',cta:'wide'};
+function render(t){
+ const l=[...R.lines].reverse().find(l=>t>=l.start-.1)||R.lines[0],k=l.scene,at=x=>t-S[x].start+.1,after=x=>t>=S[x].start-.1;
+ const lv=R.env[Math.min(R.env.length-1,Math.round(t*30))]||0,talk=w=>l.who==w&&t<=l.voice_end?lv:0;
+ // 場面の切り替えは編集のカットと同じく一瞬で、そのあとゆっくり寄る。机をたたく瞬間だけ揺らす
+ const tw=k=='twist'&&at('twist')>1.05;let [cx,cy,z,oy]=CAM[tw?'low':SHOT[k]];const p=t-(tw?S.twist.start+.95:l.start)+.1;z*=1+.035*c01(p/3);
+ const hit=x=>{const q=at(x)-.1;return q>0&&q<.5?Math.pow(1-q/.5,2):0},sh=Math.max(hit('press'),hit('twist'));
+ cx+=Math.sin(t*95)*26*sh;cy+=Math.cos(t*83)*30*sh;
+ $('world').setAttribute('transform',`translate(540 ${oy}) scale(${z}) translate(${-cx} ${-cy})`);
+ $('flash').setAttribute('opacity',.5*Math.max(0,1-Math.abs(at('twist')-.1)/.12));
+ $('lamp').setAttribute('transform',`rotate(${Math.sin(t*1.9)*3.2+Math.sin(t*22)*5*sh} 540 -200)`);
+ // 商品の入れかわり：小さいほうが右へ下がり、大きいほうが入ってくる
+ const mv=after('next')?out((at('next')-.15)/.55):0;
+ const nervous=k=='confess'||k=='press'?Math.sin(t*60)*4:0,bob=(w)=>talk(w)*-14;
+ $('small').setAttribute('transform',`translate(${800+mv*640+nervous} ${1090+bob('small')}) scale(${1+talk('small')*.03} ${1-talk('small')*.03})`);
+ const hop=after('next')?Math.abs(Math.sin(c01((at('next')-.15)/.75)*Math.PI*3))*46*(1-mv*.6):0;
+ $('big').setAttribute('transform',`translate(${1500-mv*720} ${1090-hop+bob('big')}) rotate(${Math.sin(t*2.4)*1.2})`);
+ const sm=after('twist');
+ $('det').setAttribute('transform',`translate(270 ${1100+bob('det')-(sm?30*out(at('twist')/.2):0)}) rotate(${k=='press'?3:0})`);
+ $('dh').setAttribute('transform',`rotate(${talk('det')*4+(k=='next'?-4:0)} 0 -300)`);
+ const blink=(o)=>((t+o+.6)%2.7)<.12?.12:1,ey=(id,y,o,s=1)=>$(id).setAttribute('transform',`translate(0 ${y}) scale(${s} ${s*blink(o)}) translate(0 ${-y})`);
+ ey('de',-430,0,sm?1.45:1);ey('se',-385,1.1,k=='confess'?1.25:1);ey('be',-335,.6);
+ $('dbrow').setAttribute('transform',sm?'translate(0 -22)':'');
+ $('dbrow').setAttribute('d',sm?'M-78 -462 Q-50 -482 -20 -466 M78 -462 Q50 -482 20 -466':'M-78 -474 L-20 -452 M78 -474 L20 -452');
+ for(const [id,w,m] of [['dm','det',30],['sm','small',24],['bm','big',24]])$(id).setAttribute('ry',4+talk(w)*m);
+ [0,1,2].forEach(i=>{const q=((t*.9+i*.37)%1);$('ss'+i).setAttribute('transform',`translate(0 ${q*70})`);$('ss'+i).setAttribute('opacity',(k=='hook'?.0:1)*(1-q))});
+ [0,1,2,3].forEach(i=>{const q=(t*.35+i*.27)%1;$('bb'+i).setAttribute('cy',-215-q*230);$('bb'+i).setAttribute('opacity',.85*(1-q))});
+ // 刑事の腕：ふだんは指をさし、机をたたく場面では振り下ろす
+ let hx=560,hy=880+talk('det')*-18,point=1;const q=at('press');
+ if(k=='press'){const d=c01(q/.12);hx=500;hy=700+(1062-700)*d*d;point=0}
+ if(k=='deny'||k=='confess'||k=='reply'){hx=470;hy=1052;point=0}
+ if(sm){const d=out(at('twist')/.18);hx=470+110*d;hy=1040-230*d;point=1}
+ const arm=`M430 905 Q ${430+(hx-430)*.35} ${Math.max(985,hy+20)} ${hx-34} ${hy+8}`;$('a1').setAttribute('d',arm);$('a2').setAttribute('d',arm);
+ $('hand').setAttribute('transform',`translate(${hx} ${hy}) rotate(${sm?-4:6})`);$('finger').setAttribute('opacity',point);$('finger2').setAttribute('opacity',point);
+ $('burst').setAttribute('transform',`translate(${hx} ${hy+20}) scale(${.6+out(q/.35)*.9})`);$('burst').setAttribute('opacity',k=='press'?1-c01((q-.1)/.45):0);
+ // 文字
+ $('title').style.opacity=k=='hook'?1:0;
+ const cs=k=='confess'?R.side.small:k=='reply'?R.side.big:null,ct=k=='confess'?t-(S.confess.voice_end-.75):k=='reply'?t-(S.reply.voice_end-1.0):0;
+ $('card').style.opacity=cs&&ct>0?1:0;if(cs){$('cnum').textContent=yen(cs.price);$('card').style.transform=`scale(${1+.5*(1-out(ct/.22))}) rotate(-2deg)`}
+ $('cmp').style.opacity=tw?1:0;$('cmp').style.transform=`translateY(${(1-out((at('twist')-1.05)/.25))*-60}px)`;
+ const big=k=='site'||k=='cta';$('say').style.opacity=big?0:1;$('foot').style.opacity=big?0:1;
+ document.querySelector('.head').style.cssText=big?'color:#17201c':'background:#082f24;color:#fff';if(!big){$('sub').textContent=l.sub;$('who').textContent=NAME[l.who];}
+ $('site').style.opacity=k=='site'?1:0;$('cta').style.opacity=k=='cta'?1:0;
+}
+</script></body></html>

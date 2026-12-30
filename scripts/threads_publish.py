@@ -128,7 +128,7 @@ def main() -> int:
         return 0
     link = f"{os.environ.get('SITE_URL', '').rstrip('/')}/{cat['slug']}/"
     media = publish(text, link)
-    posted[day.isoformat()] = {"category": cat["slug"], "media_id": media, "format": text.split("\n")[0][:40]}
+    posted[day.isoformat()] = {"category": cat["slug"], "media_id": media, "format": text.split("\n")[0][:40], "at": dt.datetime.now(JST).isoformat(timespec="minutes")}
     POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"threads: {day} {cat['slug']} を投稿しました")
     return 0

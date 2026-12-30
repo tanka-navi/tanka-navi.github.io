@@ -41,3 +41,58 @@ def test_compares_the_two_ways_of_asking():
         return analyze.report({"2026-12-25": {"tiktok": {"posts": posts}}})
     assert "言い方の検証" in text(4) and "見られている型は「いくらで買ってる？」" not in text(4)
     assert "見られている型は「いくらで買ってる？」" in text(6)
+
+
+def test_settle_time_and_timeline():
+    at = "2026-12-30T12:00+09:00"
+    p = {"at": at, "log": [["2026-12-30T16:00+09:00", 50], ["2026-12-31T00:00+09:00", 92], ["2027-01-02T13:00+09:00", 100]]}
+    assert analyze.settle(p) == 12 and analyze.settle({**p, "log": p["log"][:2]}) is None
+    assert "中央値 12時間（3本）" in analyze.settle_report({"x": {str(i): p for i in range(3)}})
+    assert "まだ計算できません" in analyze.settle_report({"x": {"a": p}})
+    row, posted = {"x": {"posts": {"a": {"impressions": 5}, "old": {"impressions": 9}}}}, {"x": {"a": {"at": at}, "old": {}}}
+    t: dict = {}
+    for now in ("1", "2", "3", "4"):
+        t = measure.track(t, row, posted, now)
+    assert t == {"x": {"a": {"at": at, "log": [["1", 5], ["4", 5]]}}}  # 変わらない間は時刻だけ進める
+
+
+def test_skit_uses_real_prices_and_credits_every_voice():
+    import datetime as dt
+    import importlib.util
+    import json
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1]
+    spec = importlib.util.spec_from_file_location("skit", root / "scripts/reel/skit.py")
+    skit = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(skit)
+    made = 0
+    for cat in json.loads((root / "config/categories.json").read_text(encoding="utf-8"))["categories"]:
+        f = root / f"data/items/{cat['slug']}.json"
+        if not f.exists():
+            continue
+        data = json.loads(f.read_text(encoding="utf-8"))
+        r = skit.make_skit(cat, data, dt.date(2026, 12, 30))
+        if not r:
+            continue
+        made += 1
+        real = {(i["price"], round(i["unit_price"])) for rows in [data["items"], *data.get("sub", {}).values()] for i in rows}
+        s, b = r["side"]["small"], r["side"]["big"]
+        assert {(s["pay"], s["price"]), (b["pay"], b["price"])} <= real and s["pay"] < b["pay"] and s["price"] > b["price"]
+        assert all(f"VOICEVOX:{n}" in r["credit"] for _, n, _ in skit.VOICES.values())
+        shops = {i["shop"] for i in data["items"]}
+        assert not any(x in json.dumps(r["lines"], ensure_ascii=False) for x in shops)  # 店の名前は出さない
+    assert made >= 10
+
+
+def test_publishers_have_every_name_they_use():
+    """投稿の途中で「名前がない」と止まらないか。投稿ずみなのに記録されないと、二重投稿になる。"""
+    import ast
+    import builtins
+    import importlib
+    for name in ("x_publish", "threads_publish", "tiktok_publish", "ig_publish", "measure"):
+        mod = importlib.import_module(name)
+        tree = ast.parse(Path(mod.__file__).read_text(encoding="utf-8"))
+        bound = {n.id for n in ast.walk(tree) if isinstance(n, ast.Name) and not isinstance(n.ctx, ast.Load)} | {a.arg for a in ast.walk(tree) if isinstance(a, ast.arg)}
+        bound |= {n.name for n in ast.walk(tree) if isinstance(n, (ast.ExceptHandler, ast.FunctionDef)) and n.name}
+        used = {n.id for n in ast.walk(tree) if isinstance(n, ast.Name) and isinstance(n.ctx, ast.Load)}
+        assert not {u for u in used if u not in bound and not hasattr(mod, u) and not hasattr(builtins, u)}, name

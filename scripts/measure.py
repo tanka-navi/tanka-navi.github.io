@@ -18,6 +18,7 @@ import threads_publish  # noqa: E402
 import x_publish  # noqa: E402
 
 OUT = ROOT / "data/metrics.json"
+TIMELINE = ROOT / "data/timeline.json"  # {SNS: {投稿: {"at": 投稿時刻, "log": [[記録時刻, 見られた回数], ...]}}}
 IG_METRICS = ("views", "reach", "saved", "shares", "ig_reels_avg_watch_time")
 
 
@@ -122,6 +123,21 @@ def kind(first: str | None) -> str:
     return next((k for w, k in KINDS if w in (first or "")), "その他")
 
 
+def track(timeline: dict, row: dict, posted: dict, now: str) -> dict:
+    """見られた回数の伸び方。前回から変わらないときも「変わらない」と分かるよう、最後の記録の時刻だけ進める。"""
+    for name, got in row.items():
+        for key, p in got.get("posts", {}).items():
+            at, v = posted.get(name, {}).get(key, {}).get("at"), analyze._get(p, analyze.VIEW)
+            if not at or v is None:  # 投稿時刻を残し始める前の投稿は数えない
+                continue
+            log = timeline.setdefault(name, {}).setdefault(key, {"at": at, "log": []})["log"]
+            if len(log) > 1 and log[-1][1] == log[-2][1] == v:
+                log[-1][0] = now
+            else:
+                log.append([now, v])
+    return timeline
+
+
 def main() -> int:
     day = dt.datetime.now(JST).date().isoformat()
     log = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
@@ -139,7 +155,11 @@ def main() -> int:
         return 1
     log[day] = {**log.get(day, {}), **row}
     OUT.write_text(json.dumps(log, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
-    text = analyze.report(log)
+    timeline = json.loads(TIMELINE.read_text(encoding="utf-8")) if TIMELINE.exists() else {}
+    posted = {n: _posted(n, 30) for n in row}
+    timeline = track(timeline, row, posted, dt.datetime.now(JST).isoformat(timespec="minutes"))
+    TIMELINE.write_text(json.dumps(timeline, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
+    text = analyze.report(log) + analyze.settle_report(timeline)
     (ROOT / "docs/analysis.md").write_text(text, encoding="utf-8")
     print(text)
     return 0
