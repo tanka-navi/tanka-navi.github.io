@@ -44,6 +44,17 @@ def verdict(g: dict[str, list[dict]]) -> str:
     return f"見られている型は「{top}」（中央値 {ready[top]:,.0f}回）、少ない型は「{last}」（{ready[last]:,.0f}回）。本数が少ないので目安です。"
 
 
+def watched(posts: dict) -> list[str]:
+    """動画ごとの「最初の3秒で離れた割合」と平均の再生時間（Instagramだけ取れる。D80）。離れた割合が少ない順。"""
+    rows = [(k, r) for k, r in posts.items() if r.get("reels_skip_rate") is not None and r.get("watch_sec") is not None]
+    if not rows:
+        return []
+    out = ["", "| 動画 | 型 | 3秒で離れた割合 | 平均の再生時間 | 見られた回数 | シェア |", "|---|---|---|---|---|---|"]
+    for k, r in sorted(rows, key=lambda x: x[1]["reels_skip_rate"]):
+        out.append(f"| {k[:10]} | {FORMATS.get(r.get('format'), 'その他')} | {r['reels_skip_rate']:.0f}% | {r['watch_sec']:.1f}秒 | {_get(r, VIEW) or 0:,.0f} | {r.get('shares') or 0:,.0f} |")
+    return out + [""]
+
+
 def report(log: dict) -> str:
     today = max(log)
     num = lambda v: "未取得" if v is None else f"{v:,.0f}"  # noqa: E731
@@ -71,6 +82,7 @@ def report(log: dict) -> str:
                            f"{num(sum(_get(r, LIKE) or 0 for r in rows))} | {num(sum(saves) if saves else None)} |")
             out.append("")
         out.append("判断: " + verdict(g))
+        out += watched(posts)
         if any(r.get("season") for r in posts.values()):
             t = groups(posts, today, lambda r: "時期に合う商品" if r.get("season") else "ほかの商品")
             out.append("テーマ: " + "、".join(f"{k} {len(v)}本・中央値 {num(statistics.median(_get(r, VIEW) for r in v))}回" for k, v in t.items()) + "。" + verdict(t))
