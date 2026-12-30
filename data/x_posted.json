@@ -93,6 +93,12 @@
   "category": "tea",
   "format": "お茶、1Lいくらで買ってますか？｜PR"
  },
+ "2026-12-30-evening": {
+  "at": "2026-12-30T20:23+09:00",
+  "buffer_post_id": "6b34e99fefeef029ca010d06",
+  "category": "olive-oil",
+  "format": "オリーブオイル1L、1,058円と2,868円。"
+ },
  "2026-12-30-noon": {
   "buffer_post_id": "6b348a48929979eff79976ce",
   "category": "rice",
