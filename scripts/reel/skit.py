@@ -37,6 +37,7 @@ ENV_FPS = 30
 
 
 START = dt.date(2026, 12, 30)  # 第1回
+TEASE_FROM = dt.date(2027, 1, 1)  # この日（第3回）から、毎日の投稿に「次の容疑者」の予告を付ける（D79）
 # 毎回同じに聞こえないよう、言い方を日ごとに変える（組み合わせで24通り）。{pay} {name} {say} {p} は実データが入る
 HOOK = ("{pay}円の{name}。お前、本当に安いのか？", "{pay}円の{name}。なぜ呼ばれたか、わかるな？", "{pay}円の{name}。安いふりを、してないか？")
 DENY = ("安いですよ！値札を見て！", "え、値札、安いでしょ？", "ぼ、ぼくは、安いです！", "そんな！値札どおりですよ！")
@@ -244,7 +245,7 @@ def main() -> int:
     else:
         cat = next(c for c in cats if c["slug"] == slug)
         reel = make_skit(cat, load(cat), day)
-    if reel and tease and (nxt := next_suspect(cats, cat["slug"], day, load)):
+    if reel and (tease or slug == "--daily" and day >= TEASE_FROM) and (nxt := next_suspect(cats, cat["slug"], day, load)):
         reel = make_skit(cat, load(cat), day, nxt)
     if not reel:
         print("::warning::寸劇に合う組み合わせがないため作りませんでした")
