@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T05:58:32.651016+09:00",
+ "updated": "2026-12-31T05:57:58.461896+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 247,
+ "pool_size": 250,
  "items": [
   {
    "code": "tanomail_5659867",
@@ -52,7 +52,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fstyleplus%2F4582381440669.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/styleplus_4582381440669",
    "review_avg": 4.83,
-   "review_count": 139,
+   "review_count": 140,
    "point_rate": 1
   },
   {
@@ -121,6 +121,19 @@
    "point_rate": 1
   },
   {
+   "code": "wannyan_212901",
+   "name": "【ネット限定】 9L×6袋入 猫砂 紙 アイリスオーヤマ 紙製 流せる 固まる 再生パルプ 飛び散りにくい 猫 砂 トイレ ねこ砂 ペーパーフレッシュ PFC9 *",
+   "shop": "Pet館 Yahoo!店",
+   "price": 4380,
+   "total": 54000.0,
+   "unit_price": 81.1,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F212901.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_212901",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
    "code": "uchinokoshop_55034",
    "name": "ひのきとおからの流せる猫砂 8L×7袋セット",
    "shop": "ウチノコSHOP",
@@ -155,8 +168,8 @@
    "unit_price": 83.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4952667185988x5.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4952667185988x5",
-   "review_avg": 4.74,
-   "review_count": 125,
+   "review_avg": 4.75,
+   "review_count": 128,
    "point_rate": 1
   },
   {
@@ -169,7 +182,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F212901.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_212901",
    "review_avg": 5.0,
-   "review_count": 5,
+   "review_count": 6,
    "point_rate": 1
   },
   {
@@ -247,7 +260,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F523244.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_523244",
    "review_avg": 4.54,
-   "review_count": 821,
+   "review_count": 822,
    "point_rate": 1
   },
   {
@@ -277,16 +290,16 @@
    "point_rate": 1
   },
   {
-   "code": "petio-online-shop_w74529c",
-   "name": "1個分お得 ベントナイトフリー おから 木製 鉱物 トイレに流せる ペティオ Petio 流せる固まる木の猫砂 10L×6 木粉 脱臭 消臭 ネコ砂",
+   "code": "petio-online-shop_w74527",
+   "name": "1個分お得 猫砂 ベントナイト 鉱物 固まる 木製 ペティオ Petio ガッチリ固まる木の猫砂 10L×6 脱臭 消臭 猫トイレ",
    "shop": "PETIO Online Shop ヤフー店",
    "price": 5227,
    "total": 60000.0,
    "unit_price": 87.1,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetio-online-shop%2Fw74529c.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/petio-online-shop_w74529c",
-   "review_avg": 4.83,
-   "review_count": 12,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetio-online-shop%2Fw74527.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/petio-online-shop_w74527",
+   "review_avg": 4.5,
+   "review_count": 4,
    "point_rate": 1
   },
   {
@@ -379,19 +392,6 @@
    "review_avg": 4.72,
    "review_count": 680,
    "point_rate": 1
-  },
-  {
-   "code": "dogwithme_4523294008607set",
-   "name": "【最安値に挑戦！1L当たり82.5円！】サンメイト クリーンホームサンド ブルー 14L×4袋 猫砂 紙砂 ブルーに変わる 猫 流せる トイレ 固まる",
-   "shop": "PET THREE Yahoo!店",
-   "price": 4950,
-   "total": 56000.0,
-   "unit_price": 88.4,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdogwithme%2F4523294008607set.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/dogwithme_4523294008607set",
-   "review_avg": 4.7,
-   "review_count": 612,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -404,6 +404,7 @@
   74.9,
   76.6,
   80.5,
+  81.1,
   82.5,
   82.9,
   83.0,
@@ -510,11 +511,14 @@
   117.9,
   118.0,
   118.1,
+  118.1,
   118.6,
   118.9,
   119.6,
   120.0,
   120.1,
+  120.4,
+  120.7,
   121.2,
   121.2,
   121.8,
@@ -536,7 +540,6 @@
   129.5,
   130.3,
   130.9,
-  131.4,
   132.0,
   132.8,
   133.0,
@@ -561,10 +564,10 @@
   152.5,
   152.5,
   153.0,
+  155.0,
   156.1,
   157.1,
   157.1,
-  159.1,
   159.5,
   159.5,
   159.8,
@@ -584,6 +587,7 @@
   165.0,
   165.2,
   165.2,
+  165.4,
   166.6,
   167.4,
   168.6,
@@ -599,7 +603,6 @@
   188.0,
   189.8,
   190.0,
-  195.8,
   198.0,
   199.5,
   199.5,
@@ -681,7 +684,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fstyleplus%2F4582381440669.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/styleplus_4582381440669",
     "review_avg": 4.83,
-    "review_count": 139,
+    "review_count": 140,
     "point_rate": 1
    },
    {
@@ -737,6 +740,19 @@
     "point_rate": 1
    },
    {
+    "code": "wannyan_212901",
+    "name": "【ネット限定】 9L×6袋入 猫砂 紙 アイリスオーヤマ 紙製 流せる 固まる 再生パルプ 飛び散りにくい 猫 砂 トイレ ねこ砂 ペーパーフレッシュ PFC9 *",
+    "shop": "Pet館 Yahoo!店",
+    "price": 4380,
+    "total": 54000.0,
+    "unit_price": 81.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwannyan%2F212901.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/wannyan_212901",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "beisia_4952667185988x5",
     "name": "常陸化工 ファインブルー 固まる紙製猫砂 12L×5個入 | トイレ用品 まとめ買い ペット ねこ砂 ネコ砂 猫砂 ねこすな 紙タイプ 大容量 固まる パワフル消臭 トイ",
     "shop": "ベイシア ヤフーショップ",
@@ -745,8 +761,8 @@
     "unit_price": 83.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4952667185988x5.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4952667185988x5",
-    "review_avg": 4.74,
-    "review_count": 125,
+    "review_avg": 4.75,
+    "review_count": 128,
     "point_rate": 1
    },
    {
@@ -759,7 +775,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F212901.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_212901",
     "review_avg": 5.0,
-    "review_count": 5,
+    "review_count": 6,
     "point_rate": 1
    },
    {
@@ -1019,20 +1035,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1906047.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1906047",
     "review_avg": 4.52,
-    "review_count": 693,
-    "point_rate": 1
-   },
-   {
-    "code": "petkan_1533439",
-    "name": "猫砂 紙 ペレット 燃えるゴミ 固まる 燃やせる 再生パルプ 飛び散り防止 ペレットタイプ ネコ砂 猫トイレ アイリスオーヤマ 紙の猫砂 7L×6袋 KMN-70N",
-    "shop": "メガストア Yahoo!店",
-    "price": 3980,
-    "total": 42000.0,
-    "unit_price": 94.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F1533439.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_1533439",
-    "review_avg": 4.47,
-    "review_count": 32,
+    "review_count": 694,
     "point_rate": 1
    }
   ],
@@ -1048,19 +1051,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/uchinokoshop_55034",
     "review_avg": 4.5,
     "review_count": 4,
-    "point_rate": 1
-   },
-   {
-    "code": "petio-online-shop_w74529c",
-    "name": "1個分お得 ベントナイトフリー おから 木製 鉱物 トイレに流せる ペティオ Petio 流せる固まる木の猫砂 10L×6 木粉 脱臭 消臭 ネコ砂",
-    "shop": "PETIO Online Shop ヤフー店",
-    "price": 5227,
-    "total": 60000.0,
-    "unit_price": 87.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetio-online-shop%2Fw74529c.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/petio-online-shop_w74529c",
-    "review_avg": 4.83,
-    "review_count": 12,
     "point_rate": 1
    },
    {
@@ -1426,6 +1416,19 @@
     "review_avg": 4.69,
     "review_count": 29,
     "point_rate": 1
+   },
+   {
+    "code": "nyanko_9871990",
+    "name": "猫砂 トフカス おから 7L×4袋 トフカスPee 固まる 燃やせる 流せる ネコ砂 セット ペグテック タブレット型 トイレに流せる ピーチの香り ペット 猫 ネコ",
+    "shop": "キャットランド Yahoo!店",
+    "price": 4480,
+    "total": 28000.0,
+    "unit_price": 160.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F9871990.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_9871990",
+    "review_avg": 4.73,
+    "review_count": 84,
+    "point_rate": 1
    }
   ],
   "mineral": [
@@ -1439,20 +1442,20 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F523244.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_523244",
     "review_avg": 4.54,
-    "review_count": 821,
+    "review_count": 822,
     "point_rate": 1
    },
    {
-    "code": "petio-online-shop_w74529c",
-    "name": "1個分お得 ベントナイトフリー おから 木製 鉱物 トイレに流せる ペティオ Petio 流せる固まる木の猫砂 10L×6 木粉 脱臭 消臭 ネコ砂",
+    "code": "petio-online-shop_w74527",
+    "name": "1個分お得 猫砂 ベントナイト 鉱物 固まる 木製 ペティオ Petio ガッチリ固まる木の猫砂 10L×6 脱臭 消臭 猫トイレ",
     "shop": "PETIO Online Shop ヤフー店",
     "price": 5227,
     "total": 60000.0,
     "unit_price": 87.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetio-online-shop%2Fw74529c.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/petio-online-shop_w74529c",
-    "review_avg": 4.83,
-    "review_count": 12,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetio-online-shop%2Fw74527.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/petio-online-shop_w74527",
+    "review_avg": 4.5,
+    "review_count": 4,
     "point_rate": 1
    },
    {
@@ -1478,7 +1481,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F1314971.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_1314971",
     "review_avg": 4.54,
-    "review_count": 318,
+    "review_count": 319,
     "point_rate": 1
    },
    {
@@ -1716,6 +1719,19 @@
     "point_rate": 1
    },
    {
+    "code": "kt-zkshop_pt090",
+    "name": "猫砂 鉱物系 ベントナイト 21L 3L×7袋 しっかり固まる 強力消臭 高密度 ネコ砂 無香料 抗菌 吸収力抜群 トイレ用 飛び散り防止 多頭飼い 瞬間吸収 清潔 長持ち",
+    "shop": "雑貨ショップK・T",
+    "price": 2480,
+    "total": 21000.0,
+    "unit_price": 118.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkt-zkshop%2Fpt090.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kt-zkshop_pt090",
+    "review_avg": 4.0,
+    "review_count": 19,
+    "point_rate": 1
+   },
+   {
     "code": "irisplaza_1245975",
     "name": "猫砂 鉱物系 アイリスオーヤマ まとめ買い ベントナイト ガッチリ固まる猫砂Ag+ 7L 2袋セット GN-7",
     "shop": "アイリスプラザ Yahoo!店",
@@ -1805,19 +1821,6 @@
     "review_avg": 4.38,
     "review_count": 130,
     "point_rate": 1
-   },
-   {
-    "code": "irisplaza_1900850",
-    "name": "猫砂 鉱物系 アイリスオーヤマ まとめ買い 上から猫トイレ用砂 7L UNS-7L 3袋セット ベントナイト",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 2980,
-    "total": 21000.0,
-    "unit_price": 141.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1900850.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1900850",
-    "review_avg": 4.07,
-    "review_count": 28,
-    "point_rate": 1
    }
   ],
   "wood": [
@@ -1900,16 +1903,16 @@
     "point_rate": 1
    },
    {
-    "code": "petio-online-shop_w74529c",
-    "name": "1個分お得 ベントナイトフリー おから 木製 鉱物 トイレに流せる ペティオ Petio 流せる固まる木の猫砂 10L×6 木粉 脱臭 消臭 ネコ砂",
+    "code": "petio-online-shop_w74527",
+    "name": "1個分お得 猫砂 ベントナイト 鉱物 固まる 木製 ペティオ Petio ガッチリ固まる木の猫砂 10L×6 脱臭 消臭 猫トイレ",
     "shop": "PETIO Online Shop ヤフー店",
     "price": 5227,
     "total": 60000.0,
     "unit_price": 87.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetio-online-shop%2Fw74529c.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/petio-online-shop_w74529c",
-    "review_avg": 4.83,
-    "review_count": 12,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetio-online-shop%2Fw74527.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/petio-online-shop_w74527",
+    "review_avg": 4.5,
+    "review_count": 4,
     "point_rate": 1
    },
    {
@@ -2301,7 +2304,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F523244.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_523244",
     "review_avg": 4.54,
-    "review_count": 821,
+    "review_count": 822,
     "point_rate": 1
    },
    {
@@ -2366,7 +2369,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1906047.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1906047",
     "review_avg": 4.52,
-    "review_count": 693,
+    "review_count": 694,
     "point_rate": 1
    },
    {
@@ -2548,7 +2551,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F1314971.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_1314971",
     "review_avg": 4.54,
-    "review_count": 318,
+    "review_count": 319,
     "point_rate": 1
    },
    {
@@ -2641,7 +2644,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fstyleplus%2F4582381440669.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/styleplus_4582381440669",
     "review_avg": 4.83,
-    "review_count": 139,
+    "review_count": 140,
     "point_rate": 1
    },
    {
@@ -2692,8 +2695,8 @@
     "unit_price": 83.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4952667185988x5.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4952667185988x5",
-    "review_avg": 4.74,
-    "review_count": 125,
+    "review_avg": 4.75,
+    "review_count": 128,
     "point_rate": 1
    },
    {
@@ -2732,7 +2735,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F523244.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_523244",
     "review_avg": 4.54,
-    "review_count": 821,
+    "review_count": 822,
     "point_rate": 1
    },
    {
@@ -2862,7 +2865,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F1314971.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_1314971",
     "review_avg": 4.54,
-    "review_count": 318,
+    "review_count": 319,
     "point_rate": 1
    },
    {
@@ -2979,7 +2982,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1906047.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_1906047",
     "review_avg": 4.52,
-    "review_count": 693,
+    "review_count": 694,
     "point_rate": 1
    },
    {

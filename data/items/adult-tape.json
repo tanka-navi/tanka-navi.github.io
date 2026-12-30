@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-30T05:58:32.651016+09:00",
+ "updated": "2026-12-31T05:57:58.461896+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 92,
+ "pool_size": 91,
  "items": [
+  {
+   "code": "rd-lohaco_j451405",
+   "name": "大人用紙おむつ アスクル×エルモアいちばん テープ S １セット（88枚入：22枚入×4パック） オリジナル",
+   "shop": "LOHACO by アスクル",
+   "price": 5980,
+   "total": 8800.0,
+   "unit_price": 679.5,
+   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451405/",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451405",
+   "review_avg": 4.27,
+   "review_count": 15,
+   "point_rate": 1
+  },
   {
    "code": "sundrugec_4904585021565x3",
    "name": "【大人用紙おむつ類】リフレ 簡単テープ止めタイプ 横モレ防止 Sサイズ 34枚【3個セット】",
@@ -17,29 +30,16 @@
    "point_rate": 1
   },
   {
-   "code": "rd-lohaco_whh3658",
-   "name": "大人用紙おむつ アスクル×エルモアいちばん うす型伸縮テープ止め 重ね貼りクロステープMサイズ １セット（80枚入：20枚入×4パック） オリジナル",
+   "code": "rd-lohaco_j451406",
+   "name": "大人用紙おむつ アスクル×エルモアいちばん テープ M １セット（80枚入：20枚入×4パック） オリジナル",
    "shop": "LOHACO by アスクル",
-   "price": 5800,
+   "price": 5980,
    "total": 8000.0,
-   "unit_price": 725.0,
-   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/whh3658/",
-   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_whh3658",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "rd-lohaco_j451405",
-   "name": "大人用紙おむつ アスクル×エルモアいちばん テープ S １セット（88枚入：22枚入×4パック） オリジナル",
-   "shop": "LOHACO by アスクル",
-   "price": 6580,
-   "total": 8800.0,
-   "unit_price": 747.7,
-   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451405/",
-   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451405",
-   "review_avg": 4.27,
-   "review_count": 15,
+   "unit_price": 747.5,
+   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451406/",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451406",
+   "review_avg": 4.72,
+   "review_count": 81,
    "point_rate": 1
   },
   {
@@ -54,6 +54,19 @@
    "review_avg": 4.43,
    "review_count": 7,
    "point_rate": 3
+  },
+  {
+   "code": "rd-lohaco_whh3658",
+   "name": "大人用紙おむつ アスクル×エルモアいちばん うす型伸縮テープ止め 重ね貼りクロステープMサイズ １セット（80枚入：20枚入×4パック） オリジナル",
+   "shop": "LOHACO by アスクル",
+   "price": 6095,
+   "total": 8000.0,
+   "unit_price": 761.9,
+   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/whh3658/",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_whh3658",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
   },
   {
    "code": "kaigomall-y_4904585023095-3",
@@ -108,32 +121,6 @@
    "point_rate": 1
   },
   {
-   "code": "echi-zen_at-seyo-s-34-2pcs",
-   "name": "【ケース販売】 大王製紙 アテント 消臭効果付テープ式 背モレ・横モレも防ぐ Sサイズ 大容量 34枚入×2袋 4回吸収 大人用紙おむつ 介護",
-   "shop": "エチゼンメディカル Yahoo!店",
-   "price": 5580,
-   "total": 6800.0,
-   "unit_price": 820.6,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fechi-zen%2Fat-seyo-s-34-2pcs.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/echi-zen_at-seyo-s-34-2pcs",
-   "review_avg": 0.0,
-   "review_count": 2,
-   "point_rate": 1
-  },
-  {
-   "code": "rd-lohaco_j451406",
-   "name": "大人用紙おむつ アスクル×エルモアいちばん テープ M １セット（80枚入：20枚入×4パック） オリジナル",
-   "shop": "LOHACO by アスクル",
-   "price": 6580,
-   "total": 8000.0,
-   "unit_price": 822.5,
-   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451406/",
-   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451406",
-   "review_avg": 4.72,
-   "review_count": 81,
-   "point_rate": 1
-  },
-  {
    "code": "tanomail_7655494",
    "name": "【送料込・4個】エルモアいちばん 幅広簡単テープ止め 5回吸収 細めのM 21枚 カミ商事＜大人用紙おむつ・テープタイプ・介護・寝たきり＞",
    "shop": "ぱーそなるたのめーる",
@@ -145,19 +132,6 @@
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 3
-  },
-  {
-   "code": "kaigomall-y_4904585021442-3",
-   "name": "リフレ 業務用 簡単テープ止めタイプ Mサイズ 16929→18104 30枚×3袋 1ケースまとめ買い リブドゥ 介護 介助 排泄 大人用おむつ 取寄せ",
-   "shop": "介護もーる 介護用品専門店",
-   "price": 7580,
-   "total": 9000.0,
-   "unit_price": 842.2,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaigomall-y%2F4904585021442-3.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/kaigomall-y_4904585021442-3",
-   "review_avg": 0.0,
-   "review_count": 2,
-   "point_rate": 1
   },
   {
    "code": "rd-lohaco_whh3673",
@@ -209,6 +183,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/magokorooroshi_4971633711426",
    "review_avg": 4.67,
    "review_count": 6,
+   "point_rate": 1
+  },
+  {
+   "code": "rd-lohaco_j451407",
+   "name": "大人用紙おむつ アスクル×エルモアいちばん テープ L １セット（68枚入：17枚入×4パック） オリジナル",
+   "shop": "LOHACO by アスクル",
+   "price": 5980,
+   "total": 6800.0,
+   "unit_price": 879.4,
+   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451407/",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451407",
+   "review_avg": 4.67,
+   "review_count": 30,
    "point_rate": 1
   },
   {
@@ -285,8 +272,8 @@
    "unit_price": 900.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshinwa020%2F10000867.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/shinwa020_10000867",
-   "review_avg": 4.76,
-   "review_count": 21,
+   "review_avg": 4.73,
+   "review_count": 22,
    "point_rate": 1
   },
   {
@@ -394,19 +381,6 @@
    "point_rate": 1
   },
   {
-   "code": "rd-lohaco_j451407",
-   "name": "大人用紙おむつ アスクル×エルモアいちばん テープ L １セット（68枚入：17枚入×4パック） オリジナル",
-   "shop": "LOHACO by アスクル",
-   "price": 6580,
-   "total": 6800.0,
-   "unit_price": 967.6,
-   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451407/",
-   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451407",
-   "review_avg": 4.67,
-   "review_count": 30,
-   "point_rate": 1
-  },
-  {
    "code": "taiheisyoji_diaper-0007",
    "name": "大人用紙おむつ ケース販売 業務用 リフレ 簡単テープ止めタイプ横モレ防止 Sサイズ おしっこ4回分 34枚×3袋",
    "shop": "介護ショップ タイヘイ",
@@ -494,7 +468,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimawari-kaigo%2Fo220c.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/himawari-kaigo_o220c",
    "review_avg": 4.83,
-   "review_count": 173,
+   "review_count": 175,
    "point_rate": 3
   },
   {
@@ -745,6 +719,19 @@
    "point_rate": 1
   },
   {
+   "code": "ekaigonavi_1510105",
+   "name": "大人用紙おむつ テープ式 (1ケース) 業務用 リフレ 簡単テープ止めタイプ 横モレ防止 Mサイズ 16929→18104 1ケース (30枚×3袋) リブドゥ 介護用品",
+   "shop": "eかいごナビ",
+   "price": 10430,
+   "total": 9000.0,
+   "unit_price": 1158.9,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fekaigonavi%2F1510105.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ekaigonavi_1510105",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
    "code": "swinnng_57560",
    "name": "ライフリー 大人用紙おむつ テープ 横モレ安心テープ止め Mサイズ オムツ 介護 23枚×4 男 女",
    "shop": "ブルー・スター",
@@ -836,6 +823,19 @@
    "point_rate": 1
   },
   {
+   "code": "rd-lohaco_whh3617",
+   "name": "エルモアいちばん 大人用紙おむつ 幅広フィットテープ止め L 1箱（68枚：17枚入Ｘ4パック） カミ商事",
+   "shop": "LOHACO by アスクル",
+   "price": 8188,
+   "total": 6800.0,
+   "unit_price": 1204.1,
+   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/whh3617/",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_whh3617",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
    "code": "ekaigonavi_10022711-1",
    "name": "大人用紙おむつ テープ式 (1ケース) Gライフリー 横モレ安心テープ止め M 57560 1ケース (23枚×4袋) ユニ・チャーム (介護 おむつ) 介護用品",
    "shop": "eかいごナビ",
@@ -844,19 +844,6 @@
    "unit_price": 1212.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fekaigonavi%2F10022711-1.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/ekaigonavi_10022711-1",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "kenkul_t0177",
-   "name": "簡単テープ止めタイプ 紙おむつ ジュニアSS34 リブドゥリフレ 横モレ防止 ３４枚×３袋 リブドゥコーポレーション 大人用紙おむつ 介護用おむつ",
-   "shop": "ケンクル",
-   "price": 12370,
-   "total": 10200.0,
-   "unit_price": 1212.7,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkenkul%2Ft0177.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/kenkul_t0177",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -885,6 +872,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itto-store_17665",
    "review_avg": 4.86,
    "review_count": 7,
+   "point_rate": 1
+  },
+  {
+   "code": "kaigomall-y_4903111547531-4",
+   "name": "ライフリー のびーるフィットテープ止め Mサイズ 54753→52423 25枚入×4袋セット 1ケース まとめ買い ユニ・チャーム 介護 大人用 紙おむつ",
+   "shop": "介護もーる 介護用品専門店",
+   "price": 12244,
+   "total": 10000.0,
+   "unit_price": 1224.4,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaigomall-y%2F4903111547531-4.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaigomall-y_4903111547531-4",
+   "review_avg": 0.0,
+   "review_count": 1,
    "point_rate": 1
   },
   {
@@ -937,19 +937,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/akakabeshop_4902011103229-2",
    "review_avg": 4.89,
    "review_count": 18,
-   "point_rate": 1
-  },
-  {
-   "code": "ekaigoshop2_213920-1",
-   "name": "1ケース 介護用オムツ テープ式 紙おむつ ライフリー 大人横モレ安心テープ止め M (20枚×4袋) 56324→52462 ユニ・チャーム 介護用品",
-   "shop": "介護用品店まごころショップmobile",
-   "price": 10170,
-   "total": 8000.0,
-   "unit_price": 1271.2,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fekaigoshop2%2F213920-1.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/ekaigoshop2_213920-1",
-   "review_avg": 0.0,
-   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -1201,22 +1188,21 @@
   }
  ],
  "all_unit_prices": [
+  679.5,
   680.4,
-  725.0,
-  747.7,
+  747.5,
   756.2,
+  761.9,
   789.6,
   793.0,
   812.5,
   814.0,
-  820.6,
-  822.5,
   830.7,
-  842.2,
   852.1,
   855.8,
   859.5,
   872.5,
+  879.4,
   885.0,
   890.0,
   894.1,
@@ -1231,7 +1217,6 @@
   935.0,
   939.4,
   941.1,
-  967.6,
   975.0,
   975.0,
   977.8,
@@ -1258,6 +1243,7 @@
   1146.5,
   1150.0,
   1155.0,
+  1158.9,
   1166.1,
   1190.0,
   1191.7,
@@ -1265,15 +1251,15 @@
   1199.9,
   1200.8,
   1201.4,
+  1204.1,
   1212.0,
-  1212.7,
   1213.9,
   1217.9,
+  1224.4,
   1236.1,
   1237.5,
   1255.2,
   1266.7,
-  1271.2,
   1307.3,
   1309.0,
   1311.2,
@@ -1306,16 +1292,16 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimawari-kaigo%2Fo220c.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/himawari-kaigo_o220c",
     "review_avg": 4.83,
-    "review_count": 173,
+    "review_count": 175,
     "point_rate": 3
    },
    {
     "code": "rd-lohaco_j451406",
     "name": "大人用紙おむつ アスクル×エルモアいちばん テープ M １セット（80枚入：20枚入×4パック） オリジナル",
     "shop": "LOHACO by アスクル",
-    "price": 6580,
+    "price": 5980,
     "total": 8000.0,
-    "unit_price": 822.5,
+    "unit_price": 747.5,
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451406/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451406",
     "review_avg": 4.72,
@@ -1440,6 +1426,19 @@
     "point_rate": 1
    },
    {
+    "code": "rd-lohaco_j451407",
+    "name": "大人用紙おむつ アスクル×エルモアいちばん テープ L １セット（68枚入：17枚入×4パック） オリジナル",
+    "shop": "LOHACO by アスクル",
+    "price": 5980,
+    "total": 6800.0,
+    "unit_price": 879.4,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451407/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451407",
+    "review_avg": 4.67,
+    "review_count": 30,
+    "point_rate": 1
+   },
+   {
     "code": "akakabeshop_4902011103250-2",
     "name": "【2個セット(1ケース)★送料無料】大王製紙 アテント 消臭効果付テープ式 背モレ・横モレも防ぐ Sサイズ 大容量(34枚入) 4回吸収 2パック 大人用紙おむつ 介護",
     "shop": "アカカベ公式オンラインショップ",
@@ -1449,19 +1448,6 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakakabeshop%2F4902011103250-2.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/akakabeshop_4902011103250-2",
     "review_avg": 4.77,
-    "review_count": 30,
-    "point_rate": 1
-   },
-   {
-    "code": "rd-lohaco_j451407",
-    "name": "大人用紙おむつ アスクル×エルモアいちばん テープ L １セット（68枚入：17枚入×4パック） オリジナル",
-    "shop": "LOHACO by アスクル",
-    "price": 6580,
-    "total": 6800.0,
-    "unit_price": 967.6,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451407/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451407",
-    "review_avg": 4.67,
     "review_count": 30,
     "point_rate": 1
    },
@@ -1526,8 +1512,8 @@
     "unit_price": 900.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshinwa020%2F10000867.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/shinwa020_10000867",
-    "review_avg": 4.76,
-    "review_count": 21,
+    "review_avg": 4.73,
+    "review_count": 22,
     "point_rate": 1
    },
    {
@@ -1586,9 +1572,9 @@
     "code": "rd-lohaco_j451405",
     "name": "大人用紙おむつ アスクル×エルモアいちばん テープ S １セット（88枚入：22枚入×4パック） オリジナル",
     "shop": "LOHACO by アスクル",
-    "price": 6580,
+    "price": 5980,
     "total": 8800.0,
-    "unit_price": 747.7,
+    "unit_price": 679.5,
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451405/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451405",
     "review_avg": 4.27,
@@ -1689,6 +1675,19 @@
   ],
   "toprated": [
    {
+    "code": "rd-lohaco_j451406",
+    "name": "大人用紙おむつ アスクル×エルモアいちばん テープ M １セット（80枚入：20枚入×4パック） オリジナル",
+    "shop": "LOHACO by アスクル",
+    "price": 5980,
+    "total": 8000.0,
+    "unit_price": 747.5,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451406/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451406",
+    "review_avg": 4.72,
+    "review_count": 81,
+    "point_rate": 1
+   },
+   {
     "code": "shinwa020_10000854",
     "name": "大人用紙おむつ テープ止め/介護 アテント テープ止めタイプMサイズ 20枚×4袋1ケース 税込 送料込！",
     "shop": "介護用品の心輪",
@@ -1715,16 +1714,16 @@
     "point_rate": 1
    },
    {
-    "code": "rd-lohaco_j451406",
-    "name": "大人用紙おむつ アスクル×エルモアいちばん テープ M １セット（80枚入：20枚入×4パック） オリジナル",
+    "code": "rd-lohaco_j451407",
+    "name": "大人用紙おむつ アスクル×エルモアいちばん テープ L １セット（68枚入：17枚入×4パック） オリジナル",
     "shop": "LOHACO by アスクル",
-    "price": 6580,
-    "total": 8000.0,
-    "unit_price": 822.5,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451406/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451406",
-    "review_avg": 4.72,
-    "review_count": 81,
+    "price": 5980,
+    "total": 6800.0,
+    "unit_price": 879.4,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451407/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451407",
+    "review_avg": 4.67,
+    "review_count": 30,
     "point_rate": 1
    },
    {
@@ -1754,19 +1753,6 @@
     "point_rate": 1
    },
    {
-    "code": "rd-lohaco_j451407",
-    "name": "大人用紙おむつ アスクル×エルモアいちばん テープ L １セット（68枚入：17枚入×4パック） オリジナル",
-    "shop": "LOHACO by アスクル",
-    "price": 6580,
-    "total": 6800.0,
-    "unit_price": 967.6,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j451407/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j451407",
-    "review_avg": 4.67,
-    "review_count": 30,
-    "point_rate": 1
-   },
-   {
     "code": "himawari-kaigo_o220c",
     "name": "大人用紙おむつ Mサイズ アテント 消臭効果付きテープ式 背モレ 横モレも防ぐ ケース28枚入×2袋 紙おむつ テープ オムツ 介護用品 大王製紙 G009560",
     "shop": "ひまわり・介護用品専門店",
@@ -1776,7 +1762,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimawari-kaigo%2Fo220c.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/himawari-kaigo_o220c",
     "review_avg": 4.83,
-    "review_count": 173,
+    "review_count": 175,
     "point_rate": 3
    },
    {

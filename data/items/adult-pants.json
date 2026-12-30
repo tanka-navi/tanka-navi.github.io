@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T05:58:32.651016+09:00",
+ "updated": "2026-12-31T05:57:58.461896+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 121,
+ "pool_size": 123,
  "items": [
   {
    "code": "eckyorindo2525_4987603358522-3",
@@ -69,19 +69,6 @@
    "point_rate": 1
   },
   {
-   "code": "tsuruha_10149081",
-   "name": "《ケース》 白十字 サルバ やわ楽パンツ L-LL 男女共用 (30枚)×3個 大人用紙おむつ 【医療費控除対象品】",
-   "shop": "ツルハドラッグ ヤフー店",
-   "price": 5398,
-   "total": 9000.0,
-   "unit_price": 599.8,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10149081.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/tsuruha_10149081",
-   "review_avg": 4.85,
-   "review_count": 181,
-   "point_rate": 1
-  },
-  {
    "code": "himawari-kaigo_g00640",
    "name": "大人用紙おむつ 白十字 サルバ うす型やわ楽パンツ Sサイズ ケース(26枚入×4袋) オムツ 紙パンツ 介護用品 おしっこ約2回分",
    "shop": "ひまわり・介護用品専門店",
@@ -93,19 +80,6 @@
    "review_avg": 4.81,
    "review_count": 59,
    "point_rate": 3
-  },
-  {
-   "code": "kaigosouko_ka101024",
-   "name": "はくパンツ スリムタイプ S 22枚×6袋 (ケース販売) リフレ/リブドゥ/大人用おむつ/病院用・施設用/4904585026461/18946",
-   "shop": "介護倉庫",
-   "price": 8250,
-   "total": 13200.0,
-   "unit_price": 625.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaigosouko%2Fka101024.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/kaigosouko_ka101024",
-   "review_avg": 4.67,
-   "review_count": 3,
-   "point_rate": 1
   },
   {
    "code": "kusurinofukutaro_10149081",
@@ -170,6 +144,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/sundrugec_4904585514036x3",
    "review_avg": 0.0,
    "review_count": 2,
+   "point_rate": 1
+  },
+  {
+   "code": "tsuruha_10149081",
+   "name": "《ケース》 白十字 サルバ やわ楽パンツ L-LL 男女共用 (30枚)×3個 大人用紙おむつ 【医療費控除対象品】",
+   "shop": "ツルハドラッグ ヤフー店",
+   "price": 6188,
+   "total": 9000.0,
+   "unit_price": 687.6,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10149081.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tsuruha_10149081",
+   "review_avg": 4.85,
+   "review_count": 181,
    "point_rate": 1
   },
   {
@@ -355,6 +342,19 @@
    "point_rate": 1
   },
   {
+   "code": "kaigosouko_ka100720",
+   "name": "はくパンツ スリムタイプ L 18枚×6袋 (ケース販売) リフレ/リブドゥ/大人用おむつ/病院用・施設用/4904585026485/18948",
+   "shop": "介護倉庫",
+   "price": 8250,
+   "total": 10800.0,
+   "unit_price": 763.9,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaigosouko%2Fka100720.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaigosouko_ka100720",
+   "review_avg": 4.91,
+   "review_count": 11,
+   "point_rate": 1
+  },
+  {
    "code": "hc7_4904601158718-cs",
    "name": "ケース販売（20枚入x4袋）フリーネ 軽快すっきりパンツ Mサイズ(65〜90cm) FKS-163 排尿回数約2回分 [大人用紙おむつ 日本製] 爆買",
    "shop": "DIY.com",
@@ -472,19 +472,6 @@
    "point_rate": 1
   },
   {
-   "code": "eckyorindo_4582451672600-3",
-   "name": "ライフラッグ うすくて快適 はくパンツ Lサイズ 30枚 3個セット 大人用紙おむつ パンツタイプ くらしリズム 介護用品 尿もれ まとめ買い",
-   "shop": "杏林堂ヤフーショップ",
-   "price": 7188,
-   "total": 9000.0,
-   "unit_price": 798.7,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feckyorindo%2F4582451672600-3.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/eckyorindo_4582451672600-3",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
    "code": "kaigomall-y-h_4904585029356-4-houjin",
    "name": "はくパンツ レギュラー Sサイズ 17425→18950 22枚入×4袋 1ケースまとめ買い リフレ リブドゥ 大人用 介護 紙おむつ (法人様 送り専門店)",
    "shop": "法人様送り専門店 介護もーる",
@@ -561,6 +548,19 @@
    "review_avg": 4.95,
    "review_count": 37,
    "point_rate": 3
+  },
+  {
+   "code": "kaigosouko_ka100711",
+   "name": "KOYO オンリーワンケア 前後フリーパンツ Ｓ 20枚×6袋 (ケース販売) 光洋 ディスパース 大人用オムツ おむつ 4961392311791/1051",
+   "shop": "介護倉庫",
+   "price": 9900,
+   "total": 12000.0,
+   "unit_price": 825.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaigosouko%2Fka100711.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaigosouko_ka100711",
+   "review_avg": 5.0,
+   "review_count": 3,
+   "point_rate": 1
   },
   {
    "code": "itto-store_jj17422",
@@ -1057,6 +1057,19 @@
    "point_rate": 1
   },
   {
+   "code": "pandora_446029x3",
+   "name": "花王 リリーフ超うすリハパン SS〜S（ウエスト45〜75cm） 20枚×3袋入り 384706 │ 大人用 おむつ 紙オムツ 紙パンツ 消耗品 尿漏れ 尿もれ 失禁対策 KAO 高齢者",
+   "shop": "介護BOX　パンドラ",
+   "price": 6116,
+   "total": 6000.0,
+   "unit_price": 1019.3,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpandora%2F446029x3.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pandora_446029x3",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
    "code": "himawari-kaigo_o808c",
    "name": "大人用紙おむつ ライフリー うす型軽快パンツ LLサイズ ケース(18枚入×4袋） 紙 パンツ オムツ 介護用品 G02113",
    "shop": "ひまわり・介護用品専門店",
@@ -1262,6 +1275,32 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j834902",
    "review_avg": 4.77,
    "review_count": 111,
+   "point_rate": 1
+  },
+  {
+   "code": "v-drug_0270030-4903111538133x4",
+   "name": "ライフリー うす型軽快パンツ ＬＬ18枚 (4個セット 1ケース)/うす型軽快 介護オムツ 大人用紙おむつ パンツ",
+   "shop": "Vドラッグヤフー店",
+   "price": 8712,
+   "total": 7200.0,
+   "unit_price": 1210.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fv-drug%2F0270030-4903111538133x4.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/v-drug_0270030-4903111538133x4",
+   "review_avg": 5.0,
+   "review_count": 6,
+   "point_rate": 10
+  },
+  {
+   "code": "harika-gift_li-007-1",
+   "name": "まとめ買い 大人用紙おむつ 介護用紙パンツ リフレ はくパンツ レギュラー Mサイズ 20枚×6個 送料無料",
+   "shop": "ハリカ太田店",
+   "price": 14843,
+   "total": 12000.0,
+   "unit_price": 1236.9,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fharika-gift%2Fli-007-1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/harika-gift_li-007-1",
+   "review_avg": 0.0,
+   "review_count": 1,
    "point_rate": 1
   },
   {
@@ -1486,19 +1525,6 @@
    "point_rate": 1
   },
   {
-   "code": "petkan_7272307",
-   "name": "(3個)介護用紙パンツ まとめ買い 大人用おむつ リフレ はくパンツ BIG 3Lサイズ 14枚入り 920582",
-   "shop": "メガストア Yahoo!店",
-   "price": 8220,
-   "total": 4200.0,
-   "unit_price": 1957.1,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7272307.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7272307",
-   "review_avg": 0.0,
-   "review_count": 1,
-   "point_rate": 1
-  },
-  {
    "code": "daiyu8_4903111553853-2set",
    "name": "【まとめ買い】ライフリー 夜用あんしんパンツ 7回 M 14枚×2個セット 大人 紙おむつ 紙パンツ 介護 夜間",
    "shop": "ダイユーエイト.com",
@@ -1583,14 +1609,13 @@
   554.1,
   570.2,
   596.4,
-  599.8,
   609.2,
-  625.0,
   628.0,
   660.0,
   661.2,
   683.3,
   684.3,
+  687.6,
   695.1,
   701.2,
   704.7,
@@ -1605,6 +1630,7 @@
   750.0,
   757.6,
   758.0,
+  763.9,
   764.6,
   770.0,
   770.0,
@@ -1614,12 +1640,12 @@
   784.7,
   792.0,
   796.9,
-  798.7,
   805.2,
   809.3,
   816.7,
   818.1,
   818.1,
+  825.0,
   825.0,
   833.3,
   840.0,
@@ -1659,6 +1685,7 @@
   1008.0,
   1009.5,
   1012.0,
+  1019.3,
   1038.9,
   1041.7,
   1043.4,
@@ -1675,6 +1702,8 @@
   1163.0,
   1187.5,
   1190.0,
+  1210.0,
+  1236.9,
   1240.0,
   1240.0,
   1260.0,
@@ -1692,7 +1721,6 @@
   1702.4,
   1743.8,
   1745.7,
-  1957.1,
   2002.9,
   2082.1,
   2123.3,
@@ -1784,9 +1812,9 @@
     "code": "tsuruha_10149081",
     "name": "《ケース》 白十字 サルバ やわ楽パンツ L-LL 男女共用 (30枚)×3個 大人用紙おむつ 【医療費控除対象品】",
     "shop": "ツルハドラッグ ヤフー店",
-    "price": 5398,
+    "price": 6188,
     "total": 9000.0,
-    "unit_price": 599.8,
+    "unit_price": 687.6,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10149081.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/tsuruha_10149081",
     "review_avg": 4.85,
@@ -2108,19 +2136,6 @@
     "point_rate": 1
    },
    {
-    "code": "tsuruha_10149081",
-    "name": "《ケース》 白十字 サルバ やわ楽パンツ L-LL 男女共用 (30枚)×3個 大人用紙おむつ 【医療費控除対象品】",
-    "shop": "ツルハドラッグ ヤフー店",
-    "price": 5398,
-    "total": 9000.0,
-    "unit_price": 599.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10149081.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tsuruha_10149081",
-    "review_avg": 4.85,
-    "review_count": 181,
-    "point_rate": 1
-   },
-   {
     "code": "himawari-kaigo_g00640",
     "name": "大人用紙おむつ 白十字 サルバ うす型やわ楽パンツ Sサイズ ケース(26枚入×4袋) オムツ 紙パンツ 介護用品 おしっこ約2回分",
     "shop": "ひまわり・介護用品専門店",
@@ -2145,6 +2160,19 @@
     "review_avg": 4.48,
     "review_count": 83,
     "point_rate": 3
+   },
+   {
+    "code": "tsuruha_10149081",
+    "name": "《ケース》 白十字 サルバ やわ楽パンツ L-LL 男女共用 (30枚)×3個 大人用紙おむつ 【医療費控除対象品】",
+    "shop": "ツルハドラッグ ヤフー店",
+    "price": 6188,
+    "total": 9000.0,
+    "unit_price": 687.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10149081.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tsuruha_10149081",
+    "review_avg": 4.85,
+    "review_count": 181,
+    "point_rate": 1
    },
    {
     "code": "kaigosouko_ka101153",

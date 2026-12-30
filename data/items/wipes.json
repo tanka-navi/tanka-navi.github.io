@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T05:58:32.651016+09:00",
+ "updated": "2026-12-31T05:57:58.461896+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 94,
+ "pool_size": 93,
  "items": [
   {
    "code": "yh-beans_1340181x24",
@@ -327,19 +327,6 @@
    "review_avg": 0.0,
    "review_count": 1,
    "point_rate": 7
-  },
-  {
-   "code": "syouwashop_132101-36",
-   "name": "【ケース 36袋】オールタイム 大人用おしりふき 50枚ｘ36袋 大判サイズ ノンアルコール 東京メディカル",
-   "shop": "笑和生活Yahoo!Shop",
-   "price": 7480,
-   "total": 180000.0,
-   "unit_price": 41.6,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsyouwashop%2F132101-36.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/syouwashop_132101-36",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
   },
   {
    "code": "tfashion_wt003-9p",
@@ -1135,14 +1122,14 @@
    "point_rate": 1
   },
   {
-   "code": "daiyu8_4901301740571-12set",
+   "code": "syuunounavi_4901301740571-12set",
    "name": "【まとめ買い】花王 リリーフ トイレに流せる おしりふき 本体 24枚(ミシン目入り48カット) ×12個 無香料 大判 介護用 大人 箱買い ケース",
-   "shop": "ダイユーエイト.com",
+   "shop": "ダイユーエイト収納ナビ.com",
    "price": 5681,
    "total": 28800.0,
    "unit_price": 197.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8%2F4901301740571-12set.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/daiyu8_4901301740571-12set",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsyuunounavi%2F4901301740571-12set.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/syuunounavi_4901301740571-12set",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -1252,7 +1239,6 @@
   41.2,
   41.4,
   41.5,
-  41.6,
   41.7,
   41.9,
   45.0,

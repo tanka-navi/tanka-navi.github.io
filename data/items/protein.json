@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:58:32.651016+09:00",
+ "updated": "2026-12-31T05:57:58.461896+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 177,
  "items": [
@@ -77,8 +77,8 @@
    "unit_price": 1540.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fogarsoy06.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_ogarsoy06",
-   "review_avg": 4.64,
-   "review_count": 33,
+   "review_avg": 4.65,
+   "review_count": 34,
    "point_rate": 5
   },
   {
@@ -103,8 +103,8 @@
    "unit_price": 1660.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fogarsoy05.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_ogarsoy05",
-   "review_avg": 4.56,
-   "review_count": 25,
+   "review_avg": 4.58,
+   "review_count": 26,
    "point_rate": 5
   },
   {
@@ -155,8 +155,8 @@
    "unit_price": 1833.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fsmpfl-ch.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_smpfl-ch",
-   "review_avg": 4.22,
-   "review_count": 82,
+   "review_avg": 4.23,
+   "review_count": 83,
    "point_rate": 1
   },
   {
@@ -195,7 +195,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
    "review_avg": 4.52,
-   "review_count": 646,
+   "review_count": 650,
    "point_rate": 1
   },
   {
@@ -207,8 +207,8 @@
    "unit_price": 1980.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fs-soy-01.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_s-soy-01",
-   "review_avg": 4.44,
-   "review_count": 143,
+   "review_avg": 4.45,
+   "review_count": 146,
    "point_rate": 5
   },
   {
@@ -273,7 +273,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faemotion%2Fchocopro500-6.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/aemotion_chocopro500-6",
    "review_avg": 4.56,
-   "review_count": 733,
+   "review_count": 734,
    "point_rate": 1
   },
   {
@@ -351,7 +351,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-715",
    "review_avg": 4.4,
-   "review_count": 815,
+   "review_count": 816,
    "point_rate": 1
   },
   {
@@ -390,7 +390,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-779.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-779",
    "review_avg": 4.48,
-   "review_count": 207,
+   "review_count": 208,
    "point_rate": 1
   }
  ],
@@ -448,13 +448,14 @@
   3879.0,
   3977.8,
   3993.3,
-  4066.7,
+  4100.0,
   4120.0,
   4122.2,
   4244.4,
   4249.5,
   4280.0,
   4296.7,
+  4380.0,
   4480.0,
   4531.1,
   4564.4,
@@ -480,9 +481,10 @@
   5040.0,
   5226.7,
   5326.7,
+  5330.6,
   5400.0,
-  5532.2,
-  5533.3,
+  5522.2,
+  5526.7,
   5616.0,
   5680.0,
   5700.0,
@@ -501,8 +503,9 @@
   6080.0,
   6098.0,
   6156.0,
-  6158.0,
   6180.0,
+  6193.3,
+  6280.0,
   6285.0,
   6326.7,
   6350.0,
@@ -516,8 +519,8 @@
   6563.3,
   6588.0,
   6600.0,
+  6600.0,
   6610.6,
-  6613.3,
   6633.0,
   6637.5,
   6660.0,
@@ -541,7 +544,6 @@
   7000.0,
   7032.7,
   7033.3,
-  7160.5,
   7166.7,
   7190.0,
   7248.8,
@@ -556,7 +558,6 @@
   7890.0,
   7933.0,
   7980.0,
-  7980.0,
   8068.6,
   8111.1,
   8326.7,
@@ -566,7 +567,6 @@
   8640.0,
   8640.0,
   8826.7,
-  8900.0,
   9933.3,
   9980.0,
   12750.0,
@@ -598,7 +598,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-779.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-779",
     "review_avg": 4.48,
-    "review_count": 207,
+    "review_count": 208,
     "point_rate": 1
    },
    {
@@ -728,7 +728,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_wpcfl-ch",
     "review_avg": 4.65,
-    "review_count": 3262,
+    "review_count": 3264,
     "point_rate": 1
    },
    {
@@ -845,7 +845,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fracketshop-approach%2Fmrmax-3kg-mc.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/racketshop-approach_mrmax-3kg-mc",
     "review_avg": 0.0,
-    "review_count": 1,
+    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -875,6 +875,19 @@
     "point_rate": 1
    },
    {
+    "code": "tksports82_4902777314624-2",
+    "name": "明治 SAVAS（ザバス）ホエイプロテイン100 リッチショコラ味 1800g×2袋セット 新品 賞味期限2027年10月以降",
+    "shop": "タカハマショップ",
+    "price": 19190,
+    "total": 3600.0,
+    "unit_price": 5330.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftksports82%2F4902777314624-2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tksports82_4902777314624-2",
+    "review_avg": 0.0,
+    "review_count": 2,
+    "point_rate": 1
+   },
+   {
     "code": "nippon-shinyaku_4540b01",
     "name": "プロテイン ホエイ ウィンゾーン パーフェクトチョイス 3kg プレーン風味 WINZONE 大容量 女性 男性 たんぱく質 筋トレ 飲みやすい BCAA EAA ビタミン ミネラル",
     "shop": "日本新薬ヘルスケアYahoo!ショッピング店",
@@ -888,28 +901,28 @@
     "point_rate": 1
    },
    {
-    "code": "growrichjapan_4902777314624-1",
-    "name": "ザバス リッチショコラ味 1800g ホエイプロテイン100 SAVAS",
-    "shop": "Grow-Rich-Japan",
-    "price": 9958,
+    "code": "tksports82_tk0049",
+    "name": "明治 SAVAS（ザバス）ホエイプロテイン100 リッチショコラ味 1800g 新品 賞味期限2027年10月以降",
+    "shop": "タカハマショップ",
+    "price": 9940,
     "total": 1800.0,
-    "unit_price": 5532.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrowrichjapan%2F4902777314624-1.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/growrichjapan_4902777314624-1",
-    "review_avg": 4.8,
+    "unit_price": 5522.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftksports82%2Ftk0049.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tksports82_tk0049",
+    "review_avg": 4.68,
     "review_count": 44,
     "point_rate": 1
    },
    {
-    "code": "tksports82_tk0049",
-    "name": "明治 SAVAS（ザバス）ホエイプロテイン100 リッチショコラ味 1800g 新品 賞味期限2027年10月以降",
-    "shop": "タカハマショップ",
-    "price": 9960,
+    "code": "growrichjapan_4902777314624-1",
+    "name": "ザバス リッチショコラ味 1800g ホエイプロテイン100 SAVAS",
+    "shop": "Grow-Rich-Japan",
+    "price": 9948,
     "total": 1800.0,
-    "unit_price": 5533.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftksports82%2Ftk0049.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tksports82_tk0049",
-    "review_avg": 4.68,
+    "unit_price": 5526.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrowrichjapan%2F4902777314624-1.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/growrichjapan_4902777314624-1",
+    "review_avg": 4.8,
     "review_count": 44,
     "point_rate": 1
    },
@@ -950,19 +963,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/watson2023_4580695316311",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 1
-   },
-   {
-    "code": "rd-lohaco_ju21428",
-    "name": "（大容量） プロテイン ホエイ 明治 SAVAS（ザバス） ホエイプロテイン100 リッチショコラ味 1800g 1袋 1.8kg",
-    "shop": "LOHACO by アスクル",
-    "price": 10620,
-    "total": 1800.0,
-    "unit_price": 5900.0,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ju21428/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_ju21428",
-    "review_avg": 4.8,
-    "review_count": 35,
     "point_rate": 1
    }
   ],
@@ -1041,8 +1041,8 @@
     "unit_price": 1540.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fogarsoy06.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_ogarsoy06",
-    "review_avg": 4.64,
-    "review_count": 33,
+    "review_avg": 4.65,
+    "review_count": 34,
     "point_rate": 5
    },
    {
@@ -1067,8 +1067,8 @@
     "unit_price": 1660.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fogarsoy05.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_ogarsoy05",
-    "review_avg": 4.56,
-    "review_count": 25,
+    "review_avg": 4.58,
+    "review_count": 26,
     "point_rate": 5
    },
    {
@@ -1133,7 +1133,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
     "review_avg": 4.52,
-    "review_count": 646,
+    "review_count": 650,
     "point_rate": 1
    },
    {
@@ -1145,8 +1145,8 @@
     "unit_price": 1980.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fs-soy-01.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_s-soy-01",
-    "review_avg": 4.44,
-    "review_count": 143,
+    "review_avg": 4.45,
+    "review_count": 146,
     "point_rate": 5
    },
    {
@@ -1198,7 +1198,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faemotion%2Fchocopro500-6.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aemotion_chocopro500-6",
     "review_avg": 4.56,
-    "review_count": 733,
+    "review_count": 734,
     "point_rate": 1
    },
    {
@@ -1276,7 +1276,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-715",
     "review_avg": 4.4,
-    "review_count": 815,
+    "review_count": 816,
     "point_rate": 1
    },
    {
@@ -1407,8 +1407,8 @@
     "unit_price": 1660.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fogarsoy05.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_ogarsoy05",
-    "review_avg": 4.56,
-    "review_count": 25,
+    "review_avg": 4.58,
+    "review_count": 26,
     "point_rate": 5
    },
    {
@@ -1459,8 +1459,8 @@
     "unit_price": 1833.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fsmpfl-ch.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_smpfl-ch",
-    "review_avg": 4.22,
-    "review_count": 82,
+    "review_avg": 4.23,
+    "review_count": 83,
     "point_rate": 1
    },
    {
@@ -1486,7 +1486,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
     "review_avg": 4.52,
-    "review_count": 646,
+    "review_count": 650,
     "point_rate": 1
    },
    {
@@ -1538,7 +1538,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faemotion%2Fchocopro500-6.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aemotion_chocopro500-6",
     "review_avg": 4.56,
-    "review_count": 733,
+    "review_count": 734,
     "point_rate": 1
    },
    {
@@ -1590,7 +1590,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-779.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-779",
     "review_avg": 4.48,
-    "review_count": 207,
+    "review_count": 208,
     "point_rate": 1
    },
    {
@@ -1761,7 +1761,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-399.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-399",
     "review_avg": 4.53,
-    "review_count": 7452,
+    "review_count": 7453,
     "point_rate": 1
    },
    {
@@ -1774,7 +1774,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-184.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-184",
     "review_avg": 4.43,
-    "review_count": 6675,
+    "review_count": 6679,
     "point_rate": 1
    },
    {
@@ -1787,7 +1787,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_wpcfl-ch",
     "review_avg": 4.65,
-    "review_count": 3262,
+    "review_count": 3264,
     "point_rate": 1
    },
    {
@@ -2008,7 +2008,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-715",
     "review_avg": 4.4,
-    "review_count": 815,
+    "review_count": 816,
     "point_rate": 1
    },
    {
@@ -2090,6 +2090,19 @@
     "point_rate": 1
    },
    {
+    "code": "aemotion_chocopro500-6",
+    "name": "管理栄養士監修 ソイプロテイン 3kg 人工甘味料不使用 スプーン付 マンゴー バナナ パイナップル いちご ストロベリー チョコ ダイエット 美容 置き換え Y",
+    "shop": "aemotion",
+    "price": 6580,
+    "total": 3000.0,
+    "unit_price": 2193.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faemotion%2Fchocopro500-6.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/aemotion_chocopro500-6",
+    "review_avg": 4.56,
+    "review_count": 734,
+    "point_rate": 1
+   },
+   {
     "code": "sundrugec_4902777308395",
     "name": "◆ザバス ソイプロテイン100 ココア味 2000g",
     "shop": "サンドラッグe-shop",
@@ -2100,19 +2113,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/sundrugec_4902777308395",
     "review_avg": 4.79,
     "review_count": 734,
-    "point_rate": 1
-   },
-   {
-    "code": "aemotion_chocopro500-6",
-    "name": "管理栄養士監修 ソイプロテイン 3kg 人工甘味料不使用 スプーン付 マンゴー バナナ パイナップル いちご ストロベリー チョコ ダイエット 美容 置き換え Y",
-    "shop": "aemotion",
-    "price": 6580,
-    "total": 3000.0,
-    "unit_price": 2193.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faemotion%2Fchocopro500-6.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/aemotion_chocopro500-6",
-    "review_avg": 4.56,
-    "review_count": 733,
     "point_rate": 1
    },
    {
@@ -2138,7 +2138,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
     "review_avg": 4.52,
-    "review_count": 646,
+    "review_count": 650,
     "point_rate": 1
    }
   ],
@@ -2204,8 +2204,8 @@
     "unit_price": 1540.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fogarsoy06.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_ogarsoy06",
-    "review_avg": 4.64,
-    "review_count": 33,
+    "review_avg": 4.65,
+    "review_count": 34,
     "point_rate": 5
    },
    {
@@ -2269,8 +2269,8 @@
     "unit_price": 1833.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fsmpfl-ch.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/x-plosion_smpfl-ch",
-    "review_avg": 4.22,
-    "review_count": 82,
+    "review_avg": 4.23,
+    "review_count": 83,
     "point_rate": 1
    },
    {
@@ -2296,7 +2296,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-771",
     "review_avg": 4.52,
-    "review_count": 646,
+    "review_count": 650,
     "point_rate": 1
    },
    {
@@ -2308,8 +2308,8 @@
     "unit_price": 1980.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fs-soy-01.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/libertylife_s-soy-01",
-    "review_avg": 4.44,
-    "review_count": 143,
+    "review_avg": 4.45,
+    "review_count": 146,
     "point_rate": 5
    },
    {
@@ -2361,7 +2361,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faemotion%2Fchocopro500-6.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/aemotion_chocopro500-6",
     "review_avg": 4.56,
-    "review_count": 733,
+    "review_count": 734,
     "point_rate": 1
    },
    {
@@ -2439,7 +2439,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-715",
     "review_avg": 4.4,
-    "review_count": 815,
+    "review_count": 816,
     "point_rate": 1
    },
    {
@@ -2465,7 +2465,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-779.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/grong_grong-779",
     "review_avg": 4.48,
-    "review_count": 207,
+    "review_count": 208,
     "point_rate": 1
    },
    {

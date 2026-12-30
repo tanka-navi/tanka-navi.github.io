@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T05:58:32.651016+09:00",
+ "updated": "2026-12-31T05:57:58.461896+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 112,
+ "pool_size": 110,
  "items": [
   {
    "code": "cocodecow_y287ec",
@@ -42,7 +42,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
    "review_avg": 4.69,
-   "review_count": 394,
+   "review_count": 395,
    "point_rate": 1
   },
   {
@@ -209,8 +209,8 @@
    "unit_price": 68.1,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7270428.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7270428",
-   "review_avg": 4.61,
-   "review_count": 254,
+   "review_avg": 4.62,
+   "review_count": 255,
    "point_rate": 1
   },
   {
@@ -461,6 +461,7 @@
   74.8,
   74.9,
   74.9,
+  76.1,
   76.2,
   76.4,
   76.5,
@@ -476,7 +477,6 @@
   79.3,
   79.5,
   79.8,
-  79.9,
   80.3,
   81.4,
   81.5,
@@ -517,7 +517,6 @@
   99.7,
   101.1,
   102.7,
-  103.3,
   104.2,
   104.6,
   104.8,
@@ -525,7 +524,6 @@
   110.7,
   114.0,
   116.2,
-  118.1,
   124.7,
   125.0,
   130.4,
@@ -565,7 +563,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
     "review_avg": 4.69,
-    "review_count": 394,
+    "review_count": 395,
     "point_rate": 1
    },
    {
@@ -648,8 +646,8 @@
     "unit_price": 68.1,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7270428",
-    "review_avg": 4.61,
-    "review_count": 254,
+    "review_avg": 4.62,
+    "review_count": 255,
     "point_rate": 1
    },
    {
@@ -973,7 +971,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
     "review_avg": 4.69,
-    "review_count": 394,
+    "review_count": 395,
     "point_rate": 1
    },
    {
@@ -1084,8 +1082,8 @@
     "unit_price": 68.1,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7270428",
-    "review_avg": 4.61,
-    "review_count": 254,
+    "review_avg": 4.62,
+    "review_count": 255,
     "point_rate": 1
    },
    {
@@ -1355,6 +1353,20 @@
     "point_rate": 1
    },
    {
+    "code": "ec-try_4902727005237",
+    "name": "トイレットペーパー 業務用 ワンタッチコアレス 150m シングル 太芯 再生紙100％ 1ケース48ロール入 爆買",
+    "shop": "ECトライ Yahoo!店",
+    "price": 5480,
+    "total": 72000.0,
+    "label": "150m×48ロール",
+    "unit_price": 76.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fec-try%2F4902727005237.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/ec-try_4902727005237",
+    "review_avg": 4.25,
+    "review_count": 4,
+    "point_rate": 1
+   },
+   {
     "code": "yuo_9865",
     "name": "（送料無料）トイレットペーパー(シングル・無包装) 130ｍ巻(業務用・家庭用) 2倍巻 芯なし 48個入(北海道、沖縄、離島、は別途送料がかかります。）",
     "shop": "オンラインショップYU.O",
@@ -1366,20 +1378,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/yuo_9865",
     "review_avg": 4.2,
     "review_count": 10,
-    "point_rate": 1
-   },
-   {
-    "code": "officeland_0417000",
-    "name": "【12/10注文分より年明け納品】徳用トイレットペーパー イットコスリム ソフトシングル 芯なし 150m 6ロール 10パック入り 計60ロール イトマン 10150028",
-    "shop": "オフィスランドYahoo!店",
-    "price": 6880,
-    "total": 90000.0,
-    "label": "150m×60ロール",
-    "unit_price": 76.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fofficeland%2F0417000.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/officeland_0417000",
-    "review_avg": 4.64,
-    "review_count": 67,
     "point_rate": 1
    }
   ],
@@ -1409,7 +1407,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
     "review_avg": 4.69,
-    "review_count": 394,
+    "review_count": 395,
     "point_rate": 1
    },
    {
@@ -1562,8 +1560,8 @@
     "unit_price": 68.1,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7270428",
-    "review_avg": 4.61,
-    "review_count": 254,
+    "review_avg": 4.62,
+    "review_count": 255,
     "point_rate": 1
    },
    {
@@ -1791,17 +1789,17 @@
     "point_rate": 1
    },
    {
-    "code": "yuo_9865",
-    "name": "（送料無料）トイレットペーパー(シングル・無包装) 130ｍ巻(業務用・家庭用) 2倍巻 芯なし 48個入(北海道、沖縄、離島、は別途送料がかかります。）",
-    "shop": "オンラインショップYU.O",
-    "price": 4752,
-    "total": 62400.0,
-    "label": "130m×48ロール",
-    "unit_price": 76.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyuo%2F9865.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/yuo_9865",
-    "review_avg": 4.2,
-    "review_count": 10,
+    "code": "ec-try_4902727005237",
+    "name": "トイレットペーパー 業務用 ワンタッチコアレス 150m シングル 太芯 再生紙100％ 1ケース48ロール入 爆買",
+    "shop": "ECトライ Yahoo!店",
+    "price": 5480,
+    "total": 72000.0,
+    "label": "150m×48ロール",
+    "unit_price": 76.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fec-try%2F4902727005237.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/ec-try_4902727005237",
+    "review_avg": 4.25,
+    "review_count": 4,
     "point_rate": 1
    }
   ],
@@ -1901,7 +1899,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
     "review_avg": 4.69,
-    "review_count": 394,
+    "review_count": 395,
     "point_rate": 1
    },
    {
@@ -1970,8 +1968,8 @@
     "unit_price": 68.1,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7270428",
-    "review_avg": 4.61,
-    "review_count": 254,
+    "review_avg": 4.62,
+    "review_count": 255,
     "point_rate": 1
    },
    {
@@ -2239,7 +2237,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7270428",
     "review_avg": 4.69,
-    "review_count": 394,
+    "review_count": 395,
     "point_rate": 1
    },
    {
@@ -2294,8 +2292,8 @@
     "unit_price": 68.1,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7270428.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7270428",
-    "review_avg": 4.61,
-    "review_count": 254,
+    "review_avg": 4.62,
+    "review_count": 255,
     "point_rate": 1
    },
    {

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T05:58:32.651016+09:00",
+ "updated": "2026-12-31T05:57:58.461896+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 132,
+ "pool_size": 129,
  "items": [
   {
    "code": "itto-store_jj17572",
@@ -303,19 +303,6 @@
    "point_rate": 1
   },
   {
-   "code": "pandora_498419x6",
-   "name": "紙おむつ 大人用 尿取りパッド アテント尿とりパッドスーパー吸収 女性用（幅21×長さ49cm） 51枚×6袋入り 21000054 大王製紙 │ 尿漏れ パッド 介護用品",
-   "shop": "介護BOX　パンドラ",
-   "price": 8877,
-   "total": 30600.0,
-   "unit_price": 290.1,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpandora%2F498419x6.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/pandora_498419x6",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
    "code": "irisplaza_7272331",
    "name": "(3個)尿取りパッド リブドゥ 介護用品 まとめ買い リフレ スーパー尿パッド 男女共用 60枚 920569",
    "shop": "アイリスプラザ Yahoo!店",
@@ -454,6 +441,19 @@
    "unit_price": 329.9,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitto-store%2Fjj17587.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/itto-store_jj17587",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "kaigosouko_ka101582",
+   "name": "アクティ 尿とりパッド 強力スーパー 30枚×6袋 (ケース販売) 日本製紙クレシア 4901750847470 84747",
+   "shop": "介護倉庫",
+   "price": 5940,
+   "total": 18000.0,
+   "unit_price": 330.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaigosouko%2Fka101582.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaigosouko_ka101582",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -615,27 +615,14 @@
    "point_rate": 1
   },
   {
-   "code": "bloomy_4903111928033-3",
-   "name": "【ケース販売】ライフリー ズレずに安心 紙パンツ専用 尿とりパッド 2回吸収 52枚×3個(156枚) ユニ・チャーム 昼用 排尿2回分",
-   "shop": "クラセレ Yahoo!店",
-   "price": 5980,
-   "total": 15600.0,
-   "unit_price": 383.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbloomy%2F4903111928033-3.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/bloomy_4903111928033-3",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "pandora_395820x3",
-   "name": "紙おむつ 大人用 尿取りパッド アテント 紙パンツ用すっきりパッド おしっこ2回吸収 （幅13.5×長さ45cm） 48枚×3袋入り 21001506 大王製紙 │ 尿とりパッド",
-   "shop": "介護BOX　パンドラ",
-   "price": 5566,
-   "total": 14400.0,
-   "unit_price": 386.5,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpandora%2F395820x3.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/pandora_395820x3",
+   "code": "v-drug_0270030-4971633715943x6",
+   "name": "Ｖ−ｃｈｅｃｋ ズレに強く安心吸収♪紙パンツ用パッド４回 ２８枚(6個セット１ケース)/大人用紙おむつ 尿とりパッド パンツ用 介護おむつ",
+   "shop": "Vドラッグヤフー店",
+   "price": 6468,
+   "total": 16800.0,
+   "unit_price": 385.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fv-drug%2F0270030-4971633715943x6.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/v-drug_0270030-4971633715943x6",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -649,6 +636,19 @@
    "unit_price": 388.6,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanaemina%2F1002-4903111549245-6.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/kanaemina_1002-4903111549245-6",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "swinnng_58678",
+   "name": "ライフリー 紙パンツ専用尿とりパッド コンパクト ズレずに安心 尿漏れパッド 失禁 20枚×12",
+   "shop": "ブルー・スター",
+   "price": 9339,
+   "total": 24000.0,
+   "unit_price": 389.1,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fswinnng%2F58678.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/swinnng_58678",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -690,19 +690,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itto-store_jj17577",
    "review_avg": 0.0,
    "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "ekaigonavi_274154-1",
-   "name": "(1ケース) ライフリー 尿とりパッド 2回 ズレずに安心紙パンツ専用尿とりパッド 1ケース (36枚×4袋) ユニ・チャーム 尿取りパット 尿漏れパット 尿もれパット",
-   "shop": "eかいごナビ",
-   "price": 5920,
-   "total": 14400.0,
-   "unit_price": 411.1,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fekaigonavi%2F274154-1.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/ekaigonavi_274154-1",
-   "review_avg": 4.71,
-   "review_count": 7,
    "point_rate": 1
   },
   {
@@ -862,19 +849,6 @@
    "point_rate": 1
   },
   {
-   "code": "bloomy_4903111988891-3",
-   "name": "【ケース販売】ライフリー 長時間あんしん 尿とりパッド 5回吸収 単品36枚×3 108枚 ユニ・チャーム 5回吸収 排尿5回分 寝て過ごすことが多い方 昼用超スーパー",
-   "shop": "クラセレ Yahoo!店",
-   "price": 5340,
-   "total": 10800.0,
-   "unit_price": 494.4,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbloomy%2F4903111988891-3.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/bloomy_4903111988891-3",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
    "code": "fashion-labo_hakusoshi32836-4",
    "name": "白十字 サルバ 紙パンツ用やわ楽パッド 4回吸収 36枚入 4袋セットまとめ買い 男女共用 オムツパット 尿とりパッド 尿取りパッド 尿漏れパッド",
    "shop": "ファッションラボ",
@@ -883,6 +857,19 @@
    "unit_price": 503.5,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffashion-labo%2Fhakusoshi32836-4.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/fashion-labo_hakusoshi32836-4",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "pandora_351148",
+   "name": "尿取りパッド 失禁パッド 花王 リリーフ パワフル尿とりパッド 4番ワイドロング 30枚入×6袋 328502 病院施設用 花王 │ 大人 紙おむつ 尿とりパッド 介護用品",
+   "shop": "介護BOX　パンドラ",
+   "price": 9130,
+   "total": 18000.0,
+   "unit_price": 507.2,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpandora%2F351148.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pandora_351148",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -937,19 +924,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itto-store_jj17970",
    "review_avg": 4.75,
    "review_count": 4,
-   "point_rate": 1
-  },
-  {
-   "code": "bloomy_4903111928422-4",
-   "name": "【ケース販売】ライフリー ズレずに安心 紙パンツ専用 尿とりパッド 夜用 30枚×4個(120枚) 4回吸収 ユニ・チャーム 排尿4回分",
-   "shop": "クラセレ Yahoo!店",
-   "price": 6380,
-   "total": 12000.0,
-   "unit_price": 531.7,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbloomy%2F4903111928422-4.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/bloomy_4903111928422-4",
-   "review_avg": 0.0,
-   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -1083,19 +1057,6 @@
    "point_rate": 1
   },
   {
-   "code": "pandora_013140",
-   "name": "【まとめ買い】尿取りパッド マーヤ 夜・長時間用パッド（男女共用） 特大パッドM 30枚×6袋入り 1010321 東陽特紙 │ 大人用 紙パッド おむつ オムツ パッドタ",
-   "shop": "介護BOX　パンドラ",
-   "price": 10340,
-   "total": 18000.0,
-   "unit_price": 574.4,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpandora%2F013140.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/pandora_013140",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
    "code": "fujiyaku_4903111232222",
    "name": "ライフリーお肌に低刺激であんしん尿とりパッド4回 33枚×3袋 (1ケース)【直送品】",
    "shop": "セイムスオンラインYahoo!店",
@@ -1130,6 +1091,19 @@
    "unit_price": 603.6,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanaemina%2F1002-4901750800314-9.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/kanaemina_1002-4901750800314-9",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "pandora_409051",
+   "name": "サルバ あて楽パッドスーパーワイド長時間 45枚×4袋入り 33200 白十字 │ 大人用おむつ オムツ 尿とりパッド パッドタイプ 尿取りパッド パット 尿漏れ 介護",
+   "shop": "介護BOX　パンドラ",
+   "price": 10912,
+   "total": 18000.0,
+   "unit_price": 606.2,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpandora%2F409051.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pandora_409051",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -1171,19 +1145,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_1662109",
    "review_avg": 4.83,
    "review_count": 96,
-   "point_rate": 1
-  },
-  {
-   "code": "pandora_012435",
-   "name": "TENA コンフォート ノーマル 42枚×3袋 幅27×長さ54cm 吸水量350cc 171243-01 ユニ・チャームメンリッケ │ 尿取りパッド 尿とりパッド 大人用 紙おむつ 高齢者",
-   "shop": "介護BOX　パンドラ",
-   "price": 8019,
-   "total": 12600.0,
-   "unit_price": 636.4,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpandora%2F012435.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/pandora_012435",
-   "review_avg": 0.0,
-   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -1447,16 +1408,16 @@
    "point_rate": 1
   },
   {
-   "code": "bloomy_4903111586837-3",
-   "name": "【ケース販売】ライフリー 一晩中あんしん 尿とりパッド スーパープラス 8回吸収 単品22枚×5個 110枚 ユニ・チャーム 寝て過ごすことが多い方 排尿8回分",
-   "shop": "クラセレ Yahoo!店",
-   "price": 8780,
-   "total": 11000.0,
-   "unit_price": 798.2,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbloomy%2F4903111586837-3.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/bloomy_4903111586837-3",
+   "code": "pandora_014906",
+   "name": "【まとめ買い】P.U サルバフレーヌケア デイロング（幅28×長さ58cm） 30枚×3袋入り 33217 白十字 │ 大人用紙おむつ 尿とりパッド 尿取りパッド パッドタイプ",
+   "shop": "介護BOX　パンドラ",
+   "price": 7365,
+   "total": 9000.0,
+   "unit_price": 818.3,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpandora%2F014906.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pandora_014906",
    "review_avg": 0.0,
-   "review_count": 1,
+   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -1483,19 +1444,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/pandora_013210",
    "review_avg": 0.0,
    "review_count": 1,
-   "point_rate": 1
-  },
-  {
-   "code": "pandora_503246x3",
-   "name": "ライフリー 業務用 一晩中安心さらさらパッド（男女共用） ウルトラ 42枚×3袋セット 吸水量約900cc 51610 ユニ・チャーム │ 尿取りパッド 介護 大人 高齢者",
-   "shop": "介護BOX　パンドラ",
-   "price": 10846,
-   "total": 12600.0,
-   "unit_price": 860.8,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpandora%2F503246x3.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/pandora_503246x3",
-   "review_avg": 0.0,
-   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -1629,16 +1577,16 @@
    "point_rate": 1
   },
   {
-   "code": "ekaigoshop_493567-1",
+   "code": "ekaigoshop2_493567-1",
    "name": "1ケース (36枚×3袋) ライフリー 尿とりパッド 約10回分 一晩中安心さらさらパッド スキンコンディション エクストラ 54862 36枚 ユニ・チャーム 介護用品",
-   "shop": "介護用品専門店 まごころショップ",
+   "shop": "介護用品店まごころショップmobile",
    "price": 11700,
    "total": 10800.0,
    "unit_price": 1083.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fekaigoshop%2F493567-1.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/ekaigoshop_493567-1",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fekaigoshop2%2F493567-1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ekaigoshop2_493567-1",
    "review_avg": 0.0,
-   "review_count": 0,
+   "review_count": 1,
    "point_rate": 1
   },
   {
@@ -1694,6 +1642,19 @@
    "point_rate": 1
   },
   {
+   "code": "ekaigonavi_429213-1",
+   "name": "(1ケース) ライフリー ズレずに安心 紙パンツ専用 尿とりパッド 夜用 6回吸収 1ケース (18枚×3袋) ユニ・チャーム 介護用品",
+   "shop": "eかいごナビ",
+   "price": 6920,
+   "total": 5400.0,
+   "unit_price": 1281.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fekaigonavi%2F429213-1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ekaigonavi_429213-1",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
    "code": "toku00301_as35yzwdzcjjegrletcq5cwl6u",
    "name": "【まとめ買いパック】ライフリー 紙パンツ用尿とりパッド ズレずに安心 8回吸収 66枚（22枚×3） 大人用おむつ［ケース品］",
    "shop": "トクなるストア",
@@ -1744,7 +1705,6 @@
   277.7,
   281.2,
   284.4,
-  290.1,
   293.3,
   302.7,
   305.9,
@@ -1756,6 +1716,7 @@
   322.3,
   328.2,
   329.9,
+  330.0,
   336.4,
   350.1,
   351.4,
@@ -1768,13 +1729,12 @@
   377.0,
   378.3,
   380.4,
-  383.3,
-  386.5,
+  385.0,
   388.6,
+  389.1,
   389.6,
   394.2,
   401.8,
-  411.1,
   416.7,
   417.9,
   426.2,
@@ -1787,13 +1747,12 @@
   482.5,
   486.2,
   490.9,
-  494.4,
   503.5,
+  507.2,
   508.1,
   512.7,
   519.0,
   527.8,
-  531.7,
   541.7,
   542.5,
   543.2,
@@ -1804,14 +1763,13 @@
   551.1,
   558.3,
   562.5,
-  574.4,
   582.9,
   590.3,
   603.6,
+  606.2,
   610.5,
   629.7,
   631.4,
-  636.4,
   644.4,
   663.0,
   665.8,
@@ -1832,10 +1790,9 @@
   784.6,
   787.9,
   789.4,
-  798.2,
+  818.3,
   852.5,
   857.6,
-  860.8,
   875.0,
   882.7,
   889.2,
@@ -1851,6 +1808,7 @@
   1242.6,
   1250.4,
   1251.2,
+  1281.5,
   1285.8,
   1430.0
  ],

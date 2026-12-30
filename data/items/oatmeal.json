@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T05:58:32.651016+09:00",
+ "updated": "2026-12-31T05:57:58.461896+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 149,
+ "pool_size": 147,
  "items": [
   {
    "code": "takaomarket_kz20139",
@@ -40,19 +40,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/likaman_953783-12",
    "review_avg": 0.0,
    "review_count": 1,
-   "point_rate": 1
-  },
-  {
-   "code": "sakeichi_953783-12",
-   "name": "パストデコ オートミール 400g 12個 1ケース販売 トマトコーポレーション オーツ麦 クイックオーツ シリアル 食物繊維 KOB あすつく",
-   "shop": "焼酎専門店酒鮮市場Yahoo!店",
-   "price": 2800,
-   "total": 4800.0,
-   "unit_price": 583.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakeichi%2F953783-12.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/sakeichi_953783-12",
-   "review_avg": 0.0,
-   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -264,19 +251,6 @@
    "point_rate": 1
   },
   {
-   "code": "itemp-yh_ico4085y",
-   "name": "勅使河原精麦所 オートミール 2kg ロールドタイプ オーツ麦 ダイエット 食物繊維 主食 ヘルシー 栄養 チャック 保存 ロールドオーツ 86174 -532",
-   "shop": "アイテンプ 生活雑貨店",
-   "price": 1848,
-   "total": 2000.0,
-   "unit_price": 924.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitemp-yh%2Fico4085y.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/itemp-yh_ico4085y",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
    "code": "tokimekiya777_cos02906",
    "name": "オートミール ロールドタイプ 2kg ロールドオーツ コストコ 大容量 オーツ麦 燕麦 食物繊維 86174",
    "shop": "トキメキ屋",
@@ -381,23 +355,48 @@
    "point_rate": 1
   },
   {
-   "code": "rd-lohaco_pw42058",
-   "name": "オートミール 徳用800g 6袋 ケロッグ",
-   "shop": "LOHACO by アスクル",
-   "price": 4840,
+   "code": "tsutsu-uraura_quaker-ro-800-6s",
+   "name": "クエーカー QUAKER ロールドオーツオートミール 800g ×6個",
+   "shop": "にっぽん津々浦々",
+   "price": 4812,
    "total": 4800.0,
-   "unit_price": 1008.3,
-   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/pw42058/",
-   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_pw42058",
-   "review_avg": 4.33,
-   "review_count": 3,
+   "unit_price": 1002.5,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fquaker-ro-800-6s.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_quaker-ro-800-6s",
+   "review_avg": 0.0,
+   "review_count": 0,
    "point_rate": 1
+  },
+  {
+   "code": "super-foods-japan_nsotrc006",
+   "name": "お米と炊けるオーツ麦ごはん 4.8kg (800g×6袋) 送料無料 オートミール オーツ麦 燕麦 鉄分 水溶性食物繊維 炊飯用",
+   "shop": "なみさとねっと",
+   "price": 4880,
+   "total": 4800.0,
+   "unit_price": 1016.7,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuper-foods-japan%2Fnsotrc006.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/super-foods-japan_nsotrc006",
+   "review_avg": 0.0,
+   "review_count": 1,
+   "point_rate": 1
+  },
+  {
+   "code": "fuchigami_oatx5",
+   "name": "【ポイント15倍！1月4日10時まで！】 ロールドオーツ オートミール 4kg オーガニック 有機 オーツ麦 ダイエット 置き換え 無添加 化学農薬不使用 800g×5袋",
+   "shop": "こめたつ",
+   "price": 4080,
+   "total": 4000.0,
+   "unit_price": 1020.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffuchigami%2Foatx5.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/fuchigami_oatx5",
+   "review_avg": 4.83,
+   "review_count": 215,
+   "point_rate": 15
   }
  ],
  "all_unit_prices": [
   455.6,
   540.0,
-  583.3,
   583.3,
   612.3,
   696.0,
@@ -415,7 +414,6 @@
   902.2,
   902.3,
   922.0,
-  924.0,
   924.5,
   937.1,
   970.0,
@@ -424,7 +422,7 @@
   992.5,
   999.8,
   1000.0,
-  1008.3,
+  1002.5,
   1016.7,
   1020.0,
   1020.0,
@@ -440,11 +438,11 @@
   1106.5,
   1110.6,
   1116.7,
-  1123.5,
   1132.2,
   1133.3,
   1144.8,
   1152.0,
+  1152.8,
   1158.3,
   1160.0,
   1160.0,
@@ -460,11 +458,9 @@
   1217.5,
   1219.2,
   1224.3,
-  1227.5,
   1230.0,
   1246.7,
   1250.0,
-  1263.5,
   1263.5,
   1270.6,
   1287.5,
@@ -473,6 +469,7 @@
   1308.3,
   1340.0,
   1346.2,
+  1349.5,
   1350.0,
   1350.0,
   1370.6,
@@ -533,6 +530,7 @@
   2350.0,
   2360.0,
   2700.0,
+  2740.0,
   2760.0,
   2960.0,
   2980.0,
@@ -821,19 +819,6 @@
     "point_rate": 1
    },
    {
-    "code": "tsutsu-uraura_teshigawara-or-oat1000-4s",
-    "name": "勅使川原精麦所 有機オートミール 1kg × 4個 有機JAS ／ オーガニック オートミール 有機ロールドオーツ フィンランド 低GI グルテンフリー てしがわら",
-    "shop": "にっぽん津々浦々",
-    "price": 5054,
-    "total": 4000.0,
-    "unit_price": 1263.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fteshigawara-or-oat1000-4s.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_teshigawara-or-oat1000-4s",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "blife_al-c35l-2",
     "name": "送料無料 アリサン 業務用 有機オートミール 1kg x2個セット 送料込み",
     "shop": "ビーライフショップ",
@@ -857,6 +842,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/taiyou-megumi-kobo01_tmoom480-44412",
     "review_avg": 4.76,
     "review_count": 25,
+    "point_rate": 1
+   },
+   {
+    "code": "tsutsu-uraura_nihonshokuhin-org330-4set-6s",
+    "name": "日本食品製造 日食 オーガニックピュアオートミール 330g × 24個",
+    "shop": "にっぽん津々浦々",
+    "price": 10688,
+    "total": 7920.0,
+    "unit_price": 1349.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fnihonshokuhin-org330-4set-6s.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_nihonshokuhin-org330-4set-6s",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1005,19 +1003,6 @@
     "point_rate": 1
    },
    {
-    "code": "itemp-yh_ico4085y",
-    "name": "勅使河原精麦所 オートミール 2kg ロールドタイプ オーツ麦 ダイエット 食物繊維 主食 ヘルシー 栄養 チャック 保存 ロールドオーツ 86174 -532",
-    "shop": "アイテンプ 生活雑貨店",
-    "price": 1848,
-    "total": 2000.0,
-    "unit_price": 924.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitemp-yh%2Fico4085y.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/itemp-yh_ico4085y",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "tokimekiya777_cos02906",
     "name": "オートミール ロールドタイプ 2kg ロールドオーツ コストコ 大容量 オーツ麦 燕麦 食物繊維 86174",
     "shop": "トキメキ屋",
@@ -1067,6 +1052,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/lwhana_248061-5ko",
     "review_avg": 0.0,
     "review_count": 1,
+    "point_rate": 1
+   },
+   {
+    "code": "tsutsu-uraura_quaker-ro-800-6s",
+    "name": "クエーカー QUAKER ロールドオーツオートミール 800g ×6個",
+    "shop": "にっぽん津々浦々",
+    "price": 4812,
+    "total": 4800.0,
+    "unit_price": 1002.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fquaker-ro-800-6s.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_quaker-ro-800-6s",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1226,19 +1224,6 @@
     "point_rate": 1
    },
    {
-    "code": "tsutsu-uraura_teshigawara-or-oat1000-4s",
-    "name": "勅使川原精麦所 有機オートミール 1kg × 4個 有機JAS ／ オーガニック オートミール 有機ロールドオーツ フィンランド 低GI グルテンフリー てしがわら",
-    "shop": "にっぽん津々浦々",
-    "price": 5054,
-    "total": 4000.0,
-    "unit_price": 1263.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fteshigawara-or-oat1000-4s.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_teshigawara-or-oat1000-4s",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "taiyou-megumi-kobo01_tmoom480-44412",
     "name": "太平洋 オートミール 有機 オーガニック ロールド 480g オーツ麦 米化 ダイエット 小分け ポイント消費",
     "shop": "太陽の恵み工房",
@@ -1328,6 +1313,19 @@
     "review_avg": 4.51,
     "review_count": 283,
     "point_rate": 1
+   },
+   {
+    "code": "afcshop_f1786x03",
+    "name": "オーガニック・オートミール 900g （ロールドオーツ）900g(300g×3個）オートミール ロールドオーツ オーガニック 有機JAS ダイエット 爆買 ブラックフライデー",
+    "shop": "エーエフシーYahoo!店",
+    "price": 1458,
+    "total": 900.0,
+    "unit_price": 1620.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fafcshop%2Ff1786x03.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/afcshop_f1786x03",
+    "review_avg": 4.88,
+    "review_count": 17,
+    "point_rate": 1
    }
   ],
   "quick": [
@@ -1342,19 +1340,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_953783-12",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 1
-   },
-   {
-    "code": "sakeichi_953783-12",
-    "name": "パストデコ オートミール 400g 12個 1ケース販売 トマトコーポレーション オーツ麦 クイックオーツ シリアル 食物繊維 KOB あすつく",
-    "shop": "焼酎専門店酒鮮市場Yahoo!店",
-    "price": 2800,
-    "total": 4800.0,
-    "unit_price": 583.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakeichi%2F953783-12.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sakeichi_953783-12",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    },
    {

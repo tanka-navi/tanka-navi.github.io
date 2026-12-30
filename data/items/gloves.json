@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T05:58:32.651016+09:00",
+ "updated": "2026-12-31T05:57:58.461896+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 66,
+ "pool_size": 65,
  "items": [
   {
    "code": "cbselect_12751a-20",
@@ -238,19 +238,6 @@
    "point_rate": 1
   },
   {
-   "code": "pandora_500496",
-   "name": "使い捨て手袋 ニトリルグローブソフト パウダーフリー 100枚入×30箱セット XS S M L XL SUN24 サンフラワー │ ニトリル手袋 粉無し ブルー 家庭用 業務用 法人",
-   "shop": "介護BOX　パンドラ",
-   "price": 23760,
-   "total": 300000.0,
-   "unit_price": 79.2,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpandora%2F500496.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/pandora_500496",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
    "code": "shkring1008_nitorirutebukuro12",
    "name": "ニトリル手袋 使い捨て 100枚 12箱 1200枚 S M L パウダーフリー ゴム手袋 使い捨て手袋 ニトリルグローブ ニトリルゴム手袋 まとめ買い 業務用 ブルー 青 OHTE",
    "shop": "シェアリング ヤフーショップ",
@@ -420,6 +407,19 @@
    "point_rate": 1
   },
   {
+   "code": "tnets-store_fuji-334-17-2",
+   "name": "フジ スーパーニトリルグローブ M ホワイト 100枚 （5箱） 粉なし 極薄 ニトリル手袋 食品衛生規格 業務用 まとめ買い（1箱あたり956円） 679000 JI",
+   "shop": "おそうじRevo",
+   "price": 4780,
+   "total": 50000.0,
+   "unit_price": 95.6,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftnets-store%2Ffuji-334-17-2.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tnets-store_fuji-334-17-2",
+   "review_avg": 0.0,
+   "review_count": 1,
+   "point_rate": 1
+  },
+  {
    "code": "takeone-e_537-10",
    "name": "ピンク 『10箱』使い捨て 手袋 ニトリル パウダーフリー エブノ ニトリルNEO 1箱 100枚入 537 キッチン手袋 介護用手袋 作業用手袋 粉なし ss s m l",
    "shop": "テイクワンYahoo!店",
@@ -494,7 +494,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunmine-mine%2Fg0003-5.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/sunmine-mine_g0003-5",
    "review_avg": 5.0,
-   "review_count": 4,
+   "review_count": 5,
    "point_rate": 1
   },
   {
@@ -662,19 +662,6 @@
    "unit_price": 143.7,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Floupe%2Ftrs-grb5.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/loupe_trs-grb5",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "loupe_trs-grbd",
-   "name": "TRUSCO トラスコ中山 まとめ買い 使い捨てニトリル手袋TGセーフ 中厚手タイプ 0.12mm 粉なし濃青M 100枚入 10箱 [TGNN12BM10P] TGNN12BM10P 販売単",
-   "shop": "ルーペスタジオ",
-   "price": 14747,
-   "total": 100000.0,
-   "unit_price": 147.5,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Floupe%2Ftrs-grbd.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/loupe_trs-grbd",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -881,7 +868,6 @@
   71.6,
   74.8,
   78.8,
-  79.2,
   79.3,
   80.3,
   80.9,
@@ -895,6 +881,7 @@
   94.3,
   94.6,
   95.0,
+  95.6,
   95.7,
   102.7,
   104.1,
@@ -914,7 +901,6 @@
   142.0,
   143.2,
   143.7,
-  147.5,
   149.0,
   149.7,
   149.8,
@@ -1024,6 +1010,19 @@
     "point_rate": 1
    },
    {
+    "code": "sunmine-mine_g0003-5",
+    "name": "5箱セット 使い捨て手袋 ニトリル手袋 100枚入 IG アイフィット パウダーフリー 粉なし ゴム手袋 ラテックスフリー 調理用 医療用 爆買",
+    "shop": "Sunmine Yahoo!店",
+    "price": 5450,
+    "total": 50000.0,
+    "unit_price": 109.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunmine-mine%2Fg0003-5.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sunmine-mine_g0003-5",
+    "review_avg": 5.0,
+    "review_count": 5,
+    "point_rate": 1
+   },
+   {
     "code": "kaigomall-y-h_4904585591761-20-houjin",
     "name": "1ケースまとめ買い リブドゥ リフレ プラスチック手袋 粉なし 90377 Mサイズ 箱100枚入×20小箱 (法人様送り専門店)取寄せ",
     "shop": "法人様送り専門店 介護もーる",
@@ -1058,19 +1057,6 @@
     "unit_price": 95.7,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakeone-e%2F537-10.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/takeone-e_537-10",
-    "review_avg": 5.0,
-    "review_count": 4,
-    "point_rate": 1
-   },
-   {
-    "code": "sunmine-mine_g0003-5",
-    "name": "5箱セット 使い捨て手袋 ニトリル手袋 100枚入 IG アイフィット パウダーフリー 粉なし ゴム手袋 ラテックスフリー 調理用 医療用 爆買",
-    "shop": "Sunmine Yahoo!店",
-    "price": 5450,
-    "total": 50000.0,
-    "unit_price": 109.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunmine-mine%2Fg0003-5.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sunmine-mine_g0003-5",
     "review_avg": 5.0,
     "review_count": 4,
     "point_rate": 1
@@ -1219,6 +1205,19 @@
     "point_rate": 1
    },
    {
+    "code": "tnets-store_fuji-334-17-2",
+    "name": "フジ スーパーニトリルグローブ M ホワイト 100枚 （5箱） 粉なし 極薄 ニトリル手袋 食品衛生規格 業務用 まとめ買い（1箱あたり956円） 679000 JI",
+    "shop": "おそうじRevo",
+    "price": 4780,
+    "total": 50000.0,
+    "unit_price": 95.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftnets-store%2Ffuji-334-17-2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tnets-store_fuji-334-17-2",
+    "review_avg": 0.0,
+    "review_count": 1,
+    "point_rate": 1
+   },
+   {
     "code": "sunmine-mine_g0001-10",
     "name": "10箱セット 使い捨て手袋 ニトリル手袋 300枚入 ニトリルグローブプレミオ パウダーフリー 粉なし ゴム手袋 調理用 医療用 爆買",
     "shop": "Sunmine Yahoo!店",
@@ -1305,19 +1304,6 @@
     "unit_price": 58.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feisei-com%2F229000462x3.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/eisei-com_229000462x3",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "yuo_9887",
-    "name": "（送料無料）フジスーパーニトリルグローブ 白M粉なし（100枚）X10箱（1000枚）まとめ買い (北海道、沖縄、離島、は別途送料がかかります。）",
-    "shop": "オンラインショップYU.O",
-    "price": 7150,
-    "total": 100000.0,
-    "unit_price": 71.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyuo%2F9887.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/yuo_9887",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1

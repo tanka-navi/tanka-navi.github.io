@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T05:58:32.651016+09:00",
+ "updated": "2026-12-31T05:57:58.461896+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 162,
+ "pool_size": 163,
  "items": [
   {
    "code": "fujix-sizai_4901329500256",
@@ -92,19 +92,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/liroha-store_4903301181613-3",
    "review_avg": 4.94,
    "review_count": 16,
-   "point_rate": 1
-  },
-  {
-   "code": "bnet_4903301272144-3",
-   "name": "キレイキレイ 薬用 泡ハンドソープ プロ 無香料 4L×3【3本セット】ケース販売 送料無料 手洗い せっけん ハンドソープ 業務用",
-   "shop": "ビネットshop",
-   "price": 6880,
-   "total": 12000.0,
-   "unit_price": 573.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbnet%2F4903301272144-3.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/bnet_4903301272144-3",
-   "review_avg": 0.0,
-   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -392,6 +379,19 @@
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
+  },
+  {
+   "code": "nontarou_r6-05150k",
+   "name": "ライオン キレイキレイ薬用泡ハンドソープ 4L×3本入●ケース販売お得用",
+   "shop": "業務ショップ のん太郎",
+   "price": 8140,
+   "total": 12000.0,
+   "unit_price": 678.3,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnontarou%2Fr6-05150k.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_r6-05150k",
+   "review_avg": 4.85,
+   "review_count": 13,
+   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -402,7 +402,6 @@
   560.0,
   565.8,
   570.0,
-  573.3,
   574.9,
   582.1,
   589.8,
@@ -438,6 +437,7 @@
   695.0,
   698.0,
   698.8,
+  699.5,
   702.2,
   708.3,
   712.5,
@@ -447,7 +447,7 @@
   733.2,
   733.2,
   742.5,
-  745.0,
+  742.5,
   745.0,
   745.0,
   745.0,
@@ -458,8 +458,8 @@
   762.0,
   762.5,
   775.0,
+  777.2,
   779.2,
-  783.2,
   790.0,
   790.7,
   804.0,
@@ -476,7 +476,7 @@
   873.8,
   920.0,
   924.0,
-  939.0,
+  934.4,
   946.9,
   960.0,
   962.1,
@@ -501,7 +501,6 @@
   1127.5,
   1133.3,
   1135.6,
-  1145.0,
   1155.0,
   1155.0,
   1168.8,
@@ -519,11 +518,11 @@
   1295.5,
   1296.0,
   1325.9,
+  1329.0,
   1333.3,
   1387.5,
   1406.7,
   1411.5,
-  1412.5,
   1414.0,
   1416.5,
   1467.3,
@@ -540,6 +539,7 @@
   1694.4,
   1717.7,
   1730.6,
+  1746.7,
   1773.8,
   1791.8,
   1798.2,
@@ -555,6 +555,7 @@
   2326.7,
   2328.3,
   2363.6,
+  2417.3,
   2560.0,
   2985.3
  ],
@@ -610,19 +611,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/liroha-store_4903301181613-3",
     "review_avg": 4.94,
     "review_count": 16,
-    "point_rate": 1
-   },
-   {
-    "code": "bnet_4903301272144-3",
-    "name": "キレイキレイ 薬用 泡ハンドソープ プロ 無香料 4L×3【3本セット】ケース販売 送料無料 手洗い せっけん ハンドソープ 業務用",
-    "shop": "ビネットshop",
-    "price": 6880,
-    "total": 12000.0,
-    "unit_price": 573.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbnet%2F4903301272144-3.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/bnet_4903301272144-3",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -949,6 +937,19 @@
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
+   },
+   {
+    "code": "bnet_4903301272144",
+    "name": "キレイキレイ 薬用 泡ハンドソープ プロ 無香料 4L 送料無料 手洗い せっけん ハンドソープ 業務用",
+    "shop": "ビネットshop",
+    "price": 2750,
+    "total": 4000.0,
+    "unit_price": 687.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbnet%2F4903301272144.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/bnet_4903301272144",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
    }
   ],
   "pro": [
@@ -976,19 +977,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/liroha-store_4903301181613-3",
     "review_avg": 4.94,
     "review_count": 16,
-    "point_rate": 1
-   },
-   {
-    "code": "bnet_4903301272144-3",
-    "name": "キレイキレイ 薬用 泡ハンドソープ プロ 無香料 4L×3【3本セット】ケース販売 送料無料 手洗い せっけん ハンドソープ 業務用",
-    "shop": "ビネットshop",
-    "price": 6880,
-    "total": 12000.0,
-    "unit_price": 573.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbnet%2F4903301272144-3.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/bnet_4903301272144-3",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1252,6 +1240,19 @@
     "point_rate": 1
    },
    {
+    "code": "sudareyosizu_10043450",
+    "name": "ライオン キレイキレイ 薬用 泡ハンドソープ 4L × 3個 1ケース 医薬部外品 業務用 大容量 詰め替え 詰替 泡タイプ コック付き 注ぎ口付き",
+    "shop": "リビングプラザたく屋 Yahoo!店",
+    "price": 8394,
+    "total": 12000.0,
+    "unit_price": 699.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10043450.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_10043450",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "package-marche_52411",
     "name": "【3個・1ケース】キレイキレイ 4L 液体ハンドソープ 薬用 詰め替え ライオン 業務用 殺菌 消毒液 4L×3個入（地域限定 送料無料）",
     "shop": "パッケージ・マルシェ",
@@ -1317,6 +1318,19 @@
     "point_rate": 1
    },
    {
+    "code": "pocchi_1770088809-17",
+    "name": "【業務用 大容量】キレイキレイ 薬用 泡ハンドソープ 4L シトラスフルーティの香り (医薬部外品) 詰め替え",
+    "shop": "ポチっとお買い物",
+    "price": 2970,
+    "total": 4000.0,
+    "unit_price": 742.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpocchi%2F1770088809-17.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/pocchi_1770088809-17",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "garden-square_4901301243935-2",
     "name": "ビオレu 泡ハンドソープ 薬用 詰め替え 2L 2000ml 2本セット 大容量 業務用 まとめ買い 殺菌 消毒 花王 送料無料",
     "shop": "ガーデンスクエア",
@@ -1327,19 +1341,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/garden-square_4901301243935-2",
     "review_avg": 4.17,
     "review_count": 6,
-    "point_rate": 1
-   },
-   {
-    "code": "good-mam88_3257",
-    "name": "キレイキレイ 4L 泡ハンドソープ 業務用 大容量 シトラスフルーティー ピンク コルク付き！ 泡 ハンドソープ 医薬部外品 薬用泡ハンドソープ",
-    "shop": "グッドマム",
-    "price": 2980,
-    "total": 4000.0,
-    "unit_price": 745.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgood-mam88%2F3257.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/good-mam88_3257",
-    "review_avg": 5.0,
-    "review_count": 5,
     "point_rate": 1
    }
   ],
@@ -1355,6 +1356,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fujix-sizai_4901329500256",
     "review_avg": 0.0,
     "review_count": 2,
+    "point_rate": 1
+   },
+   {
+    "code": "cosmebox_j4901525002271f10",
+    "name": "カウブランド 無添加 泡のハンドソープ つめかえ用 320mL×10個セット 牛乳石鹸 泡タイプ 送料込(北海道除く)",
+    "shop": "コスメボックス",
+    "price": 2990,
+    "total": 3200.0,
+    "unit_price": 934.4,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcosmebox%2Fj4901525002271f10.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/cosmebox_j4901525002271f10",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1720,19 +1734,6 @@
     "review_avg": 4.73,
     "review_count": 11,
     "point_rate": 1
-   },
-   {
-    "code": "cocodecow_y769gd",
-    "name": "ミヨシ石鹸 せっけん 泡のハンドソープ 無添加 業務用 4L",
-    "shop": "ココデカウ",
-    "price": 6029,
-    "total": 4000.0,
-    "unit_price": 1507.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy769gd.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_y769gd",
-    "review_avg": 4.93,
-    "review_count": 14,
-    "point_rate": 1
    }
   ],
   "popular": [
@@ -1961,9 +1962,9 @@
     "code": "kurasio-en_sb-handbubb4l-1",
     "name": "シャボン玉石けん 手洗いせっけん バブルガード 4L 業務用 詰替え ハンドソープ",
     "shop": "くらし応援本舗(くらしドラッグ)Yahoo!店",
-    "price": 5650,
+    "price": 5316,
     "total": 4000.0,
-    "unit_price": 1412.5,
+    "unit_price": 1329.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurasio-en%2Fsb-handbubb4l-1.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kurasio-en_sb-handbubb4l-1",
     "review_avg": 4.9,

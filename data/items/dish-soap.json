@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:58:32.651016+09:00",
+ "updated": "2026-12-31T05:57:58.461896+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 172,
  "items": [
@@ -147,6 +147,19 @@
    "point_rate": 1
   },
   {
+   "code": "tenorinta_tra9b7bcf997",
+   "name": "カネヨ石鹸【大容量】 野菜・食器洗い 台所用洗剤 業務用 4L グレープフルーツの香り コック付 日本製",
+   "shop": "てのりんた",
+   "price": 1371,
+   "total": 4000.0,
+   "unit_price": 342.8,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftenorinta%2Ftra9b7bcf997.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tenorinta_tra9b7bcf997",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
    "code": "kaumall_41459669",
    "name": "花王 業務用食器洗い洗剤 ワンダフル ４．５Ｌ×４",
    "shop": "カウモール",
@@ -170,6 +183,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/worldglobal_20250329024436-00566",
    "review_avg": 0.0,
    "review_count": 1,
+   "point_rate": 1
+  },
+  {
+   "code": "tenorinta_tr2b1790d006",
+   "name": "カネヨ石鹸【大容量】 野菜・食器洗い 台所用洗剤 業務用 4L ライムの香り コック付 日本製",
+   "shop": "てのりんた",
+   "price": 1400,
+   "total": 4000.0,
+   "unit_price": 350.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftenorinta%2Ftr2b1790d006.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tenorinta_tr2b1790d006",
+   "review_avg": 0.0,
+   "review_count": 2,
    "point_rate": 1
   },
   {
@@ -366,32 +392,6 @@
    "review_avg": 0.0,
    "review_count": 1,
    "point_rate": 1
-  },
-  {
-   "code": "nontarou-selection_r1-06002k",
-   "name": "ライオン チャーミーグリーン 業務用 大容量 ４Ｌ×３本入",
-   "shop": "のん太郎特選館",
-   "price": 5440,
-   "total": 12000.0,
-   "unit_price": 453.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnontarou-selection%2Fr1-06002k.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/nontarou-selection_r1-06002k",
-   "review_avg": 0.0,
-   "review_count": 2,
-   "point_rate": 1
-  },
-  {
-   "code": "nontarou_r1-06002k",
-   "name": "ライオン チャーミーグリーン ４Ｌ×３本入●ケース販売お徳用",
-   "shop": "業務ショップ のん太郎",
-   "price": 5610,
-   "total": 12000.0,
-   "unit_price": 467.5,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnontarou%2Fr1-06002k.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_r1-06002k",
-   "review_avg": 5.0,
-   "review_count": 3,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -406,8 +406,10 @@
   328.3,
   332.5,
   338.3,
+  342.8,
   346.9,
   348.2,
+  350.0,
   351.7,
   356.2,
   358.8,
@@ -435,12 +437,11 @@
   531.8,
   538.3,
   538.7,
-  539.0,
   539.2,
   558.2,
   564.7,
   569.0,
-  590.6,
+  577.3,
   592.8,
   595.7,
   598.9,
@@ -452,6 +453,7 @@
   605.8,
   609.9,
   609.9,
+  614.2,
   614.7,
   626.0,
   629.8,
@@ -465,7 +467,6 @@
   671.9,
   678.3,
   679.0,
-  685.7,
   693.6,
   695.0,
   696.2,
@@ -480,7 +481,9 @@
   729.7,
   731.7,
   733.6,
+  736.8,
   743.6,
+  747.9,
   757.5,
   758.6,
   764.9,
@@ -504,8 +507,6 @@
   848.6,
   859.5,
   869.0,
-  869.6,
-  872.8,
   885.2,
   907.8,
   912.3,
@@ -513,7 +514,6 @@
   915.8,
   924.4,
   935.8,
-  960.0,
   960.9,
   961.4,
   965.5,
@@ -551,6 +551,7 @@
   1370.2,
   1371.4,
   1371.4,
+  1374.4,
   1378.6,
   1425.4,
   1443.3,
@@ -559,8 +560,7 @@
   1560.0,
   1582.0,
   1589.4,
-  1633.8,
-  1662.0,
+  1732.4,
   1859.0,
   2077.0,
   2200.0,
@@ -675,19 +675,6 @@
     "point_rate": 1
    },
    {
-    "code": "tbh_hiorei9596",
-    "name": "【大容量】 除菌ジョイコンパクト 贅沢シトラスオレンジの香り 4L [業務用 詰め替え P＆Gプロフェッショナル]",
-    "shop": "TBH",
-    "price": 2156,
-    "total": 4000.0,
-    "unit_price": 539.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftbh%2Fhiorei9596.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tbh_hiorei9596",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "beisia_4903301364870-6",
     "name": "チャーミー マジカ 酵素＋(プラス) オレンジの香り つめかえ用特大サイズ 1020ml×6個(1ケース) | 食器用洗剤 酵素 キッチン用品 洗い物 台所洗剤 油汚れ",
     "shop": "ベイシア ヤフーショップ",
@@ -740,16 +727,16 @@
     "point_rate": 1
    },
    {
-    "code": "worldglobal_20250823022713-00423",
-    "name": "キュキュット 大容量 食器用洗剤 長もち泡がパッ キュッと実感 オレンジの香り 詰替え用 1380ｍｌ",
-    "shop": "上田生活",
-    "price": 815,
-    "total": 1380.0,
-    "unit_price": 590.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fworldglobal%2F20250823022713-00423.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/worldglobal_20250823022713-00423",
-    "review_avg": 5.0,
-    "review_count": 8,
+    "code": "shop-ypp_3799-0067956",
+    "name": "キュキュット クリア除菌 食器用洗剤 長もち泡がパッ! キュッと実感! グレープフルーツの香り 詰替え用 1380ml x6個 大容量",
+    "shop": "SHOP YPP ヤフー店",
+    "price": 4780,
+    "total": 8280.0,
+    "unit_price": 577.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-0067956.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/shop-ypp_3799-0067956",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -789,6 +776,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/daily-use_20251223182244-00076",
     "review_avg": 4.79,
     "review_count": 14,
+    "point_rate": 1
+   },
+   {
+    "code": "oosaki_4903301378557",
+    "name": "【１ケースまとめ買い６個】ライオン チャーミーマジカ 酵素+（プラス） 詰替大容量 1000ml オレンジの香り 【送料無料・一部地域を除く】",
+    "shop": "オオサキ ヤフー店",
+    "price": 3685,
+    "total": 6000.0,
+    "unit_price": 614.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Foosaki%2F4903301378557.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/oosaki_4903301378557",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -922,19 +922,6 @@
     "point_rate": 1
    },
    {
-    "code": "kilat_3m9584",
-    "name": "ジョイ 食器用洗剤 詰め替え 大容量 オレンジ 業務用 4L 3個",
-    "shop": "よろずやマルシェYahoo!ショッピング店",
-    "price": 8228,
-    "total": 12000.0,
-    "unit_price": 685.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2F3m9584.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kilat_3m9584",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "tsuhan-okusuri_1758980080-2-d",
     "name": "サラヤ ヤシノミ洗剤 野菜・食器用 詰め替え用 特大 1400mL 2個セット",
     "shop": "通販できるみんなのお薬(みんなのお薬)",
@@ -958,6 +945,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/minoku-beauty_1758975216-2-b",
     "review_avg": 0.0,
     "review_count": 1,
+    "point_rate": 1
+   },
+   {
+    "code": "daiyu8-y_4987176118509-8set",
+    "name": "【まとめ買い】P&G 除菌ジョイコンパクト 贅沢シトラスレモンの香り 超特大 詰め替え 930ml×8セット(1ケース) JOY 食器用洗剤",
+    "shop": "ダイユーエイト.com ヤフー店",
+    "price": 5180,
+    "total": 7440.0,
+    "unit_price": 696.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4987176118509-8set.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/daiyu8-y_4987176118509-8set",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    }
   ],
@@ -1093,6 +1093,19 @@
     "point_rate": 1
    },
    {
+    "code": "tenorinta_tra9b7bcf997",
+    "name": "カネヨ石鹸【大容量】 野菜・食器洗い 台所用洗剤 業務用 4L グレープフルーツの香り コック付 日本製",
+    "shop": "てのりんた",
+    "price": 1371,
+    "total": 4000.0,
+    "unit_price": 342.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftenorinta%2Ftra9b7bcf997.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tenorinta_tra9b7bcf997",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "kaumall_41459669",
     "name": "花王 業務用食器洗い洗剤 ワンダフル ４．５Ｌ×４",
     "shop": "カウモール",
@@ -1116,6 +1129,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/worldglobal_20250329024436-00566",
     "review_avg": 0.0,
     "review_count": 1,
+    "point_rate": 1
+   },
+   {
+    "code": "tenorinta_tr2b1790d006",
+    "name": "カネヨ石鹸【大容量】 野菜・食器洗い 台所用洗剤 業務用 4L ライムの香り コック付 日本製",
+    "shop": "てのりんた",
+    "price": 1400,
+    "total": 4000.0,
+    "unit_price": 350.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftenorinta%2Ftr2b1790d006.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tenorinta_tr2b1790d006",
+    "review_avg": 0.0,
+    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -1325,32 +1351,6 @@
     "review_avg": 0.0,
     "review_count": 2,
     "point_rate": 1
-   },
-   {
-    "code": "pine-needle_sk0004",
-    "name": "キュキュット業務用 食器・野菜用洗剤 送料無料 4.5L×4本 花王 業務用洗剤",
-    "shop": "パインニードル",
-    "price": 9543,
-    "total": 18000.0,
-    "unit_price": 530.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpine-needle%2Fsk0004.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/pine-needle_sk0004",
-    "review_avg": 0.0,
-    "review_count": 1,
-    "point_rate": 1
-   },
-   {
-    "code": "goyougura-okawa_4978951040627-3",
-    "name": "ミツエイ スマイルチョイス 食器洗い洗剤濃縮オレンジ 業務用 4L×3本",
-    "shop": "御用蔵 大川",
-    "price": 6460,
-    "total": 12000.0,
-    "unit_price": 538.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoyougura-okawa%2F4978951040627-3.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/goyougura-okawa_4978951040627-3",
-    "review_avg": 0.0,
-    "review_count": 2,
-    "point_rate": 1
    }
   ],
   "natural": [
@@ -1456,19 +1456,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/oosaki_4537130100982",
     "review_avg": 4.86,
     "review_count": 7,
-    "point_rate": 1
-   },
-   {
-    "code": "at-tree_101-r001-4537130102657",
-    "name": "ミヨシ石鹸 業務用 無添加 食器洗いせっけん 詰替 4L",
-    "shop": "アットツリーヤフー店",
-    "price": 3491,
-    "total": 4000.0,
-    "unit_price": 872.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fat-tree%2F101-r001-4537130102657.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/at-tree_101-r001-4537130102657",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -1701,6 +1688,19 @@
     "unit_price": 1371.4,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fesheland%2Fn07-0461-6.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/esheland_n07-0461-6",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "tamari-do_li77b627917f",
+    "name": "パックスナチュロン 詰替用400番 (食器洗い石けん) 900ml キッチン 洗剤 無添加 天然由来100% オーガニック 太陽油脂",
+    "shop": "たまり堂",
+    "price": 1237,
+    "total": 900.0,
+    "unit_price": 1374.4,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftamari-do%2Fli77b627917f.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tamari-do_li77b627917f",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -1981,19 +1981,6 @@
     "point_rate": 1
    },
    {
-    "code": "worldglobal_20250823022713-00423",
-    "name": "キュキュット 大容量 食器用洗剤 長もち泡がパッ キュッと実感 オレンジの香り 詰替え用 1380ｍｌ",
-    "shop": "上田生活",
-    "price": 815,
-    "total": 1380.0,
-    "unit_price": 590.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fworldglobal%2F20250823022713-00423.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/worldglobal_20250823022713-00423",
-    "review_avg": 5.0,
-    "review_count": 8,
-    "point_rate": 1
-   },
-   {
     "code": "withemx_208",
     "name": "シャボン玉 EM食器洗い液体せっけん 2.1L",
     "shop": "EMXファミリー友の会",
@@ -2134,6 +2121,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kokokaranet_71208-2",
     "review_avg": 4.6,
     "review_count": 5,
+    "point_rate": 1
+   },
+   {
+    "code": "kusuriaoki-happy_60000000006055",
+    "name": "花王 キュキュット 食器用洗剤 クリア除菌 つめかえ用 超特大サイズ 1250mL×6個",
+    "shop": "クスリのアオキhappy ヤフー店",
+    "price": 4610,
+    "total": 7500.0,
+    "unit_price": 614.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-happy%2F60000000006055.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki-happy_60000000006055",
+    "review_avg": 5.0,
+    "review_count": 4,
     "point_rate": 1
    }
   ],
