@@ -556,6 +556,7 @@ def main() -> None:
     shutil.copy(ROOT / "static/style.css", OUT / "style.css")
     shutil.copy(ROOT / "static/check.js", OUT / "check.js")
     shutil.copytree(ROOT / "static/fonts", OUT / "fonts")
+    shutil.copytree(ROOT / "static/clips", OUT / "clips", ignore=shutil.ignore_patterns("*.json"))  # Threads に渡す動画（D78）
     for name in ("og.png", "icon.png"):
         shutil.copy(ROOT / "static" / name, OUT / name)
     (OUT / ".nojekyll").write_text("")

@@ -50,7 +50,7 @@ def x_channel() -> dict:
     found = []
     for org in _gql("query { account { organizations { id } } }")["account"]["organizations"]:
         q = "query($id: OrganizationId!) { channels(input: { organizationId: $id }) { id name service } }"
-        found += [c for c in _gql(q, {"id": org["id"]})["channels"] if c["service"] == "twitter"]
+        found += [{**c, "org": org["id"]} for c in _gql(q, {"id": org["id"]})["channels"] if c["service"] == "twitter"]
     if len(found) != 1:
         names = "、".join(c["name"] for c in found) or "なし"
         raise RuntimeError(f"Buffer につなぐ X アカウントは1つだけにしてください（今: {names}）")

@@ -1,0 +1,51 @@
+name: 動画をXとThreadsに投稿
+
+on:
+  workflow_dispatch:
+    inputs:
+      sns:
+        description: "投稿先"
+        type: choice
+        options: [x, threads]
+      clip:
+        description: "動画の名前（static/clips/ の、目で確認ずみの動画）"
+        type: choice
+        options: [night-camera, 1000yen-pile]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ inputs.sns }}-post  # いつもの投稿と同時に動いて記録がずれるのを防ぐ
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 投稿する
+        env:
+          BUFFER_API_KEY: ${{ inputs.sns == 'x' && secrets.BUFFER_API_KEY || '' }}
+          THREADS_ACCESS_TOKEN: ${{ inputs.sns == 'threads' && secrets.THREADS_ACCESS_TOKEN || '' }}
+          SITE_URL: https://tanka-navi.github.io
+          SNS: ${{ inputs.sns }}
+          CLIP: ${{ inputs.clip }}
+        run: python scripts/clip_publish.py "$SNS" "$CLIP"
+      - name: 投稿記録をコミット
+        if: always()
+        env:
+          SNS: ${{ inputs.sns }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "data/${SNS}_posted.json" 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "動画の投稿記録を更新"
+            git pull --rebase origin main
+            git push
+          fi
