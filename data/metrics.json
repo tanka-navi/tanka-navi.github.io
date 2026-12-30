@@ -1692,6 +1692,14 @@
      "format": "ranking",
      "likes": 0,
      "season": "年末年始の買い出しに"
+    },
+    "2026-12-30-skit-reel": {
+     "ask": "",
+     "category": "chicken",
+     "comments": 0,
+     "format": "skit",
+     "likes": 0,
+     "season": ""
     }
    }
   },
@@ -1786,7 +1794,7 @@
      "replies": 0,
      "reposts": 0,
      "shares": 0,
-     "views": 0
+     "views": 1
     }
    }
   },
@@ -1886,6 +1894,20 @@
      "reach": 0,
      "reactions": 0,
      "season": "年末年始の買い出しに",
+     "shares": 0,
+     "totalTimeWatched": 0,
+     "views": 0
+    },
+    "2026-12-30-skit": {
+     "ask": "",
+     "averageTimeWatched": 0,
+     "category": "chicken",
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "skit",
+     "reach": 0,
+     "reactions": 0,
+     "season": "",
      "shares": 0,
      "totalTimeWatched": 0,
      "views": 0
