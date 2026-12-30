@@ -98,3 +98,36 @@ def test_accent_fixes_read_naturally():
     assert f("ゴヒャク'/キュウジュウ'エン") == "ゴヒャク'/キュウジュ'ウエン"
     assert f("ジュウ'/ニリ'ットル") == "ジュウニリ'ットル" and f("ロクジュウ'/ヨ'エン") == "ロクジュ'ウ/ヨ'エン"
     assert f("ト'リ/ムネ'ニ/ク'") == "トリムネ'ニク"
+
+
+def test_reel_upload_is_retried_but_published_once(monkeypatch, tmp_path):
+    """動画の受け取りに失敗したら作り直す。公開は1回だけで、記録も残す（12/30 に実際に失敗した）。"""
+    import datetime as dt
+    import json
+    import ig_publish as ig
+    import pytest
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date().isoformat()
+    calls, fails = [], [2]
+
+    def upload(uri, body):
+        if fails[0]:
+            fails[0] -= 1
+            raise RuntimeError("動画のアップロード 400")
+    monkeypatch.setattr(ig, "_call", lambda m, path, a: calls.append(path) or {"id": "1", "permalink": ""})
+    monkeypatch.setattr(ig, "_upload", upload)
+    monkeypatch.setattr(ig, "_wait_finished", lambda b: None)
+    monkeypatch.setattr(ig.time, "sleep", lambda s: None)
+    monkeypatch.setattr(ig, "_fetch", lambda u: json.dumps({"date": today, "category": "rice", "format": "skit", "caption": "c", "video": "v"}).encode() if u.endswith("skit.json") else b"mp4")
+    monkeypatch.setattr(ig, "POSTED", tmp_path / "p.json")
+    for k, v in {"IG_USER_ID": "9", "IG_ACCESS_TOKEN": "dummy", "SITE_URL": "https://e.com", "SLOT": "skit"}.items():
+        monkeypatch.setenv(k, v)
+    monkeypatch.delenv("REDO", raising=False)
+    assert ig.post_reel() == 0 and ig.post_reel() == 0
+    assert calls.count("9/media") == 3 and calls.count("9/media_publish") == 1
+    assert list(json.loads(ig.POSTED.read_text())) == [f"{today}-skit-reel"]
+    ig.POSTED.unlink()
+    calls.clear()
+    fails[0] = 9
+    with pytest.raises(RuntimeError):
+        ig.post_reel()
+    assert "9/media_publish" not in calls and not ig.POSTED.exists()

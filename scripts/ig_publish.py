@@ -150,11 +150,19 @@ def post_reel() -> int:
     # 動画はURLで渡さず直接送る（URL渡しは 2207076 で失敗した。公開サイト側の一時保存の影響も受けない）
     video = redo[1] if redo else _fetch(meta["video"])
     print(f"instagram: 動画 {len(video):,} バイト")
-    made = _call("POST", f"{user}/media", {"media_type": "REELS", "upload_type": "resumable",
-                                           "caption": meta["caption"], "share_to_feed": "true"})
-    box = made["id"]
-    _upload(made.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{box}", video)
-    _wait_finished(box)
+    for wait in (30, 90, None):  # 受け取りに失敗したら、入れ物から作り直す。公開（media_publish）の前なので二重投稿にはならない
+        try:
+            made = _call("POST", f"{user}/media", {"media_type": "REELS", "upload_type": "resumable",
+                                                   "caption": meta["caption"], "share_to_feed": "true"})
+            box = made["id"]
+            _upload(made.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{box}", video)
+            _wait_finished(box)
+            break
+        except RuntimeError as e:
+            if wait is None:
+                raise
+            print(f"::warning::動画の受け取りに失敗したため、{wait}秒後に作り直します（{str(e)[:200]}）")
+            time.sleep(wait)
     media_id = _call("POST", f"{user}/media_publish", {"creation_id": box})["id"]
     posted[key] = {"category": meta["category"], "format": meta.get("format", "ranking"), "season": meta.get("season", ""), "ask": meta.get("ask", ""), "media_id": media_id, "at": dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="minutes")}
     POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
