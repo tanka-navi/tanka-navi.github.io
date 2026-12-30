@@ -35,6 +35,7 @@ async function verify(page, reel) {
       const out = [];
       for (const sel of [...sels, '.pr', ...(R.season ? ['#sea'] : []), ...(R.series && scene === 'hook' ? ['#ser'] : []), ...(R.next && scene === 'cta' ? [R.format === 'chart' ? '#nx2' : '#nx'] : [])]) {
         const els = [...document.querySelectorAll(sel)];
+        if (sel === '.pr' && scene === 'site' && getComputedStyle(els[0]).color === 'rgb(255, 255, 255)') out.push(`${scene}: 黄色い画面でPRの文字が白い`);
         if (!els.length) out.push(`${scene}: ${sel} がない`);
         for (const el of els) {
           const b = el.getBoundingClientRect(), x = b.x + b.width / 2, y = b.y + b.height / 2;
@@ -90,7 +91,7 @@ await Promise.all(Array.from({ length: workers }, async (_, n) => {
 }));
 fs.copyFileSync(path.join(frames, '00000.jpg'), path.join(dir, 'cover.jpg'));
 const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(frames, '%05d.jpg'),
-  '-i', path.join(dir, 'voice.wav'), '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',
+  '-i', path.join(dir, 'voice.wav'), '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', ...(world ? ['-crf', '22', '-maxrate', '10M', '-bufsize', '10M'] : []),
   // Instagram の処理エラー(2207076)対策: キーフレーム2秒ごと・閉じたGOP・Bフレームなし・編集リストなし・ステレオ
   '-g', String(FPS * 2), '-keyint_min', String(FPS * 2), '-sc_threshold', '0', '-flags', '+cgop', '-bf', '0', '-use_editlist', '0',
   '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-af', 'loudnorm=I=-15:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '128k', '-ar', '48000', '-ac', '2',

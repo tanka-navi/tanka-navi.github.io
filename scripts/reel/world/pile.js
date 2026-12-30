@@ -47,27 +47,27 @@ function pose(ts) {
   const { sim } = R, f = Math.max(0, Math.min(sim.rec[0].length - 1.001, ts * sim.fps)), i = Math.floor(f), k = f - i, q2 = new THREE.Quaternion();
   for (let n = 0; n < sim.rec.length; n++) {
     const a = sim.rec[n][i], b = sim.rec[n][i + 1] || a;
-    if (!a) M.compose(ZERO, Q.identity(), ZERO); else { Q.set(a[3], a[4], a[5], a[6]).slerp(q2.set(b[3], b[4], b[5], b[6]), k); M.compose(V(a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k), Q, ONE); }
+    if (!a || ts < 0) M.compose(ZERO, Q.identity(), ZERO); else { Q.set(a[3], a[4], a[5], a[6]).slerp(q2.set(b[3], b[4], b[5], b[6]), k); M.compose(V(a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k), Q, ONE); }
     parts.forEach((p) => p.setMatrixAt(n, M));
   }
   parts.forEach((p) => { p.instanceMatrix.needsUpdate = true; });
 }
 window.render = (t) => {
   const l = [...R.lines].reverse().find((x) => t >= x.start - .1) || R.lines[0], k = l.scene, { sim } = R, X = sim.X, big = k === 'site' || k === 'cta';
-  const ts = t < S.b.start + S.b.drop ? Math.min(sim.ta, Math.max(0, t - S.a.start - S.a.drop)) : sim.ta + t - S.b.start - S.b.drop;
+  const ts = k === 'hook' ? sim.ta + 1.3 + t * .85 : t < S.b.start + S.b.drop ? Math.min(sim.ta, t - S.a.start - S.a.drop) : sim.ta + t - S.b.start - S.b.drop;
   const count = (a, b) => { let n = 0; for (let i = a; i < b; i++) if (ts > sim.spawn[i] + .55) n++; return n; }, na = count(0, sim.na), nb = count(sim.na, sim.na + sim.nb);
   if (!big) {
     pose(ts);
     // カメラ: 全体 → 左に寄る → 右に寄る → 引いて並べる
-    const W0 = [V(0, 4.6, 20.5), V(0, 1.7, 0)], A = [V(-X - .5, 4.2, 15.2), V(-X, 1.55, 0)], B = [V(X - .5, 4.4, 15.4), V(X + .05, 1.65, 0)], E = [V(0, 5.2, 20.5), V(0, 1.6, 0)];
+    const W0 = [V(0, 5.4, 21), V(0, 2.75, 0)], A = [V(-X - .5, 4.2, 15.2), V(-X, 1.55, 0)], B = [V(X - .5, 4.6, 16.6), V(X + .05, 1.95, 0)], E = [V(0, 5.2, 20.5), V(0, 1.6, 0)];
     const mix = (p, q, x) => [p[0].clone().lerp(q[0], x), p[1].clone().lerp(q[1], x)];
     let c = mix(W0, A, ease((t - S.a.start + .1) / .8)); if (t > S.b.start - .1) c = mix(A, B, ease((t - S.b.start + .1) / .7)); if (t > S.cmp.start - .1) c = mix(B, E, ease((t - S.cmp.start + .1) / .7));
     const push = 1 - .035 * c01((t - (S[k[0]] || l).start) / 4.5); c[0].sub(c[1]).multiplyScalar(push).add(c[1]);
-    const last = sim.hits.filter((h) => h[0] <= ts && ts - h[0] < .16 && h[1] > 700).at(-1); if (last && 'ab'.includes(k[0])) c[0].y += Math.sin((ts - last[0]) * 70) * .03 * (1 - (ts - last[0]) / .16);
+    const last = sim.hits.filter((h) => h[0] <= ts && ts - h[0] < .16 && h[1] > 700).at(-1); if (last && 'abh'.includes(k[0])) c[0].y += Math.sin((ts - last[0]) * 70) * .03 * (1 - (ts - last[0]) / .16);
     cam.position.copy(c[0]); cam.lookAt(c[1]); st.gl.render(st.scene, cam);
   }
   const show = (id, v) => { $(id).style.opacity = v ? 1 : 0; };
-  show('ttl', k === 'hook'); show('cnt', (k[0] === 'a' && na > 0) || (k[0] === 'b' && nb > 0)); show('cmp', k === 'cmp'); show('sub', !big && l.sub); show('foot', !big);
+  show('ttl', k === 'hook'); show('cnt', (k[0] === 'a' && na > 0) || (k[0] === 'b' && nb > 0)); show('cmp', k === 'cmp'); show('sub', !big && l.sub && t < l.voice_end + .5); show('foot', !big);
   $('ttl').style.transform = `scale(${1 + .12 * (1 - out(t / .3))})`;
   const n = k[0] === 'b' ? nb : na, base = k[0] === 'b' ? sim.na : 0; if (n) { $('num').textContent = n; $('cnt').style.transform = `scale(${1 + .16 * (1 - out((ts - sim.spawn[base + n - 1] - .55) / .14))})`; }
   if (k === 'cmp') document.querySelectorAll('#cmp > div').forEach((e, i) => { const q = (t - S.cmp.start - .35 - i * .25) / .25; e.style.opacity = q > 0 ? 1 : 0; e.style.transform = `translateX(-50%) scale(${1 + .5 * (1 - out(q))})`; });

@@ -53,7 +53,7 @@ window.init = (r) => {
     void main(){ vec2 c=v-.5; float r2=dot(c*vec2(.75,1.),c*vec2(.75,1.)); vec2 u=.5+c*(.83+.42*r2);
       float band=step(.82,h(vec2(floor(v.y*26.),floor(time*30.)))); u.x+=gl*band*(h(vec2(floor(v.y*60.),time))-.5)*.16;
       vec3 k=texture2D(t,u).rgb; k+=.35*max(texture2D(t,u+vec2(.004,.002)).rgb-1.,0.); float l=dot(k,vec3(.3,.59,.11))*gain; l=l/(l+.55)*1.42; l=pow(clamp(l,0.,1.),1./2.0);
-      float n=h(floor(v*vec2(540.,960.))+fract(time*7.13)*91.7)-.5; l+=n*(.10+gl*.35)*(1.15-l); l*=.94+.06*sin(v.y*1920.*1.0472); l*=1.-1.15*r2; l+=gl*band*.12;
+      float n=h(floor(v*vec2(360.,640.))+fract(time*7.13)*91.7)-.5; l+=n*(.075+gl*.35)*(1.15-l); l*=.94+.06*sin(v.y*1920.*1.0472); l*=1.-1.15*r2; l+=gl*band*.12;
       gl_FragColor=vec4(vec3(l)*vec3(.90,1.,.94),1.); }`, depthTest: false, toneMapped: false });
   qs = new THREE.Scene(); qs.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), quad)); qc = new THREE.Camera();
   $('foot').innerHTML = `CGで作った作り話です。${r.date}時点・Yahoo!ショッピングの値段（送料無料）<br>音声：${r.credit}`;
@@ -64,6 +64,7 @@ window.render = (t) => {
   const l = [...R.lines].reverse().find((x) => t >= x.start - .1) || R.lines[0], k = l.scene, big = k === 'site' || k === 'cta', m = R.mark;
   const show = (id, v) => { $(id).style.opacity = v ? 1 : 0; };
   show('osd', !big); show('sub', !big && l.sub); show('foot', !big); show('ttl', k === 'hook'); show('site', k === 'site'); show('cta', k === 'cta'); document.body.style.background = '#000';
+  document.querySelector('.head').style.color = big ? 'var(--ink)' : '#fff'; // 黄色い画面では黒にして、PRの表記を必ず読めるようにする
   if (big) { const cq = t - S.cta.voice_end + 1.1; document.querySelectorAll('.ask div').forEach((e, i) => { const b = c01((cq - i * .45) / .35); e.style.transform = `translateY(${-26 * Math.sin(b * Math.PI)}px)`; }); return; }
   $('sub').textContent = l.sub;
   const sec = 7 + Math.floor(t), fr = Math.floor(t * 30); $('clk').textContent = `02:14:${String(sec).padStart(2, '0')}`; $('rec').style.opacity = fr % 30 < 18 ? 1 : .15;
@@ -71,6 +72,7 @@ window.render = (t) => {
   const flip = (t0) => { const x = (t - t0) / .75; return x <= 0 ? 0 : x >= 1 ? Math.PI : Math.PI * (1 + 2.2 * Math.pow(x - 1, 3) + 1.2 * Math.pow(x - 1, 2)); };
   const pre = (t0) => t > t0 - 1 && t < t0 ? Math.sin(t * 55) * .035 * (t - t0 + 1) : 0;
   [m.a, m.b].forEach((t0, i) => { signs[i].rotation.y = flip(t0); signs[i].rotation.z = pre(t0); });
+  const w = c01((t - .35) / .95); if (w > 0 && w < 1) { signs[0].rotation.y = -Math.sin(w * Math.PI) * 1.15; signs[0].rotation.z = Math.sin(t * 60) * .03; } // 冒頭でも一度、ひとりでに動く
   // ボトル: 裏返る前にふるえる → 高いほうが端から倒れる → 安いほうは一歩前へ
   slots.flat().forEach(([x, y, z, id], i) => {
     const s = id < 50 ? 0 : 1, n = id % 50, t0 = s ? m.b : m.a, sh = t > t0 - .8 && t < t0 + .5 ? .03 : 0; let rz = Math.sin(t * 47 + n * 2.1) * sh, rx = 0, dx = 0, dy = 0, dz = 0;
@@ -80,12 +82,12 @@ window.render = (t) => {
   });
   parts.forEach((p) => { p.instanceMatrix.needsUpdate = true; });
   // 蛍光灯のちらつき。裏返る瞬間に一度落ちる
-  const near = (t0, a, b) => t > t0 - a && t < t0 + b, q = rng(fr * 31 + 7); let li = .97 + q() * .06; if (near(m.flick, 0, .5) || near(m.a, .9, .1) || near(m.b, .9, .1)) li = q() < .45 ? .12 : 1; if (near(m.a, .12, .1) || near(m.b, .12, .1)) li = .05;
+  const near = (t0, a, b) => t > t0 - a && t < t0 + b, q = rng(fr * 31 + 7); let li = .97 + q() * .06; if (near(m.flick, 0, .5) || near(.35, .1, .25) || near(m.a, .9, .1) || near(m.b, .9, .1)) li = q() < .45 ? .12 : 1; if (near(m.a, .12, .1) || near(m.b, .12, .1)) li = .05;
   lamps[0].intensity = 90 * li; lamps[1].intensity = 210 * (near(m.b, .9, .1) || near(m.a, .9, .1) ? li : .85 + .15 * li);
   const tx = c01((t - m.torch) / 2.2); torch.intensity = tx > 0 && tx < 1 ? 800 * Math.min(1, Math.sin(tx * Math.PI) * 3) : 0; spotT.position.set(-9 + 18 * ease(tx), 2.2 + Math.sin(t * 5) * .15, 0);
   // カメラは固定。要所だけ機械的に寄る
   const zoom = (a, b) => ease((t - a) / b), z1 = zoom(S.a.start - .1, .5) - zoom(S.b.start - .2, .45), z2 = zoom(S.b.start - .2, .45) - zoom(S.end.start - .1, .5), p = V(4.6, 10.4, 15.6), look = V(0, 2.35, 0);
   look.lerp(V(-1.9, 2.35, .6), z1).lerp(V(1.9, 2.35, .6), z2); cam.fov = 47 - 17 * Math.max(z1, z2); cam.position.copy(p); cam.lookAt(look); cam.rotation.z += .012; cam.updateProjectionMatrix();
-  quad.uniforms.time.value = fr / 30; quad.uniforms.gl.value = near(m.a, .1, .16) || near(m.b, .1, .16) || near(m.fall + 1.4, 0, .12) || t < .15 || near(S.site.start, .28, 1) ? 1 : 0; quad.uniforms.gain.value = 1.25;
+  quad.uniforms.time.value = Math.floor(fr / 2) / 15; quad.uniforms.gl.value = near(m.a, .1, .16) || near(m.b, .1, .16) || near(m.fall + 1.4, 0, .12) || t < .15 || near(S.site.start, .28, 1) ? 1 : 0; quad.uniforms.gain.value = 1.0;
   st.gl.setRenderTarget(rt); st.gl.render(st.scene, cam); st.gl.setRenderTarget(null); st.gl.render(qs, qc);
 };

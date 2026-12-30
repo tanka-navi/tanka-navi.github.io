@@ -54,6 +54,9 @@ def pile(base: dict, q: dict, out: Path) -> tuple[dict, object]:
         for i in range(na + nb):  # 数が増えるたびに、少しずつ高くなる音
             k = i if i < na else i - na
             r.append((start(i) + .55, tone([392 * 2 ** (k / 14)], .10, .10, 30)))
+        for t, f in sim["hits"]:  # 冒頭は、あふれる場面を先に少しだけ見せる
+            if 0 <= (h := (t - sim["ta"] - 1.3) / .85) < at["a"]["start"] - .1:
+                r.append((h, noise(.08, .4 * min(1, f / 1300), 55, .35)))
         for t, f in sim["hits"]:  # 物理計算で実際にぶつかった瞬間と強さに合わせる
             g = min(1, f / 1300)
             sec = at["a"]["start"] + drop + t if t < sim["ta"] else at["b"]["start"] + drop + t - sim["ta"]
@@ -91,6 +94,7 @@ def cam(base: dict, q: dict, out: Path) -> tuple[dict, object]:
         stop, r = at["site"]["start"] - .28, []
         r += [(0, noise(stop, .10, 0, .05, .3)), (0, tone([120, 60], stop, .035, 0))]  # 夜の空調と、機械のうなり
         r += [(0, tone([1760], .09, .10, 8)), (.0, noise(.15, .12, 10, .9))]  # 録画が始まる音
+        r += [(.35 + d * .07, noise(.03, .13, 90, .5)) for d in range(9)] + [(1.25, noise(.1, .45, 45, .5))]  # 冒頭で値札が動く
         for n in range(7):  # 警備員が遠くを歩く足音
             r.append((.4 + n * .46, noise(.06, .10 - .010 * n, 60, .25)))
         buzz = lambda t, s=.12: (t, [int(v * .8) for v in tone([120, 240, 360, 1320], s, .13, 6)])  # noqa: E731  蛍光灯がまたたく音
