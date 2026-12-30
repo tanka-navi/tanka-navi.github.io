@@ -172,6 +172,11 @@ def toc(rel: str, path: str) -> str:
             f'<p><a href="{rel or "./"}"{" aria-current=page" if path == "/" else ""}>トップ</a></p>{parts}</nav>')
 
 
+def logo(name: str) -> str:
+    """名前の「挑戦」だけを、傾けた黄色い札にする。"""
+    return e(name).replace("挑戦", "<b>挑戦</b>")
+
+
 def layout(site: dict, title: str, body: str, path: str, description: str, jsonld: list | None = None,
            theme: str = "", canonical_path: str | None = None, noindex: bool = False) -> str:
     base = site["base_url"].rstrip("/")
@@ -213,7 +218,7 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 <body class="{f"cat-{theme}" if theme else "top" if path == "/" else "plain"}">
 <a class="skip" href="#main">本文へ移動</a>
 <header class="bar"><div class="wrap">
-  <a class="logo" href="{rel or './'}">{e(site['name'])}</a>
+  <a class="logo" href="{rel or './'}">{logo(site['name'])}</a>
   <span class="pr-mark">広告を含みます</span>
   <button type="button" class="toc-open" popovertarget="toc"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M1 3h14M1 8h14M1 13h14" stroke="currentColor" stroke-width="2"/></svg>目次</button>
 {tagline}</div></header>
@@ -224,7 +229,7 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 {body}
 </main>
 <footer class="site-footer wrap">
-  <p class="foot-logo" aria-hidden="true">{e(site['name'])}</p>
+  <p class="foot-logo" aria-hidden="true">{logo(site['name'])}</p>
   <p class="pr-note">このサイトはアフィリエイト広告を利用しています。</p>
   <p>価格・在庫・ポイント倍率は更新時点のものです。購入前に必ず販売ページでご確認ください。</p>
   <nav class="foot-cats" aria-label="カテゴリ">{"".join(f'<a href="{rel}{slug}/">{e(name)}</a>' for name, slug in NAV)}</nav>
@@ -765,8 +770,8 @@ def main() -> None:
         f'<b>{t["unit_price"]:,.0f}<small>円/{UNIT_LABEL[c["unit"]][0]}</small></b></a></li>' for c, t in picks) + "</ul></section>") if picks else ""
     index_body = f"""
 <section class="lede">
-  <div class="lede-t"><h1>値札より、<br>単価。</h1>
-  <p>送料無料の商品を、同じ量あたりの値段で比べて、安い順に並べます。</p>
+  <div class="lede-t"><h1>今日も、<br>最安に<br>挑戦。</h1>
+  <p>{M["name"]}の送料無料の商品を毎朝集めて、同じ量あたりの値段で安い順に報告します。</p>
   {stat}</div>
   {hero}
 </section>

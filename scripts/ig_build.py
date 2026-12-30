@@ -36,6 +36,7 @@ main{position:absolute;inset:104px 0 128px;padding:0 72px;display:flex;flex-dire
 .top{top:0;height:104px;font-size:34px}.foot{bottom:0;height:128px;font-size:25px;line-height:1.5;font-weight:400;text-align:right}
 .brand,h1,h2,.d{font-family:Dela,"Noto Sans CJK JP",sans-serif;font-weight:400;letter-spacing:-.03em}
 .brand{font-size:44px;letter-spacing:.01em;color:#ffd91c}
+.brand b{display:inline-block;background:#ffd91c;color:#0b4433;font-weight:400;padding:0 8px 3px;margin:0 7px;transform:rotate(-4deg)}
 .y{background:#ffd91c}.g{background:#0b4433;color:#fff}.c{background:var(--cat);color:#fff}
 h1{font-size:128px;line-height:1.16}h2{font-size:76px;line-height:1.3;letter-spacing:0;margin-bottom:36px}
 .n{font-family:Num;font-weight:800;line-height:.86;font-variant-numeric:tabular-nums}
@@ -58,7 +59,7 @@ td .m{display:block;font-size:28px;color:#545e59;font-weight:400}tr:first-child 
 def page(inner: str, date_label: str, cls: str, slug: str) -> str:
     return (
         f'<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>{CSS}:root{{--cat:{cat_color(slug)}}}</style></head><body class="{cls}">'
-        f'<div class="top"><span class="brand">単価ナビ</span><span class="pr">PR</span></div><main>{inner}</main>'
+        f'<div class="top"><span class="brand">最安<b>挑戦</b>レポ</span><span class="pr">PR</span></div><main>{inner}</main>'
         f'<div class="foot"><span></span><span>{e(date_label)}時点・Yahoo!ショッピング<br>送料無料の商品で計算</span></div></body></html>'
     )
 
@@ -119,7 +120,7 @@ def make_post(cat: dict, data: dict, day: dt.date) -> dict | None:
         ("", f'<h2>{e(name)}の<br>選び方</h2><p class="point">{e(cat["guide"][:150])}</p>'),
 
         ("g", '<h1 style="font-size:104px">買う前に<br>見返せるように、<br>保存。</h1>'
-              '<p class="d box">ほかの商品は、<br>プロフィールの<br>「単価ナビ」で。</p>'
+              '<p class="d box">ほかの商品は、<br>プロフィールの<br>「最安挑戦レポ」で。</p>'
               '<p class="lead" style="font-size:32px;font-weight:400">価格は変わるため、購入前に販売ページで確認してください。</p>'),
     ]
     caption = (
@@ -127,7 +128,7 @@ def make_post(cat: dict, data: dict, day: dt.date) -> dict | None:
         f"Yahoo!ショッピングの送料無料の{name}{len(prices)}商品を{per}の価格に計算しなおすと、"
         f"{date_label}時点の最安は{top['unit_price']:,.0f}円/{u}でした"
         f"（{size_of(top, cat['unit'])}・{top['price']:,}円）。中央値の{med:,.0f}円/{u}より{off:.0f}%安い計算です。\n\n"
-        "毎日更新の最新ランキングは、プロフィールのリンク（単価ナビ）から見られます。\n"
+        "毎日更新の最新ランキングは、プロフィールのリンク（最安挑戦レポ）から見られます。\n"
         "価格は変わるので、購入前に販売ページで確認してください。\n"
         "\n"
         f"#{name.split()[0].replace('・', '')} #{name.split()[0].replace('・', '')}比較 #節約"
