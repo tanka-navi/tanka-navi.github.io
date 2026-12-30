@@ -2169,7 +2169,11 @@
      "comments": 0,
      "format": "image",
      "likes": 0,
-     "season": null
+     "reach": 0,
+     "saved": 0,
+     "season": null,
+     "shares": 0,
+     "views": 0
     },
     "2026-12-22-reel": {
      "ask": null,
@@ -2177,7 +2181,13 @@
      "comments": 0,
      "format": "ranking",
      "likes": 1,
-     "season": null
+     "reach": 104,
+     "reels_skip_rate": 76.7,
+     "saved": 0,
+     "season": null,
+     "shares": 0,
+     "views": 108,
+     "watch_sec": 4.8
     },
     "2026-12-23": {
      "ask": null,
@@ -2185,7 +2195,11 @@
      "comments": 0,
      "format": "image",
      "likes": 1,
-     "season": null
+     "reach": 1,
+     "saved": 0,
+     "season": null,
+     "shares": 0,
+     "views": 1
     },
     "2026-12-24": {
      "ask": null,
@@ -2193,7 +2207,11 @@
      "comments": 0,
      "format": "image",
      "likes": 0,
-     "season": null
+     "reach": 1,
+     "saved": 0,
+     "season": null,
+     "shares": 0,
+     "views": 5
     },
     "2026-12-24-reel-redo": {
      "ask": null,
@@ -2201,7 +2219,13 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "season": null
+     "reach": 134,
+     "reels_skip_rate": 44.8,
+     "saved": 0,
+     "season": null,
+     "shares": 0,
+     "views": 143,
+     "watch_sec": 23.4
     },
     "2026-12-25-reel": {
      "ask": null,
@@ -2209,7 +2233,13 @@
      "comments": 0,
      "format": "chart",
      "likes": 0,
-     "season": null
+     "reach": 14,
+     "reels_skip_rate": 92.9,
+     "saved": 0,
+     "season": null,
+     "shares": 0,
+     "views": 15,
+     "watch_sec": 3.5
     },
     "2026-12-26-reel": {
      "ask": null,
@@ -2217,7 +2247,13 @@
      "comments": 0,
      "format": "ranking",
      "likes": 0,
-     "season": "年末年始の買い出しに"
+     "reach": 59,
+     "reels_skip_rate": 82.8,
+     "saved": 0,
+     "season": "年末年始の買い出しに",
+     "shares": 0,
+     "views": 59,
+     "watch_sec": 3.2
     },
     "2026-12-27-reel": {
      "ask": "",
@@ -2225,7 +2261,13 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "season": "年末年始の買い出しに"
+     "reach": 104,
+     "reels_skip_rate": 64.1,
+     "saved": 0,
+     "season": "年末年始の買い出しに",
+     "shares": 0,
+     "views": 114,
+     "watch_sec": 6.8
     },
     "2026-12-28-reel": {
      "ask": "",
@@ -2233,7 +2275,13 @@
      "comments": 0,
      "format": "chart",
      "likes": 0,
-     "season": "年末年始の買い出しに"
+     "reach": 49,
+     "reels_skip_rate": 75.5,
+     "saved": 0,
+     "season": "年末年始の買い出しに",
+     "shares": 0,
+     "views": 49,
+     "watch_sec": 2.8
     },
     "2026-12-29-reel": {
      "ask": "b",
@@ -2241,7 +2289,13 @@
      "comments": 0,
      "format": "ranking",
      "likes": 0,
-     "season": "年末年始の買い出しに"
+     "reach": 60,
+     "reels_skip_rate": 88.3,
+     "saved": 0,
+     "season": "年末年始の買い出しに",
+     "shares": 0,
+     "views": 60,
+     "watch_sec": 1.9
     },
     "2026-12-30-reel": {
      "ask": "",
@@ -2249,7 +2303,13 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "season": "年末年始の買い出しに"
+     "reach": 118,
+     "reels_skip_rate": 69.2,
+     "saved": 0,
+     "season": "年末年始の買い出しに",
+     "shares": 0,
+     "views": 121,
+     "watch_sec": 5.1
     },
     "2026-12-30-skit-reel": {
      "ask": "",
@@ -2257,7 +2317,13 @@
      "comments": 0,
      "format": "skit",
      "likes": 5,
-     "season": ""
+     "reach": 854,
+     "reels_skip_rate": 41.3,
+     "saved": 0,
+     "season": "",
+     "shares": 0,
+     "views": 964,
+     "watch_sec": 17.2
     }
    }
   },
@@ -2357,7 +2423,7 @@
     "2026-12-30-clip-night-camera": {
      "category": "tea",
      "format": "その他",
-     "likes": 0,
+     "likes": 1,
      "quotes": 0,
      "replies": 0,
      "reposts": 0,
@@ -2563,9 +2629,9 @@
      "category": "chicken",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 5.56,
+     "engagementRate": 5.26,
      "format": "目安メモ",
-     "impressions": 18,
+     "impressions": 19,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2575,9 +2641,9 @@
      "category": "coffee",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 6.67,
+     "engagementRate": 5.88,
      "format": "2つの値段",
-     "impressions": 15,
+     "impressions": 17,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2587,9 +2653,9 @@
      "category": "cat-litter",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 4.76,
+     "engagementRate": 4.55,
      "format": "早見表",
-     "impressions": 21,
+     "impressions": 22,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2599,9 +2665,9 @@
      "category": "hand-soap",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 6.25,
+     "engagementRate": 5.88,
      "format": "問いかけ",
-     "impressions": 16,
+     "impressions": 17,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2611,9 +2677,9 @@
      "category": "pasta",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 5,
+     "engagementRate": 4.76,
      "format": "クイズ",
-     "impressions": 20,
+     "impressions": 21,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2623,9 +2689,9 @@
      "category": "tea",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 5,
+     "engagementRate": 4.76,
      "format": "早見表",
-     "impressions": 20,
+     "impressions": 21,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2635,9 +2701,9 @@
      "category": "body-soap",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 2.86,
+     "engagementRate": 2.63,
      "format": "安い順",
-     "impressions": 35,
+     "impressions": 38,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2647,9 +2713,9 @@
      "category": "chicken",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 3.23,
+     "engagementRate": 3.03,
      "format": "その他",
-     "impressions": 31,
+     "impressions": 33,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2659,9 +2725,9 @@
      "category": "sparkling",
      "clicks": 1,
      "comments": 0,
-     "engagementRate": 5.56,
+     "engagementRate": 5.13,
      "format": "早見表",
-     "impressions": 36,
+     "impressions": 39,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2671,9 +2737,9 @@
      "category": "softener",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 7.69,
+     "engagementRate": 5.56,
      "format": "目安メモ",
-     "impressions": 13,
+     "impressions": 18,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2683,9 +2749,9 @@
      "category": "oatmeal",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 11.11,
+     "engagementRate": 6.67,
      "format": "クイズ",
-     "impressions": 9,
+     "impressions": 15,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2695,9 +2761,9 @@
      "category": "vegetable-juice",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 20,
+     "engagementRate": 13.04,
      "format": "早見表",
-     "impressions": 15,
+     "impressions": 23,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -2709,7 +2775,7 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "問いかけ",
-     "impressions": 0,
+     "impressions": 7,
      "reactions": 0,
      "reposts": 0,
      "season": null
@@ -2721,7 +2787,7 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "その他",
-     "impressions": 0,
+     "impressions": 53,
      "reactions": 0,
      "reposts": 0,
      "season": null
@@ -2733,7 +2799,7 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "2つの値段",
-     "impressions": 0,
+     "impressions": 4,
      "reactions": 0,
      "reposts": 0,
      "season": null
@@ -2741,11 +2807,11 @@
     "2026-12-30-noon": {
      "ask": null,
      "category": "rice",
-     "clicks": 0,
+     "clicks": 1,
      "comments": 0,
-     "engagementRate": 0,
+     "engagementRate": 15.38,
      "format": "早見表",
-     "impressions": 0,
+     "impressions": 13,
      "reactions": 0,
      "reposts": 0,
      "season": null
