@@ -110,10 +110,11 @@ function render(t){
  [0,1,2].forEach(i=>{const q=((t*.9+i*.37)%1);$('ss'+i).setAttribute('transform',`translate(0 ${q*70})`);$('ss'+i).setAttribute('opacity',(k=='hook'?.0:1)*(1-q))});
  if(R.shape=='bottle')[0,1,2,3].forEach(i=>{const q=(t*.35+i*.27)%1;$('bb'+i).setAttribute('cy',-215-q*230);$('bb'+i).setAttribute('opacity',.85*(1-q))});
  // 刑事の腕：ふだんは指をさし、机をたたく場面では振り下ろす
- let hx=560,hy=880+talk('det')*-18,point=1;const q=at('press');
+ const two=wid(R.name+'　'+R.side.big.total)>12.5||wid(R.name+'　'+R.side.small.total)>12.5;  // 札が2段なら、指が商品名にかからないよう手を引く
+let hx=two?530:560,hy=(two?850:880)+talk('det')*-18,point=1;const q=at('press');
  if(k=='press'){const d=c01(q/.12);hx=500;hy=700+(1062-700)*d*d;point=0}
  if(k=='deny'||k=='confess'||k=='reply'){hx=470;hy=1052;point=0}
- if(sm){const d=out(at('twist')/.18);hx=470+110*d;hy=1040-230*d;point=1}
+ if(sm){const d=out(at('twist')/.18);hx=470+(two?70:110)*d;hy=1040-230*d;point=1}
  const arm=`M430 905 Q ${430+(hx-430)*.35} ${Math.max(985,hy+20)} ${hx-34} ${hy+8}`;$('a1').setAttribute('d',arm);$('a2').setAttribute('d',arm);
  $('hand').setAttribute('transform',`translate(${hx} ${hy}) rotate(${sm?-4:6})`);$('finger').setAttribute('opacity',point);$('finger2').setAttribute('opacity',point);
  $('burst').setAttribute('transform',`translate(${hx} ${hy+20}) scale(${.6+out(q/.35)*.9})`);$('burst').setAttribute('opacity',k=='press'?1-c01((q-.1)/.45):0);

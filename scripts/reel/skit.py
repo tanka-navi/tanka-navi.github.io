@@ -87,8 +87,11 @@ def make_skit(cat: dict, data: dict, day: dt.date) -> dict | None:
     add("next", "det", "次。{pay}円？お前は高いな。")
     add("reply", "big", f"いえ、{_spoken_size(b['total'])}で、{say}、{b['price']}円です。", f"いえ、{b['total']}で\n{per} {b['price']:,}円です。")
     add("twist", "det!", TWIST[n // 3 % 2])
-    for ln in lines:
-        ln["sub"] = ln["sub"] if "\n" in ln["sub"] else br(ln["sub"].replace("円？", "円？\n") if ln["scene"] == "next" else ln["sub"])
+    for ln in lines:  # 字幕は2行まで（3行だと下の日付と声の表記に重なる）
+        if ln["scene"] == "next":
+            ln["sub"] = ln["sub"].replace("円？", "円？\n")
+        elif "\n" not in ln["sub"]:
+            ln["sub"] = br(ln["sub"])
     add("site", "nar", "いまの最安値は、プロフィールの単価ナビで！", "")
     add("cta", "nar", "これからも最安値を追求していきます。いいねと、フォローしてね！", "")
     return {**base, "format": "skit", "template": "skit.html", "name": show, "side": side, "credit": CREDIT, "day": day.isoformat(), "no": n + 1,

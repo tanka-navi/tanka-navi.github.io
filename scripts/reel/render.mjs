@@ -45,6 +45,9 @@ async function verify(page, reel) {
           else if (!over || !(over.contains(el) || el.contains(over))) out.push(`${scene}: ${sel} が #${over?.id || over?.className} に隠れている`);
         }
       }
+      // 寸劇: 字幕の枠が、下の日付と声の表記に重なっていないか（12/30に実際に重なった）
+      const say = document.querySelector('#say'), foot = document.querySelector('#foot');
+      if (say && foot && alpha(say) > 0.5 && say.getBoundingClientRect().bottom > foot.getBoundingClientRect().top) out.push(`${scene}: 字幕が日付と声の表記に重なっている`);
       return out;
     }, [line.voice_end, line.scene, must[line.scene]]));
   }
