@@ -20,6 +20,8 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#08
 #cmp>div .n{font-size:170px;display:inline-block}
 #cmp .win{background:var(--y)}
 #cmp .st{position:absolute;right:-14px;bottom:-78px;background:var(--red);color:#fff;font-size:54px;padding:4px 22px 10px;transform:rotate(6deg);border:6px solid var(--ink)}
+#tl{position:absolute;top:310px;left:80px;background:var(--y);padding:10px 28px 14px;font-size:60px;font-weight:900;border:6px solid var(--ink);opacity:0}
+#tn{position:absolute;top:440px;left:80px;right:80px;color:#fff;font-weight:900;line-height:1.1;white-space:nowrap;opacity:0;transform-origin:left center}
 .full{position:absolute;inset:0;background:var(--y);text-align:center;opacity:0}
 .full .top{margin-top:330px}.full p{font-size:64px}
 .full .box{margin:36px 90px;background:#fff;border:8px solid var(--ink);padding:36px 10px 40px}
@@ -33,12 +35,14 @@ svg text{font-family:var(--jp);font-weight:700}
 <svg id="stage" viewBox="0 0 1080 1920"><defs><radialGradient id="vg" gradientUnits="userSpaceOnUse" cx="540" cy="780" r="980"><stop offset=".45" stop-color="#04140f" stop-opacity="0"/><stop offset="1" stop-color="#04140f" stop-opacity=".62"/></radialGradient></defs>
 <rect width="1080" height="1920" fill="#082f24"/>
 <g id="world"></g>
+<g id="tz" opacity="0"></g>
 <rect id="vig" width="1080" height="1920" fill="url(#vg)"/><g id="focus" opacity="0"></g>
 <rect id="flash" width="1080" height="1920" fill="#fff" opacity="0"/>
 </svg>
 <div id="title" class="d">値札の取り調べ</div>
 <div id="card"><div id="cper"></div><span class="n" id="cnum"></span>円</div>
 <div id="cmp"></div>
+<div id="tl">次の容疑者</div><div id="tn"></div>
 <div id="say"><span id="sub"></span></div>
 <div id="foot"></div>
 <div class="full" id="site"><p class="top d">値札だけじゃ、<br>わからない。</p><div class="box"><b class="d">単価ナビ</b><span>tanka-navi.github.io</span></div><p>いまの最安値を毎朝更新</p><div class="go d">プロフィールから見てね</div><small id="ssm"></small></div>
@@ -77,6 +81,10 @@ function init(r){R=r;r.lines.forEach(l=>S[l.scene]=l);const s=r.side.small,b=r.s
  <g id="arm"><path id="a1" d="" fill="none" stroke="#17201c" stroke-width="78" stroke-linecap="round" stroke-linejoin="round"/><path id="a2" d="" fill="none" stroke="#c4955a" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/><g id="hand"><circle r="42" fill="#f0c49a" ${L}/><path id="finger" d="M20 -4 H84" fill="none" stroke="#17201c" stroke-width="34" stroke-linecap="round"/><path id="finger2" d="M20 -4 H84" fill="none" stroke="#f0c49a" stroke-width="19" stroke-linecap="round"/></g></g>
  <g id="burst" opacity="0">${[...Array(9)].map((_,i)=>{const a=Math.PI+i*Math.PI/8;return`<path d="M${Math.cos(a)*80} ${Math.sin(a)*60} L${Math.cos(a)*150} ${Math.sin(a)*120}" stroke="#ffd91c" stroke-width="16" stroke-linecap="round"/>`}).join('')}</g>`;
  $('focus').innerHTML=[...Array(44)].map((_,i)=>{const a=i/44*Math.PI*2+(i*7%5)*.02,w=.012+(i*13%7)*.0035,r0=390+(i*37%11)*14,p=(r,b)=>`${540+Math.cos(b)*r} ${740+Math.sin(b)*r*1.12}`;return Math.sin(a)>.42?'':`<path d="M${p(1700,a-w)} L${p(r0,a)} L${p(1700,a+w)}Z" fill="#fff"/>`}).join('');
+ if(r.tease){const n=r.tease;$('tz').innerHTML=`<rect width="1080" height="1920" fill="#06201a"/><path d="M0 1130 H1080 V1920 H0Z" fill="#0a1512"/>
+  <g id="door"><path d="M560 1130 H940 L1180 1920 H300Z" fill="#ffd91c" opacity=".2"/><rect x="560" y="590" width="380" height="540" fill="#ffe58a" stroke="#17201c" stroke-width="12"/><path d="M940 590 L1040 560 V1180 L940 1130Z" fill="#0b4433" stroke="#17201c" stroke-width="10" stroke-linejoin="round"/>
+  <g id="shade"><g style="filter:brightness(0)">${body({shape:n.shape,tint:n.tint}).replace(/id="bb\d"/g,'')}</g><g id="te"><ellipse cx="-46" cy="-385" rx="17" ry="21" fill="#fff"/><ellipse cx="46" cy="-385" rx="17" ry="21" fill="#fff"/></g><rect x="-120" y="-190" width="240" height="140" fill="#fff" ${L}/><text x="0" y="-86" text-anchor="middle" font-size="86">？円</text></g></g>
+  <use href="#det" transform="translate(-10 200) scale(.95)"/><path d="M0 1200 H1080 V1920 H0Z" fill="#5f3d23"/><path d="M0 1200 H1080 V1236 H0Z" fill="#8a5a34"/><path d="M0 1200 H1080 M0 1238 H1080" stroke="#17201c" stroke-width="8"/>`;$('tn').textContent=n.name;$('tn').style.fontSize=Math.min(130,900/wid(n.name))+'px'}
  const cr='音声：'+r.credit.split('・').slice(0,2).join('・')+'<br>'+r.credit.split('・').slice(2).join('・');$('cper').textContent=r.per;
  const box=(x,w)=>`<div class="${w?'win':''}">${w?'<span class="st d">安い</span>':''}${x.total}で${x.total.length>7?'<br>':''}${yen(x.pay)}円<br><span class="n">${yen(x.price)}</span>円<br>${r.per}</div>`;
  $('cmp').innerHTML=box(s,0)+box(b,1);
@@ -84,7 +92,7 @@ function init(r){R=r;r.lines.forEach(l=>S[l.scene]=l);const s=r.side.small,b=r.s
  $('ssm').innerHTML=`Yahoo!ショッピングの送料無料${r.count}商品を比べた中での最安値<br>${r.date}時点。価格は変わります。`;$('csm').innerHTML=`${r.date}時点。購入前に販売ページで確認してください。<br>${cr}`;
 }
 const CAM={wide:[540,900,1,960],low:[540,840,1,960],det:[330,735,1.4,735],small:[700,705,1.18,785],big:[700,755,1.24,815]};
-const SHOT={hook:'wide',deny:'small',press:'det',confess:'small',next:'wide',reply:'big',twist:'det',site:'wide',cta:'wide'};
+const SHOT={hook:'wide',deny:'small',press:'det',confess:'small',next:'wide',reply:'big',twist:'det',tease:'wide',site:'wide',cta:'wide'};
 const sm0=at=>at('twist')>=0;
 function render(t){
  const l=[...R.lines].reverse().find(l=>t>=l.start-.1)||R.lines[0],k=l.scene,at=x=>t-S[x].start+.1,after=x=>t>=S[x].start-.1;
@@ -105,7 +113,7 @@ function render(t){
  const hop=after('next')?Math.abs(Math.sin(c01((at('next')-.15)/.75)*Math.PI*3))*46*(1-mv*.6):0;
  $('big').setAttribute('transform',`translate(${1500-mv*720} ${1090-hop+bob('big')-(tw?Math.abs(Math.sin((at('twist')-1.05)*7))*34*Math.exp(-(at('twist')-1.05)*1.6):0)}) rotate(${Math.sin(t*2.4)*1.2})`);
  const pr=k=='reply'?t-(S.reply.voice_end-1.0):-1;$('spark').setAttribute('opacity',tw||pr>0?1:0);$('spark').setAttribute('transform',`translate(0 -240) scale(${tw?1+Math.sin(t*9)*.05:.6+.4*out(pr/.3)+Math.sin(t*9)*.05}) translate(0 240)`);
- const sm=after('twist');
+ const sm=k!='tease'&&after('twist');
  $('det').setAttribute('transform',`translate(270 ${1100+bob('det')-(sm?30*out(at('twist')/.2):0)}) rotate(${k=='press'?3:0})`);
  $('dh').setAttribute('transform',`rotate(${talk('det')*4+(k=='next'?-4:0)} 0 -300)`);
  const blink=(o)=>((t+o+.6)%2.7)<.12?.12:1,ey=(id,y,o,s=1)=>$(id).setAttribute('transform',`translate(0 ${y}) scale(${s} ${s*blink(o)}) translate(0 ${-y})`);
@@ -132,8 +140,10 @@ let hx=two?530:560,hy=(two?850:880)+talk('det')*-18,point=1;const q=at('press');
  const cs=k=='confess'?R.side.small:k=='reply'?R.side.big:null,ct=k=='confess'?t-(S.confess.voice_end-.75):k=='reply'?t-(S.reply.voice_end-1.0):0;
  $('card').style.opacity=cs&&ct>0?1:0;if(cs){$('cnum').textContent=yen(cs.price);$('card').style.transform=`scale(${1+.5*(1-out(ct/.22))}) rotate(-2deg)`}
  $('cmp').style.opacity=tw?1:0;$('cmp').style.transform=`translateY(${(1-out((at('twist')-1.05)/.25))*-60}px)`;
+ const tz=k=='tease',tq=tz?at('tease'):0;$('tz').setAttribute('opacity',tz?1:0);$('tl').style.opacity=tz?1:0;$('tl').style.transform=`rotate(-2deg) scale(${1+.3*(1-out(tq/.25))})`;$('tn').style.opacity=tz&&tq>1?1:0;$('tn').style.transform=`scale(${1+.35*(1-out((tq-1)/.2))})`;
+ if(tz){const o=tq<.35?0:tq<.45?.8:tq<.55?.2:1;$('door').setAttribute('opacity',o);$('shade').setAttribute('transform',`translate(750 1120) scale(${.66+.05*c01(tq/4)}) rotate(${Math.sin(t*2)*1.5})`);$('te').setAttribute('transform',`translate(0 -385) scale(1 ${((t+.4)%1.7)<.12?.1:1}) translate(0 385)`)}
  const big=k=='site'||k=='cta';$('say').style.opacity=big?0:1;$('foot').style.opacity=big?0:1;
- document.querySelector('.head').style.cssText=big?'color:#17201c':'background:#082f24;color:#fff';if(!big){$('sub').textContent=l.sub;}
+ document.querySelector('.head').style.cssText=big?'color:#17201c':'background:#082f24;color:#fff';if(!big){$('sub').textContent=l.sub;$('say').style.opacity=tz&&tq<1.75?0:1}
  $('site').style.opacity=k=='site'?1:0;$('cta').style.opacity=k=='cta'?1:0;
 }
 </script></body></html>

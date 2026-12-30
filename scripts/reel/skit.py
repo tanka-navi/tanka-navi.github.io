@@ -31,7 +31,7 @@ _pop, _samples, _spoken_size, fix_accent = rb._pop, rb._samples, rb._spoken_size
 # 声はどれも 15.vvm の中。青山龍星は「個人」の利用なら、クレジットを書けば商用でも使える（音声モデル利用規約）
 VOICES = {"det": (82, "青山龍星", 1.5), "det!": (81, "青山龍星", 1.3), "small": (76, "ずんだもん", 1.5), "big": (80, "もち子さん", 1.68), "nar": (46, "小夜/SAYO", 1.6), "night": (46, "小夜/SAYO", 1.3)}
 CREDIT = "VOICEVOX:青山龍星・VOICEVOX:ずんだもん・VOICEVOX:もち子さん・VOICEVOX:小夜/SAYO"
-GAP = {"hook": .15, "deny": .15, "press": .3, "confess": .55, "next": .15, "reply": .7, "twist": 1.5, "site": .2, "cta": .6}
+GAP = {"hook": .15, "deny": .15, "press": .3, "confess": .55, "next": .15, "reply": .7, "twist": 1.5, "tease": .55, "site": .2, "cta": .6}
 PAUSE = .55  # せりふの中の「、」の間を縮める（白状の「うう…」は縮めない）
 ENV_FPS = 30
 
@@ -66,7 +66,17 @@ def pick(cats: list[dict], day: dt.date, load) -> tuple[dict, dict] | None:
     return chosen
 
 
-def make_skit(cat: dict, data: dict, day: dt.date) -> dict | None:
+def look(cat: dict) -> dict:
+    return {"shape": SHAPE.get(cat["slug"], "bottle" if cat["unit"] == "volume" else "bag"), "tint": TINT.get(cat["slug"], "#9ed6e8")}
+
+
+def next_suspect(cats: list[dict], cat_slug: str, day: dt.date, load) -> dict | None:
+    """予告に出す、次の日の寸劇の商品。選び方は本番と同じなので、予告と次の回が食い違わない。"""
+    got = pick(cats, day + dt.timedelta(days=1), load)
+    return got[0] if got and got[0]["slug"] != cat_slug else None
+
+
+def make_skit(cat: dict, data: dict, day: dt.date, nxt: dict | None = None) -> dict | None:
     base, q = make_script(cat, data), quiz(data, day, cat.get("kinds"))
     if not base or not q:
         return None
@@ -93,10 +103,12 @@ def make_skit(cat: dict, data: dict, day: dt.date) -> dict | None:
     add("next", "det", "次。{pay}円？お前は高いな。", "お前は高いな。")
     add("reply", "big", f"いえ、{_spoken_size(b['total'])}で、{say}、{b['price']}円です。", f"いえ、{b['total']}で…")
     add("twist", "det!", twist, twist)
+    if nxt:  # 次回の予告。お願いではなく、続きが見たいからフォローする流れにする（D79）
+        add("tease", "det", f"次の容疑者は、{READING.get(nxt['name'], nxt['name'])}。フォローして、待て。", "フォローして、待て。")
     add("site", "nar", "最安値は、プロフィールの単価ナビで！", "")
     add("cta", "nar", "これからも最安値を追求していきます。いいねと、フォローしてね！", "")
     return {**base, "format": "skit", "template": "skit.html", "name": show, "side": side, "credit": CREDIT, "day": day.isoformat(), "no": n + 1,
-            "shape": SHAPE.get(cat["slug"], "bottle" if cat["unit"] == "volume" else "bag"), "tint": TINT.get(cat["slug"], "#9ed6e8"), "lines": lines}
+            **look(cat), "lines": lines, **({"tease": {"name": nxt["name"].replace("豆・粉", ""), **look(nxt)}} if nxt else {})}
 
 
 def caption(r: dict, sns: str) -> str:
@@ -106,7 +118,7 @@ def caption(r: dict, sns: str) -> str:
         f"{s['pay']:,}円の{r['name']}、本当に安い？\n\n値札の取り調べ 第{r['no']}回\n\n"
         f"{s['total']} {s['pay']:,}円 → {r['per']}{s['price']:,}円\n{b['total']} {b['pay']:,}円 → {r['per']}{b['price']:,}円\n\n"
         f"値札が高いほうが、{r['per']}では安い組み合わせでした（{r['date']}時点・Yahoo!ショッピングの送料無料商品）。量が多いので、置き場所と使い切れるかも確かめてください。\n\n"
-        "次に取り調べてほしい商品を、コメントで教えてください。\n\n"
+        f"{'次の容疑者は「' + r['tease']['name'] + '」です。' if r.get('tease') else ''}次に取り調べてほしい商品を、コメントで教えてください。\n\n"
         f"{rb.ASK}{rb.WHERE[sns]}\n価格は変わるので、購入前に販売ページで確認してください。\n\n"
         f"人と商品はイラストです。\n音声：{r['credit']}\n\n#{tag} #節約 #買い物")
 
@@ -157,6 +169,10 @@ def sounds(at: dict) -> list[tuple[float, list[int]]]:
             (twist - .02, _tone([110, 139, 165, 220], .9, .34, 4)), (twist - .02, _noise(.25, .3, 18, .5)),  # 驚き
             (twist + 1.3, _noise(.14, .5, 34, .3)), (twist + 1.3, _tone([180], .14, .35, 26, 1.5)),         # 「安い」のはんこ
             (at["site"]["start"] - .05, _pop([659, 988], .10)), (at["cta"]["voice_end"] - 1.0, _pop([1047, 1319], .08))]
+    if "tease" in at:  # 予告: 扉が開く低い音と、心臓の音
+        t0 = at["tease"]["start"]
+        out += [(t0 - .05, _tone([73, 110], 1.1, .4, 3)), (t0 - .05, _noise(.5, .2, 6, .1, .15))]
+        out += [(t0 + 1.0 + k * .95 + d, _tone([82], .16, g, 20, .8)) for k in range(int((at["tease"]["voice_end"] + .4 - t0 - 1) / .95) + 1) for d, g in ((0, .4), (.2, .28))]
     line, step, t, i = [146.8, 174.6, 196.0, 207.7, 220.0, 207.7, 196.0, 174.6], .36, .0, 0  # 低い弦を歩くように。スマホのスピーカーで聞こえる高さにする
     while t < twist - .5:  # 驚く直前に止めて、静けさを作る
         if not at["press"]["voice_end"] < t < at["confess"]["start"] + .2:
@@ -213,7 +229,7 @@ def voice(reel: dict, out: Path, fx=None) -> None:
 
 
 def main() -> int:
-    slug, out = sys.argv[1], Path(sys.argv[2])
+    slug, out, tease = sys.argv[1], Path(sys.argv[2]), "--tease" in sys.argv
     if slug == "--publish":
         return publish(out)
     cats = json.loads((rb.ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
@@ -224,10 +240,12 @@ def main() -> int:
         return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
 
     if slug == "--daily":
-        reel = (pick(cats, day, load) or (None, None))[1]
+        cat, reel = pick(cats, day, load) or (None, None)
     else:
         cat = next(c for c in cats if c["slug"] == slug)
         reel = make_skit(cat, load(cat), day)
+    if reel and tease and (nxt := next_suspect(cats, cat["slug"], day, load)):
+        reel = make_skit(cat, load(cat), day, nxt)
     if not reel:
         print("::warning::寸劇に合う組み合わせがないため作りませんでした")
         return 0

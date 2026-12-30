@@ -100,6 +100,12 @@ def test_skit_uses_real_prices_and_credits_every_voice():
     got = [skit.pick(cats, d, load) for d in days]
     assert all(got) and all(g[0]["slug"] != skit.rb.pick_reel_category(cats, d)["slug"] for g, d in zip(got, days))  # 夜の動画と同じ商品にしない
     assert len({g[0]["slug"] for g in got[:10]}) >= 9
+    for d, g, after in zip(days, got, got[1:]):  # 予告した商品が、次の日の寸劇に本当に出る（D79）
+        nxt = skit.next_suspect(cats, g[0]["slug"], d, load)
+        assert nxt and nxt["slug"] == after[0]["slug"]
+        r = skit.make_skit(g[0], load(g[0]), d, nxt)
+        tease = next(x for x in r["lines"] if x["scene"] == "tease")
+        assert r["tease"]["name"] in skit.caption(r, "instagram") and "フォロー" in tease["say"] and len(r["lines"]) == 10
     assert len({tuple(x["say"] for x in g[1]["lines"][:3] if x) for g in got}) >= 30
 
 

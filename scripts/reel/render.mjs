@@ -22,7 +22,7 @@ const MUST = {
   chart: { hook: ['#cn1', '#ct', '#cv', '#ch .q'], sheet: ['#sn', '#sh h1', '#sb td .n', '#sv'], save: ['#sn', '#sb td .n', '#sv'], site: ['#stn', '#st .card b', '#st .card span', '#st .go', '#sts'], cta: ['#sn', '#sb td .n', '#sv'] },
   pile: { hook: ['#ttl', '#foot'], a: ['#num', '#sub', '#foot'], a2: ['#num', '#foot'], b: ['#num', '#sub', '#foot'], b2: ['#num', '#foot'], cmp: ['#n1', '#n2', '#diff', '#foot'], site: ['#site .box b', '#site .box span', '#site .go', '#ssm'], cta: ['#cta h1', '#cta .ask div', '#csm'] },
   cam: { hook: ['#ttl', '#clk', '#foot'], a: ['#sub', '#foot'], a2: ['#sub', '#foot'], b: ['#sub', '#foot'], b2: ['#sub', '#foot'], end: ['#sub', '#foot'], site: ['#site .box b', '#site .box span', '#site .go', '#ssm'], cta: ['#cta h1', '#cta .ask div', '#csm'] },
-  skit: { hook: ['#title', '#sub', '#small text'], deny: ['#sub'], press: ['#sub'], confess: ['#sub', '#cper', '#cnum'], next: ['#sub', '#big text'], reply: ['#sub', '#cper', '#cnum'], twist: ['#sub'], site: ['#site .box b', '#site .box span', '#site .go', '#ssm'], cta: ['#cta h1', '#cta .ask div', '#csm'] },
+  skit: { hook: ['#title', '#sub', '#small text'], deny: ['#sub'], press: ['#sub'], confess: ['#sub', '#cper', '#cnum'], next: ['#sub', '#big text'], reply: ['#sub', '#cper', '#cnum'], twist: ['#sub'], tease: ['#tl', '#tn', '#sub'], site: ['#site .box b', '#site .box span', '#site .go', '#ssm'], cta: ['#cta h1', '#cta .ask div', '#csm'] },
 };
 async function verify(page, reel) {
   const must = MUST[reel.format || 'ranking'];
