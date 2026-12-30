@@ -16,6 +16,16 @@ def _day(v) -> str:
     return dt.datetime.fromtimestamp(v, dt.timezone.utc).date().isoformat() if v else "なし"
 
 
+def _permissions() -> dict:
+    kind = ig_publish._call("GET", "me", {"fields": "id", "metadata": "1"}).get("metadata", {}).get("type")
+    try:
+        rows = ig_publish._call("GET", "me/permissions", {})["data"]
+        got = [r["permission"] for r in rows if r.get("status") == "granted"]
+    except RuntimeError as e:
+        got = [f"一覧は読めません: {str(e)[:120]}"]
+    return {"type": f"{kind}（me の種類）", "is_valid": True, "scopes": got, "expires_at": None, "unknown": True}
+
+
 def check(name: str) -> str:
     token = os.environ.get(name, "").strip()
     if not token:
@@ -25,7 +35,10 @@ def check(name: str) -> str:
     keep = os.environ.get("IG_ACCESS_TOKEN")
     os.environ["IG_ACCESS_TOKEN"] = token
     try:
-        d = ig_publish._call("GET", "debug_token", {"input_token": token})["data"]
+        try:
+            d = ig_publish._call("GET", "debug_token", {"input_token": token})["data"]
+        except RuntimeError:  # システムユーザーなどのキーでは使えないので、許可の一覧だけを聞く
+            d = _permissions()
         user = ig_publish._call("GET", os.environ["IG_USER_ID"].strip(), {"fields": "followers_count"})
     except RuntimeError as e:
         return f"{name}: 使えません（{str(e)[:300]}）"
@@ -36,7 +49,7 @@ def check(name: str) -> str:
             os.environ["IG_ACCESS_TOKEN"] = keep
     scopes = sorted(d.get("scopes", []))
     lack = [s for s in NEED[name] if s not in scopes]
-    return (f"{name}: 種類={d.get('type')} 有効={d.get('is_valid')} 期限={_day(d.get('expires_at'))} データの期限={_day(d.get('data_access_expires_at'))}\n"
+    return (f"{name}: 種類={d.get('type')} 有効={d.get('is_valid')} 期限={'不明' if d.get('unknown') else _day(d.get('expires_at'))}\n"
             f"  許可={', '.join(scopes)}\n  足りない許可={', '.join(lack) or 'なし'} アカウントを読める={'はい' if 'followers_count' in user else 'いいえ'}")
 
 
