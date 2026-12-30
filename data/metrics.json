@@ -2158,5 +2158,599 @@
     }
    }
   }
+ },
+ "2026-12-31": {
+  "instagram": {
+   "followers": 17,
+   "posts": {
+    "2026-12-22": {
+     "ask": null,
+     "category": "coffee",
+     "comments": 0,
+     "format": "image",
+     "likes": 0,
+     "season": null
+    },
+    "2026-12-22-reel": {
+     "ask": null,
+     "category": "rice",
+     "comments": 0,
+     "format": "ranking",
+     "likes": 1,
+     "season": null
+    },
+    "2026-12-23": {
+     "ask": null,
+     "category": "water",
+     "comments": 0,
+     "format": "image",
+     "likes": 1,
+     "season": null
+    },
+    "2026-12-24": {
+     "ask": null,
+     "category": "tea",
+     "comments": 0,
+     "format": "image",
+     "likes": 0,
+     "season": null
+    },
+    "2026-12-24-reel-redo": {
+     "ask": null,
+     "category": "sparkling",
+     "comments": 0,
+     "format": "quiz",
+     "likes": 0,
+     "season": null
+    },
+    "2026-12-25-reel": {
+     "ask": null,
+     "category": "vegetable-juice",
+     "comments": 0,
+     "format": "chart",
+     "likes": 0,
+     "season": null
+    },
+    "2026-12-26-reel": {
+     "ask": null,
+     "category": "water",
+     "comments": 0,
+     "format": "ranking",
+     "likes": 0,
+     "season": "年末年始の買い出しに"
+    },
+    "2026-12-27-reel": {
+     "ask": "",
+     "category": "rice",
+     "comments": 0,
+     "format": "quiz",
+     "likes": 0,
+     "season": "年末年始の買い出しに"
+    },
+    "2026-12-28-reel": {
+     "ask": "",
+     "category": "detergent",
+     "comments": 0,
+     "format": "chart",
+     "likes": 0,
+     "season": "年末年始の買い出しに"
+    },
+    "2026-12-29-reel": {
+     "ask": "b",
+     "category": "coffee",
+     "comments": 0,
+     "format": "ranking",
+     "likes": 0,
+     "season": "年末年始の買い出しに"
+    },
+    "2026-12-30-reel": {
+     "ask": "",
+     "category": "tea",
+     "comments": 0,
+     "format": "quiz",
+     "likes": 0,
+     "season": "年末年始の買い出しに"
+    },
+    "2026-12-30-skit-reel": {
+     "ask": "",
+     "category": "chicken",
+     "comments": 0,
+     "format": "skit",
+     "likes": 5,
+     "season": ""
+    }
+   }
+  },
+  "threads": {
+   "followers": 22,
+   "posts": {
+    "2026-12-22": {
+     "category": "rice",
+     "format": "その他",
+     "likes": 1,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 2
+    },
+    "2026-12-23": {
+     "category": "pasta",
+     "format": "2つの値段",
+     "likes": 1,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 3
+    },
+    "2026-12-24": {
+     "category": "chicken",
+     "format": "判定",
+     "likes": 1,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 4
+    },
+    "2026-12-25": {
+     "category": "oatmeal",
+     "format": "クイズ",
+     "likes": 1,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 5
+    },
+    "2026-12-26": {
+     "category": "honey",
+     "format": "体験",
+     "likes": 1,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 9
+    },
+    "2026-12-27": {
+     "category": "vegetable-juice",
+     "format": "問いかけ",
+     "likes": 1,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 16
+    },
+    "2026-12-28": {
+     "category": "coffee",
+     "format": "説明",
+     "likes": 1,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 22
+    },
+    "2026-12-29": {
+     "category": "rice",
+     "format": "目安メモ",
+     "likes": 1,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 12
+    },
+    "2026-12-30": {
+     "category": "chicken",
+     "format": "その他",
+     "likes": 1,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 7
+    },
+    "2026-12-30-clip-night-camera": {
+     "category": "tea",
+     "format": "その他",
+     "likes": 0,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 2
+    }
+   }
+  },
+  "tiktok": {
+   "posts": {
+    "2026-12-24": {
+     "ask": null,
+     "averageTimeWatched": 2.84,
+     "category": "sparkling",
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "quiz",
+     "reach": 0,
+     "reactions": 0,
+     "season": null,
+     "shares": 0,
+     "totalTimeWatched": 0.47,
+     "views": 4
+    },
+    "2026-12-24-redo": {
+     "ask": null,
+     "averageTimeWatched": 5.77,
+     "category": "sparkling",
+     "comments": 2,
+     "engagementRate": 2.34,
+     "format": "quiz",
+     "reach": 128,
+     "reactions": 1,
+     "season": null,
+     "shares": 0,
+     "totalTimeWatched": 16.05,
+     "views": 128
+    },
+    "2026-12-25": {
+     "ask": null,
+     "averageTimeWatched": 2.25,
+     "category": "vegetable-juice",
+     "comments": 0,
+     "engagementRate": 1.56,
+     "format": "chart",
+     "reach": 64,
+     "reactions": 1,
+     "season": null,
+     "shares": 0,
+     "totalTimeWatched": 3.85,
+     "views": 64
+    },
+    "2026-12-26": {
+     "ask": null,
+     "averageTimeWatched": 2.1,
+     "category": "water",
+     "comments": 0,
+     "engagementRate": 1.19,
+     "format": "ranking",
+     "reach": 83,
+     "reactions": 1,
+     "season": "年末年始の買い出しに",
+     "shares": 0,
+     "totalTimeWatched": 3.83,
+     "views": 84
+    },
+    "2026-12-27": {
+     "ask": "",
+     "averageTimeWatched": 3.82,
+     "category": "rice",
+     "comments": 0,
+     "engagementRate": 1.05,
+     "format": "quiz",
+     "reach": 93,
+     "reactions": 1,
+     "season": "年末年始の買い出しに",
+     "shares": 0,
+     "totalTimeWatched": 8.33,
+     "views": 95
+    },
+    "2026-12-28": {
+     "ask": "",
+     "averageTimeWatched": 2.12,
+     "category": "detergent",
+     "comments": 0,
+     "engagementRate": 1.2,
+     "format": "chart",
+     "reach": 64,
+     "reactions": 1,
+     "season": "年末年始の買い出しに",
+     "shares": 0,
+     "totalTimeWatched": 4.37,
+     "views": 83
+    },
+    "2026-12-29": {
+     "ask": "b",
+     "averageTimeWatched": 1.28,
+     "category": "coffee",
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "ranking",
+     "reach": 0,
+     "reactions": 0,
+     "season": "年末年始の買い出しに",
+     "shares": 0,
+     "totalTimeWatched": 2.18,
+     "views": 71
+    },
+    "2026-12-30": {
+     "ask": "",
+     "averageTimeWatched": 0,
+     "category": "tea",
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "quiz",
+     "reach": 0,
+     "reactions": 0,
+     "season": "年末年始の買い出しに",
+     "shares": 0,
+     "totalTimeWatched": 0,
+     "views": 0
+    },
+    "2026-12-30-skit": {
+     "ask": "",
+     "averageTimeWatched": 3.94,
+     "category": "chicken",
+     "comments": 0,
+     "engagementRate": 2.7,
+     "format": "skit",
+     "reach": 0,
+     "reactions": 1,
+     "season": "",
+     "shares": 0,
+     "totalTimeWatched": 2.88,
+     "views": 37
+    }
+   }
+  },
+  "x": {
+   "posts": {
+    "2026-12-23": {
+     "ask": null,
+     "category": "coffee",
+     "clicks": 1,
+     "comments": 0,
+     "engagementRate": 12,
+     "format": "2つの値段",
+     "impressions": 25,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-24": {
+     "ask": null,
+     "category": "rice",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 4.35,
+     "format": "クイズ",
+     "impressions": 23,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-25": {
+     "ask": null,
+     "category": "pasta",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "安い順",
+     "impressions": 12,
+     "reactions": 0,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-25-evening": {
+     "ask": null,
+     "category": "vegetable-juice",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 20,
+     "format": "クイズ",
+     "impressions": 40,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-25-noon": {
+     "ask": null,
+     "category": "detergent",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "早見表",
+     "impressions": 17,
+     "reactions": 0,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-26": {
+     "ask": null,
+     "category": "chicken",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 5.56,
+     "format": "目安メモ",
+     "impressions": 18,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-26-evening": {
+     "ask": null,
+     "category": "coffee",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 6.67,
+     "format": "2つの値段",
+     "impressions": 15,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-26-noon": {
+     "ask": null,
+     "category": "cat-litter",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 4.76,
+     "format": "早見表",
+     "impressions": 21,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-27": {
+     "ask": null,
+     "category": "hand-soap",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 6.25,
+     "format": "問いかけ",
+     "impressions": 16,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-27-evening": {
+     "ask": null,
+     "category": "pasta",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 5,
+     "format": "クイズ",
+     "impressions": 20,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-27-noon": {
+     "ask": null,
+     "category": "tea",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 5,
+     "format": "早見表",
+     "impressions": 20,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-28": {
+     "ask": null,
+     "category": "body-soap",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 2.86,
+     "format": "安い順",
+     "impressions": 35,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-28-evening": {
+     "ask": null,
+     "category": "chicken",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 3.23,
+     "format": "その他",
+     "impressions": 31,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-28-noon": {
+     "ask": null,
+     "category": "sparkling",
+     "clicks": 1,
+     "comments": 0,
+     "engagementRate": 5.56,
+     "format": "早見表",
+     "impressions": 36,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-29": {
+     "ask": null,
+     "category": "softener",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 7.69,
+     "format": "目安メモ",
+     "impressions": 13,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-29-evening": {
+     "ask": null,
+     "category": "oatmeal",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 11.11,
+     "format": "クイズ",
+     "impressions": 9,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-29-noon": {
+     "ask": null,
+     "category": "vegetable-juice",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 20,
+     "format": "早見表",
+     "impressions": 15,
+     "reactions": 1,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-30": {
+     "ask": null,
+     "category": "tea",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "問いかけ",
+     "impressions": 0,
+     "reactions": 0,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-30-clip-night-camera": {
+     "ask": null,
+     "category": "tea",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "その他",
+     "impressions": 0,
+     "reactions": 0,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-30-evening": {
+     "ask": null,
+     "category": "olive-oil",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "2つの値段",
+     "impressions": 0,
+     "reactions": 0,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-30-noon": {
+     "ask": null,
+     "category": "rice",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "早見表",
+     "impressions": 0,
+     "reactions": 0,
+     "reposts": 0,
+     "season": null
+    }
+   }
+  }
  }
 }
