@@ -114,6 +114,7 @@ def with_ask(reel: dict, variant: str) -> dict:
     return {**reel, "ask": variant}
 
 
+DETECTIVE_FROM = dt.date(2026, 12, 31)  # この日から、毎日の夜の早見表とランキングの出だしを刑事にする（D81）
 CAST = {"det": (82, "青山龍星", 1.5), "small": (76, "ずんだもん", 1.5)}  # 刑事と商品の声。寸劇と同じ
 
 
@@ -405,7 +406,7 @@ def main() -> int:
         reel = with_ask(reel, next((v for v in "ab" if f"--ask-{v}" in sys.argv), None) or ask_variant(day))
     if "--short" in sys.argv and reel.get("format") == "chart":
         reel = shorten_chart(reel)
-    if "--detective" in sys.argv:
+    if "--detective" in sys.argv or slug_daily and day >= DETECTIVE_FROM:
         reel = with_detective(reel)
     reel["day"] = day.isoformat()
     if slug_daily and (n := series_no(day)):
