@@ -115,7 +115,7 @@ def report(log: dict) -> str:
         if name == "x":
             out += clicked(posts)
         if name == "threads" and (n := log[max(d for d in log if name in log[d])][name]).get("profile_views_7d") is not None:
-            out.append(f"直近7日: プロフィールを見られた回数 {n['profile_views_7d']:,}回、リンクのクリック {num(n.get('link_clicks_7d'))}回")
+            out.append(f"直近7日: アカウント全体の閲覧（公式の説明ではプロフィール。投稿の閲覧を含むかは未確認） {n['profile_views_7d']:,}回、リンクのクリック {num(n.get('link_clicks_7d'))}回")
         if any(r.get("season") for r in posts.values()):
             t = groups(posts, today, lambda r: "時期に合う商品" if r.get("season") else "ほかの商品")
             out.append("テーマ: " + "、".join(f"{k} {len(v)}本・中央値 {num(statistics.median(_get(r, VIEW) for r in v))}回" for k, v in t.items()) + "。" + verdict(t))
