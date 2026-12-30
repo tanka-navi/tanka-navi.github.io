@@ -88,7 +88,7 @@ function init(r){R=r;r.lines.forEach(l=>S[l.scene]=l);const s=r.side.small,b=r.s
  const cr='音声：'+r.credit.split('・').slice(0,2).join('・')+'<br>'+r.credit.split('・').slice(2).join('・');$('cper').textContent=r.per;
  const box=(x,w)=>`<div class="${w?'win':''}">${w?'<span class="st d">安い</span>':''}${x.total}で${x.total.length>7?'<br>':''}${yen(x.pay)}円<br><span class="n">${yen(x.price)}</span>円<br>${r.per}</div>`;
  $('cmp').innerHTML=box(s,0)+box(b,1);
- $('title').textContent=`値札の取り調べ 第${r.no}回`;$('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品の値段。絵はイラストです。<br>${cr}`;
+ $('title').textContent=r.title||`値札の取り調べ 第${r.no}回`;$('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品の値段。絵はイラストです。<br>${cr}`;
  $('ssm').innerHTML=`Yahoo!ショッピングの送料無料${r.count}商品を比べた中での最安値<br>${r.date}時点。価格は変わります。`;$('csm').innerHTML=`${r.date}時点。購入前に販売ページで確認してください。<br>${cr}`;
 }
 const CAM={wide:[540,900,1,960],low:[540,840,1,960],det:[330,735,1.4,735],small:[700,705,1.18,785],big:[700,755,1.24,815]};
@@ -133,7 +133,7 @@ let hx=two?530:560,hy=(two?850:880)+talk('det')*-18,point=1;const q=at('press');
  $('hand').setAttribute('transform',`translate(${hx} ${hy}) rotate(${sm?-4:6})`);$('finger').setAttribute('opacity',point);$('finger2').setAttribute('opacity',point);
  $('burst').setAttribute('transform',`translate(${hx} ${hy+20}) scale(${.6+out(q/.35)*.9})`);$('burst').setAttribute('opacity',k=='press'?1-c01((q-.1)/.45):0);
  // 文字
- $('title').style.opacity=k=='hook'?1:0;$('title').style.transform=`rotate(-2deg) scale(${1+.35*(1-out(t/.3))})`;$('title').style.transformOrigin='left top';
+ $('title').style.opacity=k=='hook'?1:0;$('title').style.transform=`rotate(-2deg) scale(${1+Math.min(.35,960/$('title').offsetWidth-1)*(1-out(t/.3))})`;$('title').style.transformOrigin='left top';
  const se=document.querySelector('.st'),sq=at('twist')-1.4;se.style.opacity=sq>0?1:0;se.style.transform=`rotate(6deg) scale(${1+1.4*(1-out(sq/.16))})`;
  const pop=(el,q,d=0)=>el.style.transform=`scale(${.82+.18*out((q-d)/.3)})`;pop(document.querySelector('#site .box'),at('site'));pop(document.querySelector('#site .go'),at('site'),.15);
  const cq=t-S.cta.voice_end+1.1;document.querySelectorAll('.ask div').forEach((e,i)=>{const b=c01((cq-i*.45)/.35);e.style.transform=`translateY(${-26*Math.sin(b*Math.PI)}px) scale(${1+.06*Math.sin(b*Math.PI)})`});

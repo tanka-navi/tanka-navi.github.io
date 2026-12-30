@@ -81,6 +81,14 @@ def threads() -> dict:
         out["followers"] = call("GET", "me/threads_insights", {"metric": "followers_count"})["data"][0]["total_value"]["value"]
     except (RuntimeError, KeyError, IndexError) as e:
         print(f"::warning::threads フォロワー数を取得できません: {str(e)[:220]}")
+    now = dt.datetime.now(JST)
+    span = {"since": int((now - dt.timedelta(days=7)).timestamp()), "until": int(now.timestamp())}
+    for metric, name in (("views", "profile_views_7d"), ("clicks", "link_clicks_7d")):  # アカウント全体の直近7日（D82）
+        try:
+            rows = call("GET", "me/threads_insights", {"metric": metric, **span})["data"]
+            out[name] = sum(v["value"] for r in rows for v in r.get("values") or r.get("link_total_values") or [r.get("total_value") or {"value": 0}])
+        except (RuntimeError, KeyError, TypeError) as e:
+            print(f"::warning::threads {metric} を取得できません: {str(e)[:220]}")
     for key, p in _posted("threads", 30).items():
         try:
             rows = call("GET", f"{p['media_id']}/insights", {"metric": "views,likes,replies,reposts,quotes,shares"})["data"]

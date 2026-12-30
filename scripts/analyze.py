@@ -55,6 +55,33 @@ def watched(posts: dict) -> list[str]:
     return out + [""]
 
 
+def tiktok_watched(posts: dict, ig: dict) -> list[str]:
+    """TikTokの平均の再生時間を、同じ動画のInstagramと並べる（D82）。0秒はまだ届いていない数字なので出さない。"""
+    rows = [(k, r) for k, r in posts.items() if r.get("averageTimeWatched")]
+    if not rows:
+        return []
+    out = ["", "| 動画 | 型 | TikTokの平均再生 | Instagramの平均再生 | TikTokの再生 |", "|---|---|---|---|---|"]
+    for k, r in sorted(rows, key=lambda x: -x[1]["averageTimeWatched"]):
+        same = next((v["watch_sec"] for n, v in ig.items() if n[:10] == k[:10] and v.get("format") == r.get("format") and v.get("watch_sec")), None)
+        out.append(f"| {k[:10]} | {FORMATS.get(r.get('format'), 'その他')} | {r['averageTimeWatched']:.1f}秒 | {'—' if same is None else f'{same:.1f}秒'} | {_get(r, VIEW) or 0:,.0f} |")
+    return out + [""]
+
+
+def clicked(posts: dict) -> list[str]:
+    """X の投稿が押された回数（リンク以外も含む）を型ごとに。見た人が動いたかどうかを見る（D82）。"""
+    t: dict[str, list[float]] = {}
+    for r in posts.values():
+        if r.get("clicks") is not None:
+            a = t.setdefault(r.get("format") or "その他", [0, 0])
+            a[0] += r["clicks"]
+            a[1] += _get(r, VIEW) or 0
+    if not t:
+        return []
+    out = ["", "| 型 | 押された回数 | 見られた回数 | 押された割合 |", "|---|---|---|---|"]
+    out += [f"| {k} | {c:,.0f} | {v:,.0f} | {f'{c / v * 100:.1f}%' if v else '—'} |" for k, (c, v) in sorted(t.items(), key=lambda x: -x[1][0])]
+    return out + [""]
+
+
 def report(log: dict) -> str:
     today = max(log)
     num = lambda v: "未取得" if v is None else f"{v:,.0f}"  # noqa: E731
@@ -83,6 +110,12 @@ def report(log: dict) -> str:
             out.append("")
         out.append("判断: " + verdict(g))
         out += watched(posts)
+        if name == "tiktok":
+            out += tiktok_watched(posts, latest(log, "instagram"))
+        if name == "x":
+            out += clicked(posts)
+        if name == "threads" and (n := log[max(d for d in log if name in log[d])][name]).get("profile_views_7d") is not None:
+            out.append(f"直近7日: プロフィールを見られた回数 {n['profile_views_7d']:,}回、リンクのクリック {num(n.get('link_clicks_7d'))}回")
         if any(r.get("season") for r in posts.values()):
             t = groups(posts, today, lambda r: "時期に合う商品" if r.get("season") else "ほかの商品")
             out.append("テーマ: " + "、".join(f"{k} {len(v)}本・中央値 {num(statistics.median(_get(r, VIEW) for r in v))}回" for k, v in t.items()) + "。" + verdict(t))

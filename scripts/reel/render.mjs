@@ -82,10 +82,18 @@ await Promise.all(Array.from({ length: workers }, async (_, n) => {
   await page.goto(htmlOf(reel));
   await page.evaluate(async (r) => { await document.fonts.load('800 100px Num'); await document.fonts.load('100px Dela', '単'); init(r); await document.fonts.ready; }, reel);
   if (n === 0) await verify(page, reel);
+  let page0 = null; // 出だしだけ刑事の場面にする動画（D81）は、2枚目の画面で描く
+  if (reel.scene0) {
+    page0 = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
+    await page0.goto(htmlOf({ template: 'skit.html' }));
+    await page0.evaluate(async (r) => { await document.fonts.load('800 100px Num'); await document.fonts.load('100px Dela', '単'); init(r); await document.fonts.ready; }, reel.scene0);
+    if (n === 0) await verify(page0, { format: 'skit', lines: reel.scene0.lines.slice(0, 1) });
+  }
   while (next < total) {
     const i = next++;
-    await page.evaluate((t) => render(t), i / FPS);
-    await page.screenshot({ path: path.join(frames, `${String(i).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 95 });
+    const p = page0 && i / FPS < reel.lines[1].start - 0.12 ? page0 : page;
+    await p.evaluate((t) => render(t), i / FPS);
+    await p.screenshot({ path: path.join(frames, `${String(i).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 95 });
   }
   await browser.close();
 }));

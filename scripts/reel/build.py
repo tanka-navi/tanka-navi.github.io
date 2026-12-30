@@ -96,7 +96,7 @@ def make_script(cat: dict, data: dict) -> dict | None:
         SITE,
         ENDING,
     ]
-    return {"category": cat["slug"], "name": name, "unit": unit, "per": per, "amount": amount(cat["unit"]), "count": n, "median": med, "off": off,
+    return {"category": cat["slug"], "name": name, "unit": unit, "unit_key": cat["unit"], "per": per, "amount": amount(cat["unit"]), "count": n, "median": med, "off": off,
             "top": top, "date": f"{updated.month}月{updated.day}日", "credit": CREDIT,
             "lines": [{"scene": s, "say": a, "sub": b} for s, a, b in lines]}
 
@@ -112,6 +112,47 @@ def with_ask(reel: dict, variant: str) -> dict:
         say = reel["lines"][0]["say"].split("、")[-2].removesuffix(f"{reel['median']}円で")
         reel["lines"][0]["say"] = f"{name}、{say}の中央値は{reel['median']}円。あなたは、いくらで買ってる？"
     return {**reel, "ask": variant}
+
+
+DET = (82, "青山龍星", 1.5)  # 刑事の声。寸劇と同じ
+
+
+def with_detective(reel: dict) -> dict:
+    """早見表とランキングの出だしを、寸劇の刑事の問いかけに替える（D81）。中身と数字はそのまま。"""
+    fmt = reel.get("format", "ranking")
+    if fmt == "quiz":
+        return reel
+    name = READING.get(reel["name"], reel["name"])
+    if fmt == "chart":
+        total, pay = reel["rows"][0]["total"], reel["rows"][0]["mid"]
+        head = f"{name}、{_spoken_size(total)}で{pay}円。"
+    else:
+        total, pay = reel["per"], reel["median"]
+        head = f"{name}、{SPOKEN[reel['unit_key']]}{pay}円。"
+    credit = f"{reel['credit']}・VOICEVOX:{DET[1]}"
+    first = {**reel["lines"][0], "say": head + "お前、本当に安いのか？", "sub": "お前、本当に安いのか？", "voice": "det"}
+    return {**reel, "credit": credit, "ask": "", "lines": [first, *reel["lines"][1:]], "detective": {"total": total, "pay": pay}}
+
+
+def detective_scene(reel: dict, track: list[int]) -> dict:
+    """出だしの場面を skit.html で描くためのデータ。使わない場面は、始まらない時刻にしておく。"""
+    hook, step = reel["lines"][0], RATE // 30
+    end = int(reel["lines"][1]["start"] * RATE)
+    env = [round(min(1, max(map(abs, track[i:i + step]), default=0) / 16000), 2) for i in range(0, end, step)]
+    side = {**reel["detective"], "price": reel["detective"]["pay"]}
+    rest = [{"scene": s, "who": "", "say": "", "sub": "", "start": 9999, "voice_end": 9999} for s in ("deny", "press", "confess", "next", "reply", "twist", "site", "cta")]
+    return {**{k: reel[k] for k in ("name", "per", "date", "credit", "count")}, **skit().look({"slug": reel["category"], "unit": reel["unit_key"]}),
+            "format": "skit", "title": reel.get("series") or "値札の取り調べ", "no": 0, "side": {"small": side, "big": side}, "env": env + [0],
+            "name": reel["name"].replace("豆・粉", ""), "lines": [{**hook, "who": "det"}, *rest]}
+
+
+def skit():
+    """寸劇の部品（絵の選び方と効果音）。skit.py がこのファイルを読むので、使うときにだけ読む。"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("reel_skit", Path(__file__).with_name("skit.py"))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
 
 
 def _spoken_size(size: str) -> str:
@@ -360,6 +401,8 @@ def main() -> int:
         reel = with_ask(reel, next((v for v in "ab" if f"--ask-{v}" in sys.argv), None) or ask_variant(day))
     if "--short" in sys.argv and reel.get("format") == "chart":
         reel = shorten_chart(reel)
+    if "--detective" in sys.argv:
+        reel = with_detective(reel)
     reel["day"] = day.isoformat()
     if slug_daily and (n := series_no(day)):
         reel["series"] = f"{SERIES} 第{n}回"
@@ -378,21 +421,25 @@ def main() -> int:
     track: list[int] = [0] * int(RATE * .15)
     marks = []
     for ln in reel["lines"]:
-        q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(ln["say"], STYLE_ID).kana), STYLE_ID)
-        if reel.get("format") == "chart" and ln["scene"] == "hook":  # 商品名と量の間は、ほんの少しだけあける
+        det = ln.get("voice") == "det"
+        sid = DET[0] if det else STYLE_ID
+        q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(ln["say"], sid).kana), sid)
+        if reel.get("format") == "chart" and ln["scene"] == "hook" or det:  # 商品名と量の間は、ほんの少しだけあける
             _short_pause(q, READING.get(reel["name"], reel["name"]).count("、"))
-        q.speed_scale, q.pitch_scale, q.intonation_scale = SPEED, PITCH, 1.0
+        q.speed_scale, q.pitch_scale, q.intonation_scale = DET[2] if det else SPEED, PITCH, 1.0
         q.volume_scale = VOLUME
         q.output_sampling_rate, q.output_stereo = RATE, False
         q.pre_phoneme_length = q.post_phoneme_length = 0.05
         ln["start"] = round(len(track) / RATE, 3)
         print(ln["scene"], q.kana)
-        track += _samples(syn.synthesis(q, STYLE_ID))
+        wav = _samples(syn.synthesis(q, sid))
+        peak = max(map(abs, wav), default=0) or 1
+        track += [int(v * 22000 / peak) for v in wav] if det else wav
         ln["voice_end"] = round(len(track) / RATE, 3)
         # 早見表は問いかけのあと、見た人が考える間を少しとる
         if reel.get("short"):
             gap |= {"sheet": .25, "site": .25, "cta": .5}
-        track += [0] * int(RATE * ((.35 if reel.get("short") else .8) if reel.get("format") == "chart" and ln["scene"] == "hook" else gap[ln["scene"]]))
+        track += [0] * int(RATE * (.45 if det else (.35 if reel.get("short") else .8) if reel.get("format") == "chart" and ln["scene"] == "hook" else gap[ln["scene"]]))
         marks.append((ln["scene"], ln["start"]))
     for scene, start in marks:
         fx = {"r3": _pop([523], .10), "r2": _pop([659], .10), "r1": _pop([784, 1047, 1319], .10),
@@ -401,6 +448,11 @@ def main() -> int:
             p = int(start * RATE) + i
             if p < len(track):
                 track[p] = max(-32768, min(32767, track[p] + v))
+    if reel.get("detective"):
+        reel["scene0"] = detective_scene(reel, track)
+        for i, v in enumerate(skit()._noise(.25, .45, 20, .35)):  # 場面が変わる音
+            p = int((reel["lines"][1]["start"] - .12) * RATE) + i
+            track[p] = max(-32768, min(32767, track[p] + v))
     reel["duration"] = round(len(track) / RATE, 3)
     with wave.open(str(out / "voice.wav"), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)

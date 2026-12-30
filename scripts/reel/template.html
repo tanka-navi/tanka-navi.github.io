@@ -132,7 +132,7 @@ function init(r){R=r;document.body.className=r.category+(Math.max(...r.top.map(x
  $('off').innerHTML=`<span class="n">${r.off}</span>%安い`;
  $('sea').textContent=r.season||'';$('ser').textContent=r.series||'';$('nx').textContent=r.next?`次回は「${r.next}」`:'';if((r.next||'').length>10)$('nx').style.fontSize='44px';$('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品で計算<br>音声：${r.credit}`;
  $('fs').innerHTML=`単価ナビが比べた送料無料の商品の中での値段です。<br>${r.date}時点。購入前に販売ページで確認してください。<br>音声：${r.credit}`;
- $('stn').textContent=nm;if(nm.length>8)$('stn').style.fontSize='58px';$('sts').innerHTML=`Yahoo!ショッピングの送料無料${r.count}商品を比べた中での最安値<br>${r.date}時点。価格は変わります。音声：${r.credit}`;
+ $('stn').textContent=nm;if(nm.length>8)$('stn').style.fontSize='58px';$('sts').innerHTML=`Yahoo!ショッピングの送料無料${r.count}商品を比べた中での最安値<br>${r.date}時点。価格は変わります。${r.detective?'<br>':''}音声：${r.credit}`;
  if(r.ask=='b'){document.body.classList.add('askb');$('hp').textContent=r.per+'の中央値';$('hb').textContent='円';$('hask').innerHTML='あなたは、<br>いくらで買ってる？'}
  if(r.format=='quiz')initQuiz(r,nm);
  if(r.format=='chart'){document.body.classList.add('chart');$('sn').textContent=nm;$('cn1').textContent=nm;if(nm.length>8)$('cn1').style.fontSize=nm.length>11?'60px':'76px';if(nm.length>11)$('sn').style.fontSize='58px';if(r.rows.some(x=>x.total.length>7))$('sb').parentNode.classList.add('lt');$('ct').textContent=r.rows[0].total+'で';$('ct').style.whiteSpace='nowrap';if(r.rows[0].total.length>8)$('ct').style.fontSize='88px';$('cv').textContent=yen(r.rows[0].mid);if(r.rows[0].mid>9999)$('cv').style.fontSize='290px';

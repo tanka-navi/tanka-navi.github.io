@@ -34,3 +34,30 @@ def test_analysis_lists_reels_by_skip_rate():
     t = analyze.watched(p)
     assert len(t) == 6 and "寸劇 | 41% | 17.2秒 | 964" in t[3] and "88%" in t[4]
     assert analyze.watched({}) == []
+
+
+def test_tiktok_watch_time_sits_beside_the_same_instagram_video():
+    import analyze
+    tt = {"2026-12-30-skit": {"format": "skit", "averageTimeWatched": 3.94, "views": 80}, "2026-12-30": {"format": "quiz", "averageTimeWatched": 0, "views": 5}}
+    ig = {"2026-12-30-reel": {"format": "quiz", "watch_sec": 5.1}, "2026-12-30-skit-reel": {"format": "skit", "watch_sec": 17.2}}
+    t = analyze.tiktok_watched(tt, ig)
+    assert len(t) == 5 and "寸劇 | 3.9秒 | 17.2秒 | 80" in t[3]
+
+
+def test_x_clicks_are_summed_per_format():
+    import analyze
+    t = analyze.clicked({"a": {"format": "早見表", "clicks": 1, "impressions": 13}, "b": {"format": "早見表", "clicks": 1, "impressions": 7}, "c": {"format": "クイズ", "clicks": 0, "impressions": 0}})
+    assert "| 早見表 | 2 | 20 | 10.0% |" in t and "| クイズ | 0 | 0 | — |" in t
+
+
+def test_detective_opening_keeps_the_numbers():
+    import importlib.util
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location("reel_build", Path(__file__).parent.parent / "scripts/reel/build.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    r = {"format": "chart", "name": "炭酸水", "credit": "VOICEVOX:小夜/SAYO", "rows": [{"total": "12L", "mid": 1790}], "lines": [{"scene": "hook", "say": "x", "sub": ""}, {"scene": "sheet", "say": "y", "sub": ""}]}
+    d = m.with_detective(r)
+    assert d["lines"][0]["say"] == "炭酸水、12リットルで1790円。お前、本当に安いのか？" and d["lines"][1:] == r["lines"][1:]
+    assert "青山龍星" in d["credit"] and "小夜" in d["credit"]
+    assert m.with_detective({**r, "format": "quiz"})["format"] == "quiz"
