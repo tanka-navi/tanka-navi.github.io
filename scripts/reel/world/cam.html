@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
+@font-face{font-family:Num;font-weight:800;src:url("../../../static/fonts/barlow-condensed-800-latin.woff2")}
+@font-face{font-family:Dela;src:url("../dela-gothic-one-sns.woff2")}
+*{box-sizing:border-box;margin:0}
+:root{--y:#ffd91c;--red:#d9291c;--ink:#17201c;--shell:#0b4433;--jp:"Noto Sans CJK JP",sans-serif}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#f5c400;color:var(--ink);font-family:var(--jp);font-weight:700}
+.n{font-family:Num;font-weight:800;line-height:.9}
+.d{font-family:Dela,var(--jp);font-weight:400;letter-spacing:-.03em}
+.head{position:absolute;top:190px;left:0;right:0;height:86px;padding:0 80px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:40px}
+.head .pr{font-weight:500;font-size:36px}
+.full{position:absolute;inset:0;background:var(--y);text-align:center;opacity:0}
+.full .top{margin-top:330px}.full p{font-size:64px}
+.full .box{margin:36px 90px;background:#fff;border:8px solid var(--ink);padding:36px 10px 40px}
+.full .box b{display:block;font-size:150px;line-height:1.2}.full .box span{font-size:52px}
+.full .go{margin:36px 90px;background:var(--shell);color:var(--y);font-size:62px;padding:22px 0 28px}
+.full h1{font-size:118px;background:var(--shell);color:var(--y);margin:26px 80px;padding:18px 0 30px;transform:rotate(-2deg)}
+.ask{display:flex;gap:30px;margin:44px 90px 26px}.ask div{flex:1;background:#fff;border:8px solid var(--ink);padding:30px 0;font-size:68px}.ask svg{display:block;width:130px;height:120px;margin:0 auto 8px}
+.full small{display:block;margin:36px 70px 0;font-size:28px;font-weight:500;line-height:1.55}
+#gl{position:absolute;inset:0;width:1080px;height:1920px}
+.head{z-index:5;color:#fff}.full~.head{mix-blend-mode:normal}
+#osd{position:absolute;inset:0;font-family:Num,"Noto Sans CJK JP";font-weight:800;color:#eef7f0;font-size:52px;letter-spacing:.05em;text-shadow:0 0 6px rgba(0,0,0,.95),0 2px 3px #000}#osd div{position:absolute;white-space:nowrap}
+#ttl{position:absolute;top:404px;left:0;right:0;text-align:center;font-size:92px;line-height:1.35;color:#fff;text-shadow:0 0 22px #000,0 0 10px #000,0 4px 6px #000}
+#sub{position:absolute;top:1290px;left:60px;right:60px;text-align:center;font-size:58px;line-height:1.4;color:#fff;text-shadow:0 0 12px #000,0 0 6px #000,0 3px 4px #000}
+#foot{position:absolute;top:1478px;left:40px;right:40px;text-align:center;font-size:26px;line-height:1.5;font-weight:500;color:#e6efe9;text-shadow:0 0 8px #000,0 0 4px #000}
+</style></head><body>
+<canvas id="gl"></canvas>
+<div id="osd"><div style="left:64px;top:300px">CAM 03</div><div style="right:64px;top:300px"><span id="rec" style="color:#fff">●</span> REC</div><div style="right:64px;top:1410px" id="clk"></div></div>
+<div id="ttl" class="d">深夜の売り場で、<br>値札が動いた。</div><div id="sub"></div><div id="foot"></div>
+<div class="full" id="site"><p class="top d">値札だけじゃ、<br>わからない。</p><div class="box"><b class="d">単価ナビ</b><span>tanka-navi.github.io</span></div><p>いまの最安値を毎朝更新</p><div class="go d">プロフィールから見てね</div><small id="ssm"></small></div>
+<div class="full" id="cta"><p class="top d">これからも</p><h1 class="d">最安値を追求</h1><p class="d">していきます</p><div class="ask d"><div><svg viewBox="-4 -4 108 100"><path d="M50 88 C18 62 5 46 5 27 A23 23 0 0 1 50 18 A23 23 0 0 1 95 27 C95 46 82 62 50 88 Z" fill="#d9291c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>いいね</div><div><svg viewBox="-4 -4 108 100"><path d="M39 6 H61 V35 H90 V57 H61 V86 H39 V57 H10 V35 H39 Z" fill="#ffd91c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>フォロー</div></div><p class="d">してね！</p><small id="csm"></small></div>
+<div class="head"><span class="d">単価ナビ</span><span class="pr">PR</span></div>
+<script src="dist/cam.js"></script></body></html>

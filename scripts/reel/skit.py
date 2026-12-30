@@ -29,7 +29,7 @@ with_pr = rb.with_pr
 _pop, _samples, _spoken_size, fix_accent = rb._pop, rb._samples, rb._spoken_size, rb.fix_accent
 
 # 声はどれも 15.vvm の中。青山龍星は「個人」の利用なら、クレジットを書けば商用でも使える（音声モデル利用規約）
-VOICES = {"det": (82, "青山龍星", 1.5), "det!": (81, "青山龍星", 1.3), "small": (76, "ずんだもん", 1.5), "big": (80, "もち子さん", 1.68), "nar": (46, "小夜/SAYO", 1.6)}
+VOICES = {"det": (82, "青山龍星", 1.5), "det!": (81, "青山龍星", 1.3), "small": (76, "ずんだもん", 1.5), "big": (80, "もち子さん", 1.68), "nar": (46, "小夜/SAYO", 1.6), "night": (46, "小夜/SAYO", 1.3)}
 CREDIT = "VOICEVOX:青山龍星・VOICEVOX:ずんだもん・VOICEVOX:もち子さん・VOICEVOX:小夜/SAYO"
 GAP = {"hook": .15, "deny": .15, "press": .3, "confess": .55, "next": .15, "reply": .7, "twist": 1.5, "site": .2, "cta": .6}
 PAUSE = .55  # せりふの中の「、」の間を縮める（白状の「うう…」は縮めない）
@@ -167,7 +167,8 @@ def sounds(at: dict) -> list[tuple[float, list[int]]]:
     return out
 
 
-def voice(reel: dict, out: Path) -> None:
+def voice(reel: dict, out: Path, fx=None) -> None:
+    """せりふと効果音を合わせる。行の hold は「この行の始まりから次の行までの最短の秒数」、fx は効果音の作り方。"""
     from voicevox_core.blocking import Onnxruntime, OpenJtalk, Synthesizer, VoiceModelFile
 
     vv = Path(os.environ["VV_DIR"])
@@ -193,12 +194,13 @@ def voice(reel: dict, out: Path) -> None:
         peak = max(map(abs, wav)) or 1  # 声ごとの大きさの差をそろえる
         track += [int(v * 22000 / peak) for v in wav]
         ln["voice_end"] = round(len(track) / RATE, 3)
-        track += [0] * int(RATE * GAP[ln["scene"]])
+        track += [0] * int(RATE * ln.get("gap", GAP.get(ln["scene"], .2)))
+        track += [0] * max(0, int(RATE * (ln["start"] + ln.get("hold", 0))) - len(track))
     step = RATE // ENV_FPS
     env = [max(map(abs, track[i:i + step]), default=0) for i in range(0, len(track), step)]
     reel["env"] = [round(min(1, v / 16000), 2) for v in env]
     at = {ln["scene"]: ln for ln in reel["lines"]}
-    for sec, wav in sounds(at):
+    for sec, wav in (fx or sounds)(at):
         p0 = max(0, int(sec * RATE))
         for i, v in enumerate(wav):
             if p0 + i >= len(track):

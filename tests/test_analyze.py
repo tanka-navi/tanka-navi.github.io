@@ -115,3 +115,12 @@ def test_publishers_have_every_name_they_use():
         bound |= {n.name for n in ast.walk(tree) if isinstance(n, (ast.ExceptHandler, ast.FunctionDef)) and n.name}
         used = {n.id for n in ast.walk(tree) if isinstance(n, ast.Name) and isinstance(n.ctx, ast.Load)}
         assert not {u for u in used if u not in bound and not hasattr(mod, u) and not hasattr(builtins, u)}, name
+
+
+def test_world_bottles_rounds_down():
+    """1,000円ぶんの本数は切り捨て。多く見せない（D77）。"""
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts/reel"))
+    import world
+    assert world.bottles(151.2) == 13 and world.bottles(92) == 21
+    assert all(world.bottles(p) * p / 2 <= 1000 for p in range(60, 400))
