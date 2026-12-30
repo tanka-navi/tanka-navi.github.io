@@ -2317,18 +2317,19 @@
      "comments": 0,
      "format": "skit",
      "likes": 5,
-     "reach": 854,
-     "reels_skip_rate": 41.3,
+     "reach": 887,
+     "reels_skip_rate": 41.8,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 964,
+     "views": 982,
      "watch_sec": 17.2
     }
    }
   },
   "threads": {
    "followers": 22,
+   "link_clicks_7d": 1,
    "posts": {
     "2026-12-22": {
      "category": "rice",
@@ -2430,7 +2431,8 @@
      "shares": 0,
      "views": 7
     }
-   }
+   },
+   "profile_views_7d": 89
   },
   "tiktok": {
    "posts": {
