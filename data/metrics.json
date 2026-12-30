@@ -1611,7 +1611,7 @@
  },
  "2026-12-30": {
   "instagram": {
-   "followers": 12,
+   "followers": 16,
    "posts": {
     "2026-12-22": {
      "ask": null,
@@ -1698,13 +1698,13 @@
      "category": "chicken",
      "comments": 0,
      "format": "skit",
-     "likes": 0,
+     "likes": 3,
      "season": ""
     }
    }
   },
   "threads": {
-   "followers": 20,
+   "followers": 21,
    "posts": {
     "2026-12-22": {
      "category": "rice",
@@ -1784,7 +1784,7 @@
      "replies": 0,
      "reposts": 0,
      "shares": 0,
-     "views": 10
+     "views": 11
     },
     "2026-12-30": {
      "category": "chicken",
@@ -1794,7 +1794,7 @@
      "replies": 0,
      "reposts": 0,
      "shares": 0,
-     "views": 1
+     "views": 4
     }
    }
   },
@@ -1835,7 +1835,7 @@
      "comments": 0,
      "engagementRate": 1.56,
      "format": "chart",
-     "reach": 61,
+     "reach": 64,
      "reactions": 1,
      "season": null,
      "shares": 0,
@@ -1844,17 +1844,17 @@
     },
     "2026-12-26": {
      "ask": null,
-     "averageTimeWatched": 2.11,
+     "averageTimeWatched": 2.1,
      "category": "water",
      "comments": 0,
-     "engagementRate": 1.2,
+     "engagementRate": 1.19,
      "format": "ranking",
      "reach": 83,
      "reactions": 1,
      "season": "年末年始の買い出しに",
      "shares": 0,
      "totalTimeWatched": 3.83,
-     "views": 83
+     "views": 84
     },
     "2026-12-27": {
      "ask": "",
@@ -1863,7 +1863,7 @@
      "comments": 0,
      "engagementRate": 1.05,
      "format": "quiz",
-     "reach": 0,
+     "reach": 93,
      "reactions": 1,
      "season": "年末年始の買い出しに",
      "shares": 0,
@@ -1875,18 +1875,18 @@
      "averageTimeWatched": 2.12,
      "category": "detergent",
      "comments": 0,
-     "engagementRate": 1.28,
+     "engagementRate": 1.2,
      "format": "chart",
-     "reach": 0,
+     "reach": 64,
      "reactions": 1,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "totalTimeWatched": 4.08,
-     "views": 78
+     "totalTimeWatched": 4.37,
+     "views": 83
     },
     "2026-12-29": {
      "ask": "b",
-     "averageTimeWatched": 0,
+     "averageTimeWatched": 1.28,
      "category": "coffee",
      "comments": 0,
      "engagementRate": 0,
@@ -1895,22 +1895,22 @@
      "reactions": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "totalTimeWatched": 0,
-     "views": 0
+     "totalTimeWatched": 2.18,
+     "views": 71
     },
     "2026-12-30-skit": {
      "ask": "",
-     "averageTimeWatched": 0,
+     "averageTimeWatched": 3.94,
      "category": "chicken",
      "comments": 0,
-     "engagementRate": 0,
+     "engagementRate": 2.7,
      "format": "skit",
      "reach": 0,
-     "reactions": 0,
+     "reactions": 1,
      "season": "",
      "shares": 0,
-     "totalTimeWatched": 0,
-     "views": 0
+     "totalTimeWatched": 2.88,
+     "views": 37
     }
    }
   },
