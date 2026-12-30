@@ -19,7 +19,7 @@ import x_publish  # noqa: E402
 
 OUT = ROOT / "data/metrics.json"
 TIMELINE = ROOT / "data/timeline.json"  # {SNS: {投稿: {"at": 投稿時刻, "log": [[記録時刻, 見られた回数], ...]}}}
-IG_METRICS = ("views", "reach", "saved", "shares", "ig_reels_avg_watch_time")
+IG_METRICS = ("views", "reach", "saved", "shares", "ig_reels_avg_watch_time", "reels_skip_rate")
 
 
 def _posted(name: str, days: int) -> dict:
@@ -30,6 +30,16 @@ def _posted(name: str, days: int) -> dict:
 
 def _denied(e: Exception) -> bool:
     return "permission" in str(e).lower()
+
+
+def _insight(path: str, params: dict) -> dict:
+    """数字を読むときだけ、読み取り用のキー（IG_INSIGHTS_TOKEN）があればそちらを使う。投稿用のキーには触らない（D80）。"""
+    token, keep = os.environ.get("IG_INSIGHTS_TOKEN", "").strip(), os.environ["IG_ACCESS_TOKEN"]
+    os.environ["IG_ACCESS_TOKEN"] = token or keep
+    try:
+        return ig_publish._call("GET", path, params)
+    finally:
+        os.environ["IG_ACCESS_TOKEN"] = keep
 
 
 def instagram() -> dict:
@@ -48,10 +58,10 @@ def instagram() -> dict:
         row = {"category": p.get("category"), "format": p.get("format") or ("ranking" if reel else "image"),
                "likes": m.get("like_count"), "comments": m.get("comments_count"), "season": p.get("season"), "ask": p.get("ask")}
         for name in IG_METRICS if allowed else ():
-            if name.startswith("ig_reels") and not reel:
+            if "reels" in name and not reel:
                 continue
             try:
-                d = call("GET", f"{p['media_id']}/insights", {"metric": name})["data"][0]
+                d = _insight(f"{p['media_id']}/insights", {"metric": name})["data"][0]
                 v = d["values"][0]["value"] if d.get("values") else d["total_value"]["value"]
                 row["watch_sec" if name.startswith("ig_reels") else name] = round(v / 1000, 1) if name.startswith("ig_reels") else v
             except (RuntimeError, KeyError, IndexError) as e:
