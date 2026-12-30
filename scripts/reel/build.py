@@ -114,7 +114,7 @@ def with_ask(reel: dict, variant: str) -> dict:
     return {**reel, "ask": variant}
 
 
-DET = (82, "青山龍星", 1.5)  # 刑事の声。寸劇と同じ
+CAST = {"det": (82, "青山龍星", 1.5), "small": (76, "ずんだもん", 1.5)}  # 刑事と商品の声。寸劇と同じ
 
 
 def with_detective(reel: dict) -> dict:
@@ -123,27 +123,31 @@ def with_detective(reel: dict) -> dict:
     if fmt == "quiz":
         return reel
     name = READING.get(reel["name"], reel["name"])
+    hook, body, *rest = reel["lines"]
     if fmt == "chart":
-        total, pay = reel["rows"][0]["total"], reel["rows"][0]["mid"]
-        head = f"{name}、{_spoken_size(total)}で{pay}円。"
+        row = reel["rows"][0]
+        total, pay, size = row["total"], row["mid"], _spoken_size(row["total"])
+        body = {**body, "say": body["say"].replace("じつはこれ、中央値。", f"いいえ。{size}{pay}円は、中央値。")}
     else:
-        total, pay = reel["per"], reel["median"]
-        head = f"{name}、{SPOKEN[reel['unit_key']]}{pay}円。"
-    credit = f"{reel['credit']}・VOICEVOX:{DET[1]}"
-    first = {**reel["lines"][0], "say": head + "お前、本当に安いのか？", "sub": "お前、本当に安いのか？", "voice": "det"}
-    return {**reel, "credit": credit, "ask": "", "lines": [first, *reel["lines"][1:]], "detective": {"total": total, "pay": pay}}
+        total, pay, size = reel["per"], reel["median"], SPOKEN[reel["unit_key"]]
+        body = {**body, "say": f"いいえ。{name}{size}{pay}円は、中央値。{reel['count']}商品を、比べました。"}
+    credit = "・".join([reel["credit"], *(f"VOICEVOX:{v[1]}" for v in CAST.values())])
+    # 決めゼリフを最初の1秒に置く。値段は値札で見せ、読み上げは次の場面にまわす
+    opening = [{**hook, "say": "お前、本当に安いのか？", "sub": "お前、本当に安いのか？", "voice": "det"},
+               {"scene": "deny", "say": "安いですよ！", "sub": "安いですよ！", "voice": "small"}]
+    return {**reel, "credit": credit, "ask": "", "lines": [*opening, body, *rest], "detective": {"total": total, "pay": pay}}
 
 
 def detective_scene(reel: dict, track: list[int]) -> dict:
     """出だしの場面を skit.html で描くためのデータ。使わない場面は、始まらない時刻にしておく。"""
-    hook, step = reel["lines"][0], RATE // 30
-    end = int(reel["lines"][1]["start"] * RATE)
+    (hook, deny), step = reel["lines"][:2], RATE // 30
+    end = int(reel["lines"][2]["start"] * RATE)
     env = [round(min(1, max(map(abs, track[i:i + step]), default=0) / 16000), 2) for i in range(0, end, step)]
     side = {**reel["detective"], "price": reel["detective"]["pay"]}
-    rest = [{"scene": s, "who": "", "say": "", "sub": "", "start": 9999, "voice_end": 9999} for s in ("deny", "press", "confess", "next", "reply", "twist", "site", "cta")]
+    rest = [{"scene": s, "who": "", "say": "", "sub": "", "start": 9999, "voice_end": 9999} for s in ("press", "confess", "next", "reply", "twist", "site", "cta")]
     return {**{k: reel[k] for k in ("name", "per", "date", "credit", "count")}, **skit().look({"slug": reel["category"], "unit": reel["unit_key"]}),
             "format": "skit", "title": reel.get("series") or "値札の取り調べ", "no": 0, "side": {"small": side, "big": side}, "env": env + [0],
-            "name": reel["name"].replace("豆・粉", ""), "lines": [{**hook, "who": "det"}, *rest]}
+            "name": reel["name"].replace("豆・粉", ""), "lines": [{**hook, "who": "det"}, {**deny, "who": "small"}, *rest]}
 
 
 def skit():
@@ -421,12 +425,12 @@ def main() -> int:
     track: list[int] = [0] * int(RATE * .15)
     marks = []
     for ln in reel["lines"]:
-        det = ln.get("voice") == "det"
-        sid = DET[0] if det else STYLE_ID
+        det = CAST.get(ln.get("voice"))
+        sid = det[0] if det else STYLE_ID
         q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(ln["say"], sid).kana), sid)
-        if reel.get("format") == "chart" and ln["scene"] == "hook" or det:  # 商品名と量の間は、ほんの少しだけあける
+        if reel.get("format") == "chart" and ln["scene"] == "hook" and not det:  # 商品名と量の間は、ほんの少しだけあける
             _short_pause(q, READING.get(reel["name"], reel["name"]).count("、"))
-        q.speed_scale, q.pitch_scale, q.intonation_scale = DET[2] if det else SPEED, PITCH, 1.0
+        q.speed_scale, q.pitch_scale, q.intonation_scale = det[2] if det else SPEED, PITCH, 1.0
         q.volume_scale = VOLUME
         q.output_sampling_rate, q.output_stereo = RATE, False
         q.pre_phoneme_length = q.post_phoneme_length = 0.05
@@ -439,7 +443,7 @@ def main() -> int:
         # 早見表は問いかけのあと、見た人が考える間を少しとる
         if reel.get("short"):
             gap |= {"sheet": .25, "site": .25, "cta": .5}
-        track += [0] * int(RATE * (.45 if det else (.35 if reel.get("short") else .8) if reel.get("format") == "chart" and ln["scene"] == "hook" else gap[ln["scene"]]))
+        track += [0] * int(RATE * ((.12 if ln["voice"] == "det" else .3) if det else (.35 if reel.get("short") else .8) if reel.get("format") == "chart" and ln["scene"] == "hook" else gap[ln["scene"]]))
         marks.append((ln["scene"], ln["start"]))
     for scene, start in marks:
         fx = {"r3": _pop([523], .10), "r2": _pop([659], .10), "r1": _pop([784, 1047, 1319], .10),
@@ -451,8 +455,10 @@ def main() -> int:
     if reel.get("detective"):
         reel["scene0"] = detective_scene(reel, track)
         for i, v in enumerate(skit()._noise(.25, .45, 20, .35)):  # 場面が変わる音
-            p = int((reel["lines"][1]["start"] - .12) * RATE) + i
+            p = int((reel["lines"][2]["start"] - .12) * RATE) + i
             track[p] = max(-32768, min(32767, track[p] + v))
+    if reel.get("detective"):
+        del reel["lines"][1]  # 言い返す場面は出だし（scene0）の中だけで描く
     reel["duration"] = round(len(track) / RATE, 3)
     with wave.open(str(out / "voice.wav"), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)

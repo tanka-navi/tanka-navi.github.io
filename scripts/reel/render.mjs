@@ -87,7 +87,7 @@ await Promise.all(Array.from({ length: workers }, async (_, n) => {
     page0 = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
     await page0.goto(htmlOf({ template: 'skit.html' }));
     await page0.evaluate(async (r) => { await document.fonts.load('800 100px Num'); await document.fonts.load('100px Dela', '単'); init(r); await document.fonts.ready; }, reel.scene0);
-    if (n === 0) await verify(page0, { format: 'skit', lines: reel.scene0.lines.slice(0, 1) });
+    if (n === 0) await verify(page0, { format: 'skit', lines: reel.scene0.lines.slice(0, 2) });
   }
   while (next < total) {
     const i = next++;

@@ -56,8 +56,8 @@ def test_detective_opening_keeps_the_numbers():
     spec = importlib.util.spec_from_file_location("reel_build", Path(__file__).parent.parent / "scripts/reel/build.py")
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
-    r = {"format": "chart", "name": "炭酸水", "credit": "VOICEVOX:小夜/SAYO", "rows": [{"total": "12L", "mid": 1790}], "lines": [{"scene": "hook", "say": "x", "sub": ""}, {"scene": "sheet", "say": "y", "sub": ""}]}
+    r = {"format": "chart", "name": "炭酸水", "credit": "VOICEVOX:小夜/SAYO", "rows": [{"total": "12L", "mid": 1790}], "lines": [{"scene": "hook", "say": "x", "sub": ""}, {"scene": "sheet", "say": "じつはこれ、中央値。続き", "sub": ""}, {"scene": "cta", "say": "z", "sub": ""}]}
     d = m.with_detective(r)
-    assert d["lines"][0]["say"] == "炭酸水、12リットルで1790円。お前、本当に安いのか？" and d["lines"][1:] == r["lines"][1:]
-    assert "青山龍星" in d["credit"] and "小夜" in d["credit"]
+    assert [x["say"] for x in d["lines"]] == ["お前、本当に安いのか？", "安いですよ！", "いいえ。12リットル1790円は、中央値。続き", "z"]
+    assert all(v in d["credit"] for v in ("青山龍星", "ずんだもん", "小夜"))
     assert m.with_detective({**r, "format": "quiz"})["format"] == "quiz"

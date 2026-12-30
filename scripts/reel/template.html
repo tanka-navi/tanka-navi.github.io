@@ -121,7 +121,7 @@ function medal(k){const num=(y,z,c)=>`<text x="50" y="${y}" text-anchor="middle"
  if(k==1)return `<svg viewBox="0 0 100 100"><path d="M8 30 L29 50 L50 12 L71 50 L92 30 L84 90 L16 90 Z" fill="#f2a900" ${ln}/><circle cx="8" cy="28" r="6" fill="#d9291c" ${ln}/><circle cx="50" cy="11" r="7" fill="#d9291c" ${ln}/><circle cx="92" cy="28" r="6" fill="#d9291c" ${ln}/>${num(85,46,'#17201c')}</svg>`;
  const [f,g]=k==2?['#cfd6da','#f1f4f5']:['#c9854a','#e9b98d'];
  return `<svg viewBox="0 0 100 112"><path d="M22 2 L44 2 L58 44 L36 50 Z" fill="#d9291c" ${ln}/><path d="M78 2 L56 2 L42 44 L64 50 Z" fill="#a8220f" ${ln}/><circle cx="50" cy="72" r="37" fill="${f}" ${ln}/><circle cx="50" cy="72" r="28" fill="${g}"/>${num(88,48,'#17201c')}</svg>`}
-function init(r){R=r;document.body.className=r.category+(Math.max(...r.top.map(x=>x.price))>999?' long':'');r.lines.forEach(l=>S[l.scene]=l);
+function init(r){R=r;const cr=r.detective?r.credit.replace(/・(?=[^・]*$)/,'<br>'):r.credit;document.body.className=r.category+(Math.max(...r.top.map(x=>x.price))>999?' long':'');r.lines.forEach(l=>S[l.scene]=l);
  const nm=r.name.replace('豆・粉','');
  $('ht').textContent=nm;if(nm.length>7)$('ht').style.fontSize=nm.length>11?'60px':nm.length>9?'70px':'88px';$('hu').textContent=yen(r.median);$('hp').textContent=r.per;
  $('cp').textContent=`商品を${r.per}で比較`;$('rh').textContent=`${nm}・${r.per}の安い順`;if(nm.length>7)$('rh').style.fontSize=nm.length>11?'36px':'43px';
@@ -130,15 +130,15 @@ function init(r){R=r;document.body.className=r.category+(Math.max(...r.top.map(x
   const z=d.querySelector('.sz'),m=z.parentNode;for(let s=43;s>26&&z.offsetWidth>m.clientWidth-14;)m.style.fontSize=--s+'px'}); // 長い量は、枠に収まるまで小さくする
  const w=900;$('fm').style.width=w+'px';$('fl').style.width=w*r.top[0].price/r.median+'px';
  $('off').innerHTML=`<span class="n">${r.off}</span>%安い`;
- $('sea').textContent=r.season||'';$('ser').textContent=r.series||'';$('nx').textContent=r.next?`次回は「${r.next}」`:'';if((r.next||'').length>10)$('nx').style.fontSize='44px';$('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品で計算<br>音声：${r.credit}`;
- $('fs').innerHTML=`単価ナビが比べた送料無料の商品の中での値段です。<br>${r.date}時点。購入前に販売ページで確認してください。<br>音声：${r.credit}`;
- $('stn').textContent=nm;if(nm.length>8)$('stn').style.fontSize='58px';$('sts').innerHTML=`Yahoo!ショッピングの送料無料${r.count}商品を比べた中での最安値<br>${r.date}時点。価格は変わります。${r.detective?'<br>':''}音声：${r.credit}`;
+ $('sea').textContent=r.season||'';$('ser').textContent=r.series||'';$('nx').textContent=r.next?`次回は「${r.next}」`:'';if((r.next||'').length>10)$('nx').style.fontSize='44px';$('foot').innerHTML=`${r.date}時点・Yahoo!ショッピングの送料無料商品で計算<br>音声：${cr}`;
+ $('fs').innerHTML=`単価ナビが比べた送料無料の商品の中での値段です。<br>${r.date}時点。購入前に販売ページで確認してください。<br>音声：${cr}`;
+ $('stn').textContent=nm;if(nm.length>8)$('stn').style.fontSize='58px';$('sts').innerHTML=`Yahoo!ショッピングの送料無料${r.count}商品を比べた中での最安値<br>${r.date}時点。価格は変わります。${r.detective?'<br>':''}音声：${cr}`;
  if(r.ask=='b'){document.body.classList.add('askb');$('hp').textContent=r.per+'の中央値';$('hb').textContent='円';$('hask').innerHTML='あなたは、<br>いくらで買ってる？'}
  if(r.format=='quiz')initQuiz(r,nm);
  if(r.format=='chart'){document.body.classList.add('chart');$('sn').textContent=nm;$('cn1').textContent=nm;if(nm.length>8)$('cn1').style.fontSize=nm.length>11?'60px':'76px';if(nm.length>11)$('sn').style.fontSize='58px';if(r.rows.some(x=>x.total.length>7))$('sb').parentNode.classList.add('lt');$('ct').textContent=r.rows[0].total+'で';$('ct').style.whiteSpace='nowrap';if(r.rows[0].total.length>8)$('ct').style.fontSize='88px';$('cv').textContent=yen(r.rows[0].mid);if(r.rows[0].mid>9999)$('cv').style.fontSize='290px';
   $('sb').className=r.rows.some(x=>x.low>9999)?'long':'';$('sb').innerHTML=r.rows.map(x=>`<tr><td>${x.total}</td><td><span class="n">${yen(x.low)}</span>円</td><td><span class="n">${yen(x.mid)}</span>円</td></tr>`).join('');
   $('sp').textContent=`送料無料の${r.count}商品を安い順に並べ、前から4分の1に入る値段が「安い」。${r.per}${yen(r.low)}円で計算。`;
-  $('ss').innerHTML=`${r.date}時点・Yahoo!ショッピング。価格は変わります。<br>音声：${r.credit}`}}
+  $('ss').innerHTML=`${r.date}時点・Yahoo!ショッピング。価格は変わります。<br>音声：${cr}`}}
 function initQuiz(r,nm){document.body.classList.add('quiz');const s=r.side;
  $('vn').textContent=nm;if(nm.length>8)$('vn').style.fontSize=nm.length>11?'60px':'80px';$('vqh').textContent=`${r.per}で安いのはどっち？`;$('vw').textContent=r.answer;
  $('vp').textContent=r.per;$('vf').textContent=`値段 ÷ ${r.amount}`;$('vt').parentNode.classList.toggle('lt',[s.A,s.B].some(x=>x.total.length>7));$('vtags').classList.toggle('long',Math.max(s.A.pay,s.B.pay)>9999);$('vtags').innerHTML=['A','B'].map(k=>`<div class="tag"><b>${k}</b><u>${s[k].total}</u><span class="n">${yen(s[k].pay)}</span>円</div>`).join('');
