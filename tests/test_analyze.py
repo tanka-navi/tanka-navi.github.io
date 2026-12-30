@@ -79,7 +79,7 @@ def test_skit_uses_real_prices_and_credits_every_voice():
         s, b = r["side"]["small"], r["side"]["big"]
         assert {(s["pay"], s["price"]), (b["pay"], b["price"])} <= real and s["pay"] < b["pay"] and s["price"] > b["price"]
         assert all(f"VOICEVOX:{n}" in r["credit"] for _, n, _ in skit.VOICES.values())
-        assert all(x["sub"].count("\n") <= 1 for x in r["lines"])
+        assert all("\n" not in x["sub"] and "{" not in x["sub"] and len(x["sub"]) <= 20 for x in r["lines"])  # 字幕は1行で短く
         shops = {i["shop"] for i in data["items"]}
         assert not any(x in json.dumps(r["lines"], ensure_ascii=False) for x in shops)  # 店の名前は出さない
         for sns in ("instagram", "tiktok"):

@@ -76,22 +76,20 @@ def make_skit(cat: dict, data: dict, day: dt.date) -> dict | None:
     use = lambda options: options[n % len(options)]  # noqa: E731
     lines = []
 
-    def add(scene: str, who: str, text: str, screen: str | None = None) -> None:
-        """読み上げと字幕を、同じ文から作る（言っていることと画面がずれないように）。"""
+    def add(scene: str, who: str, text: str, sub: str) -> None:
+        """sub は画面に出す短い言葉。せりふの一部だけを使い、言っていないことは書かない（D74）。"""
         spoken = text.format(pay=(b if scene == "next" else s)["pay"], name=name, say=say, p=s["price"])
-        sub = screen if screen is not None else text.format(pay=f"{(b if scene == 'next' else s)['pay']:,}", name=show, say=per, p=f"{s['price']:,}")
         lines.append({"scene": scene, "who": who.rstrip("!"), "voice": who, "say": spoken, "sub": sub})
 
-    br = lambda t: re.sub(r"([。！])(?=.)", r"\1\n", t, count=1)  # noqa: E731  字幕は最初の文で改行
-    add("hook", "det", use(HOOK)); add("deny", "small", use(DENY)); add("press", "det", use(PRESS)); add("confess", "small", CONFESS[n // 2 % 2])
-    add("next", "det", "次。{pay}円？お前は高いな。")
-    add("reply", "big", f"いえ、{_spoken_size(b['total'])}で、{say}、{b['price']}円です。", f"いえ、{b['total']}で\n{per} {b['price']:,}円です。")
-    add("twist", "det!", TWIST[n // 3 % 2])
-    for ln in lines:  # 字幕は2行まで（3行だと下の日付と声の表記に重なる）
-        if ln["scene"] == "next":
-            ln["sub"] = ln["sub"].replace("円？", "円？\n")
-        elif "\n" not in ln["sub"]:
-            ln["sub"] = br(ln["sub"])
+    last = lambda t: re.findall(r"[^。！？]+[。！？]", t)[-1]  # noqa: E731  せりふの最後の一文
+    hook, deny, press, confess, twist = use(HOOK), use(DENY), use(PRESS), CONFESS[n // 2 % 2], TWIST[n // 3 % 2]
+    add("hook", "det", hook, last(hook).removeprefix("お前、"))
+    add("deny", "small", deny, "安いですよ！" if deny.startswith("安い") else last(deny))
+    add("press", "det", press, last(press).format(say=per))
+    add("confess", "small", confess, "うう…" if confess.startswith("うう") else last(confess))  # 金額は黄色いカードで見せる
+    add("next", "det", "次。{pay}円？お前は高いな。", "お前は高いな。")
+    add("reply", "big", f"いえ、{_spoken_size(b['total'])}で、{say}、{b['price']}円です。", f"いえ、{b['total']}で…")
+    add("twist", "det!", twist, twist)
     add("site", "nar", "いまの最安値は、プロフィールの単価ナビで！", "")
     add("cta", "nar", "これからも最安値を追求していきます。いいねと、フォローしてね！", "")
     return {**base, "format": "skit", "template": "skit.html", "name": show, "side": side, "credit": CREDIT, "day": day.isoformat(), "no": n + 1,
