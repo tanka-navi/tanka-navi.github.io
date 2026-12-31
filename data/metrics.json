@@ -2161,7 +2161,7 @@
  },
  "2026-12-31": {
   "instagram": {
-   "followers": 19,
+   "followers": 20,
    "posts": {
     "2026-12-22": {
      "ask": null,
@@ -2207,11 +2207,11 @@
      "comments": 0,
      "format": "image",
      "likes": 0,
-     "reach": 1,
+     "reach": 2,
      "saved": 0,
      "season": null,
      "shares": 0,
-     "views": 5
+     "views": 6
     },
     "2026-12-24-reel-redo": {
      "ask": null,
@@ -2281,7 +2281,7 @@
      "season": "年末年始の買い出しに",
      "shares": 0,
      "views": 49,
-     "watch_sec": 2.8
+     "watch_sec": 2.7
     },
     "2026-12-29-reel": {
      "ask": "b",
@@ -2295,7 +2295,7 @@
      "season": "年末年始の買い出しに",
      "shares": 0,
      "views": 60,
-     "watch_sec": 1.9
+     "watch_sec": 1.8
     },
     "2026-12-30-reel": {
      "ask": "",
@@ -2303,13 +2303,13 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "reach": 119,
-     "reels_skip_rate": 69.5,
+     "reach": 120,
+     "reels_skip_rate": 69.7,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 122,
-     "watch_sec": 5.1
+     "views": 123,
+     "watch_sec": 5.0
     },
     "2026-12-30-skit-reel": {
      "ask": "",
@@ -2317,12 +2317,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 6,
-     "reach": 1190,
-     "reels_skip_rate": 40.7,
+     "reach": 1193,
+     "reels_skip_rate": 40.8,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1303,
+     "views": 1306,
      "watch_sec": 16.5
     },
     "2026-12-31-skit-reel": {
@@ -2330,14 +2330,14 @@
      "category": "dish-soap",
      "comments": 0,
      "format": "skit",
-     "likes": 3,
-     "reach": 138,
-     "reels_skip_rate": 36.4,
+     "likes": 5,
+     "reach": 450,
+     "reels_skip_rate": 50.1,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 219,
-     "watch_sec": 8.8
+     "views": 517,
+     "watch_sec": 10.2
     }
    }
   },
