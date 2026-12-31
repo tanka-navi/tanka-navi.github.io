@@ -223,8 +223,8 @@ def sounds(at: dict) -> list[tuple[float, list[int]]]:
     return out
 
 
-def voice(reel: dict, out: Path, fx=None) -> None:
-    """せりふと効果音を合わせる。行の hold は「この行の始まりから次の行までの最短の秒数」、fx は効果音の作り方。"""
+def voicevox():
+    """VOICEVOX で1せりふを話す関数を返す。"""
     from voicevox_core.blocking import Onnxruntime, OpenJtalk, Synthesizer, VoiceModelFile
 
     vv = Path(os.environ["VV_DIR"])
@@ -232,6 +232,29 @@ def voice(reel: dict, out: Path, fx=None) -> None:
     for f in (rb.VVM, "0.vvm"):  # 0.vvm は四国めたん
         with VoiceModelFile.open(str(vv / "vvm" / f)) as m:
             syn.load_voice_model(m)
+
+    def say(scene: str, k: int, who: str, text: str) -> list[int]:
+        style, _, speed, tone, *pitch = VOICES[who]
+        q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(text, style).kana), style)
+        q.pitch_scale = pitch[0] if pitch else 0.0
+        q.speed_scale, q.intonation_scale, q.output_sampling_rate, q.output_stereo = speed, tone, RATE, False
+        if scene != "confess":
+            for ph in q.accent_phrases:
+                m = ph.pause_mora
+                p = .9 if who == "det-" else PAUSE  # しみじみ言うせりふは、間を残す
+                if isinstance(m, dict):  # 音声ソフトの版によって、辞書のときと部品のときがある
+                    m["vowel_length"] *= p
+                elif m:
+                    m.vowel_length *= p
+        q.pre_phoneme_length = q.post_phoneme_length = .05
+        print(scene, q.kana)
+        return _samples(syn.synthesis(q, style))
+    return say
+
+
+def voice(reel: dict, out: Path, fx=None, say=None) -> None:
+    """せりふと効果音を合わせる。行の hold は「この行の始まりから次の行までの最短の秒数」、fx は効果音の作り方、say は声の作り方（ないときは VOICEVOX）。"""
+    say = say or voicevox()
     track = [0] * int(RATE * .15)
     for ln in reel["lines"]:
         ln["start"] = round(len(track) / RATE, 3)
@@ -240,21 +263,7 @@ def voice(reel: dict, out: Path, fx=None) -> None:
             if k:
                 track += [0] * int(RATE * ln.get("beat", BEAT))
                 ln["cut"] = round(len(track) / RATE, 3)
-            style, _, speed, tone, *pitch = VOICES[who]
-            q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(text, style).kana), style)
-            q.pitch_scale = pitch[0] if pitch else 0.0
-            q.speed_scale, q.intonation_scale, q.output_sampling_rate, q.output_stereo = speed, tone, RATE, False
-            if ln["scene"] != "confess":
-                for ph in q.accent_phrases:
-                    m = ph.pause_mora
-                    p = .9 if who == "det-" else PAUSE  # しみじみ言うせりふは、間を残す
-                    if isinstance(m, dict):  # 音声ソフトの版によって、辞書のときと部品のときがある
-                        m["vowel_length"] *= p
-                    elif m:
-                        m.vowel_length *= p
-            q.pre_phoneme_length = q.post_phoneme_length = .05
-            print(ln["scene"], q.kana)
-            wav = _samples(syn.synthesis(q, style))
+            wav = say(ln["scene"], k, who, text)
             peak = max(map(abs, wav)) or 1  # 声ごとの大きさの差をそろえる
             track += [int(v * 22000 / peak) for v in wav]
         ln["voice_end"] = round(len(track) / RATE, 3)

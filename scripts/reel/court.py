@@ -1,13 +1,16 @@
 """週に1回の特別回「値札の裁判」（D88）。値札が高い商品が被告になり、単価で無罪になる逆転劇。数字の選び方と声は skit.py、絵は world/court.js（立体）。
 
-使い方: python scripts/reel/court.py <カテゴリslug> <作業フォルダ>  → node scripts/reel/render.mjs <作業フォルダ>
+使い方: python scripts/reel/court.py <カテゴリslug> <作業フォルダ> [声のフォルダ]  → node scripts/reel/render.mjs <作業フォルダ>
+声のフォルダには act.py が作った <場面>_<番号>.wav を置く。ないときは VOICEVOX で話す。
 """
 from __future__ import annotations
 
 import datetime as dt
 import importlib.util
 import json
+import struct
 import sys
+import wave
 from pathlib import Path
 
 _spec = importlib.util.spec_from_file_location("reel_skit", Path(__file__).with_name("skit.py"))
@@ -27,7 +30,7 @@ def make_court(cat: dict, data: dict, day: dt.date) -> dict | None:
         return {"scene": scene, "who": who, "voice": segs[0][0], "say": "".join(x for _, x in segs), "sub": sub, "gap": gap, **({"segs": [list(x) for x in segs]} if len(segs) > 1 else {}), **k}
 
     lines = [line("hook", "judge", f"{b['pay']:,}円の、{r['name']}！", .12, ("judge!", "被告！"), ("judge!", f"{b['pay']}円の、{name}！"), beat=.2),
-             line("charge", "judge", "", .4, ("judge!", "罪名。高すぎ罪！")),
+             line("charge", "judge", "", .4, ("judge!", "罪名は、高すぎ罪だ！")),
              line("accuse", "small", "有罪ですよね！？", .15, ("small", f"ぼくは、{s['pay']}円！有罪ですよね！？")),
              line("object", "big", f"{r['per']}で、比べて！", .2, ("big", "異議あり！"), ("big", f"{say}あたりで、比べて！"), beat=.18),
              line("confess", "small", "えっ…", .25, ("small", f"えっ…、{s['price']}円…"), lead=.75),
@@ -74,6 +77,36 @@ def c01(x: float) -> float:
     return max(0.0, min(1.0, x))
 
 
+CREDIT = "AI音声（VoxCPM2）"
+
+
+def acted(folder: Path):
+    """act.py が作った声を、前後の無音を切って返す。"""
+    def say(scene: str, k: int, who: str, text: str) -> list[int]:
+        with wave.open(str(folder / f"{scene}_{k}.wav")) as w:
+            assert (w.getnchannels(), w.getsampwidth(), w.getframerate()) == (1, 2, sk.RATE), w.getparams()
+            x = struct.unpack(f"<{w.getnframes()}h", w.readframes(w.getnframes()))
+        return trim(x)
+    return say
+
+
+def trim(x, pad: float = .04, rest: float = .3) -> list[int]:
+    """声の前後の無音を落とし、せりふの中の長い間を rest 秒までに縮めて、切り口を短くなじませる。"""
+    n, top = sk.RATE // 100, max(map(abs, x)) or 1
+    loud = [i for i in range(0, len(x), n) if max(map(abs, x[i:i + n])) > top * .03]
+    a, b = max(0, loud[0] - int(sk.RATE * pad)), min(len(x), loud[-1] + n + int(sk.RATE * pad * 2))
+    y, f = [], int(sk.RATE * .008)
+    keep = int(sk.RATE * rest / 2)
+    for p, q in zip(loud, loud[1:]):  # 間の前半と後半だけ残す（つなぎ目は無音どうし）
+        if q - p > keep * 2 + n:
+            y += x[a:p + n + keep]
+            a = q - keep
+    y += x[a:b]
+    for i in range(min(f, len(y) // 2)):
+        y[i], y[-1 - i] = int(y[i] * i / f), int(y[-1 - i] * i / f)
+    return y
+
+
 def main() -> int:
     slug, out = sys.argv[1], Path(sys.argv[2])
     cats = {c["slug"]: c for c in json.loads((sk.rb.ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]}
@@ -82,7 +115,10 @@ def main() -> int:
         print("::warning::裁判に合う組み合わせがありません")
         return 0
     out.mkdir(parents=True, exist_ok=True)
-    sk.voice(reel, out, sounds)
+    act = Path(sys.argv[3]) if len(sys.argv) > 3 else None
+    if act:
+        reel["credit"] = CREDIT
+    sk.voice(reel, out, sounds, acted(act) if act else None)
     reel["mark"] = marks({x["scene"]: x for x in reel["lines"]})
     (out / "reel.json").write_text(json.dumps(reel, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"court: {reel['category']} {reel['duration']}秒")

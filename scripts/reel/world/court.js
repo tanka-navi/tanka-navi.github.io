@@ -4,7 +4,7 @@ import { SVGLoader } from 'three/addons/loaders/SVGLoader.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import GLYPH from './glyphs.json';
 const V = (x, y, z) => new THREE.Vector3(x, y, z), S = {}, PI = Math.PI;
-let R, st, cam, rt, quad, qs, qc, J, A, B, gavel, spot, key, fill, rim, room, n1, n2, nv, dust, conf, tagA, tagB, hug, standA, dock, halo, table;
+let R, st, cam, rt, quad, qs, qc, J, A, B, gavel, spot, key, fill, rim, room, n1, n2, nv, dust, conf, tagA, tagB, hug, standA, dock, halo, table, cloth, motes;
 
 const mesh = (geo, m, p, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o; };
 const phys = (o) => new THREE.MeshPhysicalMaterial(o);
@@ -90,7 +90,7 @@ window.init = (r) => {
   const fl = mesh(new THREE.PlaneGeometry(60, 60), phys({ map: (() => { const t = wood('#4a2814', '#140803', 12); t.repeat.set(8, 8); return t; })(), roughness: .28, clearcoat: .5, clearcoatRoughness: .2 }), room); fl.rotation.x = -PI / 2;
   for (let i = -6; i <= 6; i++) { box(room, w1, i * 2.6, 7, -11, 2.5, 14, .5); box(room, w2, i * 2.6, 9.4, -10.75, 1.8, 6.6, .3, .08); box(room, w2, i * 2.6, 3, -10.75, 1.8, 4.4, .3, .08); }
   const velvet = phys({ color: 0x6b0f12, roughness: .95, sheen: 1, sheenColor: new THREE.Color(0xff6a5a), sheenRoughness: .45 });
-  { const g = new THREE.PlaneGeometry(6.4, 13, 160, 1), a = g.attributes.position; for (let i = 0; i < a.count; i++) a.setZ(i, Math.sin(a.getX(i) * 9) * .16); g.computeVertexNormals(); mesh(g, velvet, room, 0, 7.4, -10.2); }
+  { const g = new THREE.PlaneGeometry(6.4, 13, 160, 16), a = g.attributes.position; for (let i = 0; i < a.count; i++) a.setZ(i, Math.sin(a.getX(i) * 9) * .16); g.computeVertexNormals(); cloth = mesh(g, velvet, room, 0, 7.4, -10.2); }
   const emblem = new THREE.Group(); emblem.position.set(0, 11.6, -9.9); room.add(emblem); { const t = mesh(new THREE.TorusGeometry(1.05, .1, 16, 60), gold, emblem); mesh(new THREE.CylinderGeometry(.06, .06, 1.3, 12), gold, emblem); const b = mesh(new THREE.CylinderGeometry(.05, .05, 1.3, 12), gold, emblem, 0, .45, 0); b.rotation.z = PI / 2; for (const s of [-1, 1]) { const c = mesh(new THREE.SphereGeometry(.28, 24, 12, 0, PI * 2, PI / 2, PI / 2), gold, emblem, s * .58, 0, 0); c.scale.y = .6; } void t; }
   // 裁判長の席
   box(room, w2, 0, 5.05, -5.9, 7.4, .32, 2.5, .1); box(room, w1, 0, 2.45, -5.9, 6.8, 4.9, 2.1); for (const x of [-2.2, 0, 2.2]) { box(room, w2, x, 2.5, -4.82, 1.85, 3.7, .16, .06); } box(room, gold, 0, 4.72, -4.82, 6.8, .09, .12, .03);
@@ -144,6 +144,10 @@ window.init = (r) => {
   // ほこりと紙ふぶき
   { const g = new THREE.PlaneGeometry(3.4, 3.4), a = tex(256, 256, (c) => { const q = c.createRadialGradient(128, 128, 0, 128, 128, 128); q.addColorStop(0, 'rgba(232,208,166,1)'); q.addColorStop(.45, 'rgba(226,198,152,.42)'); q.addColorStop(1, 'rgba(220,190,140,0)'); c.fillStyle = q; c.fillRect(0, 0, 256, 256); }); dust = new THREE.InstancedMesh(g, new THREE.MeshBasicMaterial({ map: a, transparent: true, opacity: .2, depthWrite: false }), 46); dust.renderOrder = 3; dust.frustumCulled = false; scene.add(dust);
     conf = new THREE.InstancedMesh(new THREE.PlaneGeometry(.15, .09), phys({ side: THREE.DoubleSide, roughness: .35, clearcoat: .6 }), 170); const cs = [0xffd91c, 0xd9291c, 0x0f7a56, 0xffffff, 0x5bb0dd].map((x) => new THREE.Color(x)); for (let i = 0; i < 170; i++) conf.setColorAt(i, cs[i % 5]); conf.frustumCulled = false; scene.add(conf); }
+  // 光の中をただよう細かいほこり
+  { const n = 260, q = rng(23), g = new THREE.BufferGeometry(), a = new Float32Array(n * 3); for (let i = 0; i < n; i++) { a[i * 3] = (q() - .5) * 5.4; a[i * 3 + 1] = q() * 11; a[i * 3 + 2] = (q() - .5) * 5; } g.setAttribute('position', new THREE.BufferAttribute(a, 3)); g.userData.p = a.slice();
+    const d = tex(64, 64, (c) => { const r2 = c.createRadialGradient(32, 32, 0, 32, 32, 32); r2.addColorStop(0, 'rgba(255,240,210,1)'); r2.addColorStop(1, 'rgba(255,240,210,0)'); c.fillStyle = r2; c.fillRect(0, 0, 64, 64); });
+    motes = new THREE.Points(g, new THREE.PointsMaterial({ map: d, size: .06, transparent: true, opacity: .55, depthWrite: false, blending: THREE.AdditiveBlending })); motes.frustumCulled = false; scene.add(motes); }
   // 光
   fill = new THREE.HemisphereLight(0xffdcb8, 0x2a120a, .5); scene.add(fill);
   const sp = (c, i, x, y, z, a, sh) => { const l = new THREE.SpotLight(c, i, 60, a, .6, 1.6); l.position.set(x, y, z); if (sh) { l.castShadow = true; l.shadow.mapSize.set(2048, 2048); l.shadow.bias = -.0004; l.shadow.normalBias = .03; l.shadow.radius = 4; } scene.add(l, l.target); return l; };
@@ -162,7 +166,7 @@ window.init = (r) => {
       c=c/w+min(b/19.,1.2)*.3; c*=.5*(1.-dk); vec2 e=(v-vec2(.5,.56))*vec2(.8,1.); c*=1.-1.25*pow(dot(e,e),1.05)*1.5; c+=fl; c=max(c,0.);
       c=c*(2.51*c+.03)/(c*(2.43*c+.59)+.14); c=pow(clamp(c,0.,1.),vec3(1./2.2)); c=mix(vec3(dot(c,vec3(.3,.59,.11))),c,1.1); c+=(h(floor(v*vec2(1080.,1920.)/1.5)+fract(time*7.1)*77.)-.5)*.028; gl_FragColor=vec4(c,1.); }`, depthTest: false, toneMapped: false });
   qs = new THREE.Scene(); qs.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), quad)); qc = new THREE.Camera();
-  const c = r.credit.split('・'), cr = '音声：' + c.slice(0, 2).join('・') + '<br>' + c.slice(2).join('・');
+  const c = r.credit.split('・'), cr = '音声：' + c.slice(0, 2).join('・') + (c.length > 2 ? '<br>' + c.slice(2).join('・') : '');
   $('foot').innerHTML = `${r.date}時点・Yahoo!ショッピングの送料無料商品の値段。人と商品はCGです。<br>${cr}`; $('per').textContent = r.per;
   const cell = (x, w) => `<div class="${w ? 'win' : ''}">${x.total}で${yen(x.pay)}円<br><span class="n">${yen(x.price)}</span>円<br>${r.per}</div>`; $('cmp').innerHTML = cell(r.side.small, 0) + cell(r.side.big, 1);
   $('ssm').innerHTML = `Yahoo!ショッピングの送料無料${r.count}商品を比べた中での最安値<br>${r.date}時点。価格は変わります。`; $('csm').innerHTML = `${r.date}時点。購入前に販売ページで確認してください。<br>${cr}`;
@@ -209,6 +213,9 @@ window.render = (t) => {
   spot.position.set(cmpS ? 0 : isJ ? 0 : shot === 'accuse' ? -4.6 : 0, 17, isJ ? 1 : 4.5); spot.target.position.set(shot === 'accuse' ? -4.6 : 0, isJ ? 7 : 1.5, isJ ? -7 : cmpS ? 1.5 : .3); spot.angle = cmpS ? .3 : isJ ? .22 : .2; spot.intensity = (shot === 'dock' ? 900 : shot === 'jd' ? 620 : isJ ? 170 : cmpS ? 480 : 600) * on;
   key.position.set(isJ ? -4 : -5, isJ ? 8.6 : 7, isJ ? 1 : 11); key.target.position.set(shot === 'accuse' ? -4.6 : 0, isJ ? 7.4 : 2.6, isJ ? -7 : 0); key.intensity = shot === 'dock' ? 55 * on : shot === 'jd' ? 12 : shot === 'j0' ? 200 : isJ ? 165 : shot === 'free' ? 420 : 300;
   rim.position.set(4.6, isJ ? 11 : 8, isJ ? -9 : -7); rim.target.position.set(shot === 'accuse' ? -4.6 : 0, isJ ? 7.5 : 3, isJ ? -7.4 : 0); rim.intensity = shot === 'jd' ? 170 : isJ ? 190 : 420 * (shot === 'dock' ? .7 * on + .1 : 1); fill.intensity = shot === 'jd' ? .05 : shot === 'dock' ? .12 : shot === 'free' ? 1.1 : .55; st.scene.environmentIntensity = shot === 'jd' ? .05 : shot === 'dock' ? .1 : shot === 'free' ? .4 : .24;
+  // 布のゆれ（木づちや数字が落ちると、風で大きくゆれる）とほこり
+  { const c = cloth.geometry.attributes.position, wind = .05 + booms.reduce((b, [h, g]) => b + (t >= h ? g * .16 * Math.exp(-(t - h) * 1.8) : 0), 0); for (let i = 0; i < c.count; i++) { const x = c.getX(i), y = c.getY(i), low = c01((6.5 - y) / 13); c.setZ(i, Math.sin(x * 9 + Math.sin(t * .9 + y * .35) * .5 * low) * .16 + Math.sin(t * 2.3 + x * 1.1 + y * .5) * wind * low); } c.needsUpdate = true; cloth.geometry.computeVertexNormals(); }
+  motes.visible = halo.visible || shot === 'accuse' || shot === 'jd'; if (motes.visible) { const g = motes.geometry, p = g.userData.p, c = g.attributes.position; for (let i = 0; i < c.count; i++) c.setXYZ(i, p[i * 3] + Math.sin(t * .5 + i) * .25, (p[i * 3 + 1] + 11 - t * (.08 + (i % 7) * .02)) % 11, p[i * 3 + 2] + Math.cos(t * .4 + i * 2) * .2); c.needsUpdate = true; motes.position.set(shot === 'accuse' ? -4.6 : 0, shot === 'jd' ? 4 : 0, shot === 'jd' ? -4.5 : 1); motes.material.opacity = .55 * on; }
   // カメラ
   const p0 = { j0: [[-.75, 6.6, .3], [.32, 7.35, -7], 42, 7], dock: [[0, 2.7, 11.5], [0, 3.35, 0], 36, 11], j1: [[1.1, 6.7, 1.8], [.35, 7.25, -7], 38, 8.6], accuse: [[-3.2, 2.9, 9.2], [-4.55, 2.2, .6], 38, 8.2], object: [[.7, 1.9, 7.4], [0, 2.42, 0], 51, 6.4], cmp: [[0, 3.6, 15.2], [0, 2.3, 0], 32, 12], jd: [[0, 6.9, 1.6], [0, 7.35, -7], 34, 8.2], free: [[0, 3.3, 15], [0, 2.5, 0], 33, 12.6], gag: [[.45, 7.9, 4.6], [.62, 7.75, -7], 36, 11.2] }[shot];
   const t0 = { j0: 0, dock: m.face, free: S.verdict.cut, cmp: S.confess.start - .1 }[shot] ?? l.start - .1, e = t - t0, pos = V(...p0[0]), look = V(...p0[1]), dolly = { j0: 1.3, dock: .55, jd: .5, j1: .4, object: .9, accuse: .5, gag: .35, free: .4, cmp: .25 }[shot]; pos.lerp(look, .035 * dolly * Math.min(e, 4)); pos.x += Math.sin(t * .9) * .05; pos.y += Math.sin(t * 1.23) * .04;
