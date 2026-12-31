@@ -1,37 +1,4 @@
-<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
-@font-face{font-family:Num;font-weight:800;src:url("../../static/fonts/barlow-condensed-800-latin.woff2")}
-@font-face{font-family:Dela;src:url("dela-gothic-one-sns.woff2")}
-*{box-sizing:border-box;margin:0}
-:root{--y:#ffd91c;--red:#d9291c;--ink:#17201c;--shell:#0b4433;--jp:"Noto Sans CJK JP",sans-serif}
-body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#12181a;color:var(--ink);font-family:var(--jp);font-weight:700}
-.n{font-family:Num;font-weight:800;line-height:.9}
-.d{font-family:Dela,var(--jp);font-weight:400;letter-spacing:-.03em}
-#stage{position:absolute;inset:0}
-.head{position:absolute;top:190px;left:0;right:0;height:86px;padding:0 80px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:40px}
-.head .pr{font-weight:500;font-size:36px}
-#title{position:absolute;top:290px;left:80px;background:var(--y);padding:14px 30px 18px;font-size:66px;transform:rotate(-2deg);border:6px solid var(--ink)}
-/* 字幕は枠なしで小さく。絵が主役で、音を出さない人にも流れが分かるだけの短い言葉にする（D74） */
-#say{position:absolute;left:80px;right:80px;top:1290px;text-align:center;color:#fff;font-size:50px;line-height:1.35;white-space:nowrap;letter-spacing:.02em;text-shadow:0 2px 10px rgba(23,32,28,.75),0 0 3px rgba(23,32,28,.9)}
-#foot{position:absolute;top:1420px;left:50px;right:50px;color:#cfe3da;font-weight:500;font-size:26px;line-height:1.5;text-align:center}
-#card{position:absolute;left:150px;right:150px;top:300px;background:var(--y);border:8px solid var(--ink);padding:14px 30px 24px;text-align:center;font-size:50px}
-#card .n{font-size:200px;color:var(--ink)}
-#cmp{position:absolute;left:70px;right:70px;top:300px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
-#cmp>div{background:#fff;border:7px solid var(--ink);padding:20px 6px 24px;text-align:center;font-size:36px;position:relative}
-#cmp>div .n{font-size:170px;display:inline-block}
-#cmp .win{background:var(--y)}
-#cmp .st{position:absolute;right:-14px;bottom:-78px;background:var(--red);color:#fff;font-size:54px;padding:4px 22px 10px;transform:rotate(6deg);border:6px solid var(--ink)}
-#tl{position:absolute;top:310px;left:80px;background:var(--y);padding:10px 28px 14px;font-size:60px;font-weight:900;border:6px solid var(--ink);opacity:0}
-#tn{position:absolute;top:440px;left:80px;right:80px;color:#fff;font-weight:900;line-height:1.1;white-space:nowrap;opacity:0;transform-origin:left center}
-.full{position:absolute;inset:0;background:var(--y);text-align:center;opacity:0}
-.full .top{margin-top:330px}.full p{font-size:64px}
-.full .box{margin:36px 90px;background:#fff;border:8px solid var(--ink);padding:36px 10px 40px}
-.full .box b{display:block;font-size:150px;line-height:1.2}.full .box span{font-size:52px}
-.full .go{margin:36px 90px;background:var(--shell);color:var(--y);font-size:62px;padding:22px 0 28px}
-.full h1{font-size:118px;background:var(--shell);color:var(--y);margin:26px 80px;padding:18px 0 30px;transform:rotate(-2deg)}
-.ask{display:flex;gap:30px;margin:44px 90px 26px}.ask div{flex:1;background:#fff;border:8px solid var(--ink);padding:30px 0;font-size:68px}.ask svg{display:block;width:130px;height:120px;margin:0 auto 8px}
-.full small{display:block;margin:36px 70px 0;font-size:28px;font-weight:500;line-height:1.55}
-svg text{font-family:var(--jp);font-weight:700}
-</style></head><body>
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="skit.css"></head><body>
 <svg id="stage" viewBox="0 0 1080 1920"><defs><radialGradient id="vg" gradientUnits="userSpaceOnUse" cx="540" cy="780" r="980"><stop offset=".34" stop-color="#050809" stop-opacity="0"/><stop offset="1" stop-color="#050809" stop-opacity=".82"/></radialGradient></defs>
 <rect width="1080" height="1920" fill="#12181a"/>
 <g id="world"></g>
@@ -48,42 +15,8 @@ svg text{font-family:var(--jp);font-weight:700}
 <div class="full" id="site"><p class="top d">値札だけじゃ、<br>わからない。</p><div class="box"><b class="d">単価ナビ</b><span>tanka-navi.github.io</span></div><p>いまの最安値を毎朝更新</p><div class="go d">プロフィールから見てね</div><small id="ssm"></small></div>
 <div class="full" id="cta"><p class="top d">これからも</p><h1 class="d">最安値を追求</h1><p class="d">していきます</p><div class="ask d"><div><svg viewBox="-4 -4 108 100"><path d="M50 88 C18 62 5 46 5 27 A23 23 0 0 1 50 18 A23 23 0 0 1 95 27 C95 46 82 62 50 88 Z" fill="#d9291c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>いいね</div><div><svg viewBox="-4 -4 108 100"><path d="M39 6 H61 V35 H90 V57 H61 V86 H39 V57 H10 V35 H39 Z" fill="#ffd91c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>フォロー</div></div><p class="d">してね！</p><small id="csm"></small></div>
 <div class="head"><span class="d">単価ナビ</span><span class="pr">PR</span></div>
+<script src="skit-art.js"></script>
 <script>
-const $=i=>document.getElementById(i),c01=x=>Math.max(0,Math.min(1,x)),out=x=>1-Math.pow(1-c01(x),4),yen=n=>n.toLocaleString('ja-JP');
-const L='stroke="#17201c" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"';let R,S={};
-const wid=x=>[...x].reduce((w,c)=>w+(c.charCodeAt(0)<256?.62:1),0);
-// 札。商品名と量が長いとき（トイレットペーパーなど）は2段にして、文字が小さくなりすぎないようにする
-const placard=(s)=>{const one=R.name+'　'+s.total,long=wid(one)>12.5,row=(y,x,max)=>`<text x="${long?12:0}" y="${y}" text-anchor="middle" font-size="${Math.min(max,(long?316:340)/wid(x))}">${x}</text>`;
- return `<g><path d="M-120 -250 L-60 -190 M120 -250 L60 -190" fill="none" ${L}/><rect x="-185" y="${long?-228:-200}" width="370" height="${long?213:185}" fill="#fff" ${L}/>${long?row(-190,R.name,34)+row(-146,s.total,38):row(-146,one,40)}<text x="0" y="-44" text-anchor="middle" style="font-family:Num;font-weight:800;font-size:${s.pay>9999?104:long?108:118}px">${yen(s.pay)}<tspan style="font-family:'Noto Sans CJK JP';font-size:46px" dx="6">円</tspan></text></g>`};
-const pale='#eef4f1',bub=[0,1,2,3].map(i=>`<circle id="bb${i}" cx="${[-60,40,-20,76][i]}" cy="-240" r="${[9,7,11,8][i]}" fill="#fff" opacity=".8"/>`).join('');
-// 取り調べを受ける商品。顔の位置はどれも同じ
-const body=r=>({
- bottle:`<path d="M-46 -640 H46 V-560 C60 -510 122 -500 122 -430 V-20 Q122 10 92 10 H-92 Q-122 10 -122 -20 V-430 C-122 -500 -60 -510 -46 -560 Z" fill="${pale}" ${L}/><path d="M-116 -470 H116 V-20 Q116 4 92 4 H-92 Q-116 4 -116 -20Z" fill="${r.tint}"/><rect x="-58" y="-672" width="116" height="52" rx="8" fill="#0f7a56" ${L}/><path d="M-92 -440 V-300" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".8"/>${bub}`,
- bag:`<path d="M-128 -560 L-104 -530 L-150 -470 C-172 -330 -168 -120 -150 10 H150 C168 -120 172 -330 150 -470 L104 -530 L128 -560 C60 -580 -60 -580 -128 -560Z" fill="${r.tint}" ${L}/><path d="M-104 -530 C-50 -512 50 -512 104 -530" fill="none" ${L}/><path d="M-124 -440 C-138 -360 -138 -300 -132 -240" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".7"/>`,
- roll:`<path d="M-140 -500 V-20 C-140 24 140 24 140 -20 V-500Z" fill="#fff" ${L}/><ellipse cx="0" cy="-500" rx="140" ry="46" fill="#fff" ${L}/><ellipse cx="0" cy="-500" rx="48" ry="16" fill="#c99a5e" ${L}/>`,
- pouch:`<path d="M-138 -580 H138 L132 -500 C160 -380 164 -160 152 10 H-152 C-164 -160 -160 -380 -132 -500Z" fill="${r.tint}" ${L}/><path d="M-138 -580 H138 L134 -546 H-134Z" fill="#fff" opacity=".45"/><path d="M-134 -546 H134" ${L}/><path d="M-130 -470 C-144 -380 -144 -300 -140 -240" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".7"/>`,
- jar:`<path d="M-110 -540 H110 C150 -510 156 -470 156 -420 V-30 Q156 10 116 10 H-116 Q-156 10 -156 -30 V-420 C-156 -470 -150 -510 -110 -540Z" fill="${r.tint}" ${L}/><rect x="-122" y="-600" width="244" height="66" rx="10" fill="#fff6d8" ${L}/><path d="M-126 -440 V-290" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".7"/>`,
- tissue:`<path d="M-60 -470 C-90 -590 -20 -560 0 -610 C30 -560 90 -590 60 -470Z" fill="#fff" ${L}/><rect x="-165" y="-480" width="330" height="490" rx="10" fill="#8fc7dd" ${L}/><path d="M-80 -472 H80" ${L}/>`})[r.shape];
-// 商品ごとの絵柄。袋の形が同じでも、何の商品か見て分かるようにする（D85）
-const K='stroke="#17201c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"';
-const MOTIF={flake:`<ellipse rx="22" ry="14" fill="#f7e6bf" ${K}/><path d="M-13 0 H13" ${K}/>`,grain:`<ellipse rx="9" ry="17" fill="#fff" ${K}/>`,bean:`<ellipse rx="21" ry="15" fill="#5a3420" ${K}/><path d="M-18 0 Q-6 -8 0 0 T18 0" fill="none" stroke="#d9a878" stroke-width="4"/>`,
- almond:`<path d="M0 -21 C18 -6 16 18 0 21 C-16 18 -18 -6 0 -21Z" fill="#a9632f" ${K}/><path d="M0 -10 V12" stroke="#6b3a18" stroke-width="3"/>`,leaf:`<path d="M-20 12 C-18 -14 6 -20 22 -14 C20 8 0 20 -20 12Z" fill="#5f8f3a" ${K}/><path d="M-14 8 L14 -8" stroke="#17201c" stroke-width="3"/>`,
- bubble:`<circle r="15" fill="#fff" fill-opacity=".55" stroke="#17201c" stroke-width="4"/><circle cx="-5" cy="-5" r="4" fill="#fff"/>`,tomato:`<circle r="19" fill="#d9291c" ${K}/><path d="M-10 -15 L0 -8 L10 -15 L4 -20 H-4Z" fill="#3f8a3a" stroke="#17201c" stroke-width="3"/>`,olive:`<ellipse rx="20" ry="15" fill="#7f9a35" ${K}/><circle cx="8" r="5" fill="#d9291c"/>`,
- bow:`<path d="M-22 -14 L-4 -5 L4 -5 L22 -14 V14 L4 5 L-4 5 L-22 14Z" fill="#ffe08a" ${K}/>`,meat:`<path d="M-24 4 C-22 -18 6 -22 22 -10 C28 4 10 18 -6 16 C-16 16 -24 12 -24 4Z" fill="#f08f86" ${K}/><path d="M-10 0 Q4 -10 14 -4" fill="none" stroke="#fff" stroke-width="4"/>`,comb:`<path d="M0 -19 L17 -9 V9 L0 19 L-17 9 V-9Z" fill="#ffd45c" ${K}/>`,
- bell:`<path d="M-14 0 H14" stroke="#17201c" stroke-width="8"/><rect x="-24" y="-13" width="12" height="26" rx="4" fill="#5b6664" ${K}/><rect x="12" y="-13" width="12" height="26" rx="4" fill="#5b6664" ${K}/>`,flower:`<g fill="#fff" ${K}><circle cy="-11" r="9"/><circle cx="11" r="9"/><circle cy="11" r="9"/><circle cx="-11" r="9"/></g><circle r="7" fill="#f2b632"/>`,
- bone:`<path d="M-14 -5 a8 8 0 1 0 -8 5 a8 8 0 1 0 8 5 H14 a8 8 0 1 0 8 -5 a8 8 0 1 0 -8 -5Z" fill="#fff" ${K}/>`,fish:`<path d="M-24 0 C-12 -16 8 -14 14 0 L26 -11 V11 L14 0 C8 14 -12 16 -24 0Z" fill="#7cc0dd" ${K}/><circle cx="-12" cy="-2" r="3" fill="#17201c"/>`,paw:`<g fill="#17201c"><ellipse cy="6" rx="12" ry="9"/><circle cx="-13" cy="-6" r="5"/><circle cx="-4" cy="-12" r="5"/><circle cx="5" cy="-12" r="5"/><circle cx="14" cy="-6" r="5"/></g>`};
-const KIND={oatmeal:'flake',rice:'grain',coffee:'bean',nuts:'almond',tea:'leaf',water:'bubble',sparkling:'bubble','vegetable-juice':'tomato','olive-oil':'olive',pasta:'bow',chicken:'meat',honey:'comb',protein:'bell',softener:'flower',detergent:'bubble','dish-soap':'bubble','hand-soap':'bubble','body-soap':'flower','dog-food':'bone','cat-food':'fish','cat-litter':'paw'};
-const BOWL=`<g transform="translate(0 -492) scale(.86)"><path d="M-64 -6 C-56 -36 56 -36 64 -6Z" fill="#f7e6bf" ${K}/><path d="M-38 -18 h14 M-8 -24 h14 M22 -18 h14" ${K}/><path d="M-76 -8 H76 C70 34 40 42 0 42 C-40 42 -70 34 -76 -8Z" fill="#fff" ${K}/><path d="M-62 12 H62" stroke="#2f6fb5" stroke-width="7"/></g>`;
-const motifs=r=>{const m=MOTIF[KIND[r.slug]];if(!m)return'';const oat=r.slug=='oatmeal',narrow=r.shape=='bottle';
- const at=narrow?[[-78,-262,12],[0,-250,-20],[78,-262,30],[-60,-470,15],[62,-466,-10]]:[...(oat?[]:[[-76,-492,-14],[0,-500,10],[76,-490,24]]),[-108,-318,-28],[112,-322,18],[-92,-252,20],[0,-246,-8],[92,-254,-24]];
- return `<g>${at.map(([x,y,a])=>`<g transform="translate(${x} ${y}) rotate(${a})">${m}</g>`).join('')}</g>`+(oat?BOWL:'')};
-const pack=r=>body(r)+motifs(r);
-// 大きいほうは、同じ商品をまとめて束ねた姿にする
-const bundle=r=>{const back=pack(r).replace(/ id="[^"]*"/g,'');return [[-112,-34,.84,-5],[112,-34,.84,5],[0,-120,.9,0]].map(([x,y,k,a])=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${k})">${back}</g>`).join('')+`<g transform="scale(.92)">${pack(r).replace(/ id="bb\d"/g,'')}</g>`
- +`<path d="M-226 -262 Q0 -226 226 -262 V-222 Q0 -186 -226 -222Z" fill="#d9291c" ${L}/>`};
-const eyes=(id,y,dx,r)=>`<g id="${id}e"><ellipse cx="${-dx}" cy="${y}" rx="${r}" ry="${r*1.25}" fill="#17201c"/><ellipse cx="${dx}" cy="${y}" rx="${r}" ry="${r*1.25}" fill="#17201c"/><circle cx="${-dx+r*.35}" cy="${y-r*.5}" r="${r*.35}" fill="#fff"/><circle cx="${dx+r*.35}" cy="${y-r*.5}" r="${r*.35}" fill="#fff"/></g>`;
-const mouth=(id,y,w)=>`<ellipse id="${id}m" cx="0" cy="${y}" rx="${w}" ry="4" fill="#7a1712" stroke="#17201c" stroke-width="6"/>`;
-const sweat=(id)=>[[-128,-400],[132,-430],[118,-330]].map(([x,y],i)=>`<path id="${id}s${i}" d="M${x} ${y} q-16 26 0 36 q16 -10 0 -36Z" fill="#7cc7e8" stroke="#17201c" stroke-width="5"/>`).join('');
 // 回ごとに変わる部屋（D87）。mirror=マジックミラー、board=証拠の貼り紙、night=雨の夜の窓
 const WALL={board:"#4d4138",night:"#2a3846"},photo=(x,y,a,b)=>`<g transform="translate(${x} ${y}) rotate(${a})"><rect x="-62" y="-74" width="124" height="148" fill="#f4f0e2" ${K}/><rect x="-50" y="-62" width="100" height="92" fill="#5b6a6e"/>${b}<circle cy="-70" r="9" fill="#d8241b" ${K}/></g>`;
 const bag='<path d="M-24 26 V-20 L-16 -44 H16 L24 -20 V26Z" fill="#1d2528"/>',btl='<path d="M-9 -50 H9 V-30 Q22 -22 22 -6 V26 H-22 V-6 Q-22 -22 -9 -30Z" fill="#1d2528"/>',rol='<path d="M-26 -30 Q0 -44 26 -30 V26 H-26Z" fill="#1d2528"/>',memo=(x,y,a,t,z=52)=>`<g transform="translate(${x} ${y}) rotate(${a})"><rect x="-66" y="-46" width="132" height="92" fill="#ffd91c" ${K}/><text y="18" text-anchor="middle" font-size="${z}" font-weight="700" fill="#17201c">${t}</text></g>`;

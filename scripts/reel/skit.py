@@ -31,7 +31,8 @@ _pop, _samples, _spoken_size, fix_accent = rb._pop, rb._samples, rb._spoken_size
 # 声はどれも 15.vvm の中。青山龍星は「個人」の利用なら、クレジットを書けば商用でも使える（音声モデル利用規約）
 # (声の番号, 名前, 速さ, 抑揚)。刑事は棒読みに聞こえないよう、せりふごとに 不機嫌・熱血・しっとり を使い分ける（D85）
 VOICES = {"det": (82, "青山龍星", 1.42, 1.55), "det!": (81, "青山龍星", 1.3, 1.35), "det-": (84, "青山龍星", 1.22, 1.45), "small": (76, "ずんだもん", 1.5, 1.2),
-          "big": (6, "四国めたん", 1.32, 1.35), "nar": (46, "小夜/SAYO", 1.6, 1.0), "night": (46, "小夜/SAYO", 1.3, 1.0)}
+          "big": (6, "四国めたん", 1.32, 1.35), "nar": (46, "小夜/SAYO", 1.6, 1.0), "night": (46, "小夜/SAYO", 1.3, 1.0),
+          "judge": (13, "青山龍星", 1.22, 1.35, -.05), "judge!": (81, "青山龍星", 1.2, 1.4, -.05)}  # 裁判長は低く、ゆっくり
 CREDIT = "VOICEVOX:青山龍星・VOICEVOX:ずんだもん・VOICEVOX:四国めたん・VOICEVOX:小夜/SAYO"
 GAP = {"hook": .15, "deny": .15, "press": .3, "confess": .55, "next": .15, "reply": .7, "twist": 1.5, "tease": .55, "site": .2, "cta": .6}
 PAUSE = .55  # せりふの中の「、」の間を縮める（白状の「うう…」は縮めない）
@@ -238,8 +239,9 @@ def voice(reel: dict, out: Path, fx=None) -> None:
             if k:
                 track += [0] * int(RATE * BEAT)
                 ln["cut"] = round(len(track) / RATE, 3)
-            style, _, speed, tone = VOICES[who]
+            style, _, speed, tone, *pitch = VOICES[who]
             q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(text, style).kana), style)
+            q.pitch_scale = pitch[0] if pitch else 0.0
             q.speed_scale, q.intonation_scale, q.output_sampling_rate, q.output_stereo = speed, tone, RATE, False
             if ln["scene"] != "confess":
                 for ph in q.accent_phrases:
