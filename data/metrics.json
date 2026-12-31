@@ -2161,7 +2161,7 @@
  },
  "2026-12-31": {
   "instagram": {
-   "followers": 20,
+   "followers": 21,
    "posts": {
     "2026-12-22": {
      "ask": null,
@@ -2317,12 +2317,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 6,
-     "reach": 1193,
-     "reels_skip_rate": 40.8,
+     "reach": 1195,
+     "reels_skip_rate": 40.7,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1306,
+     "views": 1308,
      "watch_sec": 16.5
     },
     "2026-12-31-skit-reel": {
@@ -2331,12 +2331,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 6,
-     "reach": 478,
-     "reels_skip_rate": 49.8,
+     "reach": 520,
+     "reels_skip_rate": 49.6,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 540,
+     "views": 581,
      "watch_sec": 10.3
     }
    }
@@ -2454,6 +2454,16 @@
      "reposts": 0,
      "shares": 0,
      "views": 0
+    },
+    "2026-12-31-clip-1000yen-pile": {
+     "category": "sparkling",
+     "format": "その他",
+     "likes": 0,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 0
     }
    },
    "profile_views_7d": 93
@@ -2479,88 +2489,88 @@
      "averageTimeWatched": 5.77,
      "category": "sparkling",
      "comments": 2,
-     "engagementRate": 2.34,
+     "engagementRate": 2.31,
      "format": "quiz",
      "reach": 128,
      "reactions": 1,
      "season": null,
      "shares": 0,
-     "totalTimeWatched": 16.05,
-     "views": 128
+     "totalTimeWatched": 16.33,
+     "views": 130
     },
     "2026-12-25": {
      "ask": null,
-     "averageTimeWatched": 2.25,
+     "averageTimeWatched": 2.23,
      "category": "vegetable-juice",
      "comments": 0,
-     "engagementRate": 1.56,
+     "engagementRate": 1.52,
      "format": "chart",
      "reach": 64,
      "reactions": 1,
      "season": null,
      "shares": 0,
-     "totalTimeWatched": 3.85,
-     "views": 64
+     "totalTimeWatched": 3.93,
+     "views": 66
     },
     "2026-12-26": {
      "ask": null,
-     "averageTimeWatched": 2.1,
+     "averageTimeWatched": 2.07,
      "category": "water",
      "comments": 0,
-     "engagementRate": 1.19,
+     "engagementRate": 1.16,
      "format": "ranking",
-     "reach": 83,
+     "reach": 84,
      "reactions": 1,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "totalTimeWatched": 3.83,
-     "views": 84
+     "totalTimeWatched": 3.9,
+     "views": 86
     },
     "2026-12-27": {
      "ask": "",
-     "averageTimeWatched": 3.82,
+     "averageTimeWatched": 3.81,
      "category": "rice",
      "comments": 0,
-     "engagementRate": 1.05,
+     "engagementRate": 1.04,
      "format": "quiz",
-     "reach": 93,
+     "reach": 95,
      "reactions": 1,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "totalTimeWatched": 8.33,
-     "views": 95
+     "totalTimeWatched": 8.43,
+     "views": 96
     },
     "2026-12-28": {
      "ask": "",
-     "averageTimeWatched": 2.12,
+     "averageTimeWatched": 2.22,
      "category": "detergent",
      "comments": 0,
-     "engagementRate": 1.2,
+     "engagementRate": 1.16,
      "format": "chart",
-     "reach": 64,
+     "reach": 81,
      "reactions": 1,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "totalTimeWatched": 4.37,
-     "views": 83
+     "totalTimeWatched": 4.9,
+     "views": 86
     },
     "2026-12-29": {
      "ask": "b",
-     "averageTimeWatched": 1.28,
+     "averageTimeWatched": 1.27,
      "category": "coffee",
      "comments": 0,
      "engagementRate": 0,
      "format": "ranking",
-     "reach": 0,
+     "reach": 67,
      "reactions": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "totalTimeWatched": 2.18,
-     "views": 71
+     "totalTimeWatched": 2.43,
+     "views": 82
     },
     "2026-12-30": {
      "ask": "",
-     "averageTimeWatched": 0,
+     "averageTimeWatched": 2.39,
      "category": "tea",
      "comments": 0,
      "engagementRate": 0,
@@ -2569,26 +2579,26 @@
      "reactions": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "totalTimeWatched": 0,
-     "views": 0
+     "totalTimeWatched": 4.02,
+     "views": 78
     },
     "2026-12-30-skit": {
      "ask": "",
-     "averageTimeWatched": 3.94,
+     "averageTimeWatched": 3.41,
      "category": "chicken",
      "comments": 0,
-     "engagementRate": 2.7,
+     "engagementRate": 1.2,
      "format": "skit",
      "reach": 0,
      "reactions": 1,
      "season": "",
      "shares": 0,
-     "totalTimeWatched": 2.88,
-     "views": 37
+     "totalTimeWatched": 5.72,
+     "views": 83
     },
     "2026-12-31-skit": {
      "ask": "",
-     "averageTimeWatched": 0,
+     "averageTimeWatched": 1.64,
      "category": "dish-soap",
      "comments": 0,
      "engagementRate": 0,
@@ -2597,8 +2607,8 @@
      "reactions": 0,
      "season": "",
      "shares": 0,
-     "totalTimeWatched": 0,
-     "views": 0
+     "totalTimeWatched": 2.53,
+     "views": 79
     }
    }
   },
@@ -2863,6 +2873,18 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "安い順",
+     "impressions": 0,
+     "reactions": 0,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-31-clip-1000yen-pile": {
+     "ask": null,
+     "category": "sparkling",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "その他",
      "impressions": 0,
      "reactions": 0,
      "reposts": 0,
