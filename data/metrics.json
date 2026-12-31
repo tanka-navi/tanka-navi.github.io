@@ -2947,7 +2947,7 @@
  },
  "2027-01-01": {
   "instagram": {
-   "followers": 28,
+   "followers": 30,
    "posts": {
     "2026-12-22": {
      "ask": null,
@@ -3011,7 +3011,7 @@
      "season": null,
      "shares": 0,
      "views": 143,
-     "watch_sec": 23.4
+     "watch_sec": 23.2
     },
     "2026-12-25-reel": {
      "ask": null,
@@ -3019,13 +3019,13 @@
      "comments": 0,
      "format": "chart",
      "likes": 0,
-     "reach": 14,
-     "reels_skip_rate": 86.7,
+     "reach": 15,
+     "reels_skip_rate": 93.3,
      "saved": 0,
      "season": null,
      "shares": 0,
      "views": 16,
-     "watch_sec": 3.5
+     "watch_sec": 3.3
     },
     "2026-12-26-reel": {
      "ask": null,
@@ -3033,7 +3033,7 @@
      "comments": 0,
      "format": "ranking",
      "likes": 0,
-     "reach": 59,
+     "reach": 60,
      "reels_skip_rate": 82.8,
      "saved": 0,
      "season": "年末年始の買い出しに",
@@ -3053,7 +3053,7 @@
      "season": "年末年始の買い出しに",
      "shares": 0,
      "views": 114,
-     "watch_sec": 6.8
+     "watch_sec": 6.7
     },
     "2026-12-28-reel": {
      "ask": "",
@@ -3117,32 +3117,32 @@
      "comments": 0,
      "format": "skit",
      "likes": 0,
-     "reach": 116,
-     "reels_skip_rate": 50.9,
+     "reach": 117,
+     "reels_skip_rate": 50,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 120,
-     "watch_sec": 9.3
+     "views": 122,
+     "watch_sec": 9.5
     },
     "2026-12-31-skit-reel": {
      "ask": "",
      "category": "dish-soap",
      "comments": 0,
      "format": "skit",
-     "likes": 6,
-     "reach": 557,
-     "reels_skip_rate": 48.7,
+     "likes": 7,
+     "reach": 592,
+     "reels_skip_rate": 48.6,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 625,
-     "watch_sec": 10.8
+     "views": 658,
+     "watch_sec": 10.7
     }
    }
   },
   "threads": {
-   "followers": 28,
+   "followers": 29,
    "link_clicks_7d": 2,
    "posts": {
     "2026-12-22": {
@@ -3263,10 +3263,10 @@
      "replies": 0,
      "reposts": 0,
      "shares": 0,
-     "views": 5
+     "views": 6
     }
    },
-   "profile_views_7d": 98
+   "profile_views_7d": 99
   },
   "tiktok": {
    "posts": {
