@@ -138,7 +138,7 @@ function render(t){
  const sm=k!='tease'&&after('twist');
  $('det').setAttribute('transform',`translate(270 ${1100+bob('det')-(sm?30*out(at('twist')/.2):0)}) rotate(${k=='press'?3:0})`);
  $('dh').setAttribute('transform',`rotate(${talk('det')*4+(k=='next'?-4:0)} 0 -300)`);
- const blink=(o)=>((t+o+.6)%2.7)<.12?.12:1,ey=(id,y,o,s=1)=>$(id).setAttribute('transform',`translate(0 ${y}) scale(${s} ${s*blink(o)}) translate(0 ${-y})`);
+ const blink=(o)=>k!='twist'&&((t+o+.6)%2.7)<.12?.12:1,ey=(id,y,o,s=1)=>$(id).setAttribute('transform',`translate(0 ${y}) scale(${s} ${s*blink(o)}) translate(0 ${-y})`);
  ey('de',-430,0,sm?1.45:1);ey('se',-385,1.1,k=='confess'?1.25:1);ey('be',-352,.6);
  $('dbrow').setAttribute('transform',sm?'translate(0 -22)':'');
  $('dbrow').setAttribute('d',sm?'M-78 -462 Q-50 -482 -20 -466 M78 -462 Q50 -482 20 -466':'M-78 -474 L-20 -452 M78 -474 L20 -452');
