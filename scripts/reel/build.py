@@ -115,7 +115,7 @@ def with_ask(reel: dict, variant: str) -> dict:
 
 
 DETECTIVE_FROM = dt.date(2026, 12, 31)  # この日から、毎日の夜の早見表とランキングの出だしを刑事にする（D81）
-CAST = {"det": (82, "青山龍星", 1.5), "small": (76, "ずんだもん", 1.5)}  # 刑事と商品の声。寸劇と同じ
+CAST = {"det": (82, "青山龍星", 1.42, 1.55), "small": (76, "ずんだもん", 1.5, 1.2)}  # 刑事と商品の声。寸劇と同じ
 
 
 def with_detective(reel: dict) -> dict:
@@ -431,7 +431,7 @@ def main() -> int:
         q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(ln["say"], sid).kana), sid)
         if reel.get("format") == "chart" and ln["scene"] == "hook" and not det:  # 商品名と量の間は、ほんの少しだけあける
             _short_pause(q, READING.get(reel["name"], reel["name"]).count("、"))
-        q.speed_scale, q.pitch_scale, q.intonation_scale = det[2] if det else SPEED, PITCH, 1.0
+        q.speed_scale, q.pitch_scale, q.intonation_scale = det[2] if det else SPEED, PITCH, det[3] if det else 1.0
         q.volume_scale = VOLUME
         q.output_sampling_rate, q.output_stereo = RATE, False
         q.pre_phoneme_length = q.post_phoneme_length = 0.05

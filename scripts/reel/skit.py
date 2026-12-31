@@ -29,8 +29,10 @@ with_pr = rb.with_pr
 _pop, _samples, _spoken_size, fix_accent = rb._pop, rb._samples, rb._spoken_size, rb.fix_accent
 
 # 声はどれも 15.vvm の中。青山龍星は「個人」の利用なら、クレジットを書けば商用でも使える（音声モデル利用規約）
-VOICES = {"det": (82, "青山龍星", 1.5), "det!": (81, "青山龍星", 1.3), "small": (76, "ずんだもん", 1.5), "big": (80, "もち子(cv 明日葉よもぎ)", 1.68), "nar": (46, "小夜/SAYO", 1.6), "night": (46, "小夜/SAYO", 1.3)}
-CREDIT = "VOICEVOX:青山龍星・VOICEVOX:ずんだもん・VOICEVOX:もち子(cv 明日葉よもぎ)・VOICEVOX:小夜/SAYO"
+# (声の番号, 名前, 速さ, 抑揚)。刑事は棒読みに聞こえないよう、せりふごとに 不機嫌・熱血・しっとり を使い分ける（D85）
+VOICES = {"det": (82, "青山龍星", 1.42, 1.55), "det!": (81, "青山龍星", 1.3, 1.35), "det-": (84, "青山龍星", 1.22, 1.45), "small": (76, "ずんだもん", 1.5, 1.2),
+          "big": (6, "四国めたん", 1.32, 1.35), "nar": (46, "小夜/SAYO", 1.6, 1.0), "night": (46, "小夜/SAYO", 1.3, 1.0)}
+CREDIT = "VOICEVOX:青山龍星・VOICEVOX:ずんだもん・VOICEVOX:四国めたん・VOICEVOX:小夜/SAYO"
 GAP = {"hook": .15, "deny": .15, "press": .3, "confess": .55, "next": .15, "reply": .7, "twist": 1.5, "tease": .55, "site": .2, "cta": .6}
 PAUSE = .55  # せりふの中の「、」の間を縮める（白状の「うう…」は縮めない）
 ENV_FPS = 30
@@ -43,9 +45,15 @@ HOOK = ("{pay}円の{name}。お前、本当に安いのか？", "{pay}円の{na
 DENY = ("安いですよ！値札を見て！", "え、値札、安いでしょ？", "ぼ、ぼくは、安いです！", "そんな！値札どおりですよ！")
 PRESS = ("値札はいい。{say}、いくらだ。", "ごまかすな。{say}、いくらだ。")
 CONFESS = ("うう…、{p}円、です。", "{p}円、です。ごめんなさい！")
-TWIST = ("安いのは、お前かー！", "お前のほうが、安いのかー！")
+REPLY = ("見くびらないで。", "あら、中身を見て？", "計算が、あまいわね。")
+# 驚いたあと、急に態度が変わるオチ。1つめを言い、一拍おいて2つめを言う（D85）
+TWIST = ((("det!", "なにっ！？"), ("det-", "お前、見た目で、損してるな。")),
+         (("det!", "なにっ！？"), ("det!", "逮捕だ。俺の、買い物かごにな！")),
+         (("det!", "なにっ！？"), ("det-", "カツ丼、食うか？")),
+         (("det!", "なにっ！？"), ("det-", "疑って、すまん。うちに、来い。")))
+BEAT = .5  # 驚きとオチの間
 # 取り調べを受ける商品の絵。中身の色も商品に合わせる
-SHAPE = {"cat-litter": "bag", "toilet-double": "roll", "toilet-single": "roll", "tissue": "tissue", "detergent": "bag"}
+SHAPE = {"oatmeal": "pouch", "nuts": "pouch", "protein": "pouch", "coffee": "pouch", "cat-food": "pouch", "honey": "jar", "cat-litter": "bag", "toilet-double": "roll", "toilet-single": "roll", "tissue": "tissue", "detergent": "bag"}
 TINT = {"tea": "#c9c25a", "vegetable-juice": "#e8694a", "olive-oil": "#d8c33c", "dish-soap": "#9fd88a", "hand-soap": "#f3b8c4", "body-soap": "#f3cfa6", "softener": "#cdb6e6",
         "coffee": "#a9744f", "rice": "#f3ecd8", "pasta": "#f0c75a", "chicken": "#f4b9ae", "oatmeal": "#e3c79a", "nuts": "#d9a066", "honey": "#f2b632", "protein": "#b9a4dc",
         "detergent": "#9ec3ee", "garbage-bag": "#c3cad0", "dog-food": "#e0a878", "cat-food": "#dba6d6", "cat-litter": "#b9cbdc"}
@@ -68,7 +76,7 @@ def pick(cats: list[dict], day: dt.date, load) -> tuple[dict, dict] | None:
 
 
 def look(cat: dict) -> dict:
-    return {"shape": SHAPE.get(cat["slug"], "bottle" if cat["unit"] == "volume" else "bag"), "tint": TINT.get(cat["slug"], "#9ed6e8")}
+    return {"slug": cat["slug"], "shape": SHAPE.get(cat["slug"], "bottle" if cat["unit"] == "volume" else "bag"), "tint": TINT.get(cat["slug"], "#9ed6e8")}
 
 
 def next_suspect(cats: list[dict], cat_slug: str, day: dt.date, load) -> dict | None:
@@ -96,14 +104,17 @@ def make_skit(cat: dict, data: dict, day: dt.date, nxt: dict | None = None) -> d
         lines.append({"scene": scene, "who": who.rstrip("!"), "voice": who, "say": spoken, "sub": sub})
 
     last = lambda t: re.findall(r"[^。！？]+[。！？]", t)[-1]  # noqa: E731  せりふの最後の一文
-    hook, deny, press, confess, twist = use(HOOK), use(DENY), use(PRESS), CONFESS[n // 2 % 2], TWIST[n // 3 % 2]
+    hook, deny, press, confess, twist = use(HOOK), use(DENY), use(PRESS), CONFESS[n // 2 % 2], use(TWIST)
     add("hook", "det", hook, last(hook).removeprefix("お前、"))
     add("deny", "small", deny, "安いですよ！" if deny.startswith("安い") else last(deny))
     add("press", "det", press, last(press).format(say=per))
     add("confess", "small", confess, "うう…" if confess.startswith("うう") else last(confess))  # 金額は黄色いカードで見せる
     add("next", "det", "次。{pay}円？お前は高いな。", "お前は高いな。")
-    add("reply", "big", f"いえ、{_spoken_size(b['total'])}で、{say}、{b['price']}円です。", f"いえ、{b['total']}で…")
-    add("twist", "det!", twist, twist)
+    add("reply", "big", f"{use(REPLY)}{_spoken_size(b['total'])}で、{say}、{b['price']}円よ！", use(REPLY))
+    add("twist", "det!", "".join(x for _, x in twist), last(twist[1][1]) if len(twist[1][1]) > 14 else twist[1][1])
+    lines[-1] |= {"segs": [list(x) for x in twist], "sub0": twist[0][1]}
+    if "カツ丼" in twist[1][1]:
+        lines[-1]["prop"] = "katsudon"
     if nxt:  # 次回の予告。お願いではなく、続きが見たいからフォローする流れにする（D79）
         add("tease", "det", f"次の容疑者は、{READING.get(nxt['name'], nxt['name'])}。フォローして、待て。", "フォローして、待て。")
     add("site", "nar", "最安値は、プロフィールの単価ナビで！", "")
@@ -163,12 +174,13 @@ def sounds(at: dict) -> list[tuple[float, list[int]]]:
     slam = [(0, _noise(.3, .55, 22, .35)), (0, _tone([70, 140], .4, .5, 12, .9))]
     ding = _pop([784, 1047, 1319], .12)
     twist = at["twist"]["start"]
+    stamp = at["twist"].get("cut", twist + .95) + .35
     out = [(at["press"]["start"] - .02 + d, s) for d, s in slam]
     out += [(at["confess"]["voice_end"] - .75, _tone([233, 277], .5, .16, 5, .35)),                       # 白状: 下がる音
             (at["next"]["start"] + .1, _noise(.45, .22, 5, .12, .2)),                                    # 入れかわる風の音
             (at["reply"]["voice_end"] - 1.0, ding),                                                       # 答えの金額
             (twist - .02, _tone([110, 139, 165, 220], .9, .34, 4)), (twist - .02, _noise(.25, .3, 18, .5)),  # 驚き
-            (twist + 1.3, _noise(.14, .5, 34, .3)), (twist + 1.3, _tone([180], .14, .35, 26, 1.5)),         # 「安い」のはんこ
+            (stamp, _noise(.14, .5, 34, .3)), (stamp, _tone([180], .14, .35, 26, 1.5)),         # 「安い」のはんこ
             (at["site"]["start"] - .05, _pop([659, 988], .10)), (at["cta"]["voice_end"] - 1.0, _pop([1047, 1319], .08))]
     if "tease" in at:  # 予告: 扉が開く低い音と、心臓の音
         t0 = at["tease"]["start"]
@@ -190,26 +202,32 @@ def voice(reel: dict, out: Path, fx=None) -> None:
 
     vv = Path(os.environ["VV_DIR"])
     syn = Synthesizer(Onnxruntime.load_once(filename=str(next(vv.glob("ort/**/libvoicevox_onnxruntime.so*")))), OpenJtalk(str(next(vv.glob("dic/open_jtalk_dic*")))))
-    with VoiceModelFile.open(str(vv / "vvm" / rb.VVM)) as m:
-        syn.load_voice_model(m)
+    for f in (rb.VVM, "0.vvm"):  # 0.vvm は四国めたん
+        with VoiceModelFile.open(str(vv / "vvm" / f)) as m:
+            syn.load_voice_model(m)
     track = [0] * int(RATE * .15)
     for ln in reel["lines"]:
-        style, _, speed = VOICES[ln["voice"]]
-        q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(ln["say"], style).kana), style)
-        q.speed_scale, q.output_sampling_rate, q.output_stereo = speed, RATE, False
-        if ln["scene"] != "confess":
-            for ph in q.accent_phrases:
-                m = ph.pause_mora
-                if isinstance(m, dict):  # 音声ソフトの版によって、辞書のときと部品のときがある
-                    m["vowel_length"] *= PAUSE
-                elif m:
-                    m.vowel_length *= PAUSE
-        q.pre_phoneme_length = q.post_phoneme_length = .05
         ln["start"] = round(len(track) / RATE, 3)
-        print(ln["scene"], q.kana)
-        wav = _samples(syn.synthesis(q, style))
-        peak = max(map(abs, wav)) or 1  # 声ごとの大きさの差をそろえる
-        track += [int(v * 22000 / peak) for v in wav]
+        for k, (who, text) in enumerate(ln.get("segs") or [(ln["voice"], ln["say"])]):
+            if k:
+                track += [0] * int(RATE * BEAT)
+                ln["cut"] = round(len(track) / RATE, 3)
+            style, _, speed, tone = VOICES[who]
+            q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(text, style).kana), style)
+            q.speed_scale, q.intonation_scale, q.output_sampling_rate, q.output_stereo = speed, tone, RATE, False
+            if ln["scene"] != "confess":
+                for ph in q.accent_phrases:
+                    m = ph.pause_mora
+                    p = .9 if who == "det-" else PAUSE  # しみじみ言うせりふは、間を残す
+                    if isinstance(m, dict):  # 音声ソフトの版によって、辞書のときと部品のときがある
+                        m["vowel_length"] *= p
+                    elif m:
+                        m.vowel_length *= p
+            q.pre_phoneme_length = q.post_phoneme_length = .05
+            print(ln["scene"], q.kana)
+            wav = _samples(syn.synthesis(q, style))
+            peak = max(map(abs, wav)) or 1  # 声ごとの大きさの差をそろえる
+            track += [int(v * 22000 / peak) for v in wav]
         ln["voice_end"] = round(len(track) / RATE, 3)
         track += [0] * int(RATE * ln.get("gap", GAP.get(ln["scene"], .2)))
         track += [0] * max(0, int(RATE * (ln["start"] + ln.get("hold", 0))) - len(track))
