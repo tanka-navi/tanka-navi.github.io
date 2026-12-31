@@ -24,19 +24,19 @@ def make_court(cat: dict, data: dict, day: dt.date) -> dict | None:
     if not r:
         return None
     s, b = r["side"]["small"], r["side"]["big"]
-    name, say = sk.READING.get(cat["name"], cat["name"]), sk.SPOKEN[cat["unit"]]
+    say = sk.SPOKEN[cat["unit"]]
 
     def line(scene: str, who: str, sub: str, gap: float, *segs: tuple[str, str], **k) -> dict:
         return {"scene": scene, "who": who, "voice": segs[0][0], "say": "".join(x for _, x in segs), "sub": sub, "gap": gap, **({"segs": [list(x) for x in segs]} if len(segs) > 1 else {}), **k}
 
-    lines = [line("hook", "judge", f"{b['pay']:,}円の、{r['name']}！", .12, ("judge!", "被告！"), ("judge!", f"{b['pay']}円の、{name}！"), beat=.2),
-             line("charge", "judge", "", .4, ("judge!", "罪名は、高すぎ罪だ！")),
-             line("accuse", "small", "有罪ですよね！？", .15, ("small", f"ぼくは、{s['pay']}円！有罪ですよね！？")),
-             line("object", "big", f"{r['per']}で、比べて！", .2, ("big", "異議あり！"), ("big", f"{say}あたりで、比べて！"), beat=.18),
-             line("confess", "small", "えっ…", .25, ("small", f"えっ…、{s['price']}円…"), lead=.75),
+    lines = [line("hook", "judge", f"{b['pay']:,}円！", .12, ("judge!", "被告！"), ("judge!", f"{b['pay']}円！"), beat=.12),
+             line("charge", "judge", "", .4, ("judge!", "罪名は、たかすぎ罪だ！")),
+             line("accuse", "small", "そっちの値段は有罪ですよね？", .12, ("small", f"僕は{s['pay']}円だから、そっちの値段は有罪ですよね？")),
+             line("object", "big", f"{r['per']}で、比べて！", .2, ("big!", "異議あり！！"), ("big", f"{say}あたりで比べて！"), beat=.15),
+             line("confess", "small", "ぼ、ぼく、、", .25, ("small-", f"ぼ、ぼく…、{s['price']}円…"), lead=.75),
              line("reply", "big", f"私は、{b['price']:,}円。", .8, ("big", f"私は、{b['price']}円。"), lead=.75),
              line("verdict", "judge", "", 1.5, ("judge", "判決。"), ("judge!", "無罪！"), beat=.75, sub0="判決。"),
-             line("gag", "judge", "私が、買って帰る。", .7, ("judge", "なお、被告は、私が、買って帰る。"))]
+             line("gag", "judge", "私が、買って帰る！", .7, ("judge!", "なお被告は、私が買って帰る！"))]
     lines += [{**x, "gap": {"site": .2, "cta": .6}[x["scene"]]} for x in r["lines"] if x["scene"] in ("site", "cta")]
     return {**r, "format": "court", "template": "world/court.html", "lines": lines}
 
@@ -77,13 +77,19 @@ def c01(x: float) -> float:
     return max(0.0, min(1.0, x))
 
 
-CREDIT = "AI音声（VoxCPM2）"
+CREDIT = "AI音声（VoxCPM2）・VOICEVOX:小夜/SAYO"
 
 
 def acted(folder: Path):
-    """act.py が作った声を、前後の無音を切って返す。"""
+    """act.py が作った声を、前後の無音を切って返す。ファイルのないせりふ（案内）は VOICEVOX で話す。"""
+    vv = sk.voicevox()
+
     def say(scene: str, k: int, who: str, text: str) -> list[int]:
-        with wave.open(str(folder / f"{scene}_{k}.wav")) as w:
+        f = folder / f"{scene}_{k}.wav"
+        if not f.exists():
+            assert who == "nar", f"{f} がありません"
+            return vv(scene, k, who, text)
+        with wave.open(str(f)) as w:
             assert (w.getnchannels(), w.getsampwidth(), w.getframerate()) == (1, 2, sk.RATE), w.getparams()
             x = struct.unpack(f"<{w.getnframes()}h", w.readframes(w.getnframes()))
         return trim(x)
