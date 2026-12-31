@@ -2161,7 +2161,7 @@
  },
  "2026-12-31": {
   "instagram": {
-   "followers": 21,
+   "followers": 25,
    "posts": {
     "2026-12-22": {
      "ask": null,
@@ -2325,19 +2325,33 @@
      "views": 1308,
      "watch_sec": 16.5
     },
+    "2026-12-31-reel": {
+     "ask": "",
+     "category": "sparkling",
+     "comments": 0,
+     "format": "skit",
+     "likes": 0,
+     "reach": 105,
+     "reels_skip_rate": 49.1,
+     "saved": 0,
+     "season": "",
+     "shares": 0,
+     "views": 114,
+     "watch_sec": 8.8
+    },
     "2026-12-31-skit-reel": {
      "ask": "",
      "category": "dish-soap",
      "comments": 0,
      "format": "skit",
      "likes": 6,
-     "reach": 520,
-     "reels_skip_rate": 49.6,
+     "reach": 536,
+     "reels_skip_rate": 48.5,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 581,
-     "watch_sec": 10.3
+     "views": 605,
+     "watch_sec": 10.8
     }
    }
   },
@@ -2458,15 +2472,15 @@
     "2026-12-31-clip-1000yen-pile": {
      "category": "sparkling",
      "format": "その他",
-     "likes": 0,
+     "likes": 1,
      "quotes": 0,
      "replies": 0,
      "reposts": 0,
      "shares": 0,
-     "views": 0
+     "views": 1
     }
    },
-   "profile_views_7d": 93
+   "profile_views_7d": 94
   },
   "tiktok": {
    "posts": {
@@ -2595,6 +2609,20 @@
      "shares": 0,
      "totalTimeWatched": 5.72,
      "views": 83
+    },
+    "2026-12-31": {
+     "ask": "",
+     "averageTimeWatched": 0,
+     "category": "sparkling",
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "skit",
+     "reach": 0,
+     "reactions": 0,
+     "season": "",
+     "shares": 0,
+     "totalTimeWatched": 0,
+     "views": 0
     },
     "2026-12-31-skit": {
      "ask": "",
@@ -2885,6 +2913,18 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "その他",
+     "impressions": 0,
+     "reactions": 0,
+     "reposts": 0,
+     "season": null
+    },
+    "2026-12-31-evening": {
+     "ask": null,
+     "category": "detergent",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "調べた結果",
      "impressions": 0,
      "reactions": 0,
      "reposts": 0,
