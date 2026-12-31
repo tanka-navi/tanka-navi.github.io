@@ -174,7 +174,7 @@ def main() -> int:
     log[day] = {**log.get(day, {}), **row}
     OUT.write_text(json.dumps(log, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     timeline = json.loads(TIMELINE.read_text(encoding="utf-8")) if TIMELINE.exists() else {}
-    posted = {n: _posted(n, 30) for n in row}
+    posted = {n: _posted("ig" if n == "instagram" else n, 30) for n in row}  # Instagram の投稿記録だけ ig_posted.json
     timeline = track(timeline, row, posted, dt.datetime.now(JST).isoformat(timespec="minutes"))
     TIMELINE.write_text(json.dumps(timeline, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
     text = analyze.report(log) + analyze.settle_report(timeline)

@@ -1,3 +1,4 @@
+import json
 import sys
 from pathlib import Path
 
@@ -136,3 +137,23 @@ def test_world_bottles_rounds_down():
     import world
     assert world.bottles(151.2) == 13 and world.bottles(92) == 21
     assert all(world.bottles(p) * p / 2 <= 1000 for p in range(60, 400))
+
+
+def test_every_sns_has_a_growth_log(tmp_path, monkeypatch):
+    """Instagram だけ記録ファイルの名前が違い、伸び方が残っていなかった（12/31）。"""
+    import datetime as dt
+    import measure
+    (tmp_path / "data").mkdir()
+    (tmp_path / "docs").mkdir()
+    now = dt.datetime.now(measure.JST)
+    for f, key in (("ig", f"{now:%Y-%m-%d}-reel"), ("threads", f"{now:%Y-%m-%d}")):
+        (tmp_path / f"data/{f}_posted.json").write_text(json.dumps({key: {"at": now.isoformat(timespec="minutes"), "category": "rice"}}), encoding="utf-8")
+    monkeypatch.setattr(measure, "ROOT", tmp_path)
+    monkeypatch.setattr(measure, "OUT", tmp_path / "data/metrics.json")
+    monkeypatch.setattr(measure, "TIMELINE", tmp_path / "data/timeline.json")
+    monkeypatch.delenv("BUFFER_API_KEY", raising=False)
+    monkeypatch.setattr(measure, "instagram", lambda: {"posts": {f"{now:%Y-%m-%d}-reel": {"views": 5}}})
+    monkeypatch.setattr(measure, "threads", lambda: {"posts": {f"{now:%Y-%m-%d}": {"views": 3}}})
+    assert measure.main() == 0
+    got = json.loads((tmp_path / "data/timeline.json").read_text(encoding="utf-8"))
+    assert set(got) == {"instagram", "threads"}
