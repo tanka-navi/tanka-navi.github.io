@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T05:57:58.461896+09:00",
+ "updated": "2027-01-01T05:55:34.626434+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 205,
+ "pool_size": 204,
  "items": [
   {
    "code": "k-relight_009-windhill20cs",
@@ -79,7 +79,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00601",
    "review_avg": 4.76,
    "review_count": 94,
-   "point_rate": 1
+   "point_rate": 2
   },
   {
    "code": "tenpoyouhinshop_sctb",
@@ -170,7 +170,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00401",
    "review_avg": 4.4,
    "review_count": 10,
-   "point_rate": 1
+   "point_rate": 2
   },
   {
    "code": "nuljapan_dgs706",
@@ -442,6 +442,7 @@
   676.8,
   676.9,
   677.3,
+  680.6,
   689.7,
   696.7,
   698.0,
@@ -451,7 +452,6 @@
   731.8,
   738.0,
   743.6,
-  762.7,
   763.9,
   768.0,
   776.6,
@@ -550,8 +550,8 @@
   1798.0,
   1801.2,
   1821.4,
-  1825.0,
   1840.0,
+  1841.7,
   1842.0,
   1858.5,
   1875.0,
@@ -563,7 +563,6 @@
   2100.0,
   2129.0,
   2156.0,
-  2166.7,
   2190.4,
   2202.4,
   2214.0,
@@ -1357,7 +1356,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_l9-06092",
     "review_avg": 4.33,
     "review_count": 9,
-    "point_rate": 1
+    "point_rate": 2
    },
    {
     "code": "nuljapan_dgs131",
@@ -1383,7 +1382,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_l9-06091k",
     "review_avg": 4.73,
     "review_count": 11,
-    "point_rate": 1
+    "point_rate": 2
    }
   ],
   "natural": [
@@ -1476,6 +1475,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/himejiryutsuu_101-r003-4902895043253",
     "review_avg": 0.0,
     "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "beisia_4901417169747x6",
+    "name": "クラシエ ナイーブ ボディソープ 桃の葉エキス配合 詰替用 1600ml×6個 | ボディソープ 肌に優しい 無添加 低刺激 敏感肌 カサつき ボディケア しっとり うるお",
+    "shop": "ベイシア ヤフーショップ",
+    "price": 6534,
+    "total": 9600.0,
+    "unit_price": 680.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4901417169747x6.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4901417169747x6",
+    "review_avg": 0.0,
+    "review_count": 1,
     "point_rate": 1
    },
    {
@@ -1645,7 +1657,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/jetdrug_4901797033027-10",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 2
    },
    {
     "code": "big-shop_b0827r3ddl",
@@ -1762,19 +1774,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/b-faith01_mamabutter-bs-2",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 1
-   },
-   {
-    "code": "akit-store_mamabutter-soap2",
-    "name": "MAMA BUTTER(ママバター) ボディソープ 2袋セット 無添加 無香料 (詰め替え) オーガニックシアバター配合 高保湿 400ml",
-    "shop": "サプリメントならAKITストア",
-    "price": 1680,
-    "total": 800.0,
-    "unit_price": 2100.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakit-store%2Fmamabutter-soap2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/akit-store_mamabutter-soap2",
-    "review_avg": 0.0,
-    "review_count": 0,
     "point_rate": 1
    }
   ],
@@ -2194,7 +2193,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpigeon-shop%2F2000431s.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/pigeon-shop_2000431s",
     "review_avg": 4.92,
-    "review_count": 135,
+    "review_count": 136,
     "point_rate": 1
    },
    {
@@ -2247,7 +2246,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00601",
     "review_avg": 4.76,
     "review_count": 94,
-    "point_rate": 1
+    "point_rate": 2
    },
    {
     "code": "nashigikan_sonota27",
@@ -2587,7 +2586,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00601",
     "review_avg": 4.76,
     "review_count": 94,
-    "point_rate": 1
+    "point_rate": 2
    },
    {
     "code": "wagonsale_4513574035614",
@@ -2638,7 +2637,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpigeon-shop%2F2000431s.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/pigeon-shop_2000431s",
     "review_avg": 4.92,
-    "review_count": 135,
+    "review_count": 136,
     "point_rate": 1
    },
    {

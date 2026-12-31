@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T05:57:58.461896+09:00",
+ "updated": "2027-01-01T05:55:34.626434+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 79,
+ "pool_size": 82,
  "items": [
   {
    "code": "itoman_10200006",
@@ -15,7 +15,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10200006",
    "review_avg": 5.0,
    "review_count": 5,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "rd-lohaco_ah70793",
@@ -71,7 +71,21 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10200004",
    "review_avg": 4.5,
    "review_count": 129,
-   "point_rate": 1
+   "point_rate": 5
+  },
+  {
+   "code": "tanomail_9689000",
+   "name": "ＴＡＮＯＳＥＥ リサイクルトイレットペーパー ダブル 芯あり ３０ｍ １セット（７２ロール：１２ロール×６パック）",
+   "shop": "ぱーそなるたのめーる",
+   "price": 3082,
+   "total": 21600.0,
+   "label": "30m×72ロール",
+   "unit_price": 142.7,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9689000.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9689000",
+   "review_avg": 4.93,
+   "review_count": 41,
+   "point_rate": 5
   },
   {
    "code": "cocodecow_y299eb",
@@ -158,6 +172,20 @@
    "point_rate": 5
   },
   {
+   "code": "bisuta_llodf000222",
+   "name": "スコッティ フラワーパック 3倍巻き 長持ち 75m 8ロール ダブル 香りつき トイレットロール [トイレットペーパー]",
+   "shop": "ロンロゼ",
+   "price": 980,
+   "total": 6000.0,
+   "label": "75m×8ロール",
+   "unit_price": 163.3,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbisuta%2Fllodf000222.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/bisuta_llodf000222",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
    "code": "rd-lohaco_1937176",
    "name": "トイレットペーパー ダブル 3倍長持ち 6ロール 75m スコッティフラワーパック 1箱（8パック48ロール入）（イチオシ）",
    "shop": "LOHACO by アスクル",
@@ -210,7 +238,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2F9a0504.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/kilat_9a0504",
    "review_avg": 4.56,
-   "review_count": 459,
+   "review_count": 460,
    "point_rate": 1
   },
   {
@@ -313,7 +341,7 @@
   },
   {
    "code": "beisia_4901750282745-8",
-   "name": "【ポイント15倍！12/1 3:00-31迄】クリネックス 長持ちロール トイレットペーパー ダブル 8ロール×8袋セット(1ロール45m) | トイレットペーパー ダブル 長持ち",
+   "name": "【ポイント10倍！1/1 3:00-1/31迄】クリネックス 長持ちロール トイレットペーパー ダブル 8ロール×8袋セット(1ロール45m) | トイレットペーパー ダブル 長持ち",
    "shop": "ベイシア ヤフーショップ",
    "price": 5472,
    "total": 28800.0,
@@ -321,9 +349,9 @@
    "unit_price": 190.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4901750282745-8.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4901750282745-8",
-   "review_avg": 4.79,
-   "review_count": 14,
-   "point_rate": 15
+   "review_avg": 4.8,
+   "review_count": 15,
+   "point_rate": 10
   },
   {
    "code": "tanomail_9627682",
@@ -394,34 +422,6 @@
    "review_avg": 5.0,
    "review_count": 6,
    "point_rate": 1
-  },
-  {
-   "code": "petkan_7165241",
-   "name": "トイレットペーパー ダブル 芯なし 丸富製紙 8個セット×4ロール 長巻き ちり紙 125m お得用 ペンギン芯なし超ロング",
-   "shop": "メガストア Yahoo!店",
-   "price": 7800,
-   "total": 40000.0,
-   "label": "125m×32ロール",
-   "unit_price": 195.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7165241.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7165241",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "ec-try_4902727000904",
-   "name": "トイレットペーパー 業務用 ペンギン 緑茶の力 35m巻 ダブル 紙芯あり 12ロールｘ6パック 1ケース 爆買",
-   "shop": "ECトライ Yahoo!店",
-   "price": 4980,
-   "total": 25200.0,
-   "label": "35m×72ロール",
-   "unit_price": 197.6,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fec-try%2F4902727000904.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/ec-try_4902727000904",
-   "review_avg": 5.0,
-   "review_count": 5,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -430,12 +430,14 @@
   134.8,
   135.4,
   135.7,
+  142.7,
   143.2,
   143.3,
   146.4,
   147.8,
   155.6,
   160.8,
+  163.3,
   165.0,
   170.1,
   173.6,
@@ -477,14 +479,15 @@
   243.8,
   244.4,
   245.3,
+  249.9,
   250.1,
   254.0,
   260.8,
   263.3,
   266.2,
   267.2,
-  271.2,
   271.7,
+  283.8,
   285.7,
   297.4,
   298.5,
@@ -493,6 +496,7 @@
   326.7,
   327.7,
   340.0,
+  363.0,
   366.7,
   366.7,
   366.7,
@@ -500,7 +504,6 @@
   385.3,
   415.3,
   450.0,
-  496.7,
   545.0,
   575.0,
   825.6
@@ -519,7 +522,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10200006",
     "review_avg": 5.0,
     "review_count": 5,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "rd-lohaco_ah70793",
@@ -575,7 +578,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10200004",
     "review_avg": 4.5,
     "review_count": 129,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "cocodecow_y299eb",
@@ -589,6 +592,20 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_y299eb",
     "review_avg": 4.47,
     "review_count": 34,
+    "point_rate": 1
+   },
+   {
+    "code": "bisuta_llodf000222",
+    "name": "スコッティ フラワーパック 3倍巻き 長持ち 75m 8ロール ダブル 香りつき トイレットロール [トイレットペーパー]",
+    "shop": "ロンロゼ",
+    "price": 980,
+    "total": 6000.0,
+    "label": "75m×8ロール",
+    "unit_price": 163.3,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbisuta%2Fllodf000222.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/bisuta_llodf000222",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -691,7 +708,7 @@
    },
    {
     "code": "beisia_4901750282745-8",
-    "name": "【ポイント15倍！12/1 3:00-31迄】クリネックス 長持ちロール トイレットペーパー ダブル 8ロール×8袋セット(1ロール45m) | トイレットペーパー ダブル 長持ち",
+    "name": "【ポイント10倍！1/1 3:00-1/31迄】クリネックス 長持ちロール トイレットペーパー ダブル 8ロール×8袋セット(1ロール45m) | トイレットペーパー ダブル 長持ち",
     "shop": "ベイシア ヤフーショップ",
     "price": 5472,
     "total": 28800.0,
@@ -699,9 +716,9 @@
     "unit_price": 190.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4901750282745-8.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4901750282745-8",
-    "review_avg": 4.79,
-    "review_count": 14,
-    "point_rate": 15
+    "review_avg": 4.8,
+    "review_count": 15,
+    "point_rate": 10
    },
    {
     "code": "tanomail_9627682",
@@ -869,7 +886,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/try3_4901750227203",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 2
    },
    {
     "code": "tanomail_7692741",
@@ -912,20 +929,6 @@
     "review_avg": 4.67,
     "review_count": 3,
     "point_rate": 1
-   },
-   {
-    "code": "tanomail_7694226",
-    "name": "エリエール シャワートイレのためにつくった吸水力が２倍のトイレットペーパー フラワープリント香水付 ダブル ２５ｍ ７２ロール：１８ロール×４パック",
-    "shop": "ぱーそなるたのめーる",
-    "price": 4400,
-    "total": 18000.0,
-    "label": "25m×72ロール",
-    "unit_price": 244.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7694226.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_7694226",
-    "review_avg": 4.86,
-    "review_count": 207,
-    "point_rate": 1
    }
   ],
   "coreless": [
@@ -941,7 +944,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10200006",
     "review_avg": 5.0,
     "review_count": 5,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "green-consumer-shop_tyoulong32rw-saisei-2866",
@@ -983,7 +986,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10200004",
     "review_avg": 4.5,
     "review_count": 129,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "kilat_9q1851",
@@ -1095,7 +1098,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fujiyaku_4902727011856-8",
     "review_avg": 4.5,
     "review_count": 6,
-    "point_rate": 1
+    "point_rate": 10
    },
    {
     "code": "rd-lohaco_ep88182",
@@ -1223,7 +1226,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10200006",
     "review_avg": 5.0,
     "review_count": 5,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "green-consumer-shop_tyoulong32rw-saisei-2866",
@@ -1265,7 +1268,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10200004",
     "review_avg": 4.5,
     "review_count": 129,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "ecjoyecj30_6549328",
@@ -1391,7 +1394,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10055001",
     "review_avg": 4.75,
     "review_count": 4,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "itoman_1008020",
@@ -1405,7 +1408,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_1008020",
     "review_avg": 4.55,
     "review_count": 11,
-    "point_rate": 1
+    "point_rate": 5
    }
   ],
   "popular": [
@@ -1462,7 +1465,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2F9a0504.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kilat_9a0504",
     "review_avg": 4.56,
-    "review_count": 459,
+    "review_count": 460,
     "point_rate": 1
    },
    {
@@ -1575,7 +1578,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10200004",
     "review_avg": 4.5,
     "review_count": 129,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "kilat_9q1851",
@@ -1718,6 +1721,20 @@
     "point_rate": 1
    },
    {
+    "code": "tanomail_9689000",
+    "name": "ＴＡＮＯＳＥＥ リサイクルトイレットペーパー ダブル 芯あり ３０ｍ １セット（７２ロール：１２ロール×６パック）",
+    "shop": "ぱーそなるたのめーる",
+    "price": 3082,
+    "total": 21600.0,
+    "label": "30m×72ロール",
+    "unit_price": 142.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9689000.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9689000",
+    "review_avg": 4.93,
+    "review_count": 41,
+    "point_rate": 5
+   },
+   {
     "code": "ecjoyecj30_6549328",
     "name": "KASUGA 春日製紙工業 トイレットペーパー ソネット業務用パック ダブル96ロール 114mm×30m NS-60WX8 再生紙",
     "shop": "エクセレントショップ",
@@ -1814,20 +1831,6 @@
     "review_avg": 3.52,
     "review_count": 21,
     "point_rate": 1
-   },
-   {
-    "code": "maki-seishi_threeheart30mw100",
-    "name": "個包装 トイレットペーパー ダブル 30m 100ロール 業務用 無香料 無漂白 無添加 再生紙100% スリーハート 日本製",
-    "shop": "岐阜のトイレットペーパー工場",
-    "price": 5810,
-    "total": 30000.0,
-    "label": "30m×100ロール",
-    "unit_price": 193.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaki-seishi%2Fthreeheart30mw100.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/maki-seishi_threeheart30mw100",
-    "review_avg": 4.83,
-    "review_count": 18,
-    "point_rate": 1
    }
   ],
   "toprated": [
@@ -1871,7 +1874,21 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10200004",
     "review_avg": 4.5,
     "review_count": 129,
-    "point_rate": 1
+    "point_rate": 5
+   },
+   {
+    "code": "tanomail_9689000",
+    "name": "ＴＡＮＯＳＥＥ リサイクルトイレットペーパー ダブル 芯あり ３０ｍ １セット（７２ロール：１２ロール×６パック）",
+    "shop": "ぱーそなるたのめーる",
+    "price": 3082,
+    "total": 21600.0,
+    "label": "30m×72ロール",
+    "unit_price": 142.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9689000.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_9689000",
+    "review_avg": 4.93,
+    "review_count": 41,
+    "point_rate": 5
    },
    {
     "code": "cocodecow_y299eb",
@@ -1982,7 +1999,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2F9a0504.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kilat_9a0504",
     "review_avg": 4.56,
-    "review_count": 459,
+    "review_count": 460,
     "point_rate": 1
    },
    {

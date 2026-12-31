@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:57:58.461896+09:00",
+ "updated": "2027-01-01T05:55:34.626434+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 218,
  "items": [
@@ -14,7 +14,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/kohnan-eshop_452283103893003",
    "review_avg": 0.0,
    "review_count": 2,
-   "point_rate": 1
+   "point_rate": 2
   },
   {
    "code": "chanet_303903",
@@ -92,6 +92,32 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/uchinokoshop_39575-39576-39577-39578-39579-2",
    "review_avg": 4.83,
    "review_count": 6,
+   "point_rate": 1
+  },
+  {
+   "code": "suzuberu_20261216023316-02570",
+   "name": "キャットフード 大容量 6.5kg にゃんズ満足 お魚ミックス ドライ",
+   "shop": "スズベル",
+   "price": 3042,
+   "total": 6500.0,
+   "unit_price": 468.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuzuberu%2F20261216023316-02570.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/suzuberu_20261216023316-02570",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "rd-lohaco_3237079",
+   "name": "ねこ元気 複数ねこ用 お魚とお肉のスペシャルブレンド 国産 3.0kg 4袋 キャットフード 猫 ドライ",
+   "shop": "LOHACO by アスクル",
+   "price": 5668,
+   "total": 12000.0,
+   "unit_price": 472.3,
+   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/3237079/",
+   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_3237079",
+   "review_avg": 4.55,
+   "review_count": 58,
    "point_rate": 1
   },
   {
@@ -238,6 +264,19 @@
    "point_rate": 1
   },
   {
+   "code": "chanet_375740",
+   "name": "キャットフード ペットライン キャネットチップ 多頭飼い用 ７ｋｇ ２種各１袋 国産 お一人様１点限り",
+   "shop": "チャーム charm ヤフー店",
+   "price": 6176,
+   "total": 7000.0,
+   "unit_price": 882.3,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F375740.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/chanet_375740",
+   "review_avg": 0.0,
+   "review_count": 2,
+   "point_rate": 1
+  },
+  {
    "code": "1096dog_w-152074-00-00",
    "name": "プロステージ ル・シャット 健康維持による免疫の維持に配慮 キャットフード ドライ 子猫〜成猫用 10kg",
    "shop": "モコペットチャリティストア",
@@ -303,19 +342,6 @@
    "point_rate": 1
   },
   {
-   "code": "chanet_334708",
-   "name": "キャットフード ペットライン メディファス 室内猫 毛玉ケアプラス １１歳から チキン＆フィッシュ味 １．４１ｋｇ×６",
-   "shop": "チャーム charm ヤフー店",
-   "price": 7942,
-   "total": 8460.0,
-   "unit_price": 938.8,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F334708.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/chanet_334708",
-   "review_avg": 4.5,
-   "review_count": 4,
-   "point_rate": 1
-  },
-  {
    "code": "petland_14247",
    "name": "サイエンスダイエット シニア 猫用 7歳以上 チキン 2.8kg 高齢猫 ( 2.8kg*4コセット )/ ヒルズ サイエンスダイエット ( キャットフード シニア )",
    "shop": "ペットランドYahoo!店",
@@ -366,32 +392,6 @@
    "review_avg": 4.73,
    "review_count": 113,
    "point_rate": 1
-  },
-  {
-   "code": "chanet_299867",
-   "name": "キャットフード オールウェル 室内猫用 フィッシュ味 挽き小魚とささみフリーズドライパウダー入り １．６ｋｇ×５ 猫",
-   "shop": "チャーム charm ヤフー店",
-   "price": 8200,
-   "total": 8000.0,
-   "unit_price": 1025.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F299867.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/chanet_299867",
-   "review_avg": 5.0,
-   "review_count": 3,
-   "point_rate": 10
-  },
-  {
-   "code": "nanonel_dm021",
-   "name": "ダイアモンドナチュラル 【正規品】 インドアキャット 8.16kg 大容量 大袋 安全 成猫 老猫 シニア猫 チキン ＆ ライス キャットフード ミーミ",
-   "shop": "MiiMI",
-   "price": 8400,
-   "total": 8160.0,
-   "unit_price": 1029.4,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnanonel%2Fdm021.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/nanonel_dm021",
-   "review_avg": 4.0,
-   "review_count": 5,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -402,6 +402,8 @@
   431.6,
   440.4,
   453.8,
+  468.0,
+  472.3,
   477.7,
   504.4,
   506.7,
@@ -413,18 +415,19 @@
   835.0,
   855.1,
   876.0,
+  882.3,
   916.6,
   918.3,
   923.3,
   924.2,
   927.8,
-  938.8,
   1000.4,
   1000.5,
   1023.2,
   1025.0,
   1025.0,
   1029.4,
+  1039.5,
   1040.9,
   1045.0,
   1078.4,
@@ -435,6 +438,7 @@
   1136.7,
   1142.2,
   1143.3,
+  1160.0,
   1160.0,
   1175.9,
   1179.2,
@@ -467,16 +471,15 @@
   1460.0,
   1470.0,
   1482.5,
-  1497.3,
   1500.0,
   1500.0,
   1508.6,
   1511.3,
+  1514.4,
   1518.0,
   1518.0,
   1518.0,
   1518.0,
-  1527.8,
   1537.5,
   1540.0,
   1542.7,
@@ -506,6 +509,7 @@
   1708.0,
   1708.0,
   1708.0,
+  1721.4,
   1724.1,
   1724.7,
   1753.0,
@@ -568,8 +572,6 @@
   2475.0,
   2475.0,
   2579.3,
-  2596.0,
-  2618.0,
   2683.3,
   2750.0,
   2777.5,
@@ -586,33 +588,31 @@
   3190.0,
   3190.0,
   3222.2,
+  3222.5,
   3271.4,
   3272.5,
   3300.0,
   3322.2,
-  3368.8,
-  3410.0,
   3438.1,
   3457.1,
   3484.8,
   3520.0,
+  3520.0,
   3543.6,
   3624.0,
-  3630.0,
-  3630.0,
   3636.9,
   3786.7,
   3812.0,
   3879.3,
   3882.4,
   4224.0,
-  4488.0,
   4551.5,
   4872.5,
   4990.3,
   5449.7,
   5737.4,
-  12923.3
+  12923.3,
+  15816.7
  ],
  "sub": {
   "indoor": [
@@ -640,19 +640,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chanet_283705",
     "review_avg": 4.81,
     "review_count": 26,
-    "point_rate": 1
-   },
-   {
-    "code": "chanet_334708",
-    "name": "キャットフード ペットライン メディファス 室内猫 毛玉ケアプラス １１歳から チキン＆フィッシュ味 １．４１ｋｇ×６",
-    "shop": "チャーム charm ヤフー店",
-    "price": 7942,
-    "total": 8460.0,
-    "unit_price": 938.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F334708.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_334708",
-    "review_avg": 4.5,
-    "review_count": 4,
     "point_rate": 1
    },
    {
@@ -705,7 +692,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chanet_299961",
     "review_avg": 4.55,
     "review_count": 11,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "chanet_376745",
@@ -731,19 +718,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/soukai_4520699610442",
     "review_avg": 5.0,
     "review_count": 5,
-    "point_rate": 1
-   },
-   {
-    "code": "rd-lohaco_aa28359",
-    "name": "ピュリナワン 猫 室内飼い猫用 1歳以上 チキン 2kg 6袋 キャットフード ドライ ネスレ日本",
-    "shop": "LOHACO by アスクル",
-    "price": 15493,
-    "total": 12000.0,
-    "unit_price": 1291.1,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/aa28359/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_aa28359",
-    "review_avg": 4.67,
-    "review_count": 9,
     "point_rate": 1
    },
    {
@@ -877,6 +851,19 @@
     "point_rate": 1
    },
    {
+    "code": "1096dog_w-137941-00-00",
+    "name": "【お得な4個セット】ロイヤルカナン インドア 4kg / 室内で生活する成猫用(生後12ヵ月齢から7歳まで) / ドライフード ジッパー有り[正規品]",
+    "shop": "モコペットチャリティストア",
+    "price": 24230,
+    "total": 16000.0,
+    "unit_price": 1514.4,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-137941-00-00.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/1096dog_w-137941-00-00",
+    "review_avg": 4.86,
+    "review_count": 37,
+    "point_rate": 1
+   },
+   {
     "code": "sweet-pet_set0455ro",
     "name": "【4kg×2袋】ロイヤルカナン FHN インドア 室内で生活する成猫用 生後12ヵ月齢から7歳まで (猫・キャット)[正規品]",
     "shop": "スイートペットYahoo!店",
@@ -1005,6 +992,19 @@
     "review_avg": 4.74,
     "review_count": 755,
     "point_rate": 1
+   },
+   {
+    "code": "petland_t313743",
+    "name": "ロイヤルカナン フィーライン ヘルス ニュートリション インドア ( 10kg )/ ロイヤルカナン(ROYAL CANIN) ( キャットフード )",
+    "shop": "ペットランドYahoo!店",
+    "price": 15657,
+    "total": 10000.0,
+    "unit_price": 1565.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetland%2Ft313743.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/petland_t313743",
+    "review_avg": 4.49,
+    "review_count": 89,
+    "point_rate": 1
    }
   ],
   "senior": [
@@ -1045,19 +1045,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/beisia_4902418069258-4",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 1
-   },
-   {
-    "code": "chanet_334708",
-    "name": "キャットフード ペットライン メディファス 室内猫 毛玉ケアプラス １１歳から チキン＆フィッシュ味 １．４１ｋｇ×６",
-    "shop": "チャーム charm ヤフー店",
-    "price": 7942,
-    "total": 8460.0,
-    "unit_price": 938.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F334708.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_334708",
-    "review_avg": 4.5,
-    "review_count": 4,
     "point_rate": 1
    },
    {
@@ -1113,19 +1100,6 @@
     "point_rate": 1
    },
    {
-    "code": "chanet_207417",
-    "name": "キャットフード サイエンスダイエット シニア ７歳以上 高齢猫用 チキン ２．８ｋｇ ２袋 ヒルズ 猫 ドライ",
-    "shop": "チャーム charm ヤフー店",
-    "price": 6039,
-    "total": 5600.0,
-    "unit_price": 1078.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F207417.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_207417",
-    "review_avg": 4.85,
-    "review_count": 40,
-    "point_rate": 1
-   },
-   {
     "code": "sweet-pet_set2744s",
     "name": "【2.5kg×2袋】ヒルズ サイエンス・ダイエット 尿路の健康サポート 1歳以上の成猫・高齢猫用 チキン (猫・キャット)",
     "shop": "スイートペットYahoo!店",
@@ -1149,6 +1123,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/sweet-pet_set1275s",
     "review_avg": 4.56,
     "review_count": 18,
+    "point_rate": 1
+   },
+   {
+    "code": "chanet_307044",
+    "name": "キャットフード サイエンスダイエット 毛玉ケア ７歳以上 シニア チキン ２．５ｋｇ×４ ヒルズ 猫 ドライフード",
+    "shop": "チャーム charm ヤフー店",
+    "price": 12048,
+    "total": 10000.0,
+    "unit_price": 1204.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F307044.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_307044",
+    "review_avg": 4.44,
+    "review_count": 9,
     "point_rate": 1
    },
    {
@@ -1178,16 +1165,16 @@
     "point_rate": 1
    },
    {
-    "code": "chanet_307660",
-    "name": "キャットフード アイシア ミャウミャウ カリカリ小粒 シニア猫用 まぐろ味 １．０８ｋｇ×６",
+    "code": "chanet_307661",
+    "name": "キャットフード アイシア ミャウミャウ カリカリ小粒 シニア猫用 かつお味 １．０８ｋｇ×６",
     "shop": "チャーム charm ヤフー店",
     "price": 8835,
     "total": 6480.0,
     "unit_price": 1363.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F307660.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_307660",
-    "review_avg": 4.6,
-    "review_count": 5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F307661.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_307661",
+    "review_avg": 0.0,
+    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -1397,6 +1384,19 @@
     "review_avg": 4.61,
     "review_count": 56,
     "point_rate": 1
+   },
+   {
+    "code": "vetschoice_4589602260136",
+    "name": "おまけ付き ブリスミックス 猫用 チキン 4kg キャットフード 鶏 成猫 シニア 子ねこ 子猫 高齢猫 乳酸菌 アガリクス グルコサミン ドライフード 口臭 関節",
+    "shop": "ペッツチョイスショップ",
+    "price": 8283,
+    "total": 4000.0,
+    "unit_price": 2070.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvetschoice%2F4589602260136.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/vetschoice_4589602260136",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 5
    }
   ],
   "grain-free": [
@@ -1526,8 +1526,8 @@
     "unit_price": 1537.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestone1%2Fyk8666-a2508.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/bestone1_yk8666-a2508",
-    "review_avg": 5.0,
-    "review_count": 5,
+    "review_avg": 4.33,
+    "review_count": 6,
     "point_rate": 1
    },
    {
@@ -1541,6 +1541,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chanet_311254",
     "review_avg": 4.93,
     "review_count": 15,
+    "point_rate": 1
+   },
+   {
+    "code": "petgo-2nd_2025082701025",
+    "name": "ピュリナワン キャット 1歳から全ての年齢に グレインフリー チキン 1.6kg×6個【まとめ買い】",
+    "shop": "ペットゴー 2号館 ヤフー店",
+    "price": 16525,
+    "total": 9600.0,
+    "unit_price": 1721.4,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetgo-2nd%2F2025082701025.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/petgo-2nd_2025082701025",
+    "review_avg": 5.0,
+    "review_count": 12,
     "point_rate": 1
    },
    {
@@ -1622,16 +1635,16 @@
     "point_rate": 10
    },
    {
-    "code": "shimizustore_selectbalance-nekoadultchikin",
-    "name": "セレクトバランス グレインフリー アダルト チキン 1.6kg キャットフード 1才以上の成猫用 オリジナルおしぼり付き",
+    "code": "shimizustore_selectbalance-nekoagingcare",
+    "name": "セレクトバランス グレインフリー エイジングケア チキン 1.6kg キャットフード 7才以上の成猫の健康維持 オリジナルおしぼり付き",
     "shop": "清水雑貨商店",
     "price": 3960,
     "total": 1600.0,
     "unit_price": 2475.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshimizustore%2Fselectbalance-nekoadultchikin.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/shimizustore_selectbalance-nekoadultchikin",
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshimizustore%2Fselectbalance-nekoagingcare.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/shimizustore_selectbalance-nekoagingcare",
     "review_avg": 5.0,
-    "review_count": 4,
+    "review_count": 7,
     "point_rate": 10
    },
    {
@@ -1776,19 +1789,6 @@
     "review_avg": 4.8,
     "review_count": 5,
     "point_rate": 1
-   },
-   {
-    "code": "sakurasow-2_blismix-6-2",
-    "name": "ブリスミックス キャット pHコントロール グレインフリーチキン 猫用 1ｋg【キャットフード】【正規品】",
-    "shop": "サクラソーケンネルYahoo!ショッピング店",
-    "price": 3630,
-    "total": 1000.0,
-    "unit_price": 3630.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakurasow-2%2Fblismix-6-2.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sakurasow-2_blismix-6-2",
-    "review_avg": 4.63,
-    "review_count": 19,
-    "point_rate": 5
    }
   ],
   "popular": [
@@ -1958,7 +1958,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F288386.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/chanet_288386",
     "review_avg": 4.83,
-    "review_count": 358,
+    "review_count": 359,
     "point_rate": 1
    },
    {
@@ -2198,6 +2198,19 @@
     "point_rate": 1
    },
    {
+    "code": "rd-lohaco_3237079",
+    "name": "ねこ元気 複数ねこ用 お魚とお肉のスペシャルブレンド 国産 3.0kg 4袋 キャットフード 猫 ドライ",
+    "shop": "LOHACO by アスクル",
+    "price": 5668,
+    "total": 12000.0,
+    "unit_price": 472.3,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/3237079/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_3237079",
+    "review_avg": 4.55,
+    "review_count": 58,
+    "point_rate": 1
+   },
+   {
     "code": "rd-lohaco_p299000",
     "name": "メディファス 猫 1歳から チキン味 6kg（500g×12袋）1個 キャットフード ドライ",
     "shop": "LOHACO by アスクル",
@@ -2250,6 +2263,19 @@
     "point_rate": 1
    },
    {
+    "code": "chanet_76649",
+    "name": "キャットフード コンボ まぐろ味・かつおぶし・小魚添え ７００ｇ １２袋 国産",
+    "shop": "チャーム charm ヤフー店",
+    "price": 8732,
+    "total": 8400.0,
+    "unit_price": 1039.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F76649.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_76649",
+    "review_avg": 4.87,
+    "review_count": 128,
+    "point_rate": 1
+   },
+   {
     "code": "chanet_109811",
     "name": "キャットフード サイエンスダイエット シニアプラス １１歳以上 高齢猫用 チキン ２．８ｋｇ×４袋 ヒルズ 猫",
     "shop": "チャーム charm ヤフー店",
@@ -2263,16 +2289,16 @@
     "point_rate": 1
    },
    {
-    "code": "chanet_207417",
-    "name": "キャットフード サイエンスダイエット シニア ７歳以上 高齢猫用 チキン ２．８ｋｇ ２袋 ヒルズ 猫 ドライ",
+    "code": "chanet_207412",
+    "name": "キャットフード サイエンスダイエット アダルト ライト １〜６歳 肥満傾向の成猫用 チキン ２．８ｋｇ×２袋 ヒルズ 猫 ドライ",
     "shop": "チャーム charm ヤフー店",
     "price": 6039,
     "total": 5600.0,
     "unit_price": 1078.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F207417.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_207417",
-    "review_avg": 4.85,
-    "review_count": 40,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F207412.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_207412",
+    "review_avg": 4.81,
+    "review_count": 52,
     "point_rate": 1
    },
    {
@@ -2285,7 +2311,7 @@
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/je51364/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_je51364",
     "review_avg": 4.78,
-    "review_count": 50,
+    "review_count": 51,
     "point_rate": 1
    },
    {
@@ -2403,6 +2429,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/familypet_52905133",
     "review_avg": 4.61,
     "review_count": 97,
+    "point_rate": 1
+   },
+   {
+    "code": "1096dog_w-137941-00-00",
+    "name": "【お得な4個セット】ロイヤルカナン インドア 4kg / 室内で生活する成猫用(生後12ヵ月齢から7歳まで) / ドライフード ジッパー有り[正規品]",
+    "shop": "モコペットチャリティストア",
+    "price": 24230,
+    "total": 16000.0,
+    "unit_price": 1514.4,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-137941-00-00.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/1096dog_w-137941-00-00",
+    "review_avg": 4.86,
+    "review_count": 37,
     "point_rate": 1
    },
    {
@@ -2533,45 +2572,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/koji_3182550706933",
     "review_avg": 4.74,
     "review_count": 68,
-    "point_rate": 1
-   },
-   {
-    "code": "1096dog_w-105175-00-00",
-    "name": "ロイヤルカナン インドア 4kg / 室内で生活する成猫用(生後12ヵ月齢から7歳まで) / ドライフード ジッパー有り[正規品]",
-    "shop": "モコペットチャリティストア",
-    "price": 6425,
-    "total": 4000.0,
-    "unit_price": 1606.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fw-105175-00-00.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/1096dog_w-105175-00-00",
-    "review_avg": 4.84,
-    "review_count": 167,
-    "point_rate": 1
-   },
-   {
-    "code": "1096dog_st-w-105175-00-00",
-    "name": "【お得な2個セット】ロイヤルカナン インドア 4kg / 室内で生活する成猫用(生後12ヵ月齢から7歳まで) / ドライフード ジッパー有り[正規品]",
-    "shop": "モコペットチャリティストア",
-    "price": 12850,
-    "total": 8000.0,
-    "unit_price": 1606.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2Fst-w-105175-00-00.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/1096dog_st-w-105175-00-00",
-    "review_avg": 4.73,
-    "review_count": 115,
-    "point_rate": 1
-   },
-   {
-    "code": "sweet-pet_77687275",
-    "name": "ロイヤルカナン FHN インドア 室内で生活する成猫用 生後12ヵ月齢から7歳まで 4kg (猫・キャット)[正規品]",
-    "shop": "スイートペットYahoo!店",
-    "price": 6476,
-    "total": 4000.0,
-    "unit_price": 1619.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2F77687275.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/sweet-pet_77687275",
-    "review_avg": 4.76,
-    "review_count": 1448,
     "point_rate": 1
    }
   ]

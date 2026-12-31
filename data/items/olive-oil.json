@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:57:58.461896+09:00",
+ "updated": "2027-01-01T05:55:34.626434+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 143,
  "items": [
@@ -92,7 +92,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/likaman_952988-3",
    "review_avg": 0.0,
    "review_count": 0,
-   "point_rate": 1
+   "point_rate": 3
   },
   {
    "code": "takaomarket_kz20123",
@@ -326,7 +326,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/sakeichi_952988-3",
    "review_avg": 0.0,
    "review_count": 0,
-   "point_rate": 1
+   "point_rate": 3
   },
   {
    "code": "felicity-y_22-delcs-exl-2",
@@ -378,7 +378,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/likaman_909755-12",
    "review_avg": 0.0,
    "review_count": 1,
-   "point_rate": 1
+   "point_rate": 3
   },
   {
    "code": "fiano-online_gran-maestro-extra-virgin-olive",
@@ -452,7 +452,6 @@
   2090.0,
   2120.4,
   2195.0,
-  2244.8,
   2276.7,
   2280.0,
   2290.0,
@@ -462,8 +461,8 @@
   2399.5,
   2580.0,
   2616.0,
-  2622.8,
   2672.0,
+  2744.8,
   2816.0,
   2835.0,
   2840.0,
@@ -474,7 +473,6 @@
   3132.0,
   3141.2,
   3200.0,
-  3320.0,
   3386.0,
   3393.3,
   3402.5,
@@ -489,9 +487,9 @@
   3780.0,
   3840.0,
   3847.5,
+  3886.0,
   3916.0,
   3940.0,
-  3960.0,
   3968.0,
   3987.3,
   4040.0,
@@ -501,6 +499,7 @@
   4237.0,
   4320.0,
   4396.0,
+  4416.0,
   4455.0,
   4588.0,
   4637.0,
@@ -511,13 +510,14 @@
   5186.7,
   5240.0,
   5533.3,
+  5700.0,
+  5800.0,
   5900.0,
-  6106.7,
   6480.0,
   6480.0,
   6533.3,
   6710.0,
-  7160.0,
+  6800.0,
   7344.0,
   7460.0,
   7484.0,
@@ -604,7 +604,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_952988-3",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 3
    },
    {
     "code": "kilat_s06490",
@@ -773,7 +773,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/sakeichi_952988-3",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 3
    },
    {
     "code": "felicity-y_22-delcs-exl-2",
@@ -825,7 +825,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_909755-12",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 1
+    "point_rate": 3
    },
    {
     "code": "fiano-online_gran-maestro-extra-virgin-olive",
@@ -890,7 +890,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_909755-6",
     "review_avg": 4.5,
     "review_count": 6,
-    "point_rate": 1
+    "point_rate": 3
    },
    {
     "code": "kameya-tartaruga_5559",
@@ -916,7 +916,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_909755-3",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 1
+    "point_rate": 3
    },
    {
     "code": "cellar_909755-3",
@@ -1087,7 +1087,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kitchen-garden_10013249",
     "review_avg": 4.77,
     "review_count": 13,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "keyroom_key5628",
@@ -1178,7 +1178,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kitchen-garden_10014315",
     "review_avg": 4.78,
     "review_count": 9,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "rd-lohaco_aa90595",
@@ -1204,7 +1204,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kitchen-garden_10014644",
     "review_avg": 4.38,
     "review_count": 13,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "soukaidrink_24127",
@@ -1243,6 +1243,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_u214029",
     "review_avg": 4.72,
     "review_count": 36,
+    "point_rate": 1
+   },
+   {
+    "code": "creatable_exim290a",
+    "name": "エコロヒコ 有機 エキストラバージン オリーブオイル 2500ml オレオエステパ スペイン 業務用 当店限定販売 オーガニック オリーブジャパン 2026 金賞",
+    "shop": "オリーブオイル専門店 crea table",
+    "price": 11040,
+    "total": 2500.0,
+    "unit_price": 4416.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcreatable%2Fexim290a.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/creatable_exim290a",
+    "review_avg": 4.5,
+    "review_count": 4,
     "point_rate": 1
    },
    {
@@ -1308,19 +1321,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/heartlandfukuoka_torelli-005",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "ryukyufront_8009004906723-3",
-    "name": "アルチェネロ 有機 エキストラヴァージン オリーブオイル ドルチェ 250ml ×3本セット 送料無料 オーガニック （※賞味27年11月〜）",
-    "shop": "琉球フロントWORLD SHOP ヤフー店",
-    "price": 4580,
-    "total": 750.0,
-    "unit_price": 6106.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fryukyufront%2F8009004906723-3.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/ryukyufront_8009004906723-3",
-    "review_avg": 4.73,
-    "review_count": 59,
     "point_rate": 1
    }
   ],
@@ -1414,7 +1414,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_952988-3",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 3
    },
    {
     "code": "takaomarket_kz20123",
@@ -1622,7 +1622,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/sakeichi_952988-3",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
+    "point_rate": 3
    },
    {
     "code": "felicity-y_22-delcs-exl-2",
@@ -1674,7 +1674,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/likaman_909755-12",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 1
+    "point_rate": 3
    },
    {
     "code": "fiano-online_gran-maestro-extra-virgin-olive",
@@ -1825,9 +1825,9 @@
     "code": "ryukyufront_8009004906723-3",
     "name": "アルチェネロ 有機 エキストラヴァージン オリーブオイル ドルチェ 250ml ×3本セット 送料無料 オーガニック （※賞味27年11月〜）",
     "shop": "琉球フロントWORLD SHOP ヤフー店",
-    "price": 4580,
+    "price": 4350,
     "total": 750.0,
-    "unit_price": 6106.7,
+    "unit_price": 5800.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fryukyufront%2F8009004906723-3.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/ryukyufront_8009004906723-3",
     "review_avg": 4.73,
@@ -1936,7 +1936,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kitchen-garden_10005737",
     "review_avg": 5.0,
     "review_count": 34,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "tokimekiya777_cos01746",
@@ -1975,7 +1975,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kitchen-garden_899774",
     "review_avg": 5.0,
     "review_count": 27,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "tsutsu-uraura_sol1000-6s",
@@ -2092,7 +2092,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kitchen-garden_10015141",
     "review_avg": 4.74,
     "review_count": 19,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "kilat_s06490",
@@ -2269,9 +2269,9 @@
     "code": "ryukyufront_8009004906723-3",
     "name": "アルチェネロ 有機 エキストラヴァージン オリーブオイル ドルチェ 250ml ×3本セット 送料無料 オーガニック （※賞味27年11月〜）",
     "shop": "琉球フロントWORLD SHOP ヤフー店",
-    "price": 4580,
+    "price": 4350,
     "total": 750.0,
-    "unit_price": 6106.7,
+    "unit_price": 5800.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fryukyufront%2F8009004906723-3.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/ryukyufront_8009004906723-3",
     "review_avg": 4.73,
@@ -2354,7 +2354,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kitchen-garden_10005737",
     "review_avg": 5.0,
     "review_count": 34,
-    "point_rate": 1
+    "point_rate": 5
    }
   ]
  }
