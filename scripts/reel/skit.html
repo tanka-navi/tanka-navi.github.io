@@ -126,7 +126,7 @@ function render(t){
  const fo=Math.max(k=='press'?1-c01((at('press')-.1)/.7):0,sm0(at)&&!tw?1-c01((at('twist')-.7)/.35):0);$('focus').setAttribute('opacity',fo*.85);$('focus').setAttribute('transform',`rotate(${Math.floor(t*12)%2*3} 540 700)`);
  cx+=Math.sin(t*95)*26*sh;cy+=Math.cos(t*83)*30*sh;
  $('world').setAttribute('transform',`translate(540 ${oy}) scale(${z}) translate(${-cx} ${-cy})`);
- $('file').setAttribute('opacity',k=='press'?0:1);$('flash').setAttribute('opacity',.5*Math.max(0,1-Math.abs(at('twist')-.1)/.12));
+ $('file').setAttribute('opacity',k=='press'||k=='twist'&&!tw?0:1);$('flash').setAttribute('opacity',.5*Math.max(0,1-Math.abs(at('twist')-.1)/.12));
  $('lamp').setAttribute('transform',`rotate(${Math.sin(t*1.9)*3.2+Math.sin(t*22)*5*sh} 540 -200)`);
  // 商品の入れかわり：小さいほうが右へ下がり、大きいほうが入ってくる
  const mv=after('next')?out((at('next')-.15)/.55):0;
