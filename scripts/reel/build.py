@@ -253,8 +253,12 @@ SEASON_START = dt.date(2026, 12, 26)
 SERIES = "買う前の値段メモ"  # 12/26 を第1回とする続きもの（D48）
 
 
+# 夜も、寸劇まるごとにする日（D86）。値は言い方の組み合わせの番号（skit.py の n）
+NIGHT_SKIT = {dt.date(2026, 12, 31): 9}
+
+
 def series_no(day: dt.date) -> int | None:
-    n = (day - SEASON_START).days + 1
+    n = (day - SEASON_START).days + 1 - sum(d < day for d in NIGHT_SKIT)  # 寸劇にした夜は、メモの回に数えない
     return n if n >= 1 else None
 
 
@@ -349,6 +353,8 @@ def _caption(r: dict, sns: str) -> str:
 def publish(work: Path) -> int:
     """できた動画を公開用フォルダに置き、投稿用のメタ情報を書く。"""
     r = json.loads((work / "reel.json").read_text(encoding="utf-8"))
+    if r.get("format") == "skit":
+        return skit().publish(work, "reel")
     d = OUT / "ig" / r["day"]
     d.mkdir(parents=True, exist_ok=True)
     shutil.copy(work / "reel.mp4", d / "reel.mp4")
@@ -391,6 +397,8 @@ def main() -> int:
     if not cat:
         print("reel: 今日は投稿日ではありません")
         return 0
+    if slug_daily and day in NIGHT_SKIT:
+        return skit().night(cats, cat, day, out)
     slug = cat["slug"]
     data = json.loads((ROOT / f"data/items/{slug}.json").read_text(encoding="utf-8"))
     # 3つの型を順番に出し、反応を比べる。--quiz / --chart / --ranking で指定もできる。作れない日は順位発表

@@ -65,6 +65,8 @@ def pick(cats: list[dict], day: dt.date, load) -> tuple[dict, dict] | None:
     chosen = None
     for n in range((day - START).days + 1):
         d = START + dt.timedelta(days=n)
+        if d - dt.timedelta(days=1) in rb.NIGHT_SKIT:  # 夜に寸劇で出した商品も、出した商品に数える
+            used.append(rb.pick_reel_category(cats, d - dt.timedelta(days=1))["slug"])
         night = {c["slug"] for k in range(-2, 3) if (c := rb.pick_reel_category(cats, d + dt.timedelta(days=k)))}
         pool = [c for c in rb.active(cats, d) if c["slug"] not in used[-10:] and c["slug"] not in night]
         order = sorted(pool, key=lambda c: (used.count(c["slug"]), (d.toordinal() * 7 + sum(map(ord, c["slug"])) * 13) % 101, c["slug"]))
@@ -85,7 +87,7 @@ def next_suspect(cats: list[dict], cat_slug: str, day: dt.date, load) -> dict | 
     return got[0] if got and got[0]["slug"] != cat_slug else None
 
 
-def make_skit(cat: dict, data: dict, day: dt.date, nxt: dict | None = None) -> dict | None:
+def make_skit(cat: dict, data: dict, day: dt.date, nxt: dict | None = None, night: bool = False) -> dict | None:
     base, q = make_script(cat, data), quiz(data, day, cat.get("kinds"))
     if not base or not q:
         return None
@@ -95,6 +97,8 @@ def make_skit(cat: dict, data: dict, day: dt.date, nxt: dict | None = None) -> d
         return None
     s, b, say, per = side["small"], side["big"], SPOKEN[cat["unit"]], base["per"]
     name, show, n = READING.get(cat["name"], cat["name"]), cat["name"].replace("豆・粉", ""), max(0, (day - START).days)
+    no = n + 1 + sum(d < day for d in rb.NIGHT_SKIT) + night  # 昼と夜を通した回の番号
+    n = rb.NIGHT_SKIT[day] if night else n
     use = lambda options: options[n % len(options)]  # noqa: E731
     lines = []
 
@@ -119,7 +123,7 @@ def make_skit(cat: dict, data: dict, day: dt.date, nxt: dict | None = None) -> d
         add("tease", "det", f"次の容疑者は、{READING.get(nxt['name'], nxt['name'])}。フォローして、待て。", "フォローして、待て。")
     add("site", "nar", "最安値は、プロフィールの単価ナビで！", "")
     add("cta", "nar", "これからも最安値を追求していきます。いいねと、フォローしてね！", "")
-    return {**base, "format": "skit", "template": "skit.html", "name": show, "side": side, "credit": CREDIT, "day": day.isoformat(), "no": n + 1,
+    return {**base, "format": "skit", "template": "skit.html", "name": show, "side": side, "credit": CREDIT, "day": day.isoformat(), "no": no,
             **look(cat), "lines": lines, **({"tease": {"name": nxt["name"].replace("豆・粉", ""), **look(nxt)}} if nxt else {})}
 
 
@@ -135,18 +139,18 @@ def caption(r: dict, sns: str) -> str:
         f"人と商品はイラストです。\n音声：{r['credit']}\n\n#{tag} #節約 #買い物")
 
 
-def publish(work: Path) -> int:
+def publish(work: Path, slot: str = "skit") -> int:
     r = json.loads((work / "reel.json").read_text(encoding="utf-8"))
     base = os.environ["SITE_URL"].rstrip("/")
     if not base.startswith("https://"):
         raise SystemExit("skit: SITE_URL が正しくありません")
     d = rb.OUT / "ig" / r["day"]
     d.mkdir(parents=True, exist_ok=True)
-    shutil.copy(work / "reel.mp4", d / "skit.mp4")
+    shutil.copy(work / "reel.mp4", d / f"{slot}.mp4")
     meta = {"date": r["day"], "category": r["category"], "format": "skit", "season": "", "ask": "", "caption": caption(r, "instagram"), "caption_tiktok": caption(r, "tiktok"),
-            "video": f"{base}/ig/{r['day']}/skit.mp4"}
-    (rb.OUT / "ig/skit.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"skit: {r['day']} {r['category']} を公開用に置きました")
+            "video": f"{base}/ig/{r['day']}/{slot}.mp4"}
+    (rb.OUT / f"ig/{slot}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{slot}: {r['day']} {r['category']} を公開用に置きました")
     return 0
 
 
@@ -247,16 +251,34 @@ def voice(reel: dict, out: Path, fx=None) -> None:
         w.writeframes(struct.pack(f"<{len(track)}h", *track))
 
 
+def load(cat: dict) -> dict | None:
+    f = rb.ROOT / f"data/items/{cat['slug']}.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+def save(reel: dict, out: Path) -> int:
+    out.mkdir(parents=True, exist_ok=True)
+    voice(reel, out)
+    (out / "reel.json").write_text(json.dumps(reel, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"skit: 第{reel['no']}回 {reel['category']} {reel['duration']}秒")
+    return 0
+
+
+def night(cats: list[dict], cat: dict, day: dt.date, out: Path) -> int:
+    """夜の動画を、寸劇まるごとで作る（D86）。予告は次の日の昼の寸劇。"""
+    reel = make_skit(cat, load(cat), day, next_suspect(cats, cat["slug"], day, load), True)
+    if not reel:
+        print("::warning::夜の寸劇に合う組み合わせがないため作りませんでした")
+        return 0
+    return save(reel, out)
+
+
 def main() -> int:
     slug, out, tease = sys.argv[1], Path(sys.argv[2]), "--tease" in sys.argv
     if slug == "--publish":
         return publish(out)
     cats = json.loads((rb.ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
     day = dt.datetime.now(rb.JST).date()
-
-    def load(cat: dict) -> dict | None:
-        f = rb.ROOT / f"data/items/{cat['slug']}.json"
-        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
 
     if slug == "--daily":
         cat, reel = pick(cats, day, load) or (None, None)
@@ -268,11 +290,7 @@ def main() -> int:
     if not reel:
         print("::warning::寸劇に合う組み合わせがないため作りませんでした")
         return 0
-    out.mkdir(parents=True, exist_ok=True)
-    voice(reel, out)
-    (out / "reel.json").write_text(json.dumps(reel, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"skit: {reel['category']} {reel['duration']}秒")
-    return 0
+    return save(reel, out)
 
 
 if __name__ == "__main__":
