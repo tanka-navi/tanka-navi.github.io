@@ -29,8 +29,8 @@ with_pr = rb.with_pr
 _pop, _samples, _spoken_size, fix_accent = rb._pop, rb._samples, rb._spoken_size, rb.fix_accent
 
 # 声はどれも 15.vvm の中。青山龍星は「個人」の利用なら、クレジットを書けば商用でも使える（音声モデル利用規約）
-VOICES = {"det": (82, "青山龍星", 1.5), "det!": (81, "青山龍星", 1.3), "small": (76, "ずんだもん", 1.5), "big": (80, "もち子さん", 1.68), "nar": (46, "小夜/SAYO", 1.6), "night": (46, "小夜/SAYO", 1.3)}
-CREDIT = "VOICEVOX:青山龍星・VOICEVOX:ずんだもん・VOICEVOX:もち子さん・VOICEVOX:小夜/SAYO"
+VOICES = {"det": (82, "青山龍星", 1.5), "det!": (81, "青山龍星", 1.3), "small": (76, "ずんだもん", 1.5), "big": (80, "もち子(cv 明日葉よもぎ)", 1.68), "nar": (46, "小夜/SAYO", 1.6), "night": (46, "小夜/SAYO", 1.3)}
+CREDIT = "VOICEVOX:青山龍星・VOICEVOX:ずんだもん・VOICEVOX:もち子(cv 明日葉よもぎ)・VOICEVOX:小夜/SAYO"
 GAP = {"hook": .15, "deny": .15, "press": .3, "confess": .55, "next": .15, "reply": .7, "twist": 1.5, "tease": .55, "site": .2, "cta": .6}
 PAUSE = .55  # せりふの中の「、」の間を縮める（白状の「うう…」は縮めない）
 ENV_FPS = 30
