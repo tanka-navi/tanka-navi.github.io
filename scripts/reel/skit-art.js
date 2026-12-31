@@ -1,4 +1,4 @@
-// 寸劇（skit.html）と裁判（court.html）で共通の、商品の絵と部品
+// 寸劇（skit.html）とほかの2次元の画面で使う、商品の絵と部品
 const $=i=>document.getElementById(i),c01=x=>Math.max(0,Math.min(1,x)),out=x=>1-Math.pow(1-c01(x),4),yen=n=>n.toLocaleString('ja-JP');
 const L='stroke="#17201c" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"';let R,S={};
 const wid=x=>[...x].reduce((w,c)=>w+(c.charCodeAt(0)<256?.62:1),0);

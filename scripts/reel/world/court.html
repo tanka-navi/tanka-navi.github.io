@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
+@font-face{font-family:Num;font-weight:800;src:url("../../../static/fonts/barlow-condensed-800-latin.woff2")}
+@font-face{font-family:Dela;src:url("../dela-gothic-one-sns.woff2")}
+*{box-sizing:border-box;margin:0}
+:root{--y:#ffd91c;--red:#d9291c;--ink:#17201c;--shell:#0b4433;--jp:"Noto Sans CJK JP",sans-serif}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#f5c400;color:var(--ink);font-family:var(--jp);font-weight:700}
+.n{font-family:Num;font-weight:800;line-height:.9}
+.d{font-family:Dela,var(--jp);font-weight:400;letter-spacing:-.03em}
+.head{position:absolute;top:190px;left:0;right:0;height:86px;padding:0 80px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:40px}
+.head .pr{font-weight:500;font-size:36px}
+.full{position:absolute;inset:0;background:var(--y);text-align:center;opacity:0}
+.full .top{margin-top:330px}.full p{font-size:64px}
+.full .box{margin:36px 90px;background:#fff;border:8px solid var(--ink);padding:36px 10px 40px}
+.full .box b{display:block;font-size:150px;line-height:1.2}.full .box span{font-size:52px}
+.full .go{margin:36px 90px;background:var(--shell);color:var(--y);font-size:62px;padding:22px 0 28px}
+.full h1{font-size:118px;background:var(--shell);color:var(--y);margin:26px 80px;padding:18px 0 30px;transform:rotate(-2deg)}
+.ask{display:flex;gap:30px;margin:44px 90px 26px}.ask div{flex:1;background:#fff;border:8px solid var(--ink);padding:30px 0;font-size:68px}.ask svg{display:block;width:130px;height:120px;margin:0 auto 8px}
+.full small{display:block;margin:36px 70px 0;font-size:28px;font-weight:500;line-height:1.55}
+#gl{position:absolute;inset:0;width:1080px;height:1920px}
+.head{z-index:5;color:#fff}.full~.head{mix-blend-mode:normal}
+#shade{position:absolute;inset:0;background:linear-gradient(rgba(8,4,2,.75),rgba(8,4,2,.5) 11%,rgba(8,4,2,0) 20%,rgba(8,4,2,0) 66%,rgba(8,4,2,.82) 78%,rgba(8,4,2,.9))}
+#cry,#sin,#obj{position:absolute;left:50px;right:50px;text-align:center;line-height:1;white-space:nowrap;opacity:0;color:#fff;-webkit-text-stroke:26px #17201c;paint-order:stroke fill;filter:drop-shadow(0 14px 0 rgba(0,0,0,.45))}
+#cry{top:1000px;font-size:290px;-webkit-text-stroke-color:#b3120c}
+#sin{top:1010px;font-size:178px;color:#ffd91c}
+#obj{top:1010px;font-size:190px;-webkit-text-stroke-color:#d9291c}
+#per{position:absolute;top:1318px;left:50%;transform:translateX(-50%) rotate(-2deg);background:var(--y);border:7px solid var(--ink);padding:8px 40px 14px;font-size:70px;white-space:nowrap;opacity:0}
+#cmp{position:absolute;left:70px;right:70px;top:296px;display:grid;grid-template-columns:1fr 1fr;gap:20px;opacity:0}
+#cmp div{background:#fff;border:7px solid var(--ink);padding:14px 4px 18px;text-align:center;font-size:36px}#cmp .n{font-size:140px;display:inline-block}#cmp .win{background:var(--y)}
+#sub{position:absolute;top:1290px;left:60px;right:60px;text-align:center;font-size:58px;line-height:1.4;color:#fff;text-shadow:0 0 12px #000,0 0 6px #000,0 3px 4px #000}
+#foot{position:absolute;top:1478px;left:40px;right:40px;text-align:center;font-size:26px;line-height:1.5;font-weight:500;color:#e6efe9;text-shadow:0 0 8px #000,0 0 4px #000}
+</style></head><body>
+<canvas id="gl"></canvas><div id="shade"></div>
+<div id="cry" class="d">被告！</div><div id="sin" class="d">高すぎ罪</div><div id="obj" class="d">異議あり！</div><div id="per" class="d"></div><div id="cmp"></div>
+<div id="sub"></div><div id="foot"></div>
+<div class="full" id="site"><p class="top d">値札だけじゃ、<br>わからない。</p><div class="box"><b class="d">単価ナビ</b><span>tanka-navi.github.io</span></div><p>いまの最安値を毎朝更新</p><div class="go d">プロフィールから見てね</div><small id="ssm"></small></div>
+<div class="full" id="cta"><p class="top d">これからも</p><h1 class="d">最安値を追求</h1><p class="d">していきます</p><div class="ask d"><div><svg viewBox="-4 -4 108 100"><path d="M50 88 C18 62 5 46 5 27 A23 23 0 0 1 50 18 A23 23 0 0 1 95 27 C95 46 82 62 50 88 Z" fill="#d9291c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>いいね</div><div><svg viewBox="-4 -4 108 100"><path d="M39 6 H61 V35 H90 V57 H61 V86 H39 V57 H10 V35 H39 Z" fill="#ffd91c" stroke="#17201c" stroke-width="5" stroke-linejoin="round"/></svg>フォロー</div></div><p class="d">してね！</p><small id="csm"></small></div>
+<div class="head"><span class="d">単価ナビ</span><span class="pr">PR</span></div>
+<script src="dist/court.js"></script></body></html>

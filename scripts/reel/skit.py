@@ -235,9 +235,10 @@ def voice(reel: dict, out: Path, fx=None) -> None:
     track = [0] * int(RATE * .15)
     for ln in reel["lines"]:
         ln["start"] = round(len(track) / RATE, 3)
+        track += [0] * int(RATE * ln.get("lead", 0))  # 先に絵を見せてから話す
         for k, (who, text) in enumerate(ln.get("segs") or [(ln["voice"], ln["say"])]):
             if k:
-                track += [0] * int(RATE * BEAT)
+                track += [0] * int(RATE * ln.get("beat", BEAT))
                 ln["cut"] = round(len(track) / RATE, 3)
             style, _, speed, tone, *pitch = VOICES[who]
             q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(text, style).kana), style)
