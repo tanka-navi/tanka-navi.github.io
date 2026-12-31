@@ -37,7 +37,7 @@ description: 単価ナビ（楽天アフィリエイトの単価比較サイト�
 5. **売れるための改善（毎回1つは必ず行う）**：`docs/improvement-backlog.md` の「未着手」から、売上への効果が大きく手間の小さいものを1つ選んで実装する。実装したら「完了」へ移し、新しい案を1つ以上「未着手」に足す。案の出し方:
    - 競合（マイベスト、価格.com など）のページ構成と比べて、足りない要素を探す（商品画像、比較の軸、ランキングの種類、内部リンク、サイトマップ、表示速度）。競合のページは読むだけにし、文章や画像は流用しない。
    - スマホのスクリーンショットを撮り、最初の画面で商品が見えるか、ボタンが押しやすいかを確認する。
-   - デザインの改善には、環境に入っているデザイン用スキルを使う: `impeccable`（audit / critique / polish で全体を点検・仕上げ）、`design-taste-frontend`（ありきたりなAIっぽい見た目を避ける）、`taste-copywriting`（文言をやさしく）、`emil-design-eng`・`review-animations`・`fix-layout-shift`（操作感・動き・表示のずれ）。スキルが見つからなければ使わずに進める。
+   - デザインの改善には、環境に入っているデザイン用スキルを使う: `impeccable`（audit / critique / polish で全体を点検・仕上げ）、`design-taste-frontend`（ありきたりなAIっぽい見た目を避ける）、`taste-copywriting`（文言をやさしく）、`emil-design-eng`・`improve-animations`・`fix-layout-shift`（操作感・動き・表示のずれ）。スキルが見つからなければ使わずに進める。
      スキルの指示より、このリポジトリのルールを優先する: Yahoo!のクレジット表記は改変しない、PR表記を消さない、根拠のない数値や効果を書かない、外部フォントやCDNを増やして表示を遅くしない。
    - 数値（Search Console、バリューコマースのクリック・成果）が届いていれば、それを根拠に優先度を決める。根拠のない数値は書かない。
    - **商品の種類を増やす（D30）**：毎月1〜3カテゴリを `config/categories.json` の `drafts` に追加し、翌日以降のデータで上位の商品名と単価を確認する。関係ない商品が混ざっていれば `must_include` / `ng_words` を直し、問題がなければ `categories` に移す（色は `static/style.css` と `DESIGN.md`、読み方は `scripts/reel/build.py` の READING も確認）。
