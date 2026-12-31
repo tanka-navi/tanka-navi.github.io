@@ -96,17 +96,23 @@ def test_skit_uses_real_prices_and_credits_every_voice():
     def load(c):
         f = root / f"data/items/{c['slug']}.json"
         return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
-    days = [skit.START + dt.timedelta(days=i) for i in range(40)]
-    got = [skit.pick(cats, d, load) for d in days]
-    assert all(got) and all(g[0]["slug"] != skit.rb.pick_reel_category(cats, d)["slug"] for g, d in zip(got, days))  # 夜の動画と同じ商品にしない
-    assert len({g[0]["slug"] for g in got[:10]}) >= 9
-    for d, g, after in zip(days, got, got[1:]):  # 予告した商品が、次の日の寸劇に本当に出る（D79）
-        nxt = skit.next_suspect(cats, g[0]["slug"], d, load)
-        assert nxt and nxt["slug"] == after[0]["slug"]
-        r = skit.make_skit(g[0], load(g[0]), d, nxt)
-        tease = next(x for x in r["lines"] if x["scene"] == "tease")
-        assert r["tease"]["name"] in skit.caption(r, "instagram") and "フォロー" in tease["say"] and len(r["lines"]) == 10
-    assert len({tuple(x["say"] for x in g[1]["lines"][:3] if x) for g in got}) >= 30
+    log, eps = {}, []
+    log.update({k: v for k, v in skit.posted().items() if k[0] < dt.date(2026, 12, 31)})
+    for i in range(40):  # 1日2本を40日続ける
+        d = dt.date(2026, 12, 31) + dt.timedelta(days=i)
+        got = skit.plan(cats, d, load, log)
+        assert len(got) == 3
+        for night in (False, True):
+            r = skit.make_skit(got[night], load(got[night]), d, got[night + 1], night)
+            tease = next(x for x in r["lines"] if x["scene"] == "tease")
+            assert r["tease"]["name"] in skit.caption(r, "instagram") and "フォロー" in tease["say"] and len(r["lines"]) == 10
+            log[(d, night)] = {"category": r["category"], "next": r["next_slug"]}
+            eps.append(r)
+    assert [e["no"] for e in eps] == list(range(2, 82))  # 回の番号が飛ばない
+    assert all(a["next_slug"] == b["category"] for a, b in zip(eps, eps[1:]))  # 予告した商品が、次の回に本当に出る（D79）
+    assert all(len({e["category"] for e in eps[k:k + 10]}) == 10 for k in range(70))  # 5日間は同じ商品が出ない
+    assert all(a["lines"][6]["say"] != b["lines"][6]["say"] for a, b in zip(eps, eps[1:]))  # 同じオチを続けない
+    assert [e["category"] for e in eps[:3]] == ["dish-soap", "sparkling", "oatmeal"] and "逮捕" in eps[1]["lines"][6]["say"] and "カツ丼" in eps[2]["lines"][6]["say"]
 
 
 def test_publishers_have_every_name_they_use():

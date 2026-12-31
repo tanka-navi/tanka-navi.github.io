@@ -106,7 +106,7 @@ def main() -> int:
     if not post:
         raise RuntimeError(f"Buffer が投稿を受け付けませんでした: {res['createPost'].get('message')}")
     # 受け付けられた時点で記録する（この後の確認に失敗しても、二重に投稿しないため）
-    posted[key] = {"category": meta["category"], "format": meta.get("format", "ranking"), "season": meta.get("season", ""), "ask": meta.get("ask", ""), "buffer_post_id": post["id"], "at": dt.datetime.now(JST).isoformat(timespec="minutes")}
+    posted[key] = {"category": meta["category"], "format": meta.get("format", "ranking"), "season": meta.get("season", ""), "ask": meta.get("ask", ""), **({"next": meta["next"]} if meta.get("next") else {}), "buffer_post_id": post["id"], "at": dt.datetime.now(JST).isoformat(timespec="minutes")}
     POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"tiktok: {key} {meta['category']} を {channel['name']} あてに受け付けました")
     state: dict = {}

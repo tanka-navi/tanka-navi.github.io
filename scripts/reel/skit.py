@@ -39,18 +39,21 @@ ENV_FPS = 30
 
 
 START = dt.date(2026, 12, 30)  # 第1回
-TEASE_FROM = dt.date(2027, 1, 1)  # この日（第3回）から、毎日の投稿に「次の容疑者」の予告を付ける（D79）
-# 毎回同じに聞こえないよう、言い方を日ごとに変える（組み合わせで24通り）。{pay} {name} {say} {p} は実データが入る
-HOOK = ("{pay}円の{name}。お前、本当に安いのか？", "{pay}円の{name}。なぜ呼ばれたか、わかるな？", "{pay}円の{name}。安いふりを、してないか？")
+# 毎回同じに聞こえないよう、言い方を日ごとに変える（組み合わせで420通り）。{pay} {name} {say} {p} は実データが入る
+HOOK = ("{pay}円の{name}。お前、本当に安いのか？", "{pay}円の{name}。なぜ呼ばれたか、わかるな？", "{pay}円の{name}。安いふりを、してないか？",
+        "{pay}円の{name}。その値札、誰に書かせた？", "{pay}円の{name}。目を見て、もう一度、安いと言え。")
 DENY = ("安いですよ！値札を見て！", "え、値札、安いでしょ？", "ぼ、ぼくは、安いです！", "そんな！値札どおりですよ！")
 PRESS = ("値札はいい。{say}、いくらだ。", "ごまかすな。{say}、いくらだ。")
 CONFESS = ("うう…、{p}円、です。", "{p}円、です。ごめんなさい！")
-REPLY = ("見くびらないで。", "あら、中身を見て？", "計算が、あまいわね。")
+REPLY = ("見くびらないで。", "あら、中身を見て？", "計算が、あまいわね。", "見せかけの安さには、負けないわ。", "大きいだけじゃ、ないのよ。")
 # 驚いたあと、急に態度が変わるオチ。1つめを言い、一拍おいて2つめを言う（D85）
 TWIST = ((("det!", "なにっ！？"), ("det-", "お前、見た目で、損してるな。")),
          (("det!", "なにっ！？"), ("det!", "逮捕だ。俺の、買い物かごにな！")),
          (("det!", "なにっ！？"), ("det-", "カツ丼、食うか？")),
-         (("det!", "なにっ！？"), ("det-", "疑って、すまん。うちに、来い。")))
+         (("det!", "なにっ！？"), ("det-", "疑って、すまん。うちに、来い。")),
+         (("det!", "なにっ！？"), ("det-", "犯人は、この値札か。")),
+         (("det!", "なにっ！？"), ("det-", "釈放だ。家まで、送ろう。")),
+         (("det!", "なにっ！？"), ("det-", "弁護士を、呼べ。俺のだ。")))  # 7種類なので、昼と夜のどちらを見ている人にも全部が回る
 BEAT = .5  # 驚きとオチの間
 # 取り調べを受ける商品の絵。中身の色も商品に合わせる
 SHAPE = {"oatmeal": "pouch", "nuts": "pouch", "protein": "pouch", "coffee": "pouch", "cat-food": "pouch", "honey": "jar", "cat-litter": "bag", "toilet-double": "roll", "toilet-single": "roll", "tissue": "tissue", "detergent": "bag"}
@@ -59,32 +62,51 @@ TINT = {"tea": "#c9c25a", "vegetable-juice": "#e8694a", "olive-oil": "#d8c33c", 
         "detergent": "#9ec3ee", "garbage-bag": "#c3cad0", "dog-food": "#e0a878", "cat-food": "#dba6d6", "cat-litter": "#b9cbdc"}
 
 
-def pick(cats: list[dict], day: dt.date, load) -> tuple[dict, dict] | None:
-    """寸劇に出す商品。夜の動画の前後2日と、直近10回の寸劇と同じ商品は出さない。"""
-    used: list[str] = []
-    chosen = None
-    for n in range((day - START).days + 1):
-        d = START + dt.timedelta(days=n)
-        if d - dt.timedelta(days=1) in rb.NIGHT_SKIT:  # 夜に寸劇で出した商品も、出した商品に数える
-            used.append(rb.pick_reel_category(cats, d - dt.timedelta(days=1))["slug"])
-        night = {c["slug"] for k in range(-2, 3) if (c := rb.pick_reel_category(cats, d + dt.timedelta(days=k)))}
-        pool = [c for c in rb.active(cats, d) if c["slug"] not in used[-10:] and c["slug"] not in night]
-        order = sorted(pool, key=lambda c: (used.count(c["slug"]), (d.toordinal() * 7 + sum(map(ord, c["slug"])) * 13) % 101, c["slug"]))
-        if d < day:  # 過去の回は、その日のデータがないので順番だけたどる
-            used.append(order[0]["slug"])
-            continue
-        chosen = next(((c, r) for c in order if (x := load(c)) and (r := make_skit(c, x, d))), None)
-    return chosen
+FAMILY = {"toilet-double": "paper", "toilet-single": "paper", "tissue": "paper", "detergent": "wash", "softener": "wash", "body-soap": "soap", "hand-soap": "soap", "dish-soap": "soap", "cat-food": "pet", "dog-food": "pet", "cat-litter": "pet",
+          "water": "drink", "sparkling": "drink", "tea": "drink", "vegetable-juice": "drink", "rice": "grain", "oatmeal": "grain", "pasta": "grain"}  # 似た商品。直近3本と同じ仲間は、なるべく続けない
+ROOMS = ("board", "mirror", "night")  # 部屋。証拠の貼り紙の壁・マジックミラー・夜の窓。回ごとに変える（D87）
+KEEP = 16  # 直近のこの本数（約8日ぶん）と同じ商品は出さない
+FIXED = {(dt.date(2026, 12, 31), False): "dish-soap", (dt.date(2026, 12, 31), True): "sparkling", (dt.date(2027, 1, 1), False): "oatmeal"}  # 予告ずみの商品
+VARIANT = {(dt.date(2026, 12, 31), True): 225}
+
+
+def posted() -> dict:
+    """投稿ずみの動画の記録（Instagram と TikTok）。{(日付, 夜か): {"category", "next"}}"""
+    got: dict = {}
+    for name in ("tiktok", "ig"):
+        p = rb.ROOT / f"data/{name}_posted.json"
+        for key, v in (json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}).items():
+            if (m := re.fullmatch(r"(\d{4}-\d\d-\d\d)(-skit)?" + ("-reel" if name == "ig" else ""), key)) and v.get("category"):
+                got[(dt.date.fromisoformat(m[1]), not m[2])] = {"category": v["category"], "next": v.get("next", "")}
+    return got
+
+
+def plan(cats: list[dict], day: dt.date, load, log: dict | None = None) -> list[dict]:
+    """その日の昼・夜と、次の日の昼に出す商品（D87）。前の夜に予告した商品を最優先し、あとは最近出していないものから選ぶ。"""
+    log = posted() if log is None else log
+    used = [v["category"] for k, v in sorted(log.items()) if k[0] < day]
+    promised = log.get((day - dt.timedelta(days=1), True), {}).get("next")
+    out = []
+    for d, night in ((day, False), (day, True), (day + dt.timedelta(days=1), False)):
+        active = rb.active(cats, d)
+        now = (rb.season_of(d) or {}).get("slugs", [])
+        recent = used[-min(KEEP, len(active) - 5):]
+        order = sorted((c for c in active if c["slug"] not in recent),
+                       key=lambda c: (FAMILY.get(c["slug"], c["slug"]) in {FAMILY.get(u, u) for u in used[-3:]}, c["slug"] not in now, used.count(c["slug"]), (d.toordinal() * 7 + sum(map(ord, c["slug"])) * 13) % 101, c["slug"]))
+        first = FIXED.get((d, night)) or (promised if (d, night) == (day, False) else None)
+        order = [c for c in cats if c["slug"] == first] + order
+        cat = next((c for c in order if (x := load(c)) and make_skit(c, x, d, night=night)), None)
+        if not cat:
+            return out
+        if first and cat["slug"] != first:
+            print(f"::warning::予告した商品（{first}）で作れないため、{cat['slug']} に替えました")
+        out.append(cat)
+        used.append(cat["slug"])
+    return out
 
 
 def look(cat: dict) -> dict:
     return {"slug": cat["slug"], "shape": SHAPE.get(cat["slug"], "bottle" if cat["unit"] == "volume" else "bag"), "tint": TINT.get(cat["slug"], "#9ed6e8")}
-
-
-def next_suspect(cats: list[dict], cat_slug: str, day: dt.date, load) -> dict | None:
-    """予告に出す、次の日の寸劇の商品。選び方は本番と同じなので、予告と次の回が食い違わない。"""
-    got = pick(cats, day + dt.timedelta(days=1), load)
-    return got[0] if got and got[0]["slug"] != cat_slug else None
 
 
 def make_skit(cat: dict, data: dict, day: dt.date, nxt: dict | None = None, night: bool = False) -> dict | None:
@@ -96,9 +118,9 @@ def make_skit(cat: dict, data: dict, day: dt.date, nxt: dict | None = None, nigh
     if side["small"]["pay"] >= side["big"]["pay"] or side["small"]["price"] <= side["big"]["price"]:
         return None
     s, b, say, per = side["small"], side["big"], SPOKEN[cat["unit"]], base["per"]
-    name, show, n = READING.get(cat["name"], cat["name"]), cat["name"].replace("豆・粉", ""), max(0, (day - START).days)
-    no = n + 1 + sum(d < day for d in rb.NIGHT_SKIT) + night  # 昼と夜を通した回の番号
-    n = rb.NIGHT_SKIT[day] if night else n
+    name, show = READING.get(cat["name"], cat["name"]), cat["name"].replace("豆・粉", "")
+    no = max(1, 2 * (day - START).days + night)  # 昼と夜を通した回の番号（12/30 昼が第1回、12/31 から1日2回）
+    n = VARIANT.get((day, night), max(0, no - 2))
     use = lambda options: options[n % len(options)]  # noqa: E731
     lines = []
 
@@ -123,8 +145,8 @@ def make_skit(cat: dict, data: dict, day: dt.date, nxt: dict | None = None, nigh
         add("tease", "det", f"次の容疑者は、{READING.get(nxt['name'], nxt['name'])}。フォローして、待て。", "フォローして、待て。")
     add("site", "nar", "最安値は、プロフィールの単価ナビで！", "")
     add("cta", "nar", "これからも最安値を追求していきます。いいねと、フォローしてね！", "")
-    return {**base, "format": "skit", "template": "skit.html", "name": show, "side": side, "credit": CREDIT, "day": day.isoformat(), "no": no,
-            **look(cat), "lines": lines, **({"tease": {"name": nxt["name"].replace("豆・粉", ""), **look(nxt)}} if nxt else {})}
+    return {**base, "format": "skit", "template": "skit.html", "name": show, "side": side, "credit": CREDIT, "day": day.isoformat(), "no": no, "room": ROOMS[no % 3],
+            **look(cat), "lines": lines, **({"next_slug": nxt["slug"], "tease": {"name": nxt["name"].replace("豆・粉", ""), **look(nxt)}} if nxt else {})}
 
 
 def caption(r: dict, sns: str) -> str:
@@ -147,7 +169,7 @@ def publish(work: Path, slot: str = "skit") -> int:
     d = rb.OUT / "ig" / r["day"]
     d.mkdir(parents=True, exist_ok=True)
     shutil.copy(work / "reel.mp4", d / f"{slot}.mp4")
-    meta = {"date": r["day"], "category": r["category"], "format": "skit", "season": "", "ask": "", "caption": caption(r, "instagram"), "caption_tiktok": caption(r, "tiktok"),
+    meta = {"date": r["day"], "category": r["category"], "format": "skit", "season": "", "ask": "", "next": r.get("next_slug", ""), "caption": caption(r, "instagram"), "caption_tiktok": caption(r, "tiktok"),
             "video": f"{base}/ig/{r['day']}/{slot}.mp4"}
     (rb.OUT / f"ig/{slot}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{slot}: {r['day']} {r['category']} を公開用に置きました")
@@ -260,33 +282,32 @@ def save(reel: dict, out: Path) -> int:
     out.mkdir(parents=True, exist_ok=True)
     voice(reel, out)
     (out / "reel.json").write_text(json.dumps(reel, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"skit: 第{reel['no']}回 {reel['category']} {reel['duration']}秒")
+    print(f"skit: 第{reel['no']}回 {reel['category']} {reel['duration']}秒 次は {reel.get("next_slug", "なし")}")
     return 0
 
 
-def night(cats: list[dict], cat: dict, day: dt.date, out: Path) -> int:
-    """夜の動画を、寸劇まるごとで作る（D86）。予告は次の日の昼の寸劇。"""
-    reel = make_skit(cat, load(cat), day, next_suspect(cats, cat["slug"], day, load), True)
-    if not reel:
-        print("::warning::夜の寸劇に合う組み合わせがないため作りませんでした")
-        return 0
-    return save(reel, out)
+def make(cats: list[dict], day: dt.date, out: Path, night: bool) -> bool:
+    """その日の昼か夜の寸劇を作る。昼は夜の、夜は次の日の昼の商品を予告する。"""
+    got = plan(cats, day, load)
+    if len(got) <= night:
+        print("::warning::寸劇に合う組み合わせがないため作りませんでした")
+        return False
+    cat, nxt = got[night], got[night + 1] if len(got) > night + 1 else None
+    save(make_skit(cat, load(cat), day, nxt, night), out)
+    return True
 
 
 def main() -> int:
-    slug, out, tease = sys.argv[1], Path(sys.argv[2]), "--tease" in sys.argv
+    slug, out = sys.argv[1], Path(sys.argv[2])
     if slug == "--publish":
         return publish(out)
     cats = json.loads((rb.ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
     day = dt.datetime.now(rb.JST).date()
-
     if slug == "--daily":
-        cat, reel = pick(cats, day, load) or (None, None)
-    else:
-        cat = next(c for c in cats if c["slug"] == slug)
-        reel = make_skit(cat, load(cat), day)
-    if reel and (tease or slug == "--daily" and day >= TEASE_FROM) and (nxt := next_suspect(cats, cat["slug"], day, load)):
-        reel = make_skit(cat, load(cat), day, nxt)
+        make(cats, day, out, "--night" in sys.argv)
+        return 0
+    cat = next(c for c in cats if c["slug"] == slug)
+    reel = make_skit(cat, load(cat), day)
     if not reel:
         print("::warning::寸劇に合う組み合わせがないため作りませんでした")
         return 0

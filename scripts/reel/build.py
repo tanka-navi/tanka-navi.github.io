@@ -253,13 +253,12 @@ SEASON_START = dt.date(2026, 12, 26)
 SERIES = "買う前の値段メモ"  # 12/26 を第1回とする続きもの（D48）
 
 
-# 夜も、寸劇まるごとにする日（D86）。値は言い方の組み合わせの番号（skit.py の n）
-NIGHT_SKIT = {dt.date(2026, 12, 31): 9}
+NIGHT_SKIT_FROM = dt.date(2026, 12, 31)  # この日から、夜の動画も寸劇まるごとにする（D86・D87）
 
 
 def series_no(day: dt.date) -> int | None:
-    n = (day - SEASON_START).days + 1 - sum(d < day for d in NIGHT_SKIT)  # 寸劇にした夜は、メモの回に数えない
-    return n if n >= 1 else None
+    n = (day - SEASON_START).days + 1
+    return n if n >= 1 and day < NIGHT_SKIT_FROM else None
 
 
 def pick_reel_category(cats: list[dict], day: dt.date) -> dict | None:
@@ -397,8 +396,8 @@ def main() -> int:
     if not cat:
         print("reel: 今日は投稿日ではありません")
         return 0
-    if slug_daily and day in NIGHT_SKIT:
-        return skit().night(cats, cat, day, out)
+    if slug_daily and day >= NIGHT_SKIT_FROM and skit().make(cats, day, out, True):
+        return 0  # 寸劇に合う商品がない日だけ、下の今までの型で作る
     slug = cat["slug"]
     data = json.loads((ROOT / f"data/items/{slug}.json").read_text(encoding="utf-8"))
     # 3つの型を順番に出し、反応を比べる。--quiz / --chart / --ranking で指定もできる。作れない日は順位発表

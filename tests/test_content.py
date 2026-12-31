@@ -93,7 +93,7 @@ def test_opening_uses_a_real_price(cat):
 
 
 def test_series_and_wording():
-    assert reel.series_no(dt.date(2026, 12, 25)) is None and reel.series_no(dt.date(2026, 12, 26)) == 1 and reel.series_no(dt.date(2027, 1, 4)) == 9
+    assert reel.series_no(dt.date(2026, 12, 25)) is None and reel.series_no(dt.date(2026, 12, 26)) == 1 and reel.series_no(dt.date(2026, 12, 30)) == 5 and reel.series_no(dt.date(2027, 1, 4)) is None
     cat = next(c for c in CATS if c["slug"] == "water")
     data = json.loads((ROOT / "data/items/water.json").read_text(encoding="utf-8"))
     text = reel.make_caption({**reel.make_script(cat, data), "series": "買う前の値段メモ 第1回", "next": "お米"})
