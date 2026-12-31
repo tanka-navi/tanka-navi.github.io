@@ -4,7 +4,7 @@ set -euo pipefail
 export VV_DIR="${VV_DIR:-$HOME/voicevox}"
 work="$(mktemp -d)"
 get() { # URL 保存先 sha256（中身が違えば止める）
-  [ -f "$2" ] || { mkdir -p "$(dirname "$2")"; curl -sSLf --retry 3 -o "$2.part" "$1"; mv "$2.part" "$2"; }
+  [ -f "$2" ] || { mkdir -p "$(dirname "$2")"; curl -sSLf --retry 3 --max-time 180 -o "$2.part" "$1"; mv "$2.part" "$2"; }
   echo "$3  $2" | sha256sum -c --quiet || { rm -f "$2"; echo "reel: $2 の中身が想定と違います"; exit 1; }
 }
 gh=https://github.com
@@ -15,7 +15,15 @@ get $gh/VOICEVOX/onnxruntime-builder/releases/download/voicevox_onnxruntime-1.17
 get $gh/r9y9/open_jtalk/releases/download/v1.11.1/open_jtalk_dic_utf_8-1.11.tar.gz "$VV_DIR/dl/dic.tgz" fe6ba0e43542cef98339abdffd903e062008ea170b04e7e2a35da805902f382a
 [ -d "$VV_DIR/ort" ] || { mkdir -p "$VV_DIR/ort"; tar xzf "$VV_DIR/dl/ort.tgz" -C "$VV_DIR/ort"; }
 [ -d "$VV_DIR/dic" ] || { mkdir -p "$VV_DIR/dic"; tar xzf "$VV_DIR/dl/dic.tgz" -C "$VV_DIR/dic"; }
-command -v ffmpeg >/dev/null || sudo apt-get install -y -q ffmpeg >/dev/null
+# 動画に変換する道具。apt-get は固まって10分の時間切れになったことがあるので（12/31）、PyPI の固定版を使う
+if ! command -v ffmpeg >/dev/null; then
+  ff="$VV_DIR/dl/imageio_ffmpeg-0.6.0-py3-none-manylinux2014_x86_64.whl"
+  get https://files.pythonhosted.org/packages/a0/2d/43c8522a2038e9d0e7dbdf3a61195ecc31ca576fb1527a528c877e87d973/imageio_ffmpeg-0.6.0-py3-none-manylinux2014_x86_64.whl "$ff" c7e46fcec401dd990405049d2e2f475e2b397779df2519b544b8aab515195282
+  mkdir -p "$work/bin"
+  unzip -p "$ff" imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2 > "$work/bin/ffmpeg"
+  chmod +x "$work/bin/ffmpeg"
+  export PATH="$work/bin:$PATH"
+fi
 python3 -m venv "$work/env"
 "$work/env/bin/pip" install -q --disable-pip-version-check "$VV_DIR/dl/$whl"
 make="scripts/reel/${1:-build}.py"  # 引数なし=夜の動画、skit=昼の寸劇
