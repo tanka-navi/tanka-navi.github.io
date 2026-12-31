@@ -74,7 +74,8 @@ def test_reel_script_uses_only_real_numbers():
     kinds = [reel.pick_format(d) for d in days]
     assert max(kinds.count(f) for f in reel.FORMATS) - min(kinds.count(f) for f in reel.FORMATS) <= 1
     real = json.loads((reel.ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
-    picks = [reel.pick_reel_category(real, d)["slug"] for d in days]
+    days = [dt.date(2026, 12, 21) + dt.timedelta(days=i) for i in range(150)]  # 遅れて始まるカテゴリも一巡するように
+    picks = [c["slug"] for d in days if (c := reel.pick_reel_category(real, d))]
     assert all(len(set(picks[i:i + 6])) == 6 for i in range(len(picks) - 5)) and len(set(picks)) == sum(not c.get("mixed") for c in real)
     assert reel.reel_index(dt.date(2026, 12, 22)) is None and reel.reel_index(dt.date(2026, 12, 24)) == 1
     many = [{"url": f"u{i}", "unit_price": 200 + i * 10, "total": (5000, 10000, 20000)[i % 3], "price": 1, "shop": "店"} for i in range(24)]
