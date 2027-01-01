@@ -138,6 +138,8 @@ def piece_label(name: str, kind: str) -> str:
 
 def pack_label(name: str, kind: str, total: float) -> str:
     """「2L×6本」「500g×2袋」のように、1つの量と個数での書き方。商品名の数から総量ちょうどになる組が1つに決まるときだけ返す。"""
+    if kind == "ml100":  # 内部の数は ml の10倍
+        return pack_label(name, "volume", total / 10)
     t = normalize(name)
     sizes = {v for m in _SIZE_RE.finditer(t) for k, v in [_to_base(m.group(1), m.group(2))] if k == kind}
     counts = {int(n): word for n, word in re.findall(r"[×x\*]\s*(\d+)()", t)}
@@ -159,6 +161,9 @@ _EACH_RE = re.compile(rf"各\s*{_NUM}\s*{_UNIT}(?![a-wyz])(?!\s*[×x\*]?\s*\d)")
 
 def parse_total(name: str, kind: str) -> float | None:
     """商品名から総量を返す（weight→g, volume→ml, それ以外は PIECES の内部の数）。読み取れなければ None。"""
+    if kind == "ml100":  # 化粧品は100mlあたりで比べる。100ml がちょうど内部の数 1000 になる
+        ml = parse_total(name, "volume")
+        return None if ml is None else round(ml * 10, 3)
     t = normalize(name)
     if kind in PIECES:
         got = _parse_pieces(t, kind)

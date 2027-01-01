@@ -20,9 +20,10 @@ OUT = ROOT / "site"
 JST = dt.timezone(dt.timedelta(hours=9))
 # 単価はどれも「内部の数 1000 あたり」。長さは100m、組は100組、枚は10枚がちょうど1000になる（unitparse.PIECES）
 UNIT_LABEL = {"weight": ("kg", "1kgあたり"), "volume": ("L", "1Lあたり"), "length": ("100m", "100mあたり"),
-              "pair": ("100組", "100組あたり"), "sheet": ("10枚", "10枚あたり")}
+              "pair": ("100組", "100組あたり"), "sheet": ("10枚", "10枚あたり"), "ml100": ("100ml", "100mlあたり")}
 # 「その値段、安い？」の入力欄。(1つ分の呼び方, 個数の呼び方, [(単位, 内部の数への倍率)], 個数につける言葉)
 CHECK_UNITS = {"weight": ("1個の量", "個数", [("kg", 1000), ("g", 1)], ""), "volume": ("1個の量", "個数", [("L", 1000), ("ml", 1)], ""),
+               "ml100": ("1個の量", "個数", [("L", 10000), ("ml", 10)], ""),
                "length": ("1ロールの長さ", "ロール数", [("m", 10)], "ロール"), "pair": ("1箱・1個の組数", "箱・個数", [("組", 10)], "個"),
                "sheet": ("1袋・1箱の枚数", "袋・箱数", [("枚", 100)], "個")}
 MIN_ITEMS_FOR_PAGE = 3
@@ -63,7 +64,7 @@ def one(unit: str) -> str:
 
 
 def amount(unit: str) -> str:
-    return "容量" if unit in ("weight", "volume") else "量"
+    return "容量" if unit in ("weight", "volume", "ml100") else "量"
 
 
 def size_of(it: dict, unit: str) -> str:
@@ -79,6 +80,8 @@ def pack_of(it: dict, unit: str) -> str:
 def fmt_total(total: float, unit: str) -> str:
     if unit in ("length", "pair", "sheet"):
         return f"{total / {'length': 10, 'pair': 10, 'sheet': 100}[unit]:,.0f}{ {'length': 'm', 'pair': '組', 'sheet': '枚'}[unit]}"
+    if unit == "ml100":
+        total, unit = total / 10, "volume"
     if unit == "weight":
         return f"{total / 1000:g}kg" if total >= 1000 else f"{total:g}g"
     return f"{total / 1000:g}L" if total >= 1000 else f"{total:g}ml"

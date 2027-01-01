@@ -67,3 +67,12 @@ def test_sets_of_different_sizes_are_unparsed():
     assert parse_total("ダウニー 本体900ml×1本+詰替800ml×4袋", "volume") is None
     assert parse_total("チキン １．６ｋｇ×２袋＋白身魚 １．６ｋｇ×１袋", "weight") is None
     assert parse_total("薬用泡ハンドソープ 4L 殺菌+消毒 シトラスフルーティ 4000ml", "volume") == 4000
+
+
+def test_cosmetics_are_compared_per_100ml():
+    from build import fmt_total, size_of
+    name = "化粧水 詰め替え 400ml×2袋"
+    total = parse_total(name, "ml100")
+    assert total == 8000 and fmt_total(total, "ml100") == "800ml" and fmt_total(20000, "ml100") == "2L"
+    assert size_of({"name": name, "total": total}, "ml100") == "400ml×2袋"
+    assert 1600 / (total / 1000) == 200  # 800mlで1,600円なら、100mlあたり200円
