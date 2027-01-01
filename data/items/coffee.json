@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T19:54:31.392603+09:00",
+ "updated": "2027-01-01T20:14:29.534227+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 145,
+ "pool_size": 142,
  "items": [
   {
    "code": "cafe_8005",
@@ -477,7 +477,6 @@
   3888.0,
   3920.4,
   3937.2,
-  3960.0,
   3982.0,
   4016.2,
   4016.9,
@@ -535,9 +534,7 @@
   8780.0,
   8855.0,
   9800.0,
-  12030.0,
   12956.0,
-  13392.0,
   13472.0,
   14036.0
  ],
@@ -2556,19 +2553,6 @@
     "point_rate": 1
    },
    {
-    "code": "patie_ymj-01008",
-    "name": "年末年始出荷可 tower 山崎実業 バルブ付き密閉コーヒーキャニスター タワー キッチン 公式送料無料 6907 6908 ホワイト ブラック / コーヒー粉 500g 収納",
-    "shop": "家具のソムリエ",
-    "price": 1980,
-    "total": 500.0,
-    "unit_price": 3960.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpatie%2Fymj-01008.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/patie_ymj-01008",
-    "review_avg": 4.22,
-    "review_count": 9,
-    "point_rate": 1
-   },
-   {
     "code": "babascoffee_cr-tz-008",
     "name": "最高鮮度 キリマンジャロ タンザニアAA 500g (250g x 2) コーヒー豆 コーヒー粉 自家焙煎 煎りたて新鮮",
     "shop": "最高鮮度の珈琲豆 プレミアムコーヒークラブ",
@@ -2621,19 +2605,6 @@
     "point_rate": 1
    },
    {
-    "code": "tsutsu-uraura_shozan-coffee-500",
-    "name": "勝山ネクステージ 仙台勝山館 MCTコーヒークリーマー500g",
-    "shop": "にっぽん津々浦々",
-    "price": 6015,
-    "total": 500.0,
-    "unit_price": 12030.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsutsu-uraura%2Fshozan-coffee-500.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/tsutsu-uraura_shozan-coffee-500",
-    "review_avg": 4.87,
-    "review_count": 23,
-    "point_rate": 1
-   },
-   {
     "code": "gourmetcoffee_2669a",
     "name": "タイプ11(R)スペシャルティ珈琲大入り福袋（HONUタン・クリス・ラデュ・ベモス/各500g）/珈琲豆",
     "shop": "グルメコーヒー豆専門!加藤珈琲店",
@@ -2644,19 +2615,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_2669a",
     "review_avg": 4.61,
     "review_count": 1833,
-    "point_rate": 1
-   },
-   {
-    "code": "honokasha_maya003",
-    "name": "マヤナッツ コーヒー風 500g",
-    "shop": "ホノカ社",
-    "price": 6696,
-    "total": 500.0,
-    "unit_price": 13392.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhonokasha%2Fmaya003.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/honokasha_maya003",
-    "review_avg": 5.0,
-    "review_count": 3,
     "point_rate": 1
    },
    {
@@ -2716,7 +2674,7 @@
   }
  },
  "small": {
-  "count": 14,
-  "median": 8370.0
+  "count": 11,
+  "median": 7960.0
  }
 }

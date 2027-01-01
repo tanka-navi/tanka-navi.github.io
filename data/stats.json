@@ -9709,33 +9709,29 @@
    ]
   },
   "chicken": {
-   "affiliate_links": 47,
-   "duplicates": 6,
+   "affiliate_links": 34,
+   "duplicates": 5,
    "fetched": 693,
-   "ng": 243,
-   "off_category": 27,
-   "out_of_range": 9,
+   "ng": 268,
+   "off_category": 24,
+   "out_of_range": 6,
    "postage": 0,
-   "ranked": 48,
-   "shoryo": 26,
+   "ranked": 34,
+   "shoryo": 13,
    "subpages": {
-    "2kg": 14,
+    "2kg": 10,
     "domestic": 30,
-    "minced": 4,
+    "minced": 3,
     "popular": 30,
     "regular": 30,
-    "shoryo": 26,
-    "toprated": 9
+    "shoryo": 13,
+    "toprated": 7
    },
-   "unparsed": 11,
+   "unparsed": 7,
    "unparsed_samples": [
     "鶏むね肉100レシピ/市瀬悦子/レシピ",
     "焼き鳥 冷凍 地鶏 鶏肉 鶏むね肉 送料無料 創業明治33年さんわ 鶏三和 地鶏 三和の名古屋コーチン むね 焼鳥串(12本)",
     "●【送料無料】【鳥刺し】鶏のたたきセット(スライスたたき3P+むね肉ブロックたたき2P)合計5P約800g以上(10人前)■鮮度そのまま超急速冷凍【8kgまで同梱可】",
-    "柚子胡椒付 鶏たたき 炭火焼【鶏もも肉120gのみ賞味期限2027/02/03】【1】むね肉スライス210g×5【2】もも肉切り落とし120g×5【3】もも炭火焼き200g×5",
-    "鶏肉 鳥肉 チキン 卵 水郷どり 朝びき朝どりセット もも肉2枚 胸肉2枚 ささみ2本 自然卵 放し飼い自然卵 ５個詰（＋破損補償分１個） 送料無料",
-    "●【送料無料】人気1位の親鶏たたき3P×種鶏たたきもも肉＆むね肉食べ比べ3P 合計6P(600g入)■鮮度そのまま超急速冷凍【8kgまで同梱可】",
-    "菜彩鶏 鶏もも肉 むね肉セット もも肉2kg+むね肉2kg 合計4kgセット 岩手県産",
     "高たんぱく つくね 2kg 肉卸 冷凍 総菜 肉 たんぱく質 23g 健康 プロテイン おかず 鶏 むね肉 爆買",
     "国産 桜姫 鶏むね肉 5.8kg（1枚300g前後×15〜21枚）個包装 冷凍 業務用 銘柄鶏",
     "【12/19(土)-1/7(木)配送不可】【冷蔵】 鶏むね肉 地鶏 鶏肉 送料無料 創業明治33年さんわ 鶏三和 むね肉約5〜7枚入り 三和の純鶏名古屋コーチンむね肉",
@@ -9743,24 +9739,24 @@
    ]
   },
   "coffee": {
-   "affiliate_links": 137,
+   "affiliate_links": 134,
    "duplicates": 32,
    "fetched": 700,
-   "ng": 100,
+   "ng": 106,
    "off_category": 9,
-   "out_of_range": 11,
+   "out_of_range": 10,
    "postage": 0,
-   "ranked": 145,
-   "shoryo": 14,
+   "ranked": 142,
+   "shoryo": 11,
    "subpages": {
     "1kg": 30,
     "beans": 30,
     "ground": 30,
     "popular": 30,
-    "shoryo": 14,
+    "shoryo": 11,
     "toprated": 30
    },
-   "unparsed": 70,
+   "unparsed": 68,
    "unparsed_samples": [
     "☆2kg最安値級4,195円☆コーヒー豆 コーヒー粉 1kg / 2kg / 4kg ハウスブレンド レギュラーコーヒー コーヒー 送料無料",
     "【超お得・最安1袋1060円〜】コーヒー 珈琲 コーヒー豆 コーヒー粉 豆のまま 500g 1kg 2kg リッチブレンド 珈琲豆 大容量 コク深い 粉 豆 送料無料 GURAMU",
@@ -10009,11 +10005,11 @@
    ]
   },
   "honey": {
-   "affiliate_links": 109,
+   "affiliate_links": 105,
    "duplicates": 9,
    "fetched": 700,
-   "ng": 195,
-   "off_category": 17,
+   "ng": 202,
+   "off_category": 14,
    "out_of_range": 24,
    "outlier_samples": [
     "484円 Ａ＆純粋はちみつ 1kg×12個",
@@ -10023,8 +10019,8 @@
    ],
    "outliers": 4,
    "postage": 0,
-   "ranked": 111,
-   "shoryo": 68,
+   "ranked": 107,
+   "shoryo": 64,
    "subpages": {
     "1kg": 30,
     "acacia": 30,
@@ -10115,22 +10111,22 @@
    ]
   },
   "olive-oil": {
-   "affiliate_links": 133,
+   "affiliate_links": 129,
    "duplicates": 23,
    "fetched": 700,
-   "ng": 117,
+   "ng": 121,
    "off_category": 33,
    "out_of_range": 6,
    "postage": 0,
-   "ranked": 141,
-   "shoryo": 43,
+   "ranked": 137,
+   "shoryo": 42,
    "subpages": {
     "extra-virgin": 30,
     "large": 30,
     "organic": 30,
     "popular": 30,
     "shoryo": 30,
-    "toprated": 19
+    "toprated": 18
    },
    "unparsed": 37,
    "unparsed_samples": [
@@ -10190,15 +10186,15 @@
    ]
   },
   "protein": {
-   "affiliate_links": 166,
+   "affiliate_links": 164,
    "duplicates": 64,
    "fetched": 700,
-   "ng": 43,
+   "ng": 45,
    "off_category": 3,
    "out_of_range": 0,
    "postage": 0,
-   "ranked": 173,
-   "shoryo": 83,
+   "ranked": 171,
+   "shoryo": 82,
    "subpages": {
     "3kg": 30,
     "popular": 30,

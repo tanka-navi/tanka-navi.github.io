@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T19:54:31.392603+09:00",
+ "updated": "2027-01-01T20:14:29.534227+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 48,
+ "pool_size": 34,
  "items": [
   {
    "code": "dansyaku_10000314-14kg",
@@ -134,19 +134,6 @@
    "point_rate": 1
   },
   {
-   "code": "trend-store-com_1234",
-   "name": "国産鶏肉 ささみ 業務用 冷凍 ささ身 胸肉 鶏 (ささみ2kg)×２袋",
-   "shop": "trend.store",
-   "price": 4880,
-   "total": 4000.0,
-   "unit_price": 1220.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2F1234.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_1234",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
    "code": "trend-store-com_torimune2kg",
    "name": "国産 鶏むね肉 2kg 冷凍 業務用 高たんぱく 低脂質 国内製造 チキン バンバンジー チキンステーキ 鶏胸肉 まとめ買い",
    "shop": "trend.store",
@@ -222,19 +209,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/kien-store_torimune-2",
    "review_avg": 4.86,
    "review_count": 7,
-   "point_rate": 1
-  },
-  {
-   "code": "trend-store-com_333",
-   "name": "国産鶏肉 鶏ささみ 冷凍 業務用 ささ身 胸肉 鶏 (ささみ2kg)",
-   "shop": "trend.store",
-   "price": 2970,
-   "total": 2000.0,
-   "unit_price": 1485.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2F333.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_333",
-   "review_avg": 0.0,
-   "review_count": 2,
    "point_rate": 1
   },
   {
@@ -342,45 +316,6 @@
    "point_rate": 10
   },
   {
-   "code": "chicken-nakata_10000358",
-   "name": "鶏肉 国産 紀の国みかんどり むね肉＆ささみ 2kg 業務用 (冷凍) 爆買",
-   "shop": "チキンナカタ",
-   "price": 3888,
-   "total": 2000.0,
-   "unit_price": 1944.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000358.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
-   "review_avg": 4.89,
-   "review_count": 35,
-   "point_rate": 1
-  },
-  {
-   "code": "chicken-nakata_10000357",
-   "name": "鶏肉 国産 紀の国みかんどり もも肉＆むね肉 2kg 業務用 (冷凍) 爆買",
-   "shop": "チキンナカタ",
-   "price": 4298,
-   "total": 2000.0,
-   "unit_price": 2149.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000357.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
-   "review_avg": 4.68,
-   "review_count": 37,
-   "point_rate": 1
-  },
-  {
-   "code": "nagato-ec2404_2005",
-   "name": "長州どり大満足セット 小分けパック 冷凍 合計2kg 深川養鶏 平飼い 山口県 長門市 鶏もも 鶏むね カット済み 鶏肉 道の駅センザキッチン",
-   "shop": "道の駅センザキッチンヤフーショッピング店",
-   "price": 4650,
-   "total": 2000.0,
-   "unit_price": 2325.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnagato-ec2404%2F2005.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/nagato-ec2404_2005",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
    "code": "midoriya_yb2t-igb-mun-s002",
    "name": "四万十鶏 むね肉 2kg 鶏ムネ肉 2キロ 鶏肉 とり肉 鳥肉 鳥 四万十鳥 国産 しまんと 高知産 銘柄鶏 ブランド鶏 鶏むね肉 国産 冷凍便 送料無料 ヤマト発送",
    "shop": "みどりや&GIFT",
@@ -389,6 +324,71 @@
    "unit_price": 2340.0,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmidoriya%2Fyb2t-igb-mun-s002.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/midoriya_yb2t-igb-mun-s002",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "shokuniku-o_30-508-3000g",
+   "name": "国産 鶏むね肉 鶏ひき肉（ムネ） 1kg セット 冷蔵品",
+   "shop": "食肉本舗アウトレット店",
+   "price": 2500,
+   "total": 1000.0,
+   "unit_price": 2500.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokuniku-o%2F30-508-3000g.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/shokuniku-o_30-508-3000g",
+   "review_avg": 5.0,
+   "review_count": 5,
+   "point_rate": 1
+  },
+  {
+   "code": "gettosauce_6700144-20",
+   "name": "【ケース販売 20個入1ケース】 500g 20袋 鶏むねミンチＩＱＦ・チャック袋 【冷凍便】",
+   "shop": "月兎ソース YAHOOショップ",
+   "price": 27489,
+   "total": 10000.0,
+   "unit_price": 2748.9,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgettosauce%2F6700144-20.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/gettosauce_6700144-20",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "maekasi_a-017-1",
+   "name": "国産 親鳥 胸肉 1kg 肉質かため 歯ごたえ強め 冷凍 皮付き 鶏むね肉 親鶏 ひね鳥 ひねどり ひね鶏 おやどり 鶏肉",
+   "shop": "前田かしわ店 Yahoo!店",
+   "price": 2980,
+   "total": 1000.0,
+   "unit_price": 2980.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaekasi%2Fa-017-1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/maekasi_a-017-1",
+   "review_avg": 0.0,
+   "review_count": 2,
+   "point_rate": 1
+  },
+  {
+   "code": "chanet_298895",
+   "name": "飲む無一物 鶏むね肉 ４０ｇ×９６袋 国産 家族品質 はごろも 家族品質",
+   "shop": "チャーム charm ヤフー店",
+   "price": 11491,
+   "total": 3840.0,
+   "unit_price": 2992.4,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F298895.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/chanet_298895",
+   "review_avg": 5.0,
+   "review_count": 7,
+   "point_rate": 1
+  },
+  {
+   "code": "torimasu_10007226",
+   "name": "阿波尾鶏 むね肉 2kg 1パックでの発送 徳島県産 特定JAS認定 国産出荷量ナンバー1の軍鶏血統地鶏",
+   "shop": "マーちゃんマート",
+   "price": 8532,
+   "total": 2000.0,
+   "unit_price": 4266.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftorimasu%2F10007226.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/torimasu_10007226",
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
@@ -405,14 +405,12 @@
   1045.4,
   1106.7,
   1208.3,
-  1220.0,
   1240.0,
   1245.0,
   1325.0,
   1337.9,
   1370.0,
   1372.0,
-  1485.0,
   1490.0,
   1494.8,
   1533.3,
@@ -421,26 +419,14 @@
   1740.0,
   1765.0,
   1808.0,
-  1944.0,
-  2149.0,
-  2325.0,
   2340.0,
   2500.0,
   2748.9,
-  2950.0,
   2980.0,
   2992.4,
-  3194.3,
-  3293.7,
-  3504.8,
-  3800.0,
-  3952.4,
-  4150.0,
-  4253.3,
   4266.0,
   4600.0,
   4800.0,
-  4888.9,
   4960.8,
   4987.5
  ],
@@ -551,19 +537,6 @@
     "point_rate": 1
    },
    {
-    "code": "trend-store-com_1234",
-    "name": "国産鶏肉 ささみ 業務用 冷凍 ささ身 胸肉 鶏 (ささみ2kg)×２袋",
-    "shop": "trend.store",
-    "price": 4880,
-    "total": 4000.0,
-    "unit_price": 1220.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2F1234.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_1234",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "trend-store-com_torimune2kg",
     "name": "国産 鶏むね肉 2kg 冷凍 業務用 高たんぱく 低脂質 国内製造 チキン バンバンジー チキンステーキ 鶏胸肉 まとめ買い",
     "shop": "trend.store",
@@ -639,19 +612,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kien-store_torimune-2",
     "review_avg": 4.86,
     "review_count": 7,
-    "point_rate": 1
-   },
-   {
-    "code": "trend-store-com_333",
-    "name": "国産鶏肉 鶏ささみ 冷凍 業務用 ささ身 胸肉 鶏 (ささみ2kg)",
-    "shop": "trend.store",
-    "price": 2970,
-    "total": 2000.0,
-    "unit_price": 1485.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2F333.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_333",
-    "review_avg": 0.0,
-    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -759,45 +719,6 @@
     "point_rate": 10
    },
    {
-    "code": "chicken-nakata_10000358",
-    "name": "鶏肉 国産 紀の国みかんどり むね肉＆ささみ 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 3888,
-    "total": 2000.0,
-    "unit_price": 1944.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000358.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
-    "review_avg": 4.89,
-    "review_count": 35,
-    "point_rate": 1
-   },
-   {
-    "code": "chicken-nakata_10000357",
-    "name": "鶏肉 国産 紀の国みかんどり もも肉＆むね肉 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 4298,
-    "total": 2000.0,
-    "unit_price": 2149.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000357.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
-    "review_avg": 4.68,
-    "review_count": 37,
-    "point_rate": 1
-   },
-   {
-    "code": "nagato-ec2404_2005",
-    "name": "長州どり大満足セット 小分けパック 冷凍 合計2kg 深川養鶏 平飼い 山口県 長門市 鶏もも 鶏むね カット済み 鶏肉 道の駅センザキッチン",
-    "shop": "道の駅センザキッチンヤフーショッピング店",
-    "price": 4650,
-    "total": 2000.0,
-    "unit_price": 2325.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnagato-ec2404%2F2005.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/nagato-ec2404_2005",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "midoriya_yb2t-igb-mun-s002",
     "name": "四万十鶏 むね肉 2kg 鶏ムネ肉 2キロ 鶏肉 とり肉 鳥肉 鳥 四万十鳥 国産 しまんと 高知産 銘柄鶏 ブランド鶏 鶏むね肉 国産 冷凍便 送料無料 ヤマト発送",
     "shop": "みどりや&GIFT",
@@ -834,6 +755,71 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/gettosauce_6700144-20",
     "review_avg": 0.0,
     "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "maekasi_a-017-1",
+    "name": "国産 親鳥 胸肉 1kg 肉質かため 歯ごたえ強め 冷凍 皮付き 鶏むね肉 親鶏 ひね鳥 ひねどり ひね鶏 おやどり 鶏肉",
+    "shop": "前田かしわ店 Yahoo!店",
+    "price": 2980,
+    "total": 1000.0,
+    "unit_price": 2980.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaekasi%2Fa-017-1.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/maekasi_a-017-1",
+    "review_avg": 0.0,
+    "review_count": 2,
+    "point_rate": 1
+   },
+   {
+    "code": "chanet_298895",
+    "name": "飲む無一物 鶏むね肉 ４０ｇ×９６袋 国産 家族品質 はごろも 家族品質",
+    "shop": "チャーム charm ヤフー店",
+    "price": 11491,
+    "total": 3840.0,
+    "unit_price": 2992.4,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F298895.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_298895",
+    "review_avg": 5.0,
+    "review_count": 7,
+    "point_rate": 1
+   },
+   {
+    "code": "torimasu_10007226",
+    "name": "阿波尾鶏 むね肉 2kg 1パックでの発送 徳島県産 特定JAS認定 国産出荷量ナンバー1の軍鶏血統地鶏",
+    "shop": "マーちゃんマート",
+    "price": 8532,
+    "total": 2000.0,
+    "unit_price": 4266.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftorimasu%2F10007226.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/torimasu_10007226",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "nagoyakoutin_rk-mune-2000-n",
+    "name": "純系 名古屋コーチン むね肉 2kg 冷蔵 朝引き 生肉 国産 高級 地鶏 鶏肉 鮮度 業務用 観光地 応援 在宅 鶏むね",
+    "shop": "純系名古屋コーチン工房 ヤフー店",
+    "price": 9200,
+    "total": 2000.0,
+    "unit_price": 4600.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnagoyakoutin%2Frk-mune-2000-n.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/nagoyakoutin_rk-mune-2000-n",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "nagoyakoutin_rk-mune-1000-n",
+    "name": "純系 名古屋コーチン むね肉 1kg 冷蔵 朝引き 生肉 国産 高級 地鶏 鶏肉 鶏むね 鮮度 業務用 大容量",
+    "shop": "純系名古屋コーチン工房 ヤフー店",
+    "price": 4800,
+    "total": 1000.0,
+    "unit_price": 4800.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnagoyakoutin%2Frk-mune-1000-n.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/nagoyakoutin_rk-mune-1000-n",
+    "review_avg": 4.67,
+    "review_count": 3,
     "point_rate": 1
    }
   ],
@@ -969,19 +955,6 @@
     "point_rate": 1
    },
    {
-    "code": "trend-store-com_1234",
-    "name": "国産鶏肉 ささみ 業務用 冷凍 ささ身 胸肉 鶏 (ささみ2kg)×２袋",
-    "shop": "trend.store",
-    "price": 4880,
-    "total": 4000.0,
-    "unit_price": 1220.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2F1234.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_1234",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "trend-store-com_torimune2kg",
     "name": "国産 鶏むね肉 2kg 冷凍 業務用 高たんぱく 低脂質 国内製造 チキン バンバンジー チキンステーキ 鶏胸肉 まとめ買い",
     "shop": "trend.store",
@@ -1057,19 +1030,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kien-store_torimune-2",
     "review_avg": 4.86,
     "review_count": 7,
-    "point_rate": 1
-   },
-   {
-    "code": "trend-store-com_333",
-    "name": "国産鶏肉 鶏ささみ 冷凍 業務用 ささ身 胸肉 鶏 (ささみ2kg)",
-    "shop": "trend.store",
-    "price": 2970,
-    "total": 2000.0,
-    "unit_price": 1485.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2F333.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_333",
-    "review_avg": 0.0,
-    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -1177,32 +1137,6 @@
     "point_rate": 10
    },
    {
-    "code": "chicken-nakata_10000358",
-    "name": "鶏肉 国産 紀の国みかんどり むね肉＆ささみ 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 3888,
-    "total": 2000.0,
-    "unit_price": 1944.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000358.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
-    "review_avg": 4.89,
-    "review_count": 35,
-    "point_rate": 1
-   },
-   {
-    "code": "chicken-nakata_10000357",
-    "name": "鶏肉 国産 紀の国みかんどり もも肉＆むね肉 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 4298,
-    "total": 2000.0,
-    "unit_price": 2149.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000357.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
-    "review_avg": 4.68,
-    "review_count": 37,
-    "point_rate": 1
-   },
-   {
     "code": "midoriya_yb2t-igb-mun-s002",
     "name": "四万十鶏 むね肉 2kg 鶏ムネ肉 2キロ 鶏肉 とり肉 鳥肉 鳥 四万十鳥 国産 しまんと 高知産 銘柄鶏 ブランド鶏 鶏むね肉 国産 冷凍便 送料無料 ヤマト発送",
     "shop": "みどりや&GIFT",
@@ -1226,6 +1160,58 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/shokuniku-o_30-508-3000g",
     "review_avg": 5.0,
     "review_count": 5,
+    "point_rate": 1
+   },
+   {
+    "code": "maekasi_a-017-1",
+    "name": "国産 親鳥 胸肉 1kg 肉質かため 歯ごたえ強め 冷凍 皮付き 鶏むね肉 親鶏 ひね鳥 ひねどり ひね鶏 おやどり 鶏肉",
+    "shop": "前田かしわ店 Yahoo!店",
+    "price": 2980,
+    "total": 1000.0,
+    "unit_price": 2980.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaekasi%2Fa-017-1.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/maekasi_a-017-1",
+    "review_avg": 0.0,
+    "review_count": 2,
+    "point_rate": 1
+   },
+   {
+    "code": "chanet_298895",
+    "name": "飲む無一物 鶏むね肉 ４０ｇ×９６袋 国産 家族品質 はごろも 家族品質",
+    "shop": "チャーム charm ヤフー店",
+    "price": 11491,
+    "total": 3840.0,
+    "unit_price": 2992.4,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F298895.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_298895",
+    "review_avg": 5.0,
+    "review_count": 7,
+    "point_rate": 1
+   },
+   {
+    "code": "torimasu_10007226",
+    "name": "阿波尾鶏 むね肉 2kg 1パックでの発送 徳島県産 特定JAS認定 国産出荷量ナンバー1の軍鶏血統地鶏",
+    "shop": "マーちゃんマート",
+    "price": 8532,
+    "total": 2000.0,
+    "unit_price": 4266.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftorimasu%2F10007226.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/torimasu_10007226",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "nagoyakoutin_rk-mune-2000-n",
+    "name": "純系 名古屋コーチン むね肉 2kg 冷蔵 朝引き 生肉 国産 高級 地鶏 鶏肉 鮮度 業務用 観光地 応援 在宅 鶏むね",
+    "shop": "純系名古屋コーチン工房 ヤフー店",
+    "price": 9200,
+    "total": 2000.0,
+    "unit_price": 4600.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnagoyakoutin%2Frk-mune-2000-n.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/nagoyakoutin_rk-mune-2000-n",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    }
   ],
@@ -1254,19 +1240,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/tucano_kokusanmune2-1sm",
     "review_avg": 4.64,
     "review_count": 56,
-    "point_rate": 1
-   },
-   {
-    "code": "trend-store-com_333",
-    "name": "国産鶏肉 鶏ささみ 冷凍 業務用 ささ身 胸肉 鶏 (ささみ2kg)",
-    "shop": "trend.store",
-    "price": 2970,
-    "total": 2000.0,
-    "unit_price": 1485.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2F333.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_333",
-    "review_avg": 0.0,
-    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -1330,45 +1303,6 @@
     "unit_price": 1765.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Forange-heart%2Fok-310-55429.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/orange-heart_ok-310-55429",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "chicken-nakata_10000358",
-    "name": "鶏肉 国産 紀の国みかんどり むね肉＆ささみ 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 3888,
-    "total": 2000.0,
-    "unit_price": 1944.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000358.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
-    "review_avg": 4.89,
-    "review_count": 35,
-    "point_rate": 1
-   },
-   {
-    "code": "chicken-nakata_10000357",
-    "name": "鶏肉 国産 紀の国みかんどり もも肉＆むね肉 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 4298,
-    "total": 2000.0,
-    "unit_price": 2149.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000357.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
-    "review_avg": 4.68,
-    "review_count": 37,
-    "point_rate": 1
-   },
-   {
-    "code": "nagato-ec2404_2005",
-    "name": "長州どり大満足セット 小分けパック 冷凍 合計2kg 深川養鶏 平飼い 山口県 長門市 鶏もも 鶏むね カット済み 鶏肉 道の駅センザキッチン",
-    "shop": "道の駅センザキッチンヤフーショッピング店",
-    "price": 4650,
-    "total": 2000.0,
-    "unit_price": 2325.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnagato-ec2404%2F2005.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/nagato-ec2404_2005",
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
@@ -1452,19 +1386,6 @@
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
-   },
-   {
-    "code": "shokuniku-o_30-507-3000g",
-    "name": "国産 鶏むね肉 鶏ひき肉（モモ） 1kg セット 冷蔵品",
-    "shop": "食肉本舗アウトレット店",
-    "price": 2950,
-    "total": 1000.0,
-    "unit_price": 2950.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokuniku-o%2F30-507-3000g.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/shokuniku-o_30-507-3000g",
-    "review_avg": 0.0,
-    "review_count": 1,
-    "point_rate": 1
    }
   ],
   "popular": [
@@ -1547,19 +1468,6 @@
     "point_rate": 1
    },
    {
-    "code": "chicken-nakata_10000357",
-    "name": "鶏肉 国産 紀の国みかんどり もも肉＆むね肉 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 4298,
-    "total": 2000.0,
-    "unit_price": 2149.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000357.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
-    "review_avg": 4.68,
-    "review_count": 37,
-    "point_rate": 1
-   },
-   {
     "code": "dansyaku_10000314-14kg",
     "name": "同梱不可商品 送料込み 訳あり国産むね肉12kg(2kg×6袋)冷凍 不揃い 切れ端 ムネ鶏 ムネ肉 鳥肉 訳あり 国内産",
     "shop": "そうざい 男しゃく",
@@ -1570,32 +1478,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/dansyaku_10000314-14kg",
     "review_avg": 4.44,
     "review_count": 36,
-    "point_rate": 1
-   },
-   {
-    "code": "chicken-nakata_10000358",
-    "name": "鶏肉 国産 紀の国みかんどり むね肉＆ささみ 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 3888,
-    "total": 2000.0,
-    "unit_price": 1944.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000358.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
-    "review_avg": 4.89,
-    "review_count": 35,
-    "point_rate": 1
-   },
-   {
-    "code": "otoshuclub_8200278",
-    "name": "富山名物 鶏の昆布〆（300ｇ×5パック）約1.5kg 鶏の昆布締め 昆布しめ 鳥 昆布 しめ ムネ肉 むね肉 グランマルシェタケダ 富山県",
-    "shop": "おとなの週末 お取り寄せ倶楽部",
-    "price": 6380,
-    "total": 1500.0,
-    "unit_price": 4253.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fotoshuclub%2F8200278.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/otoshuclub_8200278",
-    "review_avg": 4.36,
-    "review_count": 22,
     "point_rate": 1
    },
    {
@@ -1690,19 +1572,6 @@
     "point_rate": 1
    },
    {
-    "code": "pochi-tokyo_pod0200010-30",
-    "name": "POCHI (ポチ) ザ・ドッグフード ウェット 鶏むね肉とレバーのランチ 80g×30個 ウェットフード 備蓄",
-    "shop": "POCHI Yahoo!店",
-    "price": 11970,
-    "total": 2400.0,
-    "unit_price": 4987.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpochi-tokyo%2Fpod0200010-30.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/pochi-tokyo_pod0200010-30",
-    "review_avg": 4.6,
-    "review_count": 5,
-    "point_rate": 3
-   },
-   {
     "code": "syokuniku_01-002-s12000g",
     "name": "鶏肉 国産 鶏むね肉 胸肉 むね肉 12kg (2kg×6袋) 送料無料 あすつく 特選若鶏 冷蔵品",
     "shop": "食肉本舗",
@@ -1768,19 +1637,6 @@
     "point_rate": 1
    },
    {
-    "code": "trend-store-com_333",
-    "name": "国産鶏肉 鶏ささみ 冷凍 業務用 ささ身 胸肉 鶏 (ささみ2kg)",
-    "shop": "trend.store",
-    "price": 2970,
-    "total": 2000.0,
-    "unit_price": 1485.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2F333.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_333",
-    "review_avg": 0.0,
-    "review_count": 2,
-    "point_rate": 1
-   },
-   {
     "code": "torimasu_10007213",
     "name": "日南どり むね肉 4kg 2kg2パックでの発送 宮崎県産 鳥肉",
     "shop": "マーちゃんマート",
@@ -1820,42 +1676,107 @@
     "point_rate": 1
    },
    {
-    "code": "beeft_bft080",
-    "name": "国産鶏 西京味噌漬け 約1.2kg 西京漬け 西京焼き 鶏肉 鶏むね肉 送料無料 小分け 240g × 5パック 業務用 1kg超 焼くだけ 時短調理 おつまみ BBQ バーベキュー",
-    "shop": "お肉ギフトのBeeft 和牛 父の日 お中元",
-    "price": 4980,
-    "total": 1200.0,
-    "unit_price": 4150.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeeft%2Fbft080.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/beeft_bft080",
+    "code": "pochi-tokyo_pod0200170-30",
+    "name": "POCHI (ポチ) 総合栄養食 ウェット 鱈と鶏むね肉のランチ 80g×30個 ウェットフード 総合栄養食 魚 備蓄",
+    "shop": "POCHI Yahoo!店",
+    "price": 11970,
+    "total": 2400.0,
+    "unit_price": 4987.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpochi-tokyo%2Fpod0200170-30.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/pochi-tokyo_pod0200170-30",
     "review_avg": 0.0,
     "review_count": 2,
+    "point_rate": 3
+   },
+   {
+    "code": "trend-store-com_torimune12kg",
+    "name": "国産 鶏むね肉 2kg 冷凍 業務用 高たんぱく 低脂質 国内製造 チキン バンバンジー チキンステーキ 鶏胸肉 まとめ買い 12kg(2kg×6袋)",
+    "shop": "trend.store",
+    "price": 11900,
+    "total": 12000.0,
+    "unit_price": 991.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2Ftorimune12kg.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_torimune12kg",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
-    "code": "albiot-shop_nh-hs-torimune12",
-    "name": "ナチュラルハーベスト ホームスタイル 鶏むね肉 シチュー仕立て 90g×12袋 ドッグフード",
-    "shop": "albiot",
-    "price": 5280,
-    "total": 1080.0,
-    "unit_price": 4888.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falbiot-shop%2Fnh-hs-torimune12.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/albiot-shop_nh-hs-torimune12",
+    "code": "trend-store-com_torimune4kg",
+    "name": "国産 鶏むね肉 2kg 冷凍 業務用 高たんぱく 低脂質 国内製造 チキン バンバンジー チキンステーキ 鶏胸肉 まとめ買い 4kg(2kg×2袋)",
+    "shop": "trend.store",
+    "price": 3980,
+    "total": 4000.0,
+    "unit_price": 995.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2Ftorimune4kg.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_torimune4kg",
     "review_avg": 0.0,
-    "review_count": 2,
-    "point_rate": 10
+    "review_count": 0,
+    "point_rate": 1
    },
    {
-    "code": "shokuniku-o_30-507-3000g",
-    "name": "国産 鶏むね肉 鶏ひき肉（モモ） 1kg セット 冷蔵品",
-    "shop": "食肉本舗アウトレット店",
-    "price": 2950,
-    "total": 1000.0,
-    "unit_price": 2950.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokuniku-o%2F30-507-3000g.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/shokuniku-o_30-507-3000g",
+    "code": "trend-store-com_torimune2kg",
+    "name": "国産 鶏むね肉 2kg 冷凍 業務用 高たんぱく 低脂質 国内製造 チキン バンバンジー チキンステーキ 鶏胸肉 まとめ買い",
+    "shop": "trend.store",
+    "price": 2480,
+    "total": 2000.0,
+    "unit_price": 1240.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2Ftorimune2kg.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_torimune2kg",
     "review_avg": 0.0,
-    "review_count": 1,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "don-online01_4980638554006-2",
+    "name": "さくらどり 国産 鶏 むね肉 2.4kg×２個セット［計4.8kg］ ［冷蔵 コストコ 人気 定番商品 コスパ］",
+    "shop": "DON online shop",
+    "price": 6422,
+    "total": 4800.0,
+    "unit_price": 1337.9,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdon-online01%2F4980638554006-2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/don-online01_4980638554006-2",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "makanainc_lin-muneniku",
+    "name": "国産 鶏むね肉 2kg 冷凍 業務用 若鶏 大容量 高たんぱく まとめ買い 低脂質 筋トレ 若鶏",
+    "shop": "makana mall",
+    "price": 2980,
+    "total": 2000.0,
+    "unit_price": 1490.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmakanainc%2Flin-muneniku.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/makanainc_lin-muneniku",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "orange-heart_ok-310-55429",
+    "name": "滋賀県産地鶏 近江黒鶏 むね肉 2Kg（6〜7枚） 冷凍 味濃い 鳥胸肉 業務用 送料無料（東北〜中部） 冷凍 国産とりムネ",
+    "shop": "輸入日用品雑貨 オレンジハート",
+    "price": 3530,
+    "total": 2000.0,
+    "unit_price": 1765.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Forange-heart%2Fok-310-55429.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/orange-heart_ok-310-55429",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "midoriya_yb2t-igb-mun-s002",
+    "name": "四万十鶏 むね肉 2kg 鶏ムネ肉 2キロ 鶏肉 とり肉 鳥肉 鳥 四万十鳥 国産 しまんと 高知産 銘柄鶏 ブランド鶏 鶏むね肉 国産 冷凍便 送料無料 ヤマト発送",
+    "shop": "みどりや&GIFT",
+    "price": 4680,
+    "total": 2000.0,
+    "unit_price": 2340.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmidoriya%2Fyb2t-igb-mun-s002.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/midoriya_yb2t-igb-mun-s002",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    }
   ],
@@ -1950,32 +1871,6 @@
     "review_avg": 4.53,
     "review_count": 119,
     "point_rate": 1
-   },
-   {
-    "code": "chicken-nakata_10000358",
-    "name": "鶏肉 国産 紀の国みかんどり むね肉＆ささみ 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 3888,
-    "total": 2000.0,
-    "unit_price": 1944.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000358.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
-    "review_avg": 4.89,
-    "review_count": 35,
-    "point_rate": 1
-   },
-   {
-    "code": "chicken-nakata_10000357",
-    "name": "鶏肉 国産 紀の国みかんどり もも肉＆むね肉 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 4298,
-    "total": 2000.0,
-    "unit_price": 2149.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000357.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
-    "review_avg": 4.68,
-    "review_count": 37,
-    "point_rate": 1
    }
   ],
   "shoryo": [
@@ -2003,19 +1898,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/tucano_kokusanmune2-1sm",
     "review_avg": 4.64,
     "review_count": 56,
-    "point_rate": 1
-   },
-   {
-    "code": "trend-store-com_333",
-    "name": "国産鶏肉 鶏ささみ 冷凍 業務用 ささ身 胸肉 鶏 (ささみ2kg)",
-    "shop": "trend.store",
-    "price": 2970,
-    "total": 2000.0,
-    "unit_price": 1485.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftrend-store-com%2F333.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/trend-store-com_333",
-    "review_avg": 0.0,
-    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -2084,45 +1966,6 @@
     "point_rate": 1
    },
    {
-    "code": "chicken-nakata_10000358",
-    "name": "鶏肉 国産 紀の国みかんどり むね肉＆ささみ 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 3888,
-    "total": 2000.0,
-    "unit_price": 1944.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000358.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000358",
-    "review_avg": 4.89,
-    "review_count": 35,
-    "point_rate": 1
-   },
-   {
-    "code": "chicken-nakata_10000357",
-    "name": "鶏肉 国産 紀の国みかんどり もも肉＆むね肉 2kg 業務用 (冷凍) 爆買",
-    "shop": "チキンナカタ",
-    "price": 4298,
-    "total": 2000.0,
-    "unit_price": 2149.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchicken-nakata%2F10000357.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chicken-nakata_10000357",
-    "review_avg": 4.68,
-    "review_count": 37,
-    "point_rate": 1
-   },
-   {
-    "code": "nagato-ec2404_2005",
-    "name": "長州どり大満足セット 小分けパック 冷凍 合計2kg 深川養鶏 平飼い 山口県 長門市 鶏もも 鶏むね カット済み 鶏肉 道の駅センザキッチン",
-    "shop": "道の駅センザキッチンヤフーショッピング店",
-    "price": 4650,
-    "total": 2000.0,
-    "unit_price": 2325.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnagato-ec2404%2F2005.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/nagato-ec2404_2005",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
     "code": "midoriya_yb2t-igb-mun-s002",
     "name": "四万十鶏 むね肉 2kg 鶏ムネ肉 2キロ 鶏肉 とり肉 鳥肉 鳥 四万十鳥 国産 しまんと 高知産 銘柄鶏 ブランド鶏 鶏むね肉 国産 冷凍便 送料無料 ヤマト発送",
     "shop": "みどりや&GIFT",
@@ -2149,19 +1992,6 @@
     "point_rate": 1
    },
    {
-    "code": "shokuniku-o_30-507-3000g",
-    "name": "国産 鶏むね肉 鶏ひき肉（モモ） 1kg セット 冷蔵品",
-    "shop": "食肉本舗アウトレット店",
-    "price": 2950,
-    "total": 1000.0,
-    "unit_price": 2950.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokuniku-o%2F30-507-3000g.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/shokuniku-o_30-507-3000g",
-    "review_avg": 0.0,
-    "review_count": 1,
-    "point_rate": 1
-   },
-   {
     "code": "maekasi_a-017-1",
     "name": "国産 親鳥 胸肉 1kg 肉質かため 歯ごたえ強め 冷凍 皮付き 鶏むね肉 親鶏 ひね鳥 ひねどり ひね鶏 おやどり 鶏肉",
     "shop": "前田かしわ店 Yahoo!店",
@@ -2172,97 +2002,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/maekasi_a-017-1",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 1
-   },
-   {
-    "code": "rd-lohaco_jwh6138",
-    "name": "無一物 鶏むね肉 無添加 国産 40g 48袋 はごろもフーズ キャットフード ウェット パウチ",
-    "shop": "LOHACO by アスクル",
-    "price": 6133,
-    "total": 1920.0,
-    "unit_price": 3194.3,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jwh6138/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_jwh6138",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "pet-studio_sk-4562461715405",
-    "name": "鶏むね肉ハード180ｇ ×7個 無着色＆無添加！低アレルギー安心！適度の噛み応え",
-    "shop": "ペットスタジオヤフーショップ",
-    "price": 4150,
-    "total": 1260.0,
-    "unit_price": 3293.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpet-studio%2Fsk-4562461715405.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/pet-studio_sk-4562461715405",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 3
-   },
-   {
-    "code": "yuuzen-hb_toripuchi-30",
-    "name": "鶏プチハンバーグ 35g×30 無添加 ミニハンバーグ 鶏むね ヘルシー お弁当 大容量 国産 冷凍 グルメ 送料無料",
-    "shop": "大阪の味ゆうぜん Yahoo!店",
-    "price": 3680,
-    "total": 1050.0,
-    "unit_price": 3504.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyuuzen-hb%2Ftoripuchi-30.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/yuuzen-hb_toripuchi-30",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "shokuniku-o_30-506-3000g",
-    "name": "国産 鶏むね肉 合挽き肉 1kg セット 冷蔵品",
-    "shop": "食肉本舗アウトレット店",
-    "price": 3800,
-    "total": 1000.0,
-    "unit_price": 3800.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokuniku-o%2F30-506-3000g.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/shokuniku-o_30-506-3000g",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "pet-studio_4562461715382-7",
-    "name": "Pepe 鶏むね肉ハード薄切り150g×7個 無着色＆無添加！低アレルギー安心！適度の噛み応え",
-    "shop": "ペットスタジオヤフーショップ",
-    "price": 4150,
-    "total": 1050.0,
-    "unit_price": 3952.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpet-studio%2F4562461715382-7.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/pet-studio_4562461715382-7",
-    "review_avg": 0.0,
-    "review_count": 1,
-    "point_rate": 3
-   },
-   {
-    "code": "beeft_bft080",
-    "name": "国産鶏 西京味噌漬け 約1.2kg 西京漬け 西京焼き 鶏肉 鶏むね肉 送料無料 小分け 240g × 5パック 業務用 1kg超 焼くだけ 時短調理 おつまみ BBQ バーベキュー",
-    "shop": "お肉ギフトのBeeft 和牛 父の日 お中元",
-    "price": 4980,
-    "total": 1200.0,
-    "unit_price": 4150.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeeft%2Fbft080.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/beeft_bft080",
-    "review_avg": 0.0,
-    "review_count": 2,
-    "point_rate": 1
-   },
-   {
-    "code": "otoshuclub_8200278",
-    "name": "富山名物 鶏の昆布〆（300ｇ×5パック）約1.5kg 鶏の昆布締め 昆布しめ 鳥 昆布 しめ ムネ肉 むね肉 グランマルシェタケダ 富山県",
-    "shop": "おとなの週末 お取り寄せ倶楽部",
-    "price": 6380,
-    "total": 1500.0,
-    "unit_price": 4253.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fotoshuclub%2F8200278.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/otoshuclub_8200278",
-    "review_avg": 4.36,
-    "review_count": 22,
     "point_rate": 1
    },
    {
@@ -2303,19 +2042,6 @@
     "review_avg": 4.67,
     "review_count": 3,
     "point_rate": 1
-   },
-   {
-    "code": "albiot-shop_nh-hs-torimune12",
-    "name": "ナチュラルハーベスト ホームスタイル 鶏むね肉 シチュー仕立て 90g×12袋 ドッグフード",
-    "shop": "albiot",
-    "price": 5280,
-    "total": 1080.0,
-    "unit_price": 4888.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falbiot-shop%2Fnh-hs-torimune12.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/albiot-shop_nh-hs-torimune12",
-    "review_avg": 0.0,
-    "review_count": 2,
-    "point_rate": 10
    }
   ]
  },
@@ -2335,7 +2061,7 @@
   }
  },
  "small": {
-  "count": 26,
-  "median": 2725.0
+  "count": 13,
+  "median": 1765.0
  }
 }

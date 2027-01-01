@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T19:54:31.392603+09:00",
+ "updated": "2027-01-01T20:14:29.534227+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 111,
+ "pool_size": 107,
  "items": [
   {
    "code": "liquor-boss1_7040bc6",
@@ -429,13 +429,11 @@
   2614.1,
   2646.0,
   2650.0,
-  2650.0,
   2680.0,
   2690.0,
   2825.3,
   2937.0,
   2950.0,
-  2980.0,
   2999.0,
   3004.0,
   3040.0,
@@ -450,7 +448,6 @@
   3380.0,
   3381.0,
   3450.0,
-  3460.0,
   3564.0,
   3663.3,
   3761.9,
@@ -463,7 +460,6 @@
   4520.0,
   4552.0,
   4596.7,
-  4650.0,
   4960.0,
   5092.0,
   5127.7,
@@ -1398,19 +1394,6 @@
     "point_rate": 1
    },
    {
-    "code": "calinuts_hba-box",
-    "name": "小分け ハニーバターアーモンド 1kg (25g×40袋) 個包装 小袋 やみつき おやつ お菓子代わりおつまみ プレゼント用 はちみつ バター",
-    "shop": "Daily Nuts&Fruits",
-    "price": 2650,
-    "total": 1000.0,
-    "unit_price": 2650.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2Fhba-box.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_hba-box",
-    "review_avg": 4.72,
-    "review_count": 363,
-    "point_rate": 1
-   },
-   {
     "code": "maruka-foods_b-j-ju-1000g",
     "name": "国産純粋はちみつ 1000g (1kg) 日本製 はちみつ ハチミツ ハニー HONEY 蜂蜜 瓶詰 国産蜂蜜 国産ハチミツ",
     "shop": "はちみつの恵",
@@ -1448,19 +1431,6 @@
     "review_avg": 4.55,
     "review_count": 527,
     "point_rate": 5
-   },
-   {
-    "code": "petkan_7255811",
-    "name": "フロランタン 1kg お徳用 どっさり1kg 焼き菓子 洋菓子 おやつ アーモンド はちみつ バレンタイン お菓子 SM00010001 (D) ポイント消化 送料無 食品",
-    "shop": "メガストア Yahoo!店",
-    "price": 2980,
-    "total": 1000.0,
-    "unit_price": 2980.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7255811.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7255811",
-    "review_avg": 4.38,
-    "review_count": 13,
-    "point_rate": 1
    },
    {
     "code": "kanazawa8383bee_gd2008-b",
@@ -1538,19 +1508,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/38kumate_q3-1q3j-csif",
     "review_avg": 4.55,
     "review_count": 11,
-    "point_rate": 1
-   },
-   {
-    "code": "wansa-kun-shop_food-nuts-006",
-    "name": "ハニーバターミックスナッツ 500g x 2袋 香ばしナッツ はちみつバター味 アーモンド くるみ カシューナッツ マカダミア スナック おやつ おつまみ コストコ",
-    "shop": "わんさくんショップ",
-    "price": 3460,
-    "total": 1000.0,
-    "unit_price": 3460.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwansa-kun-shop%2Ffood-nuts-006.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/wansa-kun-shop_food-nuts-006",
-    "review_avg": 5.0,
-    "review_count": 12,
     "point_rate": 1
    },
    {
@@ -1682,6 +1639,45 @@
     "review_avg": 5.0,
     "review_count": 6,
     "point_rate": 1
+   },
+   {
+    "code": "kanjyukuya_hsm10001",
+    "name": "夏の伽藍山はちみつ １kgパウチ",
+    "shop": "完熟屋 BEEFRIENDSHIP",
+    "price": 6480,
+    "total": 1000.0,
+    "unit_price": 6480.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkanjyukuya%2Fhsm10001.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kanjyukuya_hsm10001",
+    "review_avg": 5.0,
+    "review_count": 5,
+    "point_rate": 1
+   },
+   {
+    "code": "honey-shop_touritsu-500-2",
+    "name": "国産はちみつ 便利な倒立容器 500g×2本set 蜂蜜 ハチミツ 生はちみつ 非加熱 純粋",
+    "shop": "みつばち村・春日養蜂場",
+    "price": 6530,
+    "total": 1000.0,
+    "unit_price": 6530.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoney-shop%2Ftouritsu-500-2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/honey-shop_touritsu-500-2",
+    "review_avg": 5.0,
+    "review_count": 14,
+    "point_rate": 1
+   },
+   {
+    "code": "santelabo_m0260042set2",
+    "name": "2個セット はちみつ 蜂蜜 マイハニー 500g アカシアはちみつ ハチミツ からだに優しい 生はちみつ 非加熱 チューブボトル 大容量 返品交換不可",
+    "shop": "サンテラボ Yahoo!店",
+    "price": 6600,
+    "total": 1000.0,
+    "unit_price": 6600.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsantelabo%2Fm0260042set2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/santelabo_m0260042set2",
+    "review_avg": 4.89,
+    "review_count": 28,
+    "point_rate": 2
    }
   ],
   "popular": [
@@ -1800,19 +1796,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/38kumate_85-memorial-ac1",
     "review_avg": 4.81,
     "review_count": 380,
-    "point_rate": 1
-   },
-   {
-    "code": "calinuts_hba-box",
-    "name": "小分け ハニーバターアーモンド 1kg (25g×40袋) 個包装 小袋 やみつき おやつ お菓子代わりおつまみ プレゼント用 はちみつ バター",
-    "shop": "Daily Nuts&Fruits",
-    "price": 2650,
-    "total": 1000.0,
-    "unit_price": 2650.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2Fhba-box.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_hba-box",
-    "review_avg": 4.72,
-    "review_count": 363,
     "point_rate": 1
    },
    {
@@ -2074,6 +2057,19 @@
     "review_avg": 4.67,
     "review_count": 48,
     "point_rate": 5
+   },
+   {
+    "code": "kobeyohojyo_kobehoney-111-ecoh",
+    "name": "国産 はちみつ 百花蜜 450g エコパック 非加熱 純粋 大容量 詰め替え ハチミツ おすすめ 蜂蜜 容器 お中元 プレゼント",
+    "shop": "神戸養蜂場 はちみつのお店",
+    "price": 2340,
+    "total": 450.0,
+    "unit_price": 5200.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkobeyohojyo%2Fkobehoney-111-ecoh.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kobeyohojyo_kobehoney-111-ecoh",
+    "review_avg": 4.33,
+    "review_count": 48,
+    "point_rate": 1
    }
   ],
   "toprated": [
@@ -2231,19 +2227,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kanohachi_h-akasia-2",
     "review_avg": 4.83,
     "review_count": 99,
-    "point_rate": 1
-   },
-   {
-    "code": "calinuts_hba-box",
-    "name": "小分け ハニーバターアーモンド 1kg (25g×40袋) 個包装 小袋 やみつき おやつ お菓子代わりおつまみ プレゼント用 はちみつ バター",
-    "shop": "Daily Nuts&Fruits",
-    "price": 2650,
-    "total": 1000.0,
-    "unit_price": 2650.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2Fhba-box.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_hba-box",
-    "review_avg": 4.72,
-    "review_count": 363,
     "point_rate": 1
    },
    {
@@ -2466,6 +2449,19 @@
     "review_avg": 4.59,
     "review_count": 151,
     "point_rate": 1
+   },
+   {
+    "code": "jarrah_rewa-500x2",
+    "name": "期間限定OFF価格 レワレワハニー 大容量 500g ×2本セット rewarewa honey ニュージーランド産 蜂蜜 非加熱 無添加 純粋生はちみつ",
+    "shop": "ジャラハニーMEDY-JARA",
+    "price": 4520,
+    "total": 1000.0,
+    "unit_price": 4520.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjarrah%2Frewa-500x2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/jarrah_rewa-500x2",
+    "review_avg": 4.68,
+    "review_count": 41,
+    "point_rate": 1
    }
   ],
   "shoryo": [
@@ -2600,19 +2596,6 @@
     "point_rate": 1
    },
    {
-    "code": "calinuts_hba-box",
-    "name": "小分け ハニーバターアーモンド 1kg (25g×40袋) 個包装 小袋 やみつき おやつ お菓子代わりおつまみ プレゼント用 はちみつ バター",
-    "shop": "Daily Nuts&Fruits",
-    "price": 2650,
-    "total": 1000.0,
-    "unit_price": 2650.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcalinuts%2Fhba-box.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/calinuts_hba-box",
-    "review_avg": 4.72,
-    "review_count": 363,
-    "point_rate": 1
-   },
-   {
     "code": "maruka-foods_b-j-ju-1000g",
     "name": "国産純粋はちみつ 1000g (1kg) 日本製 はちみつ ハチミツ ハニー HONEY 蜂蜜 瓶詰 国産蜂蜜 国産ハチミツ",
     "shop": "はちみつの恵",
@@ -2650,19 +2633,6 @@
     "review_avg": 4.55,
     "review_count": 527,
     "point_rate": 5
-   },
-   {
-    "code": "petkan_7255811",
-    "name": "フロランタン 1kg お徳用 どっさり1kg 焼き菓子 洋菓子 おやつ アーモンド はちみつ バレンタイン お菓子 SM00010001 (D) ポイント消化 送料無 食品",
-    "shop": "メガストア Yahoo!店",
-    "price": 2980,
-    "total": 1000.0,
-    "unit_price": 2980.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7255811.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_7255811",
-    "review_avg": 4.38,
-    "review_count": 13,
-    "point_rate": 1
    },
    {
     "code": "kanazawa8383bee_gd2008-b",
@@ -2782,19 +2752,6 @@
     "point_rate": 1
    },
    {
-    "code": "wansa-kun-shop_food-nuts-006",
-    "name": "ハニーバターミックスナッツ 500g x 2袋 香ばしナッツ はちみつバター味 アーモンド くるみ カシューナッツ マカダミア スナック おやつ おつまみ コストコ",
-    "shop": "わんさくんショップ",
-    "price": 3460,
-    "total": 1000.0,
-    "unit_price": 3460.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwansa-kun-shop%2Ffood-nuts-006.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/wansa-kun-shop_food-nuts-006",
-    "review_avg": 5.0,
-    "review_count": 12,
-    "point_rate": 1
-   },
-   {
     "code": "litotis_055562260133-60",
     "name": "ビーメイド リトルハニーズ カナダ産 純粋はちみつ スティック 60本× 7g 420g 個包装 ハチミツ 蜂蜜 ポーション 使い切り コストコ",
     "shop": "リトティス",
@@ -2858,6 +2815,45 @@
     "review_avg": 4.59,
     "review_count": 151,
     "point_rate": 1
+   },
+   {
+    "code": "jarrah_rewa-500x2",
+    "name": "期間限定OFF価格 レワレワハニー 大容量 500g ×2本セット rewarewa honey ニュージーランド産 蜂蜜 非加熱 無添加 純粋生はちみつ",
+    "shop": "ジャラハニーMEDY-JARA",
+    "price": 4520,
+    "total": 1000.0,
+    "unit_price": 4520.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjarrah%2Frewa-500x2.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/jarrah_rewa-500x2",
+    "review_avg": 4.68,
+    "review_count": 41,
+    "point_rate": 1
+   },
+   {
+    "code": "peco1122_2022yr12mt18daywq069ic017trzuq0",
+    "name": "はちみつ 専門店【かの蜂】 国産 百花 蜂蜜 1000g（1kg） 完熟 の 純粋 蜂蜜 （瓶容器）",
+    "shop": "ぺこストア",
+    "price": 4552,
+    "total": 1000.0,
+    "unit_price": 4552.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeco1122%2F2022yr12mt18daywq069ic017trzuq0.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/peco1122_2022yr12mt18daywq069ic017trzuq0",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "38kumate_hangari-500-1",
+    "name": "ハンガリー産アカシアはちみつ500gポリ 1本 送料無料",
+    "shop": "熊手のはちみつ",
+    "price": 2480,
+    "total": 500.0,
+    "unit_price": 4960.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F38kumate%2Fhangari-500-1.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/38kumate_hangari-500-1",
+    "review_avg": 0.0,
+    "review_count": 1,
+    "point_rate": 1
    }
   ]
  },
@@ -2890,7 +2886,7 @@
   }
  },
  "small": {
-  "count": 68,
-  "median": 5026.0
+  "count": 64,
+  "median": 5163.85
  }
 }
