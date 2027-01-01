@@ -126,6 +126,7 @@ def test_publishers_have_every_name_they_use():
         tree = ast.parse(Path(mod.__file__).read_text(encoding="utf-8"))
         bound = {n.id for n in ast.walk(tree) if isinstance(n, ast.Name) and not isinstance(n.ctx, ast.Load)} | {a.arg for a in ast.walk(tree) if isinstance(a, ast.arg)}
         bound |= {n.name for n in ast.walk(tree) if isinstance(n, (ast.ExceptHandler, ast.FunctionDef)) and n.name}
+        bound |= {(a.asname or a.name).split(".")[0] for a in ast.walk(tree) if isinstance(a, ast.alias)}  # 関数の中の import
         used = {n.id for n in ast.walk(tree) if isinstance(n, ast.Name) and isinstance(n.ctx, ast.Load)}
         assert not {u for u in used if u not in bound and not hasattr(mod, u) and not hasattr(builtins, u)}, name
 
