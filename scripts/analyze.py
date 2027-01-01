@@ -85,7 +85,7 @@ def clicked(posts: dict) -> list[str]:
 def report(log: dict) -> str:
     today = max(log)
     num = lambda v: "未取得" if v is None else f"{v:,.0f}"  # noqa: E731
-    out = [f"# 投稿の反応（{today} 時点・自動作成）", "", f"投稿から{AGE}日以上たったものを型ごとに比べる。数字は公式APIで取れたものだけ。"]
+    out = [f"# 投稿の反応（{today} 時点・自動作成）", "", f"投稿から{AGE}日以上たったものを型ごとに比べる。数字は公式APIで取れたものだけ（X・TikTok のフォロワーは公開プロフィールの数字）。"]
     for name, label in NAMES.items():
         posts = latest(log, name)
         fans = [(d, log[d][name]["followers"]) for d in sorted(log) if log[d].get(name, {}).get("followers") is not None]

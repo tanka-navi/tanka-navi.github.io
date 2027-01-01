@@ -156,9 +156,28 @@ def track(timeline: dict, row: dict, posted: dict, now: str) -> dict:
     return timeline
 
 
+def merge(old: dict, row: dict) -> dict:
+    """SNSごとに重ねる。別に記録したフォロワー数（--fans）を、4時間ごとの記録で消さないため。"""
+    return {**old, **{n: {**old.get(n, {}), **got} for n, got in row.items()}}
+
+
+def fans(args: list[str]) -> dict:
+    """「x=5 tiktok=45」を記録の形にする。Buffer では取れないため、毎日の分析で公開プロフィールの数字を入れる（D95）。"""
+    got = {n: {"followers": int(v)} for n, v in (a.split("=") for a in args)}
+    if not got or set(got) - {"x", "tiktok"}:
+        raise SystemExit("使い方: python scripts/measure.py --fans x=5 tiktok=45")
+    return got
+
+
 def main() -> int:
     day = dt.datetime.now(JST).date().isoformat()
     log = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+    if "--fans" in sys.argv:
+        log[day] = merge(log.get(day, {}), fans(sys.argv[sys.argv.index("--fans") + 1:]))
+        OUT.write_text(json.dumps(log, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        timeline = json.loads(TIMELINE.read_text(encoding="utf-8")) if TIMELINE.exists() else {}
+        (ROOT / "docs/analysis.md").write_text(analyze.report(log) + analyze.settle_report(timeline), encoding="utf-8")
+        return 0
     jobs = {"instagram": instagram, "threads": threads}
     if os.environ.get("BUFFER_API_KEY"):
         jobs |= {"tiktok": lambda: buffer_posts("tiktok"), "x": lambda: buffer_posts("x")}
@@ -171,7 +190,7 @@ def main() -> int:
             print(f"::warning::{name} の記録に失敗しました: {str(e)[:200]}")
     if not row:
         return 1
-    log[day] = {**log.get(day, {}), **row}
+    log[day] = merge(log.get(day, {}), row)
     OUT.write_text(json.dumps(log, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     timeline = json.loads(TIMELINE.read_text(encoding="utf-8")) if TIMELINE.exists() else {}
     posted = {n: _posted("ig" if n == "instagram" else n, 30) for n in row}  # Instagram の投稿記録だけ ig_posted.json

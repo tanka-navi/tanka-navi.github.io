@@ -28,6 +28,7 @@ from ig_build import active, pick_category  # noqa: E402
 POSTED = ROOT / "data/threads_posted.json"
 API = "https://graph.threads.net/v1.0"
 LIMIT = 500 - 60  # 残りは、URLを本文に入れるときのため
+TOPIC = "節約"  # 投稿のトピック。公式が「興味のある人に見つけてもらう方法」としてすすめている（D95）
 BAD_LINK = "4279047"  # Invalid Link Attachment
 
 
@@ -83,7 +84,14 @@ def _call(method: str, path: str, params: dict) -> dict:
 
 
 def _publish(params: dict) -> str:
-    box = _call("POST", "me/threads", {"media_type": "TEXT", **params})["id"]
+    params = {"media_type": "TEXT", **params}
+    try:
+        box = _call("POST", "me/threads", {**params, "topic_tag": TOPIC})["id"]
+    except RuntimeError as err:  # ここは投稿の前なので、送り直しても二重投稿にならない
+        if "topic" not in str(err).lower():
+            raise
+        print("::warning::Threads がトピックを受け付けなかったため、付けずに投稿します")
+        box = _call("POST", "me/threads", params)["id"]
     for _ in range(12):
         time.sleep(5)
         st = _call("GET", box, {"fields": "status,error_message"})

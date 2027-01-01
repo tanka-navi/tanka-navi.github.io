@@ -157,3 +157,10 @@ def test_every_sns_has_a_growth_log(tmp_path, monkeypatch):
     assert measure.main() == 0
     got = json.loads((tmp_path / "data/timeline.json").read_text(encoding="utf-8"))
     assert set(got) == {"instagram", "threads"}
+
+
+def test_followers_survive_the_next_record():
+    day = measure.merge({}, measure.fans(["x=5", "tiktok=45"]))
+    day = measure.merge(day, {"x": {"posts": {"2026-12-24": {"format": "クイズ", "impressions": 20}}}})
+    assert day["x"]["followers"] == 5 and day["x"]["posts"] and day["tiktok"]["followers"] == 45
+    assert "フォロワー 5人" in analyze.report({"2026-12-31": day})

@@ -45,8 +45,24 @@ def test_bad_link_card_falls_back_to_url_in_text(monkeypatch):
     monkeypatch.setattr(t, "_call", call)
     monkeypatch.setattr(t.time, "sleep", lambda s: None)
     assert t.publish("本文", "https://e.com/rice/") == "m"
-    assert len(sent) == 2 and sent[1] == {"media_type": "TEXT", "text": "本文\nhttps://e.com/rice/"}
+    assert len(sent) == 2 and sent[1] == {"media_type": "TEXT", "text": "本文\nhttps://e.com/rice/", "topic_tag": t.TOPIC}
     monkey["code"] = "other"
     with pytest.raises(RuntimeError):
         t.publish("本文", "https://e.com/rice/")
     assert len(sent) == 3
+
+
+def test_posts_without_topic_when_it_is_refused(monkeypatch):
+    sent = []
+
+    def call(method, path, params):
+        if path == "me/threads":
+            sent.append(params)
+            if "topic_tag" in params:
+                raise RuntimeError("Threads API 400 (me/threads): Invalid parameter topic_tag")
+            return {"id": "b"}
+        return {"status": "FINISHED"} if path == "b" else {"id": "m"}
+    monkeypatch.setattr(t, "_call", call)
+    monkeypatch.setattr(t.time, "sleep", lambda s: None)
+    assert t.publish("本文", "https://e.com/rice/") == "m"
+    assert len(sent) == 2 and "topic_tag" not in sent[1] and sent[1]["link_attachment"]
