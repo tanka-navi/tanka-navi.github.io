@@ -12,7 +12,7 @@ const ROOT = resolve(new URL("..", import.meta.url).pathname, "site");
 const shotDir = process.argv.includes("--screenshots")
   ? process.argv[process.argv.indexOf("--screenshots") + 1]
   : null;
-const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".xml": "application/xml", ".txt": "text/plain" };
+const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".svg": "image/svg+xml", ".xml": "application/xml", ".txt": "text/plain" };
 
 const server = createServer(async (req, res) => {
   let p = join(ROOT, decodeURIComponent(new URL(req.url, "http://x").pathname));
@@ -81,6 +81,15 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
         await page.waitForTimeout(1600);
         if (!((await width(big)) > (await width(small)))) problems.push(`[${vp.name}] ${path}: 値札と単価の切り替えが動きません`);
       }
+    }
+    if (path === "/rice/") { // 並べ替え：支払いの少ない順になり、元に戻せるか
+      const pays = () => page.locator(".items .item").evaluateAll((x) => x.map((li) => +li.dataset.pay));
+      const first = await pays();
+      await page.locator(".sort [data-by=pay]").click();
+      const low = await pays();
+      if (low.some((v, i) => i && v < low[i - 1]) || low.length !== first.length) problems.push(`[${vp.name}] ${path}: 支払いの少ない順になりません`);
+      await page.locator(".sort button").first().click();
+      if ((await pays()).join() !== first.join()) problems.push(`[${vp.name}] ${path}: 並べ替えが元に戻りません`);
     }
     if (path === "/") { // 目次：広い画面は最初から見え、狭い画面はボタンで開いて閉じられるか
       const toc = page.locator("#toc");

@@ -35,3 +35,26 @@ def test_calm_name_drops_hype_but_keeps_facts():
     assert calm_name("送料無料！見切り品！賞味期限2027年2月 お茶 2L") == "見切り品！賞味期限2027年2月 お茶 2L"
     for keep in ("洗剤 10kg『送料無料（一部地域除く）』", "大豆 1kg×3袋【送料無料(沖縄を除く)】"):
         assert calm_name(keep) == keep
+
+
+def test_region_note_moves_next_to_the_price():
+    """「一部地域を除く」は、長い商品名の終わりで切れて読めなかった。値段の横へ移し、消してしまわない。"""
+    from build import free_label, item_rows, row_name
+    for name, label in (("洗剤 10kg『送料無料（一部地域除く）』", "送料無料（一部地域を除く）"), ("大豆 1kg×3袋【送料無料(沖縄を除く)】", "送料無料（沖縄を除く）"),
+                        ("純粋蜂蜜 1kg 一部地域を除き送料無料", "送料無料（一部地域を除く）"), ("除菌ハンドソープ 4L 沖縄の香り", "送料無料")):
+        assert free_label(name) == label
+        assert ("除く" in row_name(name)) is False and len(row_name(name)) >= 6
+    it = {"name": "洗剤 10kg『送料無料（一部地域除く）』", "shop": "店", "price": 2000, "total": 10000, "unit_price": 200, "label": "10kg",
+          "url": "https://e.com/", "image": "", "review_avg": 0, "review_count": 0, "point_rate": 1}
+    assert all("送料無料は<wbr>一部地域を除く" in item_rows([it], "weight", pay_first=p) for p in (False, True))
+
+
+def test_video_products_lead_to_their_rankings():
+    import datetime as dt
+    import json
+    from build import ROOT, video_picks
+    cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
+    lows = {c["slug"]: (c, d["items"][0]) for c in cats if (d := json.loads((ROOT / f"data/items/{c['slug']}.json").read_text(encoding="utf-8")))["items"]}
+    html = video_picks(cats, lows, dt.date(2027, 1, 1))
+    links = [x.split('/"')[0] for x in html.split('<li><a href="')[1:]]
+    assert links[:2] == ["olive-oil", "oatmeal"] and len(links) == len(set(links)) == 6  # 1/1 に実際に出した夜と昼

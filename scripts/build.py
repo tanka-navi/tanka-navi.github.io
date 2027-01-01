@@ -280,18 +280,20 @@ def item_rows(items: list[dict], unit: str, median: float | None = None, pay_fir
             meta.append(f'ポイント{it["point_rate"]}倍')
         wake = '<b class="wake">訳あり品</b>' if wakeari(it) else ""
         meter = f'<span class="meter" style="--w:{it["unit_price"] / highest:.3f}" aria-hidden="true"></span>'
+        region = free_label(it["name"]).removeprefix("送料無料").strip("（）")
+        region = f'<small class="rgn">送料無料は<wbr>{region}</small>' if region else ""
         if pay_first:
             deal = (f'<p class="slot"><span class="slot-label">1回の支払い</span><span class="slot-num">{it["price"]:,}<small>円</small></span><span class="free">送料無料</span></p>\n'
-                    f'    <p class="total"><span>{pack_of(it, unit)}<b>{per} {it["unit_price"]:,.0f}円</b></span>{meter}{badge(it["unit_price"], median)}</p>')
+                    f'    <p class="total"><span>{pack_of(it, unit)}<b>{per} {it["unit_price"]:,.0f}円</b>{region}</span>{meter}{badge(it["unit_price"], median)}</p>')
         else:
             deal = (f'<p class="slot"><span class="slot-label">{per}</span><span class="slot-num">{it["unit_price"]:,.0f}<small>円</small></span>{meter}</p>\n'
-                    f'    <p class="total"><span>{size_of(it, unit)}　<b>{it["price"]:,}円<small>送料無料</small></b></span>{badge(it["unit_price"], median)}</p>')
+                    f'    <p class="total"><span>{size_of(it, unit)}　<b>{it["price"]:,}円<small>送料無料</small></b>{region}</span>{badge(it["unit_price"], median)}</p>')
         rows.append(
-            f"""<li class="item">
+            f"""<li class="item" data-pay="{it["price"]}">
   <span class="rank">{i}</span>
   <a class="thumb" href="{url}" target="_blank" rel="nofollow sponsored noopener" tabindex="-1" aria-hidden="true">{img}</a>
   <div class="body">
-    <a class="name" href="{url}" target="_blank" rel="nofollow sponsored noopener">{e(calm_name(it['name'])[:90])}</a>
+    <a class="name" href="{url}" target="_blank" rel="nofollow sponsored noopener">{e(row_name(it['name'])[:90])}</a>
     <p class="meta">{wake}{''.join(f'<span>{m}</span>' for m in meta)}</p>
   </div>
   <div class="deal">
@@ -304,6 +306,21 @@ def item_rows(items: list[dict], unit: str, median: float | None = None, pay_fir
 
 
 HYPE = re.compile(r"【[^】]*(?:送料無料|クーポン|限定|セール|ポイント|OFF|オフ|ランキング|円から|%|％|倍)[^】]*】|(?:全国)?送料無料(?![！!]*\s*[（(])[！!]*|[★☆♪◆◇■□]+")
+
+
+# 「送料無料（一部地域除く）」など。商品名の終わりにあって途中で切れるため、名前から外して値段の横に出す（D98）
+REGION = re.compile(r"[『【（(\[※\s]*(?:送料無料[\s・（(\[※]*)?((?:一部地域|沖縄県?|北海道|離島|遠方)(?:[・、と](?:沖縄県?|北海道|離島|一部地域))*)を?除[くき](?:送料無料)?[\s』】）)\]]*")
+
+
+def free_label(name: str) -> str:
+    m = REGION.search(name)
+    return f"送料無料（{m[1]}を除く）" if m else "送料無料"
+
+
+def row_name(name: str) -> str:
+    """一覧の行の商品名。対象外地域は free_label が値段の横に出すので、ここでは省く。"""
+    short = REGION.sub(" ", name)
+    return calm_name(short if len(short.strip()) >= 6 else name)
 
 
 def calm_name(name: str) -> str:
@@ -628,6 +645,36 @@ def budget_cards(cat: dict, data: dict) -> str:
             f'<ul style="--cards:{len(cards)}">{"".join(cards)}</ul></section>')
 
 
+SORT = ('<div class="sort" hidden role="group" aria-label="並べ替え"><button type="button" aria-pressed="true">単価の安い順</button>'
+        '<button type="button" data-by="pay" aria-pressed="false">支払いの少ない順</button></div><script src="{up}sort.js" defer></script>')
+
+
+def video_picks(cats: list[dict], lows: dict, day: dt.date) -> str:
+    """トップの「値札の取り調べ」。動画を見て来た人が、その商品の安い順へすぐ進めるようにする（D98）。新しい順に6商品。"""
+    import importlib.util
+    try:
+        spec = importlib.util.spec_from_file_location("skit_plan", ROOT / "scripts/reel/skit.py")
+        skit = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(skit)
+        log = skit.posted()
+        seen = {k: v["category"] for k, v in log.items() if k[0] <= day}
+        for night, c in zip((False, True), skit.plan(cats, day, skit.load, log)):
+            seen.setdefault((day, night), c["slug"])
+    except Exception as err:  # 動画の都合でサイトの更新を止めない
+        print(f"::warning::動画の商品をトップに出せませんでした: {err}")
+        return ""
+    rows, used = [], set()
+    for (d, night), slug in sorted(seen.items(), reverse=True):
+        if slug in used or slug not in lows or len(rows) == 6:
+            continue
+        used.add(slug)
+        c, t = lows[slug]
+        rows.append(f'<li><a href="{slug}/"><span class="vp-day">{d.month}/{d.day} {"夜" if night else "昼"}</span><span class="vp-name">{e(c["name"])}{wakeari(t)}</span>'
+                    f'<span class="vp-num"><small>{UNIT_LABEL[c["unit"]][1]}</small><b>{t["unit_price"]:,.0f}</b><small>円</small></span></a></li>')
+    return (f'<section class="vp" id="douga"><div class="vp-head"><img src="keiji.svg" alt="" width="92" height="140"><div><h2>値札の取り調べ</h2><p>動画の商品を、今日の安い順で見られます。</p></div></div>'
+            f'<ul>{"".join(rows)}</ul></section>') if rows else ""
+
+
 def small_index(groups: list[dict], found: list[tuple[dict, dict]]) -> str:
     """/shoryo/ の本文。売り場ごとに、カテゴリの少量の1位を1行ずつ並べる。"""
     parts = []
@@ -677,7 +724,8 @@ def main() -> None:
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copy(ROOT / "static/style.css", OUT / "style.css")
-    shutil.copy(ROOT / "static/check.js", OUT / "check.js")
+    for name in ("check.js", "sort.js", "keiji.svg"):
+        shutil.copy(ROOT / "static" / name, OUT / name)
     shutil.copytree(ROOT / "static/fonts", OUT / "fonts")
     shutil.copytree(ROOT / "static/clips", OUT / "clips", ignore=shutil.ignore_patterns("*.json"))  # Threads に渡す動画（D78）
     for name in ("og.png", "icon.png"):
@@ -869,6 +917,7 @@ def main() -> None:
 {tabs(None)}
 {small_entry(cat, data)}
 {check_fold}
+{SORT.format(up="../") if len(items) >= 5 else ""}
 <h2 class="list-head">単価の安い順<span>棒が短いほど安い</span></h2>
 {listing}
 {server_link if cat["slug"] == "water" else ""}
@@ -922,13 +971,15 @@ def main() -> None:
     season_html = (f'<section class="season"><h2>{e(season["label"])}</h2><ul>' + "".join(
         f'<li class="cat-{c["slug"]}"><a href="{c["slug"]}/"><span>{e(c["name"])}{wakeari(t)}</span>'
         f'<b>{t["unit_price"]:,.0f}<small>円/{UNIT_LABEL[c["unit"]][0]}</small></b></a></li>' for c, t in picks) + "</ul></section>") if picks else ""
+    picks_html = video_picks(config["categories"], lows, dt.datetime.now(JST).date())
     index_body = f"""
 <section class="lede">
   <div class="lede-t"><h1>値札より、<br>単価。</h1>
   <p>送料無料の商品を、同じ量あたりの値段で比べて、安い順に並べます。</p>
-  {stat}</div>
+  {stat}{'<a class="to-vp" href="#douga">動画で見た商品はこちら</a>' if picks_html else ""}</div>
   {hero}
 </section>
+{picks_html}
 {season_html}
 <section class="ask">{check_box(checks, "./")}</section>
 <nav class="jump" aria-label="売り場へ移動">{jump}</nav>
