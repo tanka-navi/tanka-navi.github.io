@@ -116,7 +116,12 @@
       "must_include": [
         "水"
       ],
-      "group": "drink"
+      "group": "drink",
+      "small": {
+        "max_total": 12000,
+        "label": "12L以下",
+        "keyword": "ミネラルウォーター 2L 6本 送料無料"
+      }
     },
     {
       "slug": "tea",
@@ -196,7 +201,12 @@
             "ラベルレス"
           ]
         }
-      ]
+      ],
+      "small": {
+        "max_total": 12000,
+        "label": "12L以下",
+        "keyword": "お茶 2L 6本 送料無料"
+      }
     },
     {
       "slug": "sparkling",
@@ -260,7 +270,12 @@
       "must_include": [
         "炭酸"
       ],
-      "group": "drink"
+      "group": "drink",
+      "small": {
+        "max_total": 12000,
+        "label": "12L以下",
+        "keyword": "炭酸水 500ml 24本 送料無料"
+      }
     },
     {
       "slug": "vegetable-juice",
@@ -392,7 +407,12 @@
         "珈琲",
         "coffee"
       ],
-      "group": "drink"
+      "group": "drink",
+      "small": {
+        "max_total": 500,
+        "label": "500g以下",
+        "keyword": "コーヒー豆 500g 送料無料"
+      }
     },
     {
       "slug": "rice",
@@ -435,7 +455,18 @@
           "name": "訳あり品をのぞく",
           "label": "訳あり品をのぞくお米",
           "noindex": true,
-          "exclude": ["訳あり", "訳アリ", "訳有", "わけあり", "見切り", "アウトレット", "処分", "切れ端", "不揃い", "規格外"],
+          "exclude": [
+            "訳あり",
+            "訳アリ",
+            "訳有",
+            "わけあり",
+            "見切り",
+            "アウトレット",
+            "処分",
+            "切れ端",
+            "不揃い",
+            "規格外"
+          ],
           "note": "商品名に「訳あり」「規格外」「処分」などと書かれた商品をのぞいています。"
         },
         {
@@ -493,7 +524,12 @@
       "must_include": [
         "米"
       ],
-      "group": "food"
+      "group": "food",
+      "small": {
+        "max_total": 5000,
+        "label": "5kg以下",
+        "keyword": "お米 2kg 送料無料"
+      }
     },
     {
       "slug": "pasta",
@@ -560,7 +596,12 @@
         "フェットチーネ",
         "spaghetti"
       ],
-      "group": "food"
+      "group": "food",
+      "small": {
+        "max_total": 3000,
+        "label": "3kg以下",
+        "keyword": "パスタ 1kg 送料無料"
+      }
     },
     {
       "slug": "chicken",
@@ -608,7 +649,18 @@
           "name": "訳あり品をのぞく",
           "label": "訳あり品をのぞく鶏むね肉",
           "noindex": true,
-          "exclude": ["訳あり", "訳アリ", "訳有", "わけあり", "見切り", "アウトレット", "処分", "切れ端", "不揃い", "規格外"],
+          "exclude": [
+            "訳あり",
+            "訳アリ",
+            "訳有",
+            "わけあり",
+            "見切り",
+            "アウトレット",
+            "処分",
+            "切れ端",
+            "不揃い",
+            "規格外"
+          ],
           "note": "商品名に「訳あり」「規格外」「処分」などと書かれた商品をのぞいています。"
         },
         {
@@ -638,7 +690,12 @@
             "挽肉"
           ]
         }
-      ]
+      ],
+      "small": {
+        "max_total": 2000,
+        "label": "2kg以下",
+        "keyword": "鶏むね肉 1kg 送料無料"
+      }
     },
     {
       "slug": "oatmeal",
@@ -704,7 +761,12 @@
             "クイック"
           ]
         }
-      ]
+      ],
+      "small": {
+        "max_total": 1000,
+        "label": "1kg以下",
+        "keyword": "オートミール 1kg 送料無料"
+      }
     },
     {
       "slug": "nuts",
@@ -799,7 +861,12 @@
           ]
         }
       ],
-      "mixed": true
+      "mixed": true,
+      "small": {
+        "max_total": 1000,
+        "label": "1kg以下",
+        "keyword": "ミックスナッツ 500g 送料無料"
+      }
     },
     {
       "slug": "honey",
@@ -864,7 +931,12 @@
           "keyword": "はちみつ 1kg 送料無料",
           "total": 1000
         }
-      ]
+      ],
+      "small": {
+        "max_total": 1000,
+        "label": "1kg以下",
+        "keyword": "はちみつ 500g 送料無料"
+      }
     },
     {
       "slug": "olive-oil",
@@ -934,7 +1006,12 @@
           "keyword": "オリーブオイル 5L 送料無料",
           "min_total": 2000
         }
-      ]
+      ],
+      "small": {
+        "max_total": 1000,
+        "label": "1L以下",
+        "keyword": "オリーブオイル 1L 送料無料"
+      }
     },
     {
       "slug": "protein",
@@ -997,7 +1074,12 @@
       ],
       "outlier_ratio": 0,
       "group": "food",
-      "mixed": true
+      "mixed": true,
+      "small": {
+        "max_total": 1000,
+        "label": "1kg以下",
+        "keyword": "プロテイン 1kg 送料無料"
+      }
     },
     {
       "slug": "detergent",

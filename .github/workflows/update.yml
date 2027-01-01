@@ -119,6 +119,7 @@ jobs:
 
   deploy:
     needs: build
+    if: github.ref == 'refs/heads/main'  # 作業用のブランチで動かしたときは、データを集めて確かめるだけにする
     runs-on: ubuntu-latest
     environment:
       name: github-pages

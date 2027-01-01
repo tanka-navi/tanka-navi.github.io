@@ -127,6 +127,8 @@ def select_sub(items: list[dict], sub: dict) -> list[dict]:
             continue
         if "min_total" in sub and it["total"] < sub["min_total"]:
             continue
+        if "max_total" in sub and it["total"] > sub["max_total"]:
+            continue
         if it.get("review_avg", 0) < sub.get("min_review_avg", 0):
             continue
         if it.get("review_count", 0) < sub.get("min_review_count", 0):
@@ -136,6 +138,21 @@ def select_sub(items: list[dict], sub: dict) -> list[dict]:
         # 件数が同じなら単価の安い順（items は単価順なので安定ソートで保たれる）
         out = sorted(out, key=lambda x: -x.get("review_count", 0))
     return out[:RANK_SIZE]
+
+
+BUDGETS = (1000, 2000, 3000)  # 1回の支払い額の上限（円）
+
+
+def pick_budget(ranked: list[dict]) -> dict[str, dict]:
+    """支払い額の上限ごとに、単価がいちばん安い商品を1件ずつ選ぶ。ranked は単価の安い順。買えるものがない上限は入れない。"""
+    picks = {str(b): next((x for x in ranked if x["price"] <= b), None) for b in BUDGETS}
+    return {b: x for b, x in picks.items() if x}
+
+
+def small_data(ranked: list[dict], small: dict) -> dict:
+    """少量買いページの材料。載せるのは30件までなので、件数と中央値はここで全件から計算しておく。"""
+    prices = [x["unit_price"] for x in ranked if x["total"] <= small["max_total"]]
+    return {"budget": pick_budget(ranked), "small": {"count": len(prices), "median": statistics.median(prices) if prices else None}}
 
 
 def main() -> int:
@@ -186,9 +203,15 @@ def main() -> int:
         for sub in cat.get("subpages", []):
             if sub.get("keyword"):  # ないものは、集めた商品から選ぶだけ
                 items += search(sub["keyword"], provider.sub_combos)
+        small = cat.get("small")
+        if small:
+            items += search(small["keyword"], provider.sub_combos)
         ranked, stats = build_ranking(cat, items)
         subs = {sub["slug"]: select_sub(ranked, sub)
                 for sub in cat.get("subpages", []) + config["site"].get("rankings", [])}
+        if small:
+            subs["shoryo"] = select_sub(ranked, {"max_total": small["max_total"]})
+            stats["shoryo"] = sum(x["total"] <= small["max_total"] for x in ranked)
         stats["ranked"] = len(ranked)
         stats["affiliate_links"] = sum(1 for x in ranked if "valuecommerce" in x["url"] or "hb.afl.rakuten" in x["url"])
         stats["subpages"] = {k: len(v) for k, v in subs.items()}
@@ -200,7 +223,8 @@ def main() -> int:
         (out_dir / f"{cat['slug']}.json").write_text(
             json.dumps(
                 {"updated": now.isoformat(), "marketplace": provider.name, "pool_size": len(ranked),
-                 "items": ranked if cat in drafts else ranked[:RANK_SIZE], "all_unit_prices": [x["unit_price"] for x in ranked], "sub": subs},
+                 "items": ranked if cat in drafts else ranked[:RANK_SIZE], "all_unit_prices": [x["unit_price"] for x in ranked], "sub": subs,
+                 **(small_data(ranked, small) if small else {})},
                 ensure_ascii=False, indent=1),
             encoding="utf-8",
         )
