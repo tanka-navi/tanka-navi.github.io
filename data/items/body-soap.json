@@ -1,21 +1,8 @@
 {
- "updated": "2027-01-01T20:14:29.534227+09:00",
+ "updated": "2027-01-02T05:55:23.125573+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 208,
+ "pool_size": 205,
  "items": [
-  {
-   "code": "k-relight_009-windhill20cs",
-   "name": "windhill ウインドヒル 業務用 レモンオレンジアップ ボディソープ 18L BIB",
-   "shop": "Re-light Yahoo!ショップ",
-   "price": 4140,
-   "total": 18000.0,
-   "unit_price": 230.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fk-relight%2F009-windhill20cs.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/k-relight_009-windhill20cs",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
   {
    "code": "sudareyosizu_10040422",
    "name": "同梱不可 ライオン レオナイス ボディーソープ 18L 大容量 詰め替え 業務用 コック付き 注ぎ口付き",
@@ -79,7 +66,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00601",
    "review_avg": 4.76,
    "review_count": 94,
-   "point_rate": 2
+   "point_rate": 1
   },
   {
    "code": "tenpoyouhinshop_sctb",
@@ -170,7 +157,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00401",
    "review_avg": 4.4,
    "review_count": 10,
-   "point_rate": 2
+   "point_rate": 1
   },
   {
    "code": "nuljapan_dgs706",
@@ -186,19 +173,6 @@
    "point_rate": 1
   },
   {
-   "code": "seka-pro_dgs706",
-   "name": "柿渋 ボディソープ メントール配合 業務用 20L 柿タンニン イソプロピルメチルフェノール 加齢臭対策 消臭成分 ペパーミント メンソール",
-   "shop": "業務用通販セカプロ",
-   "price": 7520,
-   "total": 20000.0,
-   "unit_price": 376.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fseka-pro%2Fdgs706.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/seka-pro_dgs706",
-   "review_avg": 0.0,
-   "review_count": 2,
-   "point_rate": 1
-  },
-  {
    "code": "fujix-sizai_4901329500263",
    "name": "無添加泡のせっけんボディソープ 5L 3個／ケース カネヨ石鹸 ボディソープ 詰め替え【701119-A】",
    "shop": "業務用消耗品通販.com Yahoo!店",
@@ -209,19 +183,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/fujix-sizai_4901329500263",
    "review_avg": 0.0,
    "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "kusuriaoki-2_60000000013137",
-   "name": "ボディソープ マックス 無添加生活 泡の石けんボディソープ つめかえ用 大容量 1350ml（泡タイプ・つめかえ・単品）×12個",
-   "shop": "クスリのアオキ2号店ヤフー店",
-   "price": 7248,
-   "total": 16200.0,
-   "unit_price": 447.4,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-2%2F60000000013137.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki-2_60000000013137",
-   "review_avg": 0.0,
-   "review_count": 2,
    "point_rate": 1
   },
   {
@@ -392,10 +353,48 @@
    "review_avg": 0.0,
    "review_count": 0,
    "point_rate": 1
+  },
+  {
+   "code": "k-relight_007-4903301250395cs",
+   "name": "ライオン キレイキレイ せいけつボディソープ 10L 業務用【沖縄・離島は要別途送料120サイズ】",
+   "shop": "Re-light Yahoo!ショップ",
+   "price": 6050,
+   "total": 10000.0,
+   "unit_price": 605.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fk-relight%2F007-4903301250395cs.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/k-relight_007-4903301250395cs",
+   "review_avg": 5.0,
+   "review_count": 7,
+   "point_rate": 1
+  },
+  {
+   "code": "at-tree_101-r001-4902895037795",
+   "name": "マックス 無添加 泡のボディソープ 詰替 450ml(ボディーソープ つめかえ)(4902895037795)",
+   "shop": "アットツリーヤフー店",
+   "price": 275,
+   "total": 450.0,
+   "unit_price": 611.1,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fat-tree%2F101-r001-4902895037795.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/at-tree_101-r001-4902895037795",
+   "review_avg": 0.0,
+   "review_count": 1,
+   "point_rate": 1
+  },
+  {
+   "code": "largo1991_fk35085-a2605",
+   "name": "10個セット 熊野油脂 四季折々 薬用 柿渋ボディソープ 液体タイプ フレッシュシトラスの香り つめかえ 大容量 1000ml",
+   "shop": "LARGO Yahoo!店",
+   "price": 6117,
+   "total": 10000.0,
+   "unit_price": 611.7,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flargo1991%2Ffk35085-a2605.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/largo1991_fk35085-a2605",
+   "review_avg": 0.0,
+   "review_count": 2,
+   "point_rate": 1
   }
  ],
  "all_unit_prices": [
-  230.0,
   273.2,
   280.6,
   294.4,
@@ -409,9 +408,7 @@
   348.3,
   353.2,
   376.0,
-  376.0,
   426.8,
-  447.4,
   474.9,
   488.0,
   507.3,
@@ -474,7 +471,6 @@
   904.5,
   905.9,
   906.9,
-  926.7,
   928.9,
   930.0,
   930.0,
@@ -513,10 +509,10 @@
   1246.7,
   1294.4,
   1305.2,
+  1318.2,
   1321.2,
   1330.2,
   1338.6,
-  1365.9,
   1370.0,
   1375.0,
   1375.0,
@@ -529,7 +525,9 @@
   1480.0,
   1484.2,
   1493.0,
+  1542.9,
   1560.0,
+  1608.0,
   1615.3,
   1638.3,
   1646.7,
@@ -556,7 +554,6 @@
   1840.0,
   1841.7,
   1842.0,
-  1854.0,
   1858.5,
   1875.0,
   1905.9,
@@ -630,19 +627,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fujix-sizai_4901329500263",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "kusuriaoki-2_60000000013137",
-    "name": "ボディソープ マックス 無添加生活 泡の石けんボディソープ つめかえ用 大容量 1350ml（泡タイプ・つめかえ・単品）×12個",
-    "shop": "クスリのアオキ2号店ヤフー店",
-    "price": 7248,
-    "total": 16200.0,
-    "unit_price": 447.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-2%2F60000000013137.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki-2_60000000013137",
-    "review_avg": 0.0,
-    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -850,7 +834,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimejiryutsuu%2F101-r001-4537130102565.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/himejiryutsuu_101-r001-4537130102565",
     "review_avg": 0.0,
-    "review_count": 1,
+    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -919,6 +903,19 @@
     "point_rate": 1
    },
    {
+    "code": "pochi-pochipc_pc426fe86fa0",
+    "name": "ハダカラ ボディソープ 泡 薬用ピュアマイルドタイプ 詰め替え 440ml×3個 医薬部外品",
+    "shop": "Pochi-Pochi",
+    "price": 1740,
+    "total": 1320.0,
+    "unit_price": 1318.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpochi-pochipc%2Fpc426fe86fa0.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/pochi-pochipc_pc426fe86fa0",
+    "review_avg": 4.67,
+    "review_count": 6,
+    "point_rate": 1
+   },
+   {
     "code": "at-tree_101-r001-4537130102565",
     "name": "ミヨシ石鹸 業務用 無添加 せっけん 泡のボディソープ 4L",
     "shop": "アットツリーヤフー店",
@@ -942,19 +939,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kamien_10036754",
     "review_avg": 4.43,
     "review_count": 7,
-    "point_rate": 1
-   },
-   {
-    "code": "pochi-pochipc_pc426fe86fa0",
-    "name": "ハダカラ ボディソープ 泡 薬用ピュアマイルドタイプ 詰め替え 440ml×3個 医薬部外品",
-    "shop": "Pochi-Pochi",
-    "price": 1803,
-    "total": 1320.0,
-    "unit_price": 1365.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpochi-pochipc%2Fpc426fe86fa0.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/pochi-pochipc_pc426fe86fa0",
-    "review_avg": 4.67,
-    "review_count": 6,
     "point_rate": 1
    },
    {
@@ -995,22 +979,22 @@
     "review_avg": 4.86,
     "review_count": 21,
     "point_rate": 1
+   },
+   {
+    "code": "rd-lohaco_hr87335",
+    "name": "ビオレ ザボディ泡 ピュアリーサボン ボディソープ 詰替特大 1410ml 2個 花王 泡タイプ",
+    "shop": "LOHACO by アスクル",
+    "price": 3880,
+    "total": 2820.0,
+    "unit_price": 1375.9,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/hr87335/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_hr87335",
+    "review_avg": 5.0,
+    "review_count": 7,
+    "point_rate": 1
    }
   ],
   "pro": [
-   {
-    "code": "k-relight_009-windhill20cs",
-    "name": "windhill ウインドヒル 業務用 レモンオレンジアップ ボディソープ 18L BIB",
-    "shop": "Re-light Yahoo!ショップ",
-    "price": 4140,
-    "total": 18000.0,
-    "unit_price": 230.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fk-relight%2F009-windhill20cs.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/k-relight_009-windhill20cs",
-    "review_avg": 0.0,
-    "review_count": 0,
-    "point_rate": 1
-   },
    {
     "code": "sudareyosizu_10040422",
     "name": "同梱不可 ライオン レオナイス ボディーソープ 18L 大容量 詰め替え 業務用 コック付き 注ぎ口付き",
@@ -1152,19 +1136,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nuljapan_dgs706",
     "review_avg": 4.82,
     "review_count": 11,
-    "point_rate": 1
-   },
-   {
-    "code": "seka-pro_dgs706",
-    "name": "柿渋 ボディソープ メントール配合 業務用 20L 柿タンニン イソプロピルメチルフェノール 加齢臭対策 消臭成分 ペパーミント メンソール",
-    "shop": "業務用通販セカプロ",
-    "price": 7520,
-    "total": 20000.0,
-    "unit_price": 376.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fseka-pro%2Fdgs706.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/seka-pro_dgs706",
-    "review_avg": 0.0,
-    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -1360,7 +1331,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_l9-06092",
     "review_avg": 4.33,
     "review_count": 9,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "nuljapan_dgs131",
@@ -1386,7 +1357,33 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_l9-06091k",
     "review_avg": 4.73,
     "review_count": 11,
-    "point_rate": 2
+    "point_rate": 1
+   },
+   {
+    "code": "manjiro_who313",
+    "name": "花王 ビオレ ボディソープ ビオレu ボディウォッシュ 2.2L 2200ml 2個セット 送料無料 詰め替え つめかえ ボディーソープ 大容量 業務用",
+    "shop": "Manjiro",
+    "price": 3480,
+    "total": 4400.0,
+    "unit_price": 790.9,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmanjiro%2Fwho313.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/manjiro_who313",
+    "review_avg": 4.6,
+    "review_count": 10,
+    "point_rate": 1
+   },
+   {
+    "code": "ipstyle_10100202",
+    "name": "クラシエ リグジィ ボディソープ 10Ｌ 業務用 詰め替え",
+    "shop": "アイピースタイル",
+    "price": 8228,
+    "total": 10000.0,
+    "unit_price": 822.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fipstyle%2F10100202.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/ipstyle_10100202",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 6
    }
   ],
   "natural": [
@@ -1401,19 +1398,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fujix-sizai_4901329500263",
     "review_avg": 0.0,
     "review_count": 0,
-    "point_rate": 1
-   },
-   {
-    "code": "kusuriaoki-2_60000000013137",
-    "name": "ボディソープ マックス 無添加生活 泡の石けんボディソープ つめかえ用 大容量 1350ml（泡タイプ・つめかえ・単品）×12個",
-    "shop": "クスリのアオキ2号店ヤフー店",
-    "price": 7248,
-    "total": 16200.0,
-    "unit_price": 447.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-2%2F60000000013137.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki-2_60000000013137",
-    "review_avg": 0.0,
-    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -1543,7 +1527,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimejiryutsuu%2F101-r001-4537130102565.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/himejiryutsuu_101-r001-4537130102565",
     "review_avg": 0.0,
-    "review_count": 1,
+    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -1677,6 +1661,19 @@
     "point_rate": 1
    },
    {
+    "code": "select-mofu-y_u508738",
+    "name": "シャボン玉石けん 無添加ボディソープ たっぷり泡タイプ 詰め替え用 470ml×4個セット ボディウォッシュ バスグッズ",
+    "shop": "ライフスタイル&生活雑貨のMofu",
+    "price": 3023,
+    "total": 1880.0,
+    "unit_price": 1608.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fselect-mofu-y%2Fu508738.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/select-mofu-y_u508738",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
+   },
+   {
     "code": "sgline_shabontama-bodysoap-470ml-20",
     "name": "シャボン玉 無添加 ボディソープ たっぷり泡 つめかえ 470ml 詰替用 詰め替え シャボン玉石けん 20個",
     "shop": "SG Line ヤフー店",
@@ -1793,19 +1790,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nuljapan_dgs706",
     "review_avg": 4.82,
     "review_count": 11,
-    "point_rate": 1
-   },
-   {
-    "code": "seka-pro_dgs706",
-    "name": "柿渋 ボディソープ メントール配合 業務用 20L 柿タンニン イソプロピルメチルフェノール 加齢臭対策 消臭成分 ペパーミント メンソール",
-    "shop": "業務用通販セカプロ",
-    "price": 7520,
-    "total": 20000.0,
-    "unit_price": 376.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fseka-pro%2Fdgs706.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/seka-pro_dgs706",
-    "review_avg": 0.0,
-    "review_count": 2,
     "point_rate": 1
    },
    {
@@ -2171,6 +2155,19 @@
     "review_avg": 4.43,
     "review_count": 7,
     "point_rate": 1
+   },
+   {
+    "code": "vittorie_20260610144717-00099",
+    "name": "医薬部外品 薬用太陽のさちEX 柿渋ボディソープ 大容量 詰替え用 1.2リットル (x 1)",
+    "shop": "vittorieヤフー店",
+    "price": 2010,
+    "total": 1200.0,
+    "unit_price": 1675.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvittorie%2F20260610144717-00099.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/vittorie_20260610144717-00099",
+    "review_avg": 4.67,
+    "review_count": 6,
+    "point_rate": 1
    }
   ],
   "popular": [
@@ -2250,7 +2247,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00601",
     "review_avg": 4.76,
     "review_count": 94,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "nashigikan_sonota27",
@@ -2590,7 +2587,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nontarou_km-00601",
     "review_avg": 4.76,
     "review_count": 94,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "wagonsale_4513574035614",

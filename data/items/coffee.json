@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T20:14:29.534227+09:00",
+ "updated": "2027-01-02T05:55:23.125573+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 140,
+ "pool_size": 139,
  "items": [
   {
    "code": "cafe_8005",
@@ -92,19 +92,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/cafe_9217",
    "review_avg": 4.34,
    "review_count": 183,
-   "point_rate": 1
-  },
-  {
-   "code": "rd-lohaco_p001194",
-   "name": "コーヒー粉 オリジナルブレンド コク深め 1セット（1kg×4袋） 大容量 4kg オリジナル",
-   "shop": "LOHACO by アスクル",
-   "price": 9936,
-   "total": 4000.0,
-   "unit_price": 2484.0,
-   "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/p001194/",
-   "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_p001194",
-   "review_avg": 4.6,
-   "review_count": 42,
    "point_rate": 1
   },
   {
@@ -355,19 +342,6 @@
    "point_rate": 1
   },
   {
-   "code": "gourmetcoffee_3543a",
-   "name": "THEファイブ福袋3kg(500g×6袋)/珈琲豆",
-   "shop": "グルメコーヒー豆専門!加藤珈琲店",
-   "price": 8586,
-   "total": 3000.0,
-   "unit_price": 2862.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourmetcoffee%2F3543a.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_3543a",
-   "review_avg": 4.71,
-   "review_count": 119,
-   "point_rate": 1
-  },
-  {
    "code": "dripcoffee_european-500-4",
    "name": "コーヒー豆 2kg コーヒー粉 ヨーロピアンブレンド プレミアムシリーズ レギュラーコーヒー コーヒー 珈琲 500g×4袋 送料無料",
    "shop": "DripCoffeeFactory",
@@ -392,6 +366,32 @@
    "review_avg": 4.39,
    "review_count": 173,
    "point_rate": 1
+  },
+  {
+   "code": "dripcoffee_italian-500-4",
+   "name": "コーヒー豆 コーヒー 豆 粉 2kg イタリアン ブレンド プレミアムシリーズ ( 500g × 4袋 ) 珈琲 ドリップコーヒーファクトリー",
+   "shop": "DripCoffeeFactory",
+   "price": 5800,
+   "total": 2000.0,
+   "unit_price": 2900.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdripcoffee%2Fitalian-500-4.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dripcoffee_italian-500-4",
+   "review_avg": 4.65,
+   "review_count": 181,
+   "point_rate": 1
+  },
+  {
+   "code": "dripcoffee_cla-500-4",
+   "name": "コーヒー豆 2kg コーヒー コーヒー粉 クラシックブレンド プレミアムシリーズ レギュラーコーヒー",
+   "shop": "DripCoffeeFactory",
+   "price": 5832,
+   "total": 2000.0,
+   "unit_price": 2916.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdripcoffee%2Fcla-500-4.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/dripcoffee_cla-500-4",
+   "review_avg": 4.54,
+   "review_count": 229,
+   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -401,7 +401,6 @@
   2399.6,
   2436.7,
   2475.0,
-  2484.0,
   2484.0,
   2489.0,
   2490.0,
@@ -422,7 +421,6 @@
   2786.7,
   2818.0,
   2832.5,
-  2862.0,
   2862.5,
   2890.0,
   2900.0,
@@ -507,7 +505,6 @@
   5311.0,
   5397.2,
   5610.0,
-  5690.0,
   5920.0,
   5980.0,
   5986.7,
@@ -533,7 +530,9 @@
   8470.0,
   8780.0,
   8855.0,
+  9000.0,
   9800.0,
+  12956.0,
   13472.0
  ],
  "sub": {
@@ -601,19 +600,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_2619-03a",
     "review_avg": 4.54,
     "review_count": 16420,
-    "point_rate": 1
-   },
-   {
-    "code": "gourmetcoffee_3543a",
-    "name": "THEファイブ福袋3kg(500g×6袋)/珈琲豆",
-    "shop": "グルメコーヒー豆専門!加藤珈琲店",
-    "price": 8586,
-    "total": 3000.0,
-    "unit_price": 2862.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourmetcoffee%2F3543a.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_3543a",
-    "review_avg": 4.71,
-    "review_count": 119,
     "point_rate": 1
    },
    {
@@ -927,6 +913,19 @@
     "review_avg": 4.78,
     "review_count": 18,
     "point_rate": 2
+   },
+   {
+    "code": "sumi-takayama_rahman-baisen1kg",
+    "name": "コーヒー豆 トラジャ 1kg 炭火焙煎豆 ラマン農園 シングルオリジン インドネシア スラウェシ島 スマトラ式 高品質 単一農園 高地栽培 直輸入 自宅用 業務用",
+    "shop": "炭とコーヒーのたかやま",
+    "price": 4980,
+    "total": 1000.0,
+    "unit_price": 4980.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsumi-takayama%2Frahman-baisen1kg.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sumi-takayama_rahman-baisen1kg",
+    "review_avg": 0.0,
+    "review_count": 0,
+    "point_rate": 1
    }
   ],
   "ground": [
@@ -1019,19 +1018,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/cafe_9217",
     "review_avg": 4.34,
     "review_count": 183,
-    "point_rate": 1
-   },
-   {
-    "code": "rd-lohaco_p001194",
-    "name": "コーヒー粉 オリジナルブレンド コク深め 1セット（1kg×4袋） 大容量 4kg オリジナル",
-    "shop": "LOHACO by アスクル",
-    "price": 9936,
-    "total": 4000.0,
-    "unit_price": 2484.0,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/p001194/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_p001194",
-    "review_avg": 4.6,
-    "review_count": 42,
     "point_rate": 1
    },
    {
@@ -1319,6 +1305,19 @@
     "review_avg": 4.5,
     "review_count": 142,
     "point_rate": 1
+   },
+   {
+    "code": "cafe_8083",
+    "name": "コーヒー コーヒー豆 粉 コロンビアおトクセット 2kg (500g×4袋）",
+    "shop": "カフェ工房Yahoo!店",
+    "price": 6102,
+    "total": 2000.0,
+    "unit_price": 3051.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcafe%2F8083.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/cafe_8083",
+    "review_avg": 4.49,
+    "review_count": 74,
+    "point_rate": 1
    }
   ],
   "1kg": [
@@ -1411,19 +1410,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/cafe_9217",
     "review_avg": 4.34,
     "review_count": 183,
-    "point_rate": 1
-   },
-   {
-    "code": "rd-lohaco_p001194",
-    "name": "コーヒー粉 オリジナルブレンド コク深め 1セット（1kg×4袋） 大容量 4kg オリジナル",
-    "shop": "LOHACO by アスクル",
-    "price": 9936,
-    "total": 4000.0,
-    "unit_price": 2484.0,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/p001194/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_p001194",
-    "review_avg": 4.6,
-    "review_count": 42,
     "point_rate": 1
    },
    {
@@ -1674,19 +1660,6 @@
     "point_rate": 1
    },
    {
-    "code": "gourmetcoffee_3543a",
-    "name": "THEファイブ福袋3kg(500g×6袋)/珈琲豆",
-    "shop": "グルメコーヒー豆専門!加藤珈琲店",
-    "price": 8586,
-    "total": 3000.0,
-    "unit_price": 2862.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourmetcoffee%2F3543a.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_3543a",
-    "review_avg": 4.71,
-    "review_count": 119,
-    "point_rate": 1
-   },
-   {
     "code": "dripcoffee_european-500-4",
     "name": "コーヒー豆 2kg コーヒー粉 ヨーロピアンブレンド プレミアムシリーズ レギュラーコーヒー コーヒー 珈琲 500g×4袋 送料無料",
     "shop": "DripCoffeeFactory",
@@ -1710,6 +1683,32 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/jyonetsubatake_60159-c1",
     "review_avg": 4.39,
     "review_count": 173,
+    "point_rate": 1
+   },
+   {
+    "code": "dripcoffee_italian-500-4",
+    "name": "コーヒー豆 コーヒー 豆 粉 2kg イタリアン ブレンド プレミアムシリーズ ( 500g × 4袋 ) 珈琲 ドリップコーヒーファクトリー",
+    "shop": "DripCoffeeFactory",
+    "price": 5800,
+    "total": 2000.0,
+    "unit_price": 2900.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdripcoffee%2Fitalian-500-4.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/dripcoffee_italian-500-4",
+    "review_avg": 4.65,
+    "review_count": 181,
+    "point_rate": 1
+   },
+   {
+    "code": "dripcoffee_cla-500-4",
+    "name": "コーヒー豆 2kg コーヒー コーヒー粉 クラシックブレンド プレミアムシリーズ レギュラーコーヒー",
+    "shop": "DripCoffeeFactory",
+    "price": 5832,
+    "total": 2000.0,
+    "unit_price": 2916.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdripcoffee%2Fcla-500-4.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/dripcoffee_cla-500-4",
+    "review_avg": 4.54,
+    "review_count": 229,
     "point_rate": 1
    }
   ],
@@ -1828,7 +1827,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsawaicoffee%2Fdp-13drip90.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sawaicoffee_dp-13drip90",
     "review_avg": 4.71,
-    "review_count": 1544,
+    "review_count": 1546,
     "point_rate": 2
    },
    {
@@ -1868,6 +1867,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fujitacoffee_coffee-0126",
     "review_avg": 4.62,
     "review_count": 1031,
+    "point_rate": 1
+   },
+   {
+    "code": "gourmetcoffee_3545a",
+    "name": "勝とうコーヒー福袋 (赤×2・青×2/500g)/珈琲豆",
+    "shop": "グルメコーヒー豆専門!加藤珈琲店",
+    "price": 6478,
+    "total": 500.0,
+    "unit_price": 12956.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourmetcoffee%2F3545a.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_3545a",
+    "review_avg": 4.58,
+    "review_count": 913,
     "point_rate": 1
    },
    {
@@ -2159,19 +2171,6 @@
     "point_rate": 1
    },
    {
-    "code": "rd-lohaco_p001194",
-    "name": "コーヒー粉 オリジナルブレンド コク深め 1セット（1kg×4袋） 大容量 4kg オリジナル",
-    "shop": "LOHACO by アスクル",
-    "price": 9936,
-    "total": 4000.0,
-    "unit_price": 2484.0,
-    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/p001194/",
-    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_p001194",
-    "review_avg": 4.6,
-    "review_count": 42,
-    "point_rate": 1
-   },
-   {
     "code": "tanomail_9689512",
     "name": "ウエシマコーヒー リッチブレンド １ｋｇ（豆）／袋 １セット（２袋）",
     "shop": "ぱーそなるたのめーる",
@@ -2341,19 +2340,6 @@
     "point_rate": 1
    },
    {
-    "code": "gourmetcoffee_3543a",
-    "name": "THEファイブ福袋3kg(500g×6袋)/珈琲豆",
-    "shop": "グルメコーヒー豆専門!加藤珈琲店",
-    "price": 8586,
-    "total": 3000.0,
-    "unit_price": 2862.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourmetcoffee%2F3543a.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_3543a",
-    "review_avg": 4.71,
-    "review_count": 119,
-    "point_rate": 1
-   },
-   {
     "code": "dripcoffee_european-500-4",
     "name": "コーヒー豆 2kg コーヒー粉 ヨーロピアンブレンド プレミアムシリーズ レギュラーコーヒー コーヒー 珈琲 500g×4袋 送料無料",
     "shop": "DripCoffeeFactory",
@@ -2482,6 +2468,32 @@
     "review_avg": 4.61,
     "review_count": 161,
     "point_rate": 2
+   },
+   {
+    "code": "fujitacoffee_coffee-0176",
+    "name": "コーヒー豆 コーヒー粉 送料無料 福袋 珈琲豆 珈琲粉 エチオピアモカブレンド 500g×4袋 2kg 約200杯分 優良配送 コーヒー 豆 コーヒー 粉 超PayPay祭",
+    "shop": "コーヒー屋さんの手造り藤田珈琲",
+    "price": 6241,
+    "total": 2000.0,
+    "unit_price": 3120.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffujitacoffee%2Fcoffee-0176.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/fujitacoffee_coffee-0176",
+    "review_avg": 4.54,
+    "review_count": 773,
+    "point_rate": 1
+   },
+   {
+    "code": "gourmetcoffee_0630-15a",
+    "name": "【業務用卸3袋セット】エチオピアモカ・ラデュース500g×3袋セット(ラデュ×3)/グルメコーヒー豆専門加藤珈琲店/珈琲豆",
+    "shop": "グルメコーヒー豆専門!加藤珈琲店",
+    "price": 4698,
+    "total": 1500.0,
+    "unit_price": 3132.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourmetcoffee%2F0630-15a.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_0630-15a",
+    "review_avg": 4.49,
+    "review_count": 245,
+    "point_rate": 1
    }
   ],
   "shoryo": [
@@ -2496,7 +2508,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itempost_1-kotenshop-1125",
     "review_avg": 0.0,
     "review_count": 2,
-    "point_rate": 2
+    "point_rate": 1
    },
    {
     "code": "jyonetsubatake_61378-c1",
@@ -2577,6 +2589,19 @@
     "point_rate": 1
    },
    {
+    "code": "link-coffee_s-006",
+    "name": "コク 酸っぱくない コーヒー 珈琲 コーヒー豆 コーヒー粉 豆のまま ＜マンデリン＞ 500g 送料無料 珈琲豆 コーヒー 自家焙煎 苦味 甘味",
+    "shop": "リンク珈琲",
+    "price": 4500,
+    "total": 500.0,
+    "unit_price": 9000.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flink-coffee%2Fs-006.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/link-coffee_s-006",
+    "review_avg": 0.0,
+    "review_count": 2,
+    "point_rate": 1
+   },
+   {
     "code": "fifteencoffee_09-05",
     "name": "コーヒー豆 えらべる 2銘柄 計500g 送料無料 飲み比べ スペシャルティコーヒー 自家焙煎 フィフティーンコーヒー",
     "shop": "FIFTEEN COFFEE ROASTERS Yahoo!店",
@@ -2587,6 +2612,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/fifteencoffee_09-05",
     "review_avg": 4.85,
     "review_count": 82,
+    "point_rate": 1
+   },
+   {
+    "code": "gourmetcoffee_3545a",
+    "name": "勝とうコーヒー福袋 (赤×2・青×2/500g)/珈琲豆",
+    "shop": "グルメコーヒー豆専門!加藤珈琲店",
+    "price": 6478,
+    "total": 500.0,
+    "unit_price": 12956.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourmetcoffee%2F3545a.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_3545a",
+    "review_avg": 4.58,
+    "review_count": 913,
     "point_rate": 1
    },
    {
@@ -2616,7 +2654,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itempost_1-kotenshop-1125",
    "review_avg": 0.0,
    "review_count": 2,
-   "point_rate": 2
+   "point_rate": 1
   },
   "3000": {
    "code": "tokimekiya777_cos01644",
@@ -2633,7 +2671,7 @@
   }
  },
  "small": {
-  "count": 9,
-  "median": 7180.0
+  "count": 11,
+  "median": 7960.0
  }
 }

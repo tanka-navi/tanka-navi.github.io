@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T20:14:29.534227+09:00",
+ "updated": "2027-01-02T05:55:23.125573+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 190,
+ "pool_size": 191,
  "items": [
   {
    "code": "at-tree_101-r001-4978951060441",
@@ -14,6 +14,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/at-tree_101-r001-4978951060441",
    "review_avg": 0.0,
    "review_count": 0,
+   "point_rate": 1
+  },
+  {
+   "code": "sudareyosizu_426719-3",
+   "name": "ライオン ソフター 柔軟剤 4L × 3個 1ケース フローラルブーケの香り 業務用 大容量 詰め替え つめかえ用 抗菌 静電気防止 コック付き 注ぎ口付き",
+   "shop": "リビングプラザたく屋 Yahoo!店",
+   "price": 4162,
+   "total": 12000.0,
+   "unit_price": 346.8,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F426719-3.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_426719-3",
+   "review_avg": 4.0,
+   "review_count": 3,
    "point_rate": 1
   },
   {
@@ -59,26 +72,13 @@
    "code": "irisplaza_9110715",
    "name": "【並行輸入品】 ダウニー 柔軟剤 メキシコダウニー 8.5L 2本セット アロマフローラル Downy 洗濯 衣料用 メキシコ",
    "shop": "アイリスプラザ Yahoo!店",
-   "price": 7220,
+   "price": 7470,
    "total": 17000.0,
-   "unit_price": 424.7,
+   "unit_price": 439.4,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9110715.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9110715",
    "review_avg": 4.77,
    "review_count": 61,
-   "point_rate": 1
-  },
-  {
-   "code": "irisplaza_h545992f",
-   "name": "【並行輸入品】 ダウニー 柔軟剤 メキシコダウニー 8.5Ｌ アロマフローラル Downy 液体柔軟剤 柔軟仕上げ 洗濯 衣料用",
-   "shop": "アイリスプラザ Yahoo!店",
-   "price": 3880,
-   "total": 8500.0,
-   "unit_price": 456.5,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh545992f.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h545992f",
-   "review_avg": 4.15,
-   "review_count": 39,
    "point_rate": 1
   },
   {
@@ -116,8 +116,8 @@
    "unit_price": 475.9,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10059064.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_10059064",
-   "review_avg": 4.78,
-   "review_count": 181,
+   "review_avg": 4.77,
+   "review_count": 182,
    "point_rate": 1
   },
   {
@@ -183,6 +183,19 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_uk79584",
    "review_avg": 5.0,
    "review_count": 4,
+   "point_rate": 1
+  },
+  {
+   "code": "irisplaza_h545992f",
+   "name": "【並行輸入品】 ダウニー 柔軟剤 メキシコダウニー 8.5Ｌ アロマフローラル Downy 液体柔軟剤 柔軟仕上げ 洗濯 衣料用",
+   "shop": "アイリスプラザ Yahoo!店",
+   "price": 4370,
+   "total": 8500.0,
+   "unit_price": 514.1,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh545992f.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h545992f",
+   "review_avg": 4.15,
+   "review_count": 39,
    "point_rate": 1
   },
   {
@@ -277,32 +290,6 @@
    "point_rate": 1
   },
   {
-   "code": "bisuta_naedfgre",
-   "name": "アジアンダウニー ミスティーク 4000ml 柔軟剤",
-   "shop": "ロンロゼ",
-   "price": 2120,
-   "total": 4000.0,
-   "unit_price": 530.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbisuta%2Fnaedfgre.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/bisuta_naedfgre",
-   "review_avg": 4.43,
-   "review_count": 7,
-   "point_rate": 1
-  },
-  {
-   "code": "soukai_553589",
-   "name": "ソフラン アロマリッチ 柔軟剤 ジュリエット 業務用 大容量 ( 4L*2個セット )/ ソフラン アロマリッチ",
-   "shop": "爽快ドラッグ",
-   "price": 4317,
-   "total": 8000.0,
-   "unit_price": 539.6,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F553589.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/soukai_553589",
-   "review_avg": 4.57,
-   "review_count": 14,
-   "point_rate": 1
-  },
-  {
    "code": "takuhaibin_9590768",
    "name": "【並行輸入品】 柔軟剤 ダウニー アジアンダウニー ダウニーサンライズフレッシュ 安い サンライズフレッシュ サンライズ 4L 3個セット 濃縮 大容量 downy",
    "shop": "ラクチーナ Yahoo!店",
@@ -368,19 +355,6 @@
    "point_rate": 1
   },
   {
-   "code": "irisplaza_9909790",
-   "name": "【並行輸入品】 柔軟剤 ダウニー 本体 アジアンダウニー 4L 3本セット 大容量 業務用 家庭用 Downy サンライズフレッシュ まとめ買い 液体 柔軟仕上げ 洗濯",
-   "shop": "アイリスプラザ Yahoo!店",
-   "price": 6580,
-   "total": 12000.0,
-   "unit_price": 548.3,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9909790.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9909790",
-   "review_avg": 4.75,
-   "review_count": 130,
-   "point_rate": 1
-  },
-  {
    "code": "wakeari_case4903301307211",
    "name": "（ケース販売） 「ライオン ソフラン アロマソープ プレミアム消臭プラス 4L 柔軟剤 業務用」 3個の詰合せ",
    "shop": "春かぜ千里 日用良品",
@@ -392,15 +366,41 @@
    "review_avg": 4.92,
    "review_count": 13,
    "point_rate": 1
+  },
+  {
+   "code": "kaitoriraia_260121-4152s",
+   "name": "花王 ハミング フレアフレグランス 柔軟剤 詰め替え 2800ml×4個 大容量 フローラルスウィート スパウトパウチ 抗菌 防臭 静電気防止 香り長続き",
+   "shop": "つなやか日和",
+   "price": 6250,
+   "total": 11200.0,
+   "unit_price": 558.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaitoriraia%2F260121-4152s.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kaitoriraia_260121-4152s",
+   "review_avg": 5.0,
+   "review_count": 3,
+   "point_rate": 1
+  },
+  {
+   "code": "pochi-pochipc_pc5ed8aad283",
+   "name": "業務用 大容量ソフラン プレミアム消臭 フローラルアロマの香り 柔軟剤 4L",
+   "shop": "Pochi-Pochi",
+   "price": 2237,
+   "total": 4000.0,
+   "unit_price": 559.2,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpochi-pochipc%2Fpc5ed8aad283.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/pochi-pochipc_pc5ed8aad283",
+   "review_avg": 5.0,
+   "review_count": 3,
+   "point_rate": 1
   }
  ],
  "all_unit_prices": [
   287.0,
+  346.8,
   360.2,
   410.6,
   424.7,
-  424.7,
-  456.5,
+  439.4,
   469.4,
   470.5,
   475.9,
@@ -409,6 +409,7 @@
   497.4,
   498.3,
   507.1,
+  514.1,
   515.3,
   516.0,
   518.3,
@@ -416,16 +417,14 @@
   525.0,
   525.3,
   529.4,
-  530.0,
-  539.6,
   540.0,
   545.4,
   545.5,
   547.0,
   548.3,
-  548.3,
   550.2,
   558.0,
+  559.2,
   560.8,
   562.5,
   564.7,
@@ -447,6 +446,7 @@
   598.0,
   602.5,
   602.5,
+  602.5,
   603.3,
   607.0,
   610.8,
@@ -466,19 +466,17 @@
   664.2,
   666.7,
   670.0,
-  670.0,
   681.8,
-  686.2,
-  695.0,
   701.9,
   702.6,
   705.1,
   705.6,
+  707.5,
   710.7,
-  721.8,
   725.9,
   734.1,
   738.4,
+  745.0,
   747.5,
   749.2,
   755.6,
@@ -488,13 +486,16 @@
   772.2,
   782.5,
   788.0,
+  790.8,
+  791.4,
   796.5,
   801.8,
   805.3,
   807.7,
+  808.6,
+  817.5,
   836.0,
   840.6,
-  857.9,
   860.7,
   863.6,
   874.1,
@@ -504,13 +505,12 @@
   903.5,
   916.7,
   930.8,
-  931.0,
-  932.4,
   956.5,
   957.5,
   961.8,
   961.8,
   962.9,
+  965.8,
   968.4,
   972.1,
   973.3,
@@ -521,7 +521,7 @@
   999.1,
   1010.4,
   1014.9,
-  1015.2,
+  1020.7,
   1026.3,
   1036.1,
   1039.3,
@@ -541,11 +541,13 @@
   1150.0,
   1156.5,
   1171.1,
+  1173.3,
   1190.0,
   1206.9,
   1206.9,
   1206.9,
   1206.9,
+  1209.7,
   1213.5,
   1216.5,
   1243.9,
@@ -567,7 +569,6 @@
   1400.0,
   1401.8,
   1408.3,
-  1423.7,
   1442.1,
   1454.4,
   1466.7,
@@ -588,6 +589,19 @@
  ],
  "sub": {
   "refill": [
+   {
+    "code": "sudareyosizu_426719-3",
+    "name": "ライオン ソフター 柔軟剤 4L × 3個 1ケース フローラルブーケの香り 業務用 大容量 詰め替え つめかえ用 抗菌 静電気防止 コック付き 注ぎ口付き",
+    "shop": "リビングプラザたく屋 Yahoo!店",
+    "price": 4162,
+    "total": 12000.0,
+    "unit_price": 346.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F426719-3.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_426719-3",
+    "review_avg": 4.0,
+    "review_count": 3,
+    "point_rate": 1
+   },
    {
     "code": "fujix-sizai_912500",
     "name": "ライオン ソフター 4L×3本／ケース 業務用（詰替用）【業務用柔軟剤】植物系 衣類の柔軟仕上剤",
@@ -610,8 +624,8 @@
     "unit_price": 475.9,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10059064.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_10059064",
-    "review_avg": 4.78,
-    "review_count": 181,
+    "review_avg": 4.77,
+    "review_count": 182,
     "point_rate": 1
    },
    {
@@ -964,19 +978,6 @@
     "review_avg": 0.0,
     "review_count": 0,
     "point_rate": 1
-   },
-   {
-    "code": "worldglobal_20250405005432-00311",
-    "name": "大容量 ソフランアロマリッチ ジュリエット(スイートフローラルアロマの香り) 液体 柔軟剤 詰め替え メガジャンボ 2000ml",
-    "shop": "上田生活",
-    "price": 1292,
-    "total": 2000.0,
-    "unit_price": 646.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fworldglobal%2F20250405005432-00311.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/worldglobal_20250405005432-00311",
-    "review_avg": 4.0,
-    "review_count": 4,
-    "point_rate": 1
    }
   ],
   "pro": [
@@ -991,6 +992,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/at-tree_101-r001-4978951060441",
     "review_avg": 0.0,
     "review_count": 0,
+    "point_rate": 1
+   },
+   {
+    "code": "sudareyosizu_426719-3",
+    "name": "ライオン ソフター 柔軟剤 4L × 3個 1ケース フローラルブーケの香り 業務用 大容量 詰め替え つめかえ用 抗菌 静電気防止 コック付き 注ぎ口付き",
+    "shop": "リビングプラザたく屋 Yahoo!店",
+    "price": 4162,
+    "total": 12000.0,
+    "unit_price": 346.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F426719-3.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_426719-3",
+    "review_avg": 4.0,
+    "review_count": 3,
     "point_rate": 1
    },
    {
@@ -1041,8 +1055,8 @@
     "unit_price": 475.9,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10059064.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_10059064",
-    "review_avg": 4.78,
-    "review_count": 181,
+    "review_avg": 4.77,
+    "review_count": 182,
     "point_rate": 1
    },
    {
@@ -1150,19 +1164,6 @@
     "point_rate": 1
    },
    {
-    "code": "soukai_553589",
-    "name": "ソフラン アロマリッチ 柔軟剤 ジュリエット 業務用 大容量 ( 4L*2個セット )/ ソフラン アロマリッチ",
-    "shop": "爽快ドラッグ",
-    "price": 4317,
-    "total": 8000.0,
-    "unit_price": 539.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F553589.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/soukai_553589",
-    "review_avg": 4.57,
-    "review_count": 14,
-    "point_rate": 1
-   },
-   {
     "code": "sudareyosizu_10059065",
     "name": "ライオン ソフラン プレミアム消臭 4L × 2個 柔軟剤 ソフラン プレミアム消臭 大容量 業務用 詰め替え コック付き 注ぎ口付き",
     "shop": "リビングプラザたく屋 Yahoo!店",
@@ -1189,19 +1190,6 @@
     "point_rate": 1
    },
    {
-    "code": "irisplaza_9909790",
-    "name": "【並行輸入品】 柔軟剤 ダウニー 本体 アジアンダウニー 4L 3本セット 大容量 業務用 家庭用 Downy サンライズフレッシュ まとめ買い 液体 柔軟仕上げ 洗濯",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 6580,
-    "total": 12000.0,
-    "unit_price": 548.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9909790.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9909790",
-    "review_avg": 4.75,
-    "review_count": 130,
-    "point_rate": 1
-   },
-   {
     "code": "wakeari_case4903301307211",
     "name": "（ケース販売） 「ライオン ソフラン アロマソープ プレミアム消臭プラス 4L 柔軟剤 業務用」 3個の詰合せ",
     "shop": "春かぜ千里 日用良品",
@@ -1212,6 +1200,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/wakeari_case4903301307211",
     "review_avg": 4.92,
     "review_count": 13,
+    "point_rate": 1
+   },
+   {
+    "code": "pochi-pochipc_pc5ed8aad283",
+    "name": "業務用 大容量ソフラン プレミアム消臭 フローラルアロマの香り 柔軟剤 4L",
+    "shop": "Pochi-Pochi",
+    "price": 2237,
+    "total": 4000.0,
+    "unit_price": 559.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpochi-pochipc%2Fpc5ed8aad283.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/pochi-pochipc_pc5ed8aad283",
+    "review_avg": 5.0,
+    "review_count": 3,
     "point_rate": 1
    },
    {
@@ -1555,19 +1556,6 @@
     "point_rate": 1
    },
    {
-    "code": "shop-ypp_3799-002865",
-    "name": "レノア ハピネス 夢ふわタッチ 柔軟剤 ホワイトティー 詰め替え 1900mL ×6袋",
-    "shop": "SHOP YPP ヤフー店",
-    "price": 9780,
-    "total": 11400.0,
-    "unit_price": 857.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-002865.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/shop-ypp_3799-002865",
-    "review_avg": 4.88,
-    "review_count": 32,
-    "point_rate": 1
-   },
-   {
     "code": "bestone1_yk13017-a2612",
     "name": "レノア ハピネス 夢ふわタッチ 柔軟剤 シャインマスカット つめかえ 超特大 1285mL",
     "shop": "ベストワン",
@@ -1761,6 +1749,19 @@
     "review_avg": 5.0,
     "review_count": 3,
     "point_rate": 1
+   },
+   {
+    "code": "rd-lohaco_rk93858",
+    "name": "レノア リセット セラム ホワイトリリー 詰め替え 超特大 1150mL 1箱（6個入） 柔軟剤 P＆G",
+    "shop": "LOHACO by アスクル",
+    "price": 7980,
+    "total": 6900.0,
+    "unit_price": 1156.5,
+    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/rk93858/",
+    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_rk93858",
+    "review_avg": 0.0,
+    "review_count": 1,
+    "point_rate": 1
    }
   ],
   "downy": [
@@ -1794,26 +1795,13 @@
     "code": "irisplaza_9110715",
     "name": "【並行輸入品】 ダウニー 柔軟剤 メキシコダウニー 8.5L 2本セット アロマフローラル Downy 洗濯 衣料用 メキシコ",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 7220,
+    "price": 7470,
     "total": 17000.0,
-    "unit_price": 424.7,
+    "unit_price": 439.4,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9110715.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9110715",
     "review_avg": 4.77,
     "review_count": 61,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_h545992f",
-    "name": "【並行輸入品】 ダウニー 柔軟剤 メキシコダウニー 8.5Ｌ アロマフローラル Downy 液体柔軟剤 柔軟仕上げ 洗濯 衣料用",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 3880,
-    "total": 8500.0,
-    "unit_price": 456.5,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh545992f.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h545992f",
-    "review_avg": 4.15,
-    "review_count": 39,
     "point_rate": 1
    },
    {
@@ -1843,6 +1831,19 @@
     "point_rate": 1
    },
    {
+    "code": "irisplaza_h545992f",
+    "name": "【並行輸入品】 ダウニー 柔軟剤 メキシコダウニー 8.5Ｌ アロマフローラル Downy 液体柔軟剤 柔軟仕上げ 洗濯 衣料用",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 4370,
+    "total": 8500.0,
+    "unit_price": 514.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh545992f.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h545992f",
+    "review_avg": 4.15,
+    "review_count": 39,
+    "point_rate": 1
+   },
+   {
     "code": "petkan_9480298",
     "name": "【並行輸入品】 柔軟剤 ダウニー まとめ買い 詰め替え 日用品 洗濯 種類 安い ダウニー Downy アロマフローラル 超特大 8.5L",
     "shop": "メガストア Yahoo!店",
@@ -1869,19 +1870,6 @@
     "point_rate": 1
    },
    {
-    "code": "bisuta_naedfgre",
-    "name": "アジアンダウニー ミスティーク 4000ml 柔軟剤",
-    "shop": "ロンロゼ",
-    "price": 2120,
-    "total": 4000.0,
-    "unit_price": 530.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbisuta%2Fnaedfgre.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/bisuta_naedfgre",
-    "review_avg": 4.43,
-    "review_count": 7,
-    "point_rate": 1
-   },
-   {
     "code": "takuhaibin_9590768",
     "name": "【並行輸入品】 柔軟剤 ダウニー アジアンダウニー ダウニーサンライズフレッシュ 安い サンライズフレッシュ サンライズ 4L 3個セット 濃縮 大容量 downy",
     "shop": "ラクチーナ Yahoo!店",
@@ -1905,19 +1893,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_9590768",
     "review_avg": 4.73,
     "review_count": 253,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_9909790",
-    "name": "【並行輸入品】 柔軟剤 ダウニー 本体 アジアンダウニー 4L 3本セット 大容量 業務用 家庭用 Downy サンライズフレッシュ まとめ買い 液体 柔軟仕上げ 洗濯",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 6580,
-    "total": 12000.0,
-    "unit_price": 548.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9909790.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9909790",
-    "review_avg": 4.75,
-    "review_count": 130,
     "point_rate": 1
    },
    {
@@ -1983,6 +1958,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_9590337",
     "review_avg": 4.7,
     "review_count": 168,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_9909790",
+    "name": "【並行輸入品】 柔軟剤 ダウニー 本体 アジアンダウニー 4L 3本セット 大容量 業務用 家庭用 Downy サンライズフレッシュ まとめ買い 液体 柔軟仕上げ 洗濯",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 7230,
+    "total": 12000.0,
+    "unit_price": 602.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9909790.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9909790",
+    "review_avg": 4.75,
+    "review_count": 130,
     "point_rate": 1
    },
    {
@@ -2116,19 +2104,6 @@
     "point_rate": 1
    },
    {
-    "code": "irisplaza_7264531f",
-    "name": "【並行輸入品】 柔軟剤 ダウニー 詰め替え 4L 大容量 洗濯 P＆G アジアンダウニー 4000ml サンライズフレッシュ パッション ミスティーク Downy(D)",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 2680,
-    "total": 4000.0,
-    "unit_price": 670.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7264531f.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7264531f",
-    "review_avg": 4.74,
-    "review_count": 98,
-    "point_rate": 1
-   },
-   {
     "code": "petkan_m7264531",
     "name": "【並行輸入品】 柔軟剤 洗濯用洗剤 アジアンダウニー 4L",
     "shop": "メガストア Yahoo!店",
@@ -2142,16 +2117,42 @@
     "point_rate": 1
    },
    {
-    "code": "irisplaza_9110658",
-    "name": "【並行輸入品】 柔軟剤 ダウニー ミスティーク 1.45L 4個セット 詰め替え アジアンダウニー 液体柔軟剤",
+    "code": "marusanstore_302011-6a",
+    "name": "【並行輸入品】 メキシコダウニーエレガンス 柔軟剤 2.6L×6本 1ケース ダウニー衣料柔軟剤 まとめ買いDowny Elegance ブラックフライデー",
+    "shop": "株式会社湧川商会公式ストア",
+    "price": 11000,
+    "total": 15600.0,
+    "unit_price": 705.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmarusanstore%2F302011-6a.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/marusanstore_302011-6a",
+    "review_avg": 4.73,
+    "review_count": 22,
+    "point_rate": 1
+   },
+   {
+    "code": "takuhaibin_9110652",
+    "name": "【並行輸入品】 柔軟剤 ダウニー アジアンダウニー ミスティーク 安い 1.8L 4個セット ミスティック 業務用 大容量 downy まとめ買い 日用品",
+    "shop": "ラクチーナ Yahoo!店",
+    "price": 5080,
+    "total": 7200.0,
+    "unit_price": 705.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F9110652.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/takuhaibin_9110652",
+    "review_avg": 4.71,
+    "review_count": 35,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_9590273f",
+    "name": "【並行輸入品】 柔軟剤 ダウニー 4L 濃縮 業務用 家庭用 大容量 アジアンダウニー Downy サンライズフレッシュ 液体 柔軟仕上げ 洗濯 衣料用 ボトル 本体",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 3980,
-    "total": 5800.0,
-    "unit_price": 686.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9110658.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9110658",
-    "review_avg": 4.88,
-    "review_count": 24,
+    "price": 2830,
+    "total": 4000.0,
+    "unit_price": 707.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9590273f.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9590273f",
+    "review_avg": 4.46,
+    "review_count": 70,
     "point_rate": 1
    }
   ],
@@ -2295,8 +2296,8 @@
     "unit_price": 475.9,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10059064.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_10059064",
-    "review_avg": 4.78,
-    "review_count": 181,
+    "review_avg": 4.77,
+    "review_count": 182,
     "point_rate": 1
    },
    {
@@ -2342,9 +2343,9 @@
     "code": "irisplaza_9909790",
     "name": "【並行輸入品】 柔軟剤 ダウニー 本体 アジアンダウニー 4L 3本セット 大容量 業務用 家庭用 Downy サンライズフレッシュ まとめ買い 液体 柔軟仕上げ 洗濯",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 6580,
+    "price": 7230,
     "total": 12000.0,
-    "unit_price": 548.3,
+    "unit_price": 602.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9909790.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9909790",
     "review_avg": 4.75,
@@ -2394,13 +2395,13 @@
     "code": "irisplaza_7264531f",
     "name": "【並行輸入品】 柔軟剤 ダウニー 詰め替え 4L 大容量 洗濯 P＆G アジアンダウニー 4000ml サンライズフレッシュ パッション ミスティーク Downy(D)",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 2680,
+    "price": 2980,
     "total": 4000.0,
-    "unit_price": 670.0,
+    "unit_price": 745.0,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7264531f.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7264531f",
     "review_avg": 4.74,
-    "review_count": 98,
+    "review_count": 97,
     "point_rate": 1
    },
    {
@@ -2478,6 +2479,19 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnaturelab-store%2F4582469508465-6.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/naturelab-store_4582469508465-6",
     "review_avg": 4.93,
+    "review_count": 71,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_9590273f",
+    "name": "【並行輸入品】 柔軟剤 ダウニー 4L 濃縮 業務用 家庭用 大容量 アジアンダウニー Downy サンライズフレッシュ 液体 柔軟仕上げ 洗濯 衣料用 ボトル 本体",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 2830,
+    "total": 4000.0,
+    "unit_price": 707.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9590273f.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9590273f",
+    "review_avg": 4.46,
     "review_count": 70,
     "point_rate": 1
    },
@@ -2498,9 +2512,9 @@
     "code": "irisplaza_9110715",
     "name": "【並行輸入品】 ダウニー 柔軟剤 メキシコダウニー 8.5L 2本セット アロマフローラル Downy 洗濯 衣料用 メキシコ",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 7220,
+    "price": 7470,
     "total": 17000.0,
-    "unit_price": 424.7,
+    "unit_price": 439.4,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9110715.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9110715",
     "review_avg": 4.77,
@@ -2524,25 +2538,12 @@
     "code": "irisplaza_7137795",
     "name": "【並行輸入品】アジアンダウニー リネンケア ミスティーク 4.0L 柔軟剤 ダウニー Downy",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 2780,
+    "price": 3270,
     "total": 4000.0,
-    "unit_price": 695.0,
+    "unit_price": 817.5,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7137795.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7137795",
     "review_avg": 4.52,
-    "review_count": 48,
-    "point_rate": 1
-   },
-   {
-    "code": "takuhaibin_9110658",
-    "name": "【並行輸入品】柔軟剤 アジアンダウニー ダウニー ミスティーク 1.45L 詰め替え 液体柔軟剤",
-    "shop": "ラクチーナ Yahoo!店",
-    "price": 3830,
-    "total": 1450.0,
-    "unit_price": 2641.4,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F9110658.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/takuhaibin_9110658",
-    "review_avg": 4.56,
     "review_count": 48,
     "point_rate": 1
    }
@@ -2578,9 +2579,9 @@
     "code": "irisplaza_9110715",
     "name": "【並行輸入品】 ダウニー 柔軟剤 メキシコダウニー 8.5L 2本セット アロマフローラル Downy 洗濯 衣料用 メキシコ",
     "shop": "アイリスプラザ Yahoo!店",
-    "price": 7220,
+    "price": 7470,
     "total": 17000.0,
-    "unit_price": 424.7,
+    "unit_price": 439.4,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9110715.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9110715",
     "review_avg": 4.77,
@@ -2609,8 +2610,8 @@
     "unit_price": 475.9,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10059064.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_10059064",
-    "review_avg": 4.78,
-    "review_count": 181,
+    "review_avg": 4.77,
+    "review_count": 182,
     "point_rate": 1
    },
    {
@@ -2692,19 +2693,6 @@
     "point_rate": 1
    },
    {
-    "code": "irisplaza_9909790",
-    "name": "【並行輸入品】 柔軟剤 ダウニー 本体 アジアンダウニー 4L 3本セット 大容量 業務用 家庭用 Downy サンライズフレッシュ まとめ買い 液体 柔軟仕上げ 洗濯",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 6580,
-    "total": 12000.0,
-    "unit_price": 548.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9909790.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9909790",
-    "review_avg": 4.75,
-    "review_count": 130,
-    "point_rate": 1
-   },
-   {
     "code": "sudareyosizu_aromarich-2",
     "name": "ライオン ソフラン アロマリッチ 4L × 2個 大容量 詰め替え 業務用 ジュリエット コック付き 注ぎ口付き 柔軟剤",
     "shop": "リビングプラザたく屋 Yahoo!店",
@@ -2780,6 +2768,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_9590337",
     "review_avg": 4.7,
     "review_count": 168,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_9909790",
+    "name": "【並行輸入品】 柔軟剤 ダウニー 本体 アジアンダウニー 4L 3本セット 大容量 業務用 家庭用 Downy サンライズフレッシュ まとめ買い 液体 柔軟仕上げ 洗濯",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 7230,
+    "total": 12000.0,
+    "unit_price": 602.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9909790.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9909790",
+    "review_avg": 4.75,
+    "review_count": 130,
     "point_rate": 1
    },
    {
@@ -2861,32 +2862,6 @@
     "point_rate": 1
    },
    {
-    "code": "irisplaza_7264531f",
-    "name": "【並行輸入品】 柔軟剤 ダウニー 詰め替え 4L 大容量 洗濯 P＆G アジアンダウニー 4000ml サンライズフレッシュ パッション ミスティーク Downy(D)",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 2680,
-    "total": 4000.0,
-    "unit_price": 670.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7264531f.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7264531f",
-    "review_avg": 4.74,
-    "review_count": 98,
-    "point_rate": 1
-   },
-   {
-    "code": "irisplaza_7137795",
-    "name": "【並行輸入品】アジアンダウニー リネンケア ミスティーク 4.0L 柔軟剤 ダウニー Downy",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 2780,
-    "total": 4000.0,
-    "unit_price": 695.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7137795.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7137795",
-    "review_avg": 4.52,
-    "review_count": 48,
-    "point_rate": 1
-   },
-   {
     "code": "takuhaibin_9110652",
     "name": "【並行輸入品】 柔軟剤 ダウニー アジアンダウニー ミスティーク 安い 1.8L 4個セット ミスティック 業務用 大容量 downy まとめ買い 日用品",
     "shop": "ラクチーナ Yahoo!店",
@@ -2897,6 +2872,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/takuhaibin_9110652",
     "review_avg": 4.71,
     "review_count": 35,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_9590273f",
+    "name": "【並行輸入品】 柔軟剤 ダウニー 4L 濃縮 業務用 家庭用 大容量 アジアンダウニー Downy サンライズフレッシュ 液体 柔軟仕上げ 洗濯 衣料用 ボトル 本体",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 2830,
+    "total": 4000.0,
+    "unit_price": 707.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9590273f.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9590273f",
+    "review_avg": 4.46,
+    "review_count": 70,
     "point_rate": 1
    },
    {
@@ -2913,16 +2901,29 @@
     "point_rate": 1
    },
    {
-    "code": "shop-ypp_3799-002865",
-    "name": "レノア ハピネス 夢ふわタッチ 柔軟剤 ホワイトティー 詰め替え 1900mL ×6袋",
-    "shop": "SHOP YPP ヤフー店",
-    "price": 9780,
-    "total": 11400.0,
-    "unit_price": 857.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-002865.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/shop-ypp_3799-002865",
-    "review_avg": 4.88,
-    "review_count": 32,
+    "code": "irisplaza_7264531f",
+    "name": "【並行輸入品】 柔軟剤 ダウニー 詰め替え 4L 大容量 洗濯 P＆G アジアンダウニー 4000ml サンライズフレッシュ パッション ミスティーク Downy(D)",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 2980,
+    "total": 4000.0,
+    "unit_price": 745.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7264531f.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7264531f",
+    "review_avg": 4.74,
+    "review_count": 97,
+    "point_rate": 1
+   },
+   {
+    "code": "irisplaza_7137795",
+    "name": "【並行輸入品】アジアンダウニー リネンケア ミスティーク 4.0L 柔軟剤 ダウニー Downy",
+    "shop": "アイリスプラザ Yahoo!店",
+    "price": 3270,
+    "total": 4000.0,
+    "unit_price": 817.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7137795.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7137795",
+    "review_avg": 4.52,
+    "review_count": 48,
     "point_rate": 1
    },
    {
