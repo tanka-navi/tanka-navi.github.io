@@ -239,7 +239,8 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 """
 
 
-def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
+def item_rows(items: list[dict], unit: str, median: float | None = None, pay_first: bool = False) -> str:
+    """ランキングの行。pay_first は少量買いページ用で、単価の代わりに1回の支払い額を大きく出す。"""
     u, per = UNIT_LABEL[unit]
     # 棒の右端は中央値（一覧の中にもっと高い商品があれば、その値段）
     highest = max([it["unit_price"] for it in items] + [median or 0, 1])
@@ -255,6 +256,13 @@ def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
         if it["point_rate"] > 1:
             meta.append(f'ポイント{it["point_rate"]}倍')
         wake = '<b class="wake">訳あり品</b>' if wakeari(it) else ""
+        meter = f'<span class="meter" style="--w:{it["unit_price"] / highest:.3f}" aria-hidden="true"></span>'
+        if pay_first:
+            deal = (f'<p class="slot"><span class="slot-label">1回の支払い</span><span class="slot-num">{it["price"]:,}<small>円</small></span><span class="free">送料無料</span></p>\n'
+                    f'    <p class="total"><span>{size_of(it, unit)}<b>{per} {it["unit_price"]:,.0f}円</b></span>{meter}{badge(it["unit_price"], median)}</p>')
+        else:
+            deal = (f'<p class="slot"><span class="slot-label">{per}</span><span class="slot-num">{it["unit_price"]:,.0f}<small>円</small></span>{meter}</p>\n'
+                    f'    <p class="total"><span>{size_of(it, unit)}　<b>{it["price"]:,}円<small>送料無料</small></b></span>{badge(it["unit_price"], median)}</p>')
         rows.append(
             f"""<li class="item">
   <span class="rank">{i}</span>
@@ -264,8 +272,7 @@ def item_rows(items: list[dict], unit: str, median: float | None = None) -> str:
     <p class="meta">{wake}{''.join(f'<span>{m}</span>' for m in meta)}</p>
   </div>
   <div class="deal">
-    <p class="slot"><span class="slot-label">{per}</span><span class="slot-num">{it['unit_price']:,.0f}<small>円</small></span><span class="meter" style="--w:{it['unit_price'] / highest:.3f}" aria-hidden="true"></span></p>
-    <p class="total"><span>{size_of(it, unit)}　<b>{it['price']:,}円<small>送料無料</small></b></span>{badge(it['unit_price'], median)}</p>
+    {deal}
   </div>
   <a class="btn" href="{url}" target="_blank" rel="nofollow sponsored noopener">{M['button']}</a>
 </li>"""
@@ -295,6 +302,11 @@ def wakeari(item: dict) -> str:
 ALWAYS = ["有機|オーガニック", "種セット|飲み比べ|食べ比べ|アソート"]  # どのカテゴリでも、普通の商品とは比べない
 
 
+def shelf_rows(data: dict) -> list[dict]:
+    """ランキングと条件別ページに載せた商品。少量買いページの分は、実例や早見表の量が小さい袋に偏るので入れない。"""
+    return [it for rows in [data.get("items") or [], *(v for k, v in data.get("sub", {}).items() if k != "shoryo")] for it in rows]
+
+
 def kind_of(name: str, kinds: list[str]) -> tuple[str, ...]:
     return tuple(k for k in kinds if re.search(k, name))
 
@@ -306,8 +318,7 @@ def pick_pair(data: dict, kinds: list[str] | None = None) -> tuple[dict, dict] |
     kinds（種類の言葉）があるカテゴリでは、トマトと野菜のように違う種類どうしを比べない（D40）。
     """
     prices = data.get("all_unit_prices", [])
-    pool = [it for rows in [data.get("items", []), *data.get("sub", {}).values()] for it in rows
-            if not CLEARANCE.search(it.get("name", ""))]
+    pool = [it for it in shelf_rows(data) if not CLEARANCE.search(it.get("name", ""))]
     if len(prices) < 5 or not pool:
         return None
     median = statistics.median(prices)
@@ -340,7 +351,7 @@ def with_pr(text: str) -> str:
 def price_chart(cat: dict, data: dict) -> dict | None:
     """早見表。よく売られている量3つについて、安いほうから4分の1の境目と、中央値を出す。"""
     prices = sorted(data.get("all_unit_prices") or [])
-    listed = {i["url"]: i["total"] for part in [data.get("items") or [], *data.get("sub", {}).values()] for i in part if i.get("url")}
+    listed = {i["url"]: i["total"] for i in shelf_rows(data) if i.get("url")}
     sizes = sorted(t for t, n in Counter(listed.values()).most_common(3) if n >= 3)
     fixed = cat.get("chart_sizes")  # ロールや箱は、よくある組み合わせを設定で決めておく
     if len(prices) < 20 or (len(sizes) < 3 and not fixed):
@@ -521,6 +532,94 @@ def search_status(items: list[dict], parent: list[dict]) -> str:
     return "same" if {x["code"] for x in items} == {x["code"] for x in parent} else "ok"
 
 
+SMALL_PATH = "/shoryo/"
+SMALL_TITLE = "少量で安い食品・飲み物"
+
+
+def small_rows(cat: dict, data: dict) -> list[dict]:
+    """少量買いページに載せる商品。3件に満たない日は、ページも入口も作らない。"""
+    rows = data.get("sub", {}).get("shoryo", []) if cat.get("small") else []
+    return rows if len(rows) >= MIN_ITEMS_FOR_PAGE else []
+
+
+def small_search(cat: dict, data: dict) -> tuple[str, str]:
+    """少量買いページの検索での扱いと、本家にするページ（D59）。同じ商品が並ぶ条件別ページがあれば、そちらを本家にする。"""
+    rows, path = small_rows(cat, data), f"/{cat['slug']}/"
+    status = search_status(rows, data["items"])
+    if status != "ok":
+        return status, path
+    for s in cat.get("subpages", []):
+        if not s.get("noindex") and search_status(rows, data["sub"].get(s["slug"], [])) == "same":
+            return "same", f"{path}{s['slug']}/"
+    return "ok", f"{path}shoryo/"
+
+
+def small_entry(cat: dict, data: dict) -> str:
+    """カテゴリページから少量買いページへの一文。少量の1位が全体の1位と同じ日は、案内する意味がないので出さない。"""
+    rows = small_rows(cat, data)
+    if not rows or rows[0]["code"] == data["items"][0]["code"]:
+        return ""
+    top, per = rows[0], UNIT_LABEL[cat["unit"]][1]
+    return (f'<p class="small-entry"><a href="shoryo/">1回の支払いを抑えるなら、{e(cat["small"]["label"])}の最安は<b>{top["price"]:,}円</b>'
+            f'（{per}{top["unit_price"]:,.0f}円）</a></p>')
+
+
+def bulk_compare(cat: dict, data: dict) -> str:
+    """まとめ買いの最安との差。数字だけを書く。種類が混ざるカテゴリは、違う種類どうしの比較になるので出さない（D40）。"""
+    rows = small_rows(cat, data)
+    if not rows or cat.get("mixed"):
+        return ""
+    a, b, per = rows[0], data["items"][0], UNIT_LABEL[cat["unit"]][1]
+    more, less = round(a["unit_price"]) - round(b["unit_price"]), b["price"] - a["price"]
+    if more <= 0 or less <= 0:
+        return ""
+    return (f'<p class="bulk">まとめ買いの最安{wakeari(b)}（{size_of(b, cat["unit"])} {b["price"]:,}円、{per}{b["unit_price"]:,.0f}円）と比べると、'
+            f'{per}<b>{more:,}円高く</b>、1回の支払いは<b>{less:,}円少なく</b>なります。</p>')
+
+
+def budget_cards(cat: dict, data: dict) -> str:
+    """支払い額の上限ごとの1位。同じ商品が続く上限は、1枚のカードにまとめる。"""
+    unit, per = cat["unit"], UNIT_LABEL[cat["unit"]][1]
+    groups: list[tuple[list[str], dict]] = []
+    for b, it in sorted(data.get("budget", {}).items(), key=lambda x: int(x[0])):
+        if groups and groups[-1][1]["code"] == it["code"]:
+            groups[-1][0].append(b)
+        else:
+            groups.append(([b], it))
+    if not groups:
+        return ""
+    cards = []
+    for limits, it in groups:
+        url = e(it["url"])
+        img = f'<img src="{e(it["image"])}" alt="" width="76" height="76">' if it["image"] else ""
+        wake = '<b class="wake">訳あり品</b>' if wakeari(it) else ""
+        cards.append(f"""<li class="bud">
+  <h3>{"・".join(f"{int(b):,}円" for b in limits)}以内</h3>
+  <span class="thumb">{img}</span>
+  <p class="bud-pay"><b>{it['price']:,}<small>円</small></b><span class="free">送料無料</span></p>
+  <p class="bud-size">{size_of(it, unit)}<span>{per} {it['unit_price']:,.0f}円</span></p>
+  <p class="bud-name">{wake}{e(calm_name(it['name'])[:60])}</p>
+  <a class="btn" href="{url}" target="_blank" rel="nofollow sponsored noopener">{M['button']}</a>
+</li>""")
+    return (f'<section class="budget"><h2 class="list-head">1回の支払い額で選ぶ<span>その金額以内で{per}が最安</span></h2>'
+            f'<ul style="--cards:{len(cards)}">{"".join(cards)}</ul></section>')
+
+
+def small_index(groups: list[dict], found: list[tuple[dict, dict]]) -> str:
+    """/shoryo/ の本文。売り場ごとに、カテゴリの少量の1位を1行ずつ並べる。"""
+    parts = []
+    for g in groups:
+        lines = "".join(
+            f'<li class="cat-{c["slug"]}"><a href="../{c["slug"]}/shoryo/"><span class="si-name">{e(c["name"])}<small>{e(c["small"]["label"])}</small></span>'
+            f'<span class="si-pay"><b>{t["price"]:,}</b>円<small>送料無料</small></span>'
+            f'<span class="si-size">{size_of(t, c["unit"])}・{UNIT_LABEL[c["unit"]][1]} {t["unit_price"]:,.0f}円{wakeari(t)}</span></a></li>'
+            for c, d in found if c.get("group") == g["slug"] for t in [small_rows(c, d)[0]])
+        if lines:
+            parts.append(f'<section class="small-index"><h2>{e(g["name"])}</h2><ul>{lines}</ul></section>')
+    return (f'<section class="hy-top"><div><nav class="crumb"><a href="../">トップ</a><span>少量で安い</span></nav><h1>{SMALL_TITLE}</h1>'
+            f'<p>{M["name"]}の送料無料の商品から、量の少ないものだけを選びました。カテゴリごとに、同じ量あたりの値段がいちばん安い商品の支払い額を載せています。</p></div></section>' + "".join(parts))
+
+
 def ld_breadcrumb(crumbs: list[tuple[str, str]], base: str) -> dict:
     return {
         "@context": "https://schema.org",
@@ -579,7 +678,9 @@ def main() -> None:
     TOC = [(g["name"], [(c["name"], f"/{c['slug']}/", c["slug"]) for c in config["categories"] if c.get("group") == g["slug"]])
            for g in site.get("groups", [])]
     TOC = [(name, links) for name, links in TOC if links]
+    small_found = [(c, d) for c in config["categories"] if (d := load(ROOT / f"data/items/{c['slug']}.json", {})) and small_rows(c, d)]
     TOC.append(("くらべる・調べる", [("値段の早見表", "/hayami/", "")]
+                + ([("少量で安い", SMALL_PATH, "")] if small_found else [])
                 + ([("水とサーバーの比較", server_page.PATH, "")] if show_servers else [])
                 + [("サイトマップ", "/sitemap/", "")]))
     cards: dict[str, list[str]] = {}
@@ -610,6 +711,8 @@ def main() -> None:
             if len(data.get("sub", {}).get(s["slug"], [])) >= MIN_ITEMS_FOR_PAGE
         ]
 
+        small = small_rows(cat, data)
+
         checked = check_data(cat, data)
         if checked:
             chart = price_chart(cat, data)
@@ -632,34 +735,38 @@ def main() -> None:
             return f'<nav class="others" aria-label="{e(head)}"><h2>{e(head)}</h2><ul>{links}</ul></nav>' if links else ""
 
         def tabs(current: str | None) -> str:
-            if not live_subs:
+            if not live_subs and not small:
                 return ""
             up = "../" if current else ""
             out = [f'<a href="{up}"{" aria-current=page" if current is None else ""}>すべて</a>' if current
                    else '<a href="./" aria-current="page">すべて</a>']
-            for s in live_subs:
+            short = [{"slug": "shoryo", "name": f"少量（{cat['small']['label']}）"}] if small else []
+            for s in short + live_subs:
                 cur = ' aria-current="page"' if s["slug"] == current else ""
                 out.append(f'<a href="{up}{s["slug"]}/"{cur}>{e(s["name"])}</a>')
             return f'<nav class="tabs" aria-label="条件で絞り込む">{"".join(out)}</nav>'
 
-        def band(crumb: str, h1: str, rows: list[dict], count: int, low_label: str = "最安") -> str:
+        def band(crumb: str, h1: str, rows: list[dict], count: int, low_label: str = "最安", lead: str = "") -> str:
             low = min((x["unit_price"] for x in rows), default=0)
-            code = price_code(all_prices, low, median, u, rows if low_label != "最安" else None, low_label) if rows else ""
+            code = price_code(all_prices, low, None if lead else median, u, rows if low_label != "最安" else None, low_label) if rows else ""
             facts = [(f"線は{len(all_prices):,}商品の単価。白い線がこの{count:,}商品" if low_label != "最安" else f"線は{count:,}商品それぞれの単価。左ほど安い")] if code else []
             if data["updated"]:
                 t = dt.datetime.fromisoformat(data["updated"]).astimezone(JST)
                 facts.append(f"{t.month}/{t.day} {t:%H:%M}更新")
             # 名前だけを大きく見せる。--n は1行に収めるための文字数（半角は0.8字）
-            head, rest = (h1.partition("の")[0], "の" + h1.partition("の")[2]) if f"の{per}" in h1 else (h1.removesuffix("ランキング"), "ランキング")
+            if lead:
+                head, rest = h1.removesuffix("の安い順"), "の安い順"
+            else:
+                head, rest = (h1.partition("の")[0], "の" + h1.partition("の")[2]) if f"の{per}" in h1 else (h1.removesuffix("ランキング"), "ランキング")
             n = sum(.8 if c.isascii() else 1 for c in head)
             return (f'<section class="band"><nav class="crumb">{crumb}</nav>'
                     f'<h1 style="--n:{max(n, 3):.1f}"><span class="h1-name">{e(head)}</span><span class="h1-rest">{e(rest)}</span></h1>'
-                    f'{code}<p class="facts-line">{"　".join(facts)}</p></section>')
+                    f'{f"""<p class="lead">{lead}</p>""" if lead else ""}{code}<p class="facts-line">{"　".join(facts)}</p></section>')
 
-        def notes(label: str, summary: str, hist: dict, extra: str = "") -> str:
+        def notes(label: str, summary: str, hist: dict, extra: str = "", among: str = "") -> str:
             trend = "".join(x for x in (trend_sentence(hist, u), buy_timing(hist, u) if hist else "") if x)
             mixed_note = (f"{e(cat['name'])}は種類によって値段が大きく違うため、同じ種類どうしで比べてください。" if cat.get("mixed")
-                          else f"「中央値より○%安い」は、{e(cat['name'])}全体で比較した商品の単価の中央値との比較です。")
+                          else f"「中央値より○%安い」は、{among or e(cat['name']) + "全体"}で比較した商品の単価の中央値との比較です。")
             return f"""<section class="trend"><h2>最安単価の推移</h2>{f'<p>{trend}</p>' if trend else ''}{sparkline(hist)}</section>
 <details class="fold"><summary>{e(cat['name'])}の選び方</summary><p>{e(cat['guide'])}</p></details>
 <details class="fold"><summary>このランキングについて</summary>{summary}{extra}
@@ -701,6 +808,31 @@ def main() -> None:
                                canonical_path=cat_path if status == "same" else None, noindex=status == "thin"),
                   data["updated"], in_sitemap=status == "ok")
 
+        if small:
+            limit, top = cat["small"]["label"], small[0]
+            label, path = f"{cat['name']}{limit}", f"{cat_path}shoryo/"
+            hist = history.get(f"{cat['slug']}/shoryo", {})
+            info = data.get("small", {})
+            small_median = info.get("median") if info.get("count", 0) >= 5 and not cat.get("mixed") else None
+            crumb = f'<a href="../../">トップ</a><a href="../">{e(cat["name"])}</a><span>少量（{e(limit)}）</span>'
+            lead = f"{e(limit)}でいちばん安いのは<b>{per}{top['unit_price']:,.0f}円</b>、1回の支払いは<b>{top['price']:,}円</b>です{wakeari(top)}。"
+            body = f"""
+{band(crumb, f"{cat['name']}（{limit}）の安い順", small, len(small), "この中の最安", lead)}
+{tabs("shoryo")}
+{budget_cards(cat, data)}
+{bulk_compare(cat, data)}
+<h2 class="list-head">{e(limit)}を単価の安い順<span>棒が短いほど単価が安い</span></h2>
+<ol class="items pay-first">{item_rows(small, cat['unit'], small_median, pay_first=True)}</ol>
+{notes(label, summary_sentence(label, small, [], cat['unit']), hist, f"<p>{e(limit)}の商品だけを載せています。「1回の支払い額で選ぶ」だけは、量を区切らずに選んでいます。</p>", f"{e(label)}の中")}
+<nav class="others" aria-label="関連ページ"><h2>関連ページ</h2><ul><li><a href="../">{e(cat['name'])}すべて</a></li><li><a href="../..{SMALL_PATH}">{SMALL_TITLE}</a></li></ul></nav>
+"""
+            status, home = small_search(cat, data)
+            write(path, layout(site, f"{label}の安い順ランキング｜1回の支払い額と{per}で比較【毎日更新】｜{site['name']}", body, path,
+                               f"{M['name']}の送料無料の{cat['name']}から{limit}だけを選び、1回の支払い額と{per}の値段で比べています。本日の最安は{top['price']:,}円（{per}{top['unit_price']:,.0f}円）。毎日更新。",
+                               [ld_breadcrumb([("トップ", "/"), (cat["name"], cat_path), (f"少量（{limit}）", path)], base)], theme,
+                               canonical_path=home if status == "same" else None, noindex=status == "thin"),
+                  data["updated"], in_sitemap=status == "ok")
+
         # 実際の検索語（例「洗濯洗剤 安い」）に合わせ、「安い」をタイトルに入れる（D53）
         title = f"{cat['name']}の安い順ランキング｜{per}の値段で比較【毎日更新】｜{site['name']}"
         hist = history.get(cat["slug"], {})
@@ -712,6 +844,7 @@ def main() -> None:
         body = f"""
 {band(crumb, f"{cat['name']}の{per}価格ランキング", items, len(all_prices))}
 {tabs(None)}
+{small_entry(cat, data)}
 {check_fold}
 <h2 class="list-head">単価の安い順<span>棒が短いほど安い</span></h2>
 {listing}
@@ -728,6 +861,7 @@ def main() -> None:
         sitemap_groups.append(
             f'<section class="cat-{cat["slug"]}"><h2><a href="../{cat["slug"]}/">{e(cat["name"])}</a></h2><ul class="sitemap">'
             + "".join(f'<li><a href="../{cat["slug"]}/{x["slug"]}/">{e(x["name"])}</a></li>' for x in live_subs)
+            + (f'<li><a href="../{cat["slug"]}/shoryo/">少量（{e(cat["small"]["label"])}）</a></li>' if small else "")
             + (f'<li><a href="..{server_page.PATH}">ウォーターサーバーと比べる</a></li>' if show_servers and cat["slug"] == "water" else "")
             + "</ul></section>"
         )
@@ -776,7 +910,7 @@ def main() -> None:
 <section class="ask">{check_box(checks, "./")}</section>
 <nav class="jump" aria-label="売り場へ移動">{jump}</nav>
 <div class="shelves">{shelves}</div>
-<ul class="guide"><li><a href="hayami/">値段の早見表（{len(charts)}種類）</a></li><li><a href="sitemap/">すべてのランキング一覧</a></li></ul>
+<ul class="guide"><li><a href="hayami/">値段の早見表（{len(charts)}種類）</a></li>{f'<li><a href="shoryo/">{SMALL_TITLE}</a></li>' if small_found else ""}<li><a href="sitemap/">すべてのランキング一覧</a></li></ul>
 """
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"],
            **({"url": base + "/", "alternateName": base.split("://")[-1]} if base else {})}
@@ -803,6 +937,11 @@ def main() -> None:
         write("/hayami/", layout(site, f"いくらなら安い？ 値段の早見表【毎日更新】｜{site['name']}", body, "/hayami/",
                                  f"{names}など{len(charts)}種類の「これ以下なら安い」の目安を、量ごとの早見表にしました。手元の値段が安いかどうかも計算できます。",
                                  [ld_breadcrumb([("トップ", "/"), ("値段の早見表", "/hayami/")], base)]), max(u for *_, u in charts))
+
+    if small_found:
+        write(SMALL_PATH, layout(site, f"{SMALL_TITLE}まとめ｜1回の支払いが少ない最安【毎日更新】｜{site['name']}", small_index(groups, small_found), SMALL_PATH,
+                                 f"{'・'.join(c['name'] for c, _ in small_found[:5])}など{len(small_found)}種類の、量が少なくて安い商品をまとめました。{M['name']}の送料無料の商品を、1回の支払い額と同じ量あたりの値段で比べています。毎日更新。",
+                                 [ld_breadcrumb([("トップ", "/"), ("少量で安い", SMALL_PATH)], base)]), max(d["updated"] for _, d in small_found))
 
     # ウォーターサーバーとの比較。draft の間は公開せず、DRAFTS=1 のときだけ作る（見本の確認用）
     water = load(ROOT / "data/items/water.json", {})

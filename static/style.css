@@ -562,3 +562,45 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
 }
 @media (min-width: 1300px) { .item:first-child .slot-num { font-size: 5.4rem; } }
 @media (max-width: 429px) { .code b { font-size: 1rem; } .code figcaption { font-size: .6875rem; } }
+
+/* 少量買いページ：支払い額を主役にする。単価と棒は右の欄へ移す */
+.band .lead { margin: 0 0 10px; font-size: .9375rem; line-height: 1.6; }
+.free { font-size: .75rem; font-weight: 700; white-space: nowrap; color: var(--ink); }
+.pay-first .slot { grid-template-columns: max-content max-content; align-items: end; column-gap: 6px; }
+.pay-first .slot-label { grid-column: 1 / -1; }
+.pay-first .slot .free { padding-bottom: 2px; }
+.pay-first .total b { font-size: .9375rem; }
+.pay-first .total .meter { width: 100%; max-width: 160px; margin: 3px 0; }
+.pay-first .item .deal { grid-template-columns: 156px minmax(0, 1fr); }
+.pay-first .item:first-child .deal { grid-template-columns: max-content minmax(0, 1fr); }
+.budget ul { list-style: none; margin: 0 -16px; padding: 0 16px 4px; display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 0 16px; scrollbar-width: none; }
+.budget ul::-webkit-scrollbar { display: none; }
+.bud { flex: 0 0 min(78%, 300px); scroll-snap-align: start; padding: 12px 14px 14px; background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--cat);
+  display: grid; grid-template-columns: 76px minmax(0, 1fr); grid-template-areas: "h h" "thumb pay" "thumb size" "name name" "btn btn"; column-gap: 12px; align-content: start; grid-template-rows: auto auto auto 1fr auto; }
+.bud:only-child { flex-basis: 100%; }
+.bud h3 { grid-area: h; margin: 0 0 8px; font-size: .9375rem; }
+.bud p { margin: 0; }
+.bud-pay { grid-area: pay; display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 6px; }
+.bud-pay b { font: 800 2.5rem/1 var(--num); font-variant-numeric: tabular-nums; }
+.bud-pay small { font: 700 .8125rem var(--jp); margin-left: 2px; }
+.bud-size { grid-area: size; font-size: .8125rem; font-weight: 700; }
+.bud-size span { display: block; font-weight: 400; color: var(--muted); }
+.bud-name { grid-area: name; margin: 8px 0 10px !important; font-size: .8125rem; line-height: 1.5; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.bulk { margin: 16px 0 0; font-size: .9375rem; line-height: 1.7; max-width: 62ch; }
+.small-entry { margin: 0; }
+.small-entry a { display: block; padding: 10px 0; color: var(--ink); font-size: .875rem; line-height: 1.5; text-underline-offset: 3px; }
+.small-index ul { list-style: none; margin: 0 -16px; padding: 0; background: var(--paper); }
+.small-index h2 { font-size: 1.125rem; margin: 24px 0 8px; }
+.small-index a { display: grid; grid-template-columns: minmax(0, 1fr) max-content; gap: 2px 16px; align-items: center; padding: 14px 16px 14px 12px; border-left: 4px solid var(--cat); border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.small-index a:hover .si-name { text-decoration: underline; text-underline-offset: 3px; }
+.si-name { font-weight: 700; }
+.si-name small { margin-left: 8px; font-size: .8125rem; font-weight: 400; color: var(--muted); white-space: nowrap; }
+.si-pay { grid-row: 1 / 3; grid-column: 2; text-align: right; font-size: .8125rem; font-weight: 700; }
+.si-pay b { font: 800 2.15rem/1 var(--num); font-variant-numeric: tabular-nums; }
+.si-pay small { display: block; font-size: .75rem; font-weight: 400; }
+.si-size { font-size: .8125rem; color: var(--muted); }
+@media (min-width: 760px) {
+  .band .lead { font-size: 1.0625rem; }
+  .budget ul { margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cards), minmax(0, 360px)); }
+  .small-index ul { margin: 0; }
+}
