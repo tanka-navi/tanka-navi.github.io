@@ -140,6 +140,12 @@
   "category": "vegetable-juice",
   "format": "野菜・トマトジュースの値段の目安は、1L499円。｜PR"
  },
+ "2027-01-01-evening": {
+  "at": "2027-01-01T20:25+09:00",
+  "buffer_post_id": "6b378d1dbb0f54f22d632c46",
+  "category": "toilet-double",
+  "format": "トイレットペーパー ダブル、100mあたりで安いのはどっち？"
+ },
  "2027-01-01-noon": {
   "at": "2027-01-01T13:39+09:00",
   "buffer_post_id": "6b372e124ded4d9c91c20c8d",
