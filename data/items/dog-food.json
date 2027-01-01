@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T05:55:34.626434+09:00",
+ "updated": "2027-01-01T19:54:31.392603+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 238,
+ "pool_size": 240,
  "items": [
   {
    "code": "kohnan-eshop_452283178091402",
@@ -277,6 +277,19 @@
    "point_rate": 1
   },
   {
+   "code": "kichibei0510_kiti5avl-x43-j85",
+   "name": "ビューティープロ ドッグフード 成犬用 1歳から チキン味 5.2kg 【獣医師監修】 【国産】 【大容量】",
+   "shop": "キチベイ",
+   "price": 4150,
+   "total": 5200.0,
+   "unit_price": 798.1,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkichibei0510%2Fkiti5avl-x43-j85.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/kichibei0510_kiti5avl-x43-j85",
+   "review_avg": 0.0,
+   "review_count": 0,
+   "point_rate": 1
+  },
+  {
    "code": "nanonel_dm005lmrc",
    "name": "ダイアモンドナチュラル 【正規品】 ラージブリード（大型犬） パピー（幼犬） ラム＆ライス 18.1kg 大容量 大袋 ブリーダーパック ドッグフード ミーミ",
    "shop": "MiiMI",
@@ -329,29 +342,16 @@
    "point_rate": 5
   },
   {
-   "code": "kichibei0510_kiti5avl-x43-j85",
-   "name": "ビューティープロ ドッグフード 成犬用 1歳から チキン味 5.2kg 【獣医師監修】 【国産】 【大容量】",
-   "shop": "キチベイ",
-   "price": 4345,
-   "total": 5200.0,
-   "unit_price": 835.6,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkichibei0510%2Fkiti5avl-x43-j85.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/kichibei0510_kiti5avl-x43-j85",
-   "review_avg": 0.0,
-   "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "nyanko_7103593",
-   "name": "犬 ヒルズ サイエンスダイエット アダルト 大型犬種用 成犬用 12kg (TC) ドッグフード 犬 ペットフード ドライフード",
+   "code": "nyanko_7103585",
+   "name": "ヒルズ サイエンスダイエット 12kg ドッグフード ドライ 小型犬 成犬 体重管理 アダルト 小粒 大容量 ヒルズ 総合栄養食",
    "shop": "キャットランド Yahoo!店",
    "price": 10970,
    "total": 12000.0,
    "unit_price": 914.2,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F7103593.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_7103593",
-   "review_avg": 3.33,
-   "review_count": 3,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F7103585.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_7103585",
+   "review_avg": 0.0,
+   "review_count": 0,
    "point_rate": 1
   },
   {
@@ -416,11 +416,11 @@
   777.0,
   782.3,
   790.1,
+  798.1,
   801.1,
   806.4,
   808.8,
   826.7,
-  835.6,
   914.2,
   933.3,
   983.3,
@@ -451,6 +451,7 @@
   1274.2,
   1280.0,
   1286.8,
+  1299.7,
   1309.3,
   1349.7,
   1360.8,
@@ -460,10 +461,10 @@
   1412.5,
   1412.5,
   1417.7,
-  1425.4,
   1435.1,
   1435.1,
   1440.0,
+  1447.4,
   1455.9,
   1457.1,
   1457.6,
@@ -497,14 +498,12 @@
   1598.0,
   1601.6,
   1601.6,
-  1620.0,
   1642.5,
   1658.0,
-  1659.7,
   1671.8,
   1675.5,
   1689.3,
-  1700.2,
+  1699.2,
   1700.2,
   1708.7,
   1720.6,
@@ -559,6 +558,7 @@
   2273.3,
   2323.8,
   2330.0,
+  2376.0,
   2377.8,
   2384.0,
   2390.0,
@@ -595,6 +595,7 @@
   3037.0,
   3045.9,
   3071.4,
+  3110.0,
   3147.2,
   3147.2,
   3147.2,
@@ -605,6 +606,7 @@
   3271.4,
   3300.0,
   3300.0,
+  3330.6,
   3340.0,
   3340.0,
   3397.8,
@@ -647,6 +649,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/nanonel_dm004ckrc",
     "review_avg": 0.0,
     "review_count": 2,
+    "point_rate": 1
+   },
+   {
+    "code": "nyanko_7103585",
+    "name": "ヒルズ サイエンスダイエット 12kg ドッグフード ドライ 小型犬 成犬 体重管理 アダルト 小粒 大容量 ヒルズ 総合栄養食",
+    "shop": "キャットランド Yahoo!店",
+    "price": 10970,
+    "total": 12000.0,
+    "unit_price": 914.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnyanko%2F7103585.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/nyanko_7103585",
+    "review_avg": 0.0,
+    "review_count": 0,
     "point_rate": 1
    },
    {
@@ -897,19 +912,6 @@
     "point_rate": 1
    },
    {
-    "code": "chanet_274750",
-    "name": "送料無料 ニュートロ ナチュラルチョイス ラム＆玄米 超小型犬〜小型犬用 エイジングケア ６ｋｇ プロテインシリーズ お一人様２点限り",
-    "shop": "チャーム charm ヤフー店",
-    "price": 9958,
-    "total": 6000.0,
-    "unit_price": 1659.7,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F274750.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_274750",
-    "review_avg": 4.76,
-    "review_count": 71,
-    "point_rate": 1
-   },
-   {
     "code": "kurosu_66100304ku",
     "name": "公認店 ニュートロ シュプレモ ドッグフード 小型犬用 成犬用 スモールブリードアダルト 6kg×2個セット ドッグフード",
     "shop": "ペッツビレッジクロスヤフー店",
@@ -936,6 +938,19 @@
     "point_rate": 1
    },
    {
+    "code": "chanet_274736",
+    "name": "ニュートロ ナチュラルチョイス 超小型犬用 エイジングケア チキン＆玄米 ４ｋｇ プレミアムチキン お一人様５点限り",
+    "shop": "チャーム charm ヤフー店",
+    "price": 6797,
+    "total": 4000.0,
+    "unit_price": 1699.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F274736.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_274736",
+    "review_avg": 4.76,
+    "review_count": 83,
+    "point_rate": 1
+   },
+   {
     "code": "chanet_330519",
     "name": "送料無料 ニュートロ ナチュラルチョイス 減量用 超小型犬〜小型犬用 成犬用 チキン＆玄米 ６ｋｇ お一人様２点限り",
     "shop": "チャーム charm ヤフー店",
@@ -946,19 +961,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/chanet_330519",
     "review_avg": 4.81,
     "review_count": 396,
-    "point_rate": 1
-   },
-   {
-    "code": "kurosu_33114364ku",
-    "name": "公認店 ニュートロ ナチュラル チョイス 減量用 超小型犬〜小型犬用 成犬用 チキン＆玄米 6kg ドッグフード",
-    "shop": "ペッツビレッジクロスヤフー店",
-    "price": 10201,
-    "total": 6000.0,
-    "unit_price": 1700.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F33114364ku.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/kurosu_33114364ku",
-    "review_avg": 4.83,
-    "review_count": 165,
     "point_rate": 1
    },
    {
@@ -1377,7 +1379,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/petoukoku_6002",
     "review_avg": 4.84,
     "review_count": 67,
-    "point_rate": 6
+    "point_rate": 7
    },
    {
     "code": "wannyan_7032223",
@@ -1900,7 +1902,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F177207.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/chanet_177207",
     "review_avg": 4.74,
-    "review_count": 774,
+    "review_count": 775,
     "point_rate": 1
    },
    {
@@ -1926,7 +1928,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2F77450118.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/sweet-pet_77450118",
     "review_avg": 4.65,
-    "review_count": 762,
+    "review_count": 763,
     "point_rate": 1
    },
    {
@@ -2478,6 +2480,19 @@
     "point_rate": 6
    },
    {
+    "code": "chanet_89172",
+    "name": "ロイヤルカナン マキシ パピー 子犬用 １５ｋｇ ３１８２５５０７３２０５５ 大型犬 お一人様１点限り ジップ付",
+    "shop": "チャーム charm ヤフー店",
+    "price": 19496,
+    "total": 15000.0,
+    "unit_price": 1299.7,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F89172.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/chanet_89172",
+    "review_avg": 4.74,
+    "review_count": 234,
+    "point_rate": 1
+   },
+   {
     "code": "sakurasow-2_acana-20-1-ol",
     "name": "【アウトレット賞味期限印字不良】アカナ クラシック プレイリーポートリーレシピ 9.7kg【ドッグフード】【正規品】",
     "shop": "サクラソーケンネルYahoo!ショッピング店",
@@ -2580,19 +2595,6 @@
     "review_avg": 4.71,
     "review_count": 831,
     "point_rate": 1
-   },
-   {
-    "code": "petoukoku_6002",
-    "name": "アーテミス アガリクスI/S ヘルシーウェイト 小粒 6.8kg 成犬 シニア 減量 体重管理 ダイエット 乳酸菌 正規品 ドッグフード",
-    "shop": "pet oukoku premium",
-    "price": 9900,
-    "total": 6800.0,
-    "unit_price": 1455.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetoukoku%2F6002.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/petoukoku_6002",
-    "review_avg": 4.84,
-    "review_count": 67,
-    "point_rate": 6
    }
   ]
  }
