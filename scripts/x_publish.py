@@ -81,7 +81,7 @@ def skit_text(meta: dict) -> str:
     titles = [title]
     if m := re.match(r"([\d,]+円)の(.+)、本当に安い？", title):  # いつもの寸劇。裁判の回は元の1行目のまま
         pay, name = m.groups()
-        new = [f"【取り調べ中】{pay}の{name}が「安い」と言い張っています｜PR", f"この{name}、{pay}。刑事は疑っています｜PR", f"{name}が取り調べ室へ。「{pay}は安い」は本当か｜PR"]
+        new = [f"【自白】{pay}の{name}、ついに口を割る｜PR", f"「私、安いです」{pay}の{name}、目が泳ぐ｜PR", f"{pay}の{name}、ウソがバレる瞬間｜PR"]
         k = sum(map(int, re.findall(r"\d+", when[1]))) % 3
         titles = new[k:] + new[:k] + titles  # 長すぎる日は次の言い方にする
     for title in titles:

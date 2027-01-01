@@ -44,11 +44,11 @@ def chart_text(cat: dict, data: dict, src: str, day: dt.date) -> str | None:
         return None
     name, n = cat["name"].replace("豆・粉", ""), len(data["all_unit_prices"])
     rows = "\n".join(f"{r['total']} → {r['low']:,}円" for r in c["rows"])
-    heads = [f"お店で「この{name}、安い？」と迷ったら。", f"{name}、いくらまでなら安い？", f"{name}を買う前に、この3行だけ。"]
+    heads = [f"その{name}、カゴに入れるの、ちょっと待って。", f"{c['rows'][0]['total']} {c['rows'][0]['low']:,}円。{name}は、ここが分かれ目。", f"{name}を買う前に、3秒だけください。"]
     k = day.toordinal() % 3
     body = f"{rows}\n\nこの値段以下なら、送料無料の{n}商品の中で安いほうの4分の1。"
     # 名前が長い商品は、保存のひとことを外すか、短い書き出しにする
-    tries = [f"{h}\n\n{body}{tail}\n{src}" for h in heads[k:] + heads[:k] for tail in ("\n保存しておくと、お店で見くらべられます。", "")]
+    tries = [f"{h}\n\n{body}{tail}\n{src}" for h in heads[k:] + heads[:k] for tail in ("\nスクショして、お店で見くらべてください。", "")]
     return next((t for t in tries if weight(with_pr(t)) + 1 + URL_WEIGHT <= LIMIT), None)
 
 
@@ -70,13 +70,13 @@ def make_texts(cat: dict, data: dict, day: dt.date, slot: int = 0) -> list[str]:
     gap = f"{statistics.median(prices) - top[0]:,.0f}円"
     # 朝の型。数字の報告で終わらせず、読む人が自分の買い物と比べられる言い方にする（D99）
     texts = [
-        f"{name}、{w} {mid}で買っていたら「ふつう」です。\n\n送料無料の{n}商品の、中央値がこの値段。\nいちばん安いのは{low}でした。\n\nいつものは、どっち寄り？\n{src}",
-        f"同じ{name}{w}で、{gap}ちがう。\n\n中央値 {mid}\n最安 {low}\n\n送料無料の{n}商品をくらべた結果です。\n{src}",
-        f"いつもの{name}、{w}いくらか言えますか？\n\n値段を量で割ると出ます。\n\n{mid}より安ければ、{n}商品の中で安いほうの半分。\nいちばん安いのは{low}でした。\n{src}",
+        f"{name}{w}、{mid}。これ、高い？ 安い？\n\n答えは「ふつう」。\n送料無料の{n}商品の、ちょうど中央値です。\n\nいちばん安いのは、{low}でした。\n{src}",
+        f"知らないと、{gap}ちがう。\n\n同じ{name}{w}の話です。\n\n中央値 {mid}\n最安 {low}\n\n送料無料の{n}商品をくらべた結果です。\n{src}",
+        f"「{name}、{w}いくら？」に即答できたら、かなりの買い物上手。\n\n{mid}より安ければ、送料無料の{n}商品の中で安いほうの半分。\n最安は{low}でした。\n\nいつものは、いくら？\n{src}",
     ]
     if q := quiz(data, day, cat.get("kinds")):
         ng, ok = q[q["tag"]], q[q["answer"]]
-        texts.append(f"{ng['price']:,}円と{ok['price']:,}円。安いのは、高いほうの{name}でした。\n\n{size_of(ng, cat['unit'])} → {w} {ng['unit_price']:,.0f}円\n{size_of(ok, cat['unit'])} → {w} {ok['unit_price']:,.0f}円\n\n値札だけでは、なかなか気づけません。\n{src}")
+        texts.append(f"{ng['price']:,}円の{name}より、{ok['price']:,}円のほうが安い。\n\n書きまちがいではありません。{per}の話です。\n\n{size_of(ng, cat['unit'])} → {w} {ng['unit_price']:,.0f}円\n{size_of(ok, cat['unit'])} → {w} {ok['unit_price']:,.0f}円\n\n答えは、値札じゃなくて量にありました。\n{src}")
     talk = []
     if top[0] < statistics.median(prices) * 0.95:  # 差が小さい日は使わない
         talk.append(f"{name}{w}、{low}と{mid}。\n\n前が最安、後ろが送料無料の{n}商品の中央値。\n\nいつもの{name}はどちらに近いですか？\n{src}")
