@@ -3785,7 +3785,7 @@
  },
  "2027-01-02": {
   "instagram": {
-   "followers": 44,
+   "followers": 45,
    "posts": {
     "2026-12-22": {
      "ask": null,
@@ -3871,12 +3871,12 @@
      "comments": 0,
      "format": "ranking",
      "likes": 0,
-     "reach": 63,
-     "reels_skip_rate": 83.6,
+     "reach": 64,
+     "reels_skip_rate": 83.9,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 62,
+     "views": 63,
      "watch_sec": 3.1
     },
     "2026-12-27-reel": {
@@ -3885,12 +3885,12 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "reach": 107,
-     "reels_skip_rate": 65.1,
+     "reach": 108,
+     "reels_skip_rate": 65.4,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 117,
+     "views": 118,
      "watch_sec": 6.6
     },
     "2026-12-28-reel": {
@@ -3899,12 +3899,12 @@
      "comments": 0,
      "format": "chart",
      "likes": 0,
-     "reach": 55,
-     "reels_skip_rate": 78.2,
+     "reach": 57,
+     "reels_skip_rate": 77.2,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 56,
+     "views": 58,
      "watch_sec": 2.6
     },
     "2026-12-29-reel": {
@@ -3913,13 +3913,13 @@
      "comments": 0,
      "format": "ranking",
      "likes": 0,
-     "reach": 69,
-     "reels_skip_rate": 88.4,
+     "reach": 71,
+     "reels_skip_rate": 87.3,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 70,
-     "watch_sec": 1.8
+     "views": 73,
+     "watch_sec": 2.0
     },
     "2026-12-30-reel": {
      "ask": "",
@@ -3927,13 +3927,13 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "reach": 135,
-     "reels_skip_rate": 67.4,
+     "reach": 139,
+     "reels_skip_rate": 66.7,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 143,
-     "watch_sec": 5.3
+     "views": 147,
+     "watch_sec": 5.4
     },
     "2026-12-30-skit-reel": {
      "ask": "",
@@ -3941,12 +3941,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 6,
-     "reach": 1212,
-     "reels_skip_rate": 40.8,
+     "reach": 1214,
+     "reels_skip_rate": 40.7,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1328,
+     "views": 1331,
      "watch_sec": 16.4
     },
     "2026-12-31-reel": {
@@ -3955,12 +3955,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 5,
-     "reach": 1111,
-     "reels_skip_rate": 39,
+     "reach": 1118,
+     "reels_skip_rate": 38.9,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1203,
+     "views": 1210,
      "watch_sec": 12.2
     },
     "2026-12-31-skit-reel": {
@@ -3969,12 +3969,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 7,
-     "reach": 822,
-     "reels_skip_rate": 47,
+     "reach": 827,
+     "reels_skip_rate": 47.2,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 910,
+     "views": 915,
      "watch_sec": 10.8
     },
     "2027-01-01-reel": {
@@ -3982,28 +3982,28 @@
      "category": "olive-oil",
      "comments": 0,
      "format": "skit",
-     "likes": 3,
-     "reach": 597,
-     "reels_skip_rate": 37.3,
+     "likes": 5,
+     "reach": 1142,
+     "reels_skip_rate": 35.6,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 681,
-     "watch_sec": 11.8
+     "views": 1314,
+     "watch_sec": 13.3
     },
     "2027-01-01-skit-reel": {
      "ask": "",
      "category": "oatmeal",
      "comments": 2,
      "format": "skit",
-     "likes": 6,
-     "reach": 1087,
-     "reels_skip_rate": 42.4,
+     "likes": 8,
+     "reach": 1185,
+     "reels_skip_rate": 40.9,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1195,
-     "watch_sec": 12.0
+     "views": 1318,
+     "watch_sec": 12.6
     }
    }
   },
@@ -4417,9 +4417,9 @@
      "category": "body-soap",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 2.56,
+     "engagementRate": 2.5,
      "format": "安い順",
-     "impressions": 39,
+     "impressions": 40,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -4453,9 +4453,9 @@
      "category": "softener",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 5.26,
+     "engagementRate": 5,
      "format": "目安メモ",
-     "impressions": 19,
+     "impressions": 20,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -4539,7 +4539,7 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "安い順",
-     "impressions": 13,
+     "impressions": 14,
      "reactions": 0,
      "reposts": 0,
      "season": null
@@ -4549,9 +4549,9 @@
      "category": "sparkling",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 2.08,
+     "engagementRate": 1.92,
      "format": "動画",
-     "impressions": 48,
+     "impressions": 52,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -4561,9 +4561,9 @@
      "category": "detergent",
      "clicks": 0,
      "comments": 0,
-     "engagementRate": 20,
+     "engagementRate": 10,
      "format": "調べた結果",
-     "impressions": 5,
+     "impressions": 10,
      "reactions": 1,
      "reposts": 0,
      "season": null
@@ -4575,7 +4575,7 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "早見表",
-     "impressions": 13,
+     "impressions": 17,
      "reactions": 0,
      "reposts": 0,
      "season": null
@@ -4587,7 +4587,7 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "目安メモ",
-     "impressions": 0,
+     "impressions": 15,
      "reactions": 0,
      "reposts": 0,
      "season": null
@@ -4599,7 +4599,7 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "クイズ",
-     "impressions": 0,
+     "impressions": 10,
      "reactions": 0,
      "reposts": 0,
      "season": null
@@ -4611,7 +4611,7 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "早見表",
-     "impressions": 0,
+     "impressions": 11,
      "reactions": 0,
      "reposts": 0,
      "season": null
