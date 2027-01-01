@@ -154,6 +154,9 @@ def pack_label(name: str, kind: str, total: float) -> str:
 _MIXED_SET_RE = re.compile(r"\d\s*(?:ml|l|kg|g)(?![a-wyz])[^+]*\+[^+]{0,8}?\d\s*(?:ml|l|kg|g)(?![a-wyz])", re.I)
 
 
+_EACH_RE = re.compile(rf"各\s*{_NUM}\s*{_UNIT}(?![a-wyz])(?!\s*[×x\*]?\s*\d)")
+
+
 def parse_total(name: str, kind: str) -> float | None:
     """商品名から総量を返す（weight→g, volume→ml, それ以外は PIECES の内部の数）。読み取れなければ None。"""
     t = normalize(name)
@@ -162,6 +165,9 @@ def parse_total(name: str, kind: str) -> float | None:
         return round(got[0] * got[1] * PIECES[kind][1], 3) if got else None
 
     if _MIXED_SET_RE.search(t):
+        return None
+    # 「赤・青・金/各500g」は、何種類入っているかを数字から読めない
+    if _EACH_RE.search(t):
         return None
 
     # 1) 「計10kg」のように合計が明記されていれば最優先

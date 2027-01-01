@@ -1,7 +1,7 @@
 {
  "updated": "2027-01-01T20:14:29.534227+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 142,
+ "pool_size": 140,
  "items": [
   {
    "code": "cafe_8005",
@@ -534,9 +534,7 @@
   8780.0,
   8855.0,
   9800.0,
-  12956.0,
-  13472.0,
-  14036.0
+  13472.0
  ],
  "sub": {
   "beans": [
@@ -1808,19 +1806,6 @@
     "point_rate": 2
    },
    {
-    "code": "gourmetcoffee_2669a",
-    "name": "タイプ11(R)スペシャルティ珈琲大入り福袋（HONUタン・クリス・ラデュ・ベモス/各500g）/珈琲豆",
-    "shop": "グルメコーヒー豆専門!加藤珈琲店",
-    "price": 6478,
-    "total": 500.0,
-    "unit_price": 12956.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourmetcoffee%2F2669a.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_2669a",
-    "review_avg": 4.61,
-    "review_count": 1833,
-    "point_rate": 1
-   },
-   {
     "code": "sawaicoffee_ac-dossari-2008",
     "name": "コーヒー 粉 豆 1600g 400g×4袋 ほろ苦い 濃厚 すっきり まろやか ゴールデンコロンビア ブラジル ベートヴェン ブレンド 出雲神話 飲み比べ 【RD】【TS】",
     "shop": "澤井珈琲",
@@ -2605,19 +2590,6 @@
     "point_rate": 1
    },
    {
-    "code": "gourmetcoffee_2669a",
-    "name": "タイプ11(R)スペシャルティ珈琲大入り福袋（HONUタン・クリス・ラデュ・ベモス/各500g）/珈琲豆",
-    "shop": "グルメコーヒー豆専門!加藤珈琲店",
-    "price": 6478,
-    "total": 500.0,
-    "unit_price": 12956.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourmetcoffee%2F2669a.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_2669a",
-    "review_avg": 4.61,
-    "review_count": 1833,
-    "point_rate": 1
-   },
-   {
     "code": "sawaicoffee_bl-geb-005-y",
     "name": "コーヒー 珈琲 コーヒー豆 珈琲豆 ゲイシャブレンド 500g グルメ 【RD】【TS】",
     "shop": "澤井珈琲",
@@ -2629,19 +2601,6 @@
     "review_avg": 4.43,
     "review_count": 14,
     "point_rate": 2
-   },
-   {
-    "code": "gourmetcoffee_3546a",
-    "name": "ふくろうの珈琲福袋(しゃち・青・赤・金/各500g)/珈琲豆 コーヒー豆 コーヒー",
-    "shop": "グルメコーヒー豆専門!加藤珈琲店",
-    "price": 7018,
-    "total": 500.0,
-    "unit_price": 14036.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgourmetcoffee%2F3546a.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_3546a",
-    "review_avg": 4.6,
-    "review_count": 62,
-    "point_rate": 1
    }
   ]
  },
@@ -2674,7 +2633,7 @@
   }
  },
  "small": {
-  "count": 11,
-  "median": 7960.0
+  "count": 9,
+  "median": 7180.0
  }
 }

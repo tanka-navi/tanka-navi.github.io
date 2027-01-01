@@ -51,3 +51,9 @@ def test_parse_ok(name, kind, expected):
 )
 def test_parse_reject(name, kind):
     assert parse_total(name, kind) is None
+
+
+def test_each_size_without_a_count_is_skipped():
+    from unitparse import parse_total
+    assert parse_total("珈琲福袋(しゃち・青・赤・金/各500g)/珈琲豆", "weight") is None
+    assert parse_total("コーヒー 2種 各500g×2袋", "weight") == 1000
