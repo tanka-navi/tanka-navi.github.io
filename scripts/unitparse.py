@@ -159,6 +159,17 @@ _MIXED_SET_RE = re.compile(r"\d\s*(?:ml|l|kg|g)(?![a-wyz])[^+]*\+[^+]{0,8}?\d\s*
 _EACH_RE = re.compile(rf"各\s*{_NUM}\s*{_UNIT}(?![a-wyz])(?!\s*[×x\*]?\s*\d)")
 
 
+def parse_single_pack(name: str) -> float | None:
+    """「フェイスマスク 30枚入」のように、枚数が1種類だけで、個数やセットの書き方がない商品の枚数（内部の数）。"""
+    t = normalize(name)
+    sizes = {int(n) for n in re.findall(r"(\d+)\s*枚", t)}
+    if len(sizes) != 1 or re.search(r"[×x*]\s*\d|\d\s*(?:個|袋|箱|点|種|セット|パック|ケース|ヶ|回分)|セット|まとめ買い", t):
+        return None
+    n = sizes.pop()
+    ps = {int(x) for x in re.findall(r"(\d+)\s*p(?![a-z])", t)}
+    return n * 100.0 if 5 <= n <= 1000 and ps <= {n} else None
+
+
 def parse_total(name: str, kind: str) -> float | None:
     """商品名から総量を返す（weight→g, volume→ml, それ以外は PIECES の内部の数）。読み取れなければ None。"""
     if kind == "ml100":  # 化粧品は100mlあたりで比べる。100ml がちょうど内部の数 1000 になる

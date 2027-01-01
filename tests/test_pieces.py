@@ -76,3 +76,10 @@ def test_cosmetics_are_compared_per_100ml():
     assert total == 8000 and build.fmt_total(total, "ml100") == "800ml" and build.fmt_total(20000, "ml100") == "2L"
     assert build.pack_of({"name": name, "total": total}, "ml100") == "400ml×2袋"
     assert 1600 / (total / 1000) == 200  # 800mlで1,600円なら、100mlあたり200円
+
+
+def test_single_pack_of_face_masks():
+    from unitparse import parse_single_pack as one
+    assert one("公式 ルルルン ハイドラ マスク 28枚入 大容量") == 2800 and one("マスク 30枚入 ３０P") == 3000
+    for name in ("マスク 30枚 2袋", "マスク 10種 100枚 セット / 1枚37円", "マスク 12枚入（2点セット 計24枚）", "マスク 31枚入 2P"):
+        assert one(name) is None, name

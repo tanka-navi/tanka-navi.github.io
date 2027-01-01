@@ -16,7 +16,7 @@ from pathlib import Path
 
 import providers
 from claims import GROUPS, strip_claims
-from unitparse import normalize, parse_total, piece_label
+from unitparse import normalize, parse_single_pack, parse_total, piece_label
 
 ROOT = Path(__file__).resolve().parents[1]
 JST = dt.timezone(dt.timedelta(hours=9))
@@ -65,6 +65,8 @@ def build_ranking(cat: dict, items: list[dict]) -> tuple[list[dict], dict]:
             stats["postage"] += 1
             continue
         total = parse_total(name, cat["unit"])
+        if cat.get("single"):
+            total = parse_single_pack(name) or total
         if total is None:
             stats["unparsed"] += 1
             stats.setdefault("unparsed_samples", [])
