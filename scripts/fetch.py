@@ -15,6 +15,7 @@ import time
 from pathlib import Path
 
 import providers
+from claims import GROUPS, strip_claims
 from unitparse import normalize, parse_total, piece_label
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -79,7 +80,7 @@ def build_ranking(cat: dict, items: list[dict]) -> tuple[list[dict], dict]:
         ranked.append(
             {
                 "code": code,
-                "name": name,
+                "name": strip_claims(name) if cat.get("group") in GROUPS else name,  # 量と種類を読み取った後で外す
                 "shop": it.get("shop", ""),
                 "price": price,
                 "total": total,
