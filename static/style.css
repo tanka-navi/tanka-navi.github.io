@@ -53,6 +53,13 @@
 .cat-hand-soap { --cat: #0b6f8a; --cat-soft: #e1f1f5; }
 .cat-body-soap { --cat: #9a4a35; --cat-soft: #f8eae6; }
 .cat-garbage-bag { --cat: #4b5661; --cat-soft: #e9ecef; }
+.cat-lotion { --cat: #2c6f86; --cat-soft: #e5f0f4; }
+.cat-milky-lotion { --cat: #94566a; --cat-soft: #f7eaee; }
+.cat-cleansing { --cat: #7c5a1f; --cat-soft: #f5eedf; }
+.cat-sunscreen { --cat: #a14a12; --cat-soft: #faebe0; }
+.cat-face-mask { --cat: #5a6a2c; --cat-soft: #eff2e4; }
+.cat-shampoo { --cat: #3c5f9c; --cat-soft: #e8edf7; }
+.cat-treatment { --cat: #7b4b8f; --cat-soft: #f3e9f6; }
 .cat-cat-litter { --cat: #46607a; --cat-soft: #e8eef4; }
 
 * { box-sizing: border-box; }
@@ -508,7 +515,16 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
 .toc-open { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; margin: -6px 0; padding: 0 12px; border: 1.5px solid var(--shell-soft); background: none; color: #fff; font: 700 .875rem var(--jp); cursor: pointer; }
 .bar .wrap:has(.toc-open) { align-items: center; }
 .toc { background: var(--paper); color: var(--ink); }
-.toc h2 { margin: 14px 0 2px; padding: 0 10px; font-size: .8125rem; line-height: 1.5; color: var(--muted); }
+/* 売り場の名前を大きく、中の商品は開いたときだけ線の内側に出す */
+.toc details { border-bottom: 1px solid var(--line); }
+.toc summary { position: relative; display: block; padding: 11px 34px 11px 10px; cursor: pointer; list-style: none; }
+.toc summary::-webkit-details-marker { display: none; }
+.toc summary::after { content: ""; position: absolute; right: 14px; top: 19px; width: 8px; height: 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.toc [open] > summary::after { top: 23px; transform: rotate(225deg); }
+.toc summary b { display: block; font-size: 1.0625rem; line-height: 1.5; }
+.toc summary small { display: block; overflow: hidden; color: var(--muted); font-size: .75rem; line-height: 1.5; text-overflow: ellipsis; white-space: nowrap; }
+.toc [open] > summary small { display: none; }
+.toc details ul { margin: 0 0 12px 10px; border-left: 3px solid var(--shell); }
 .toc ul { list-style: none; margin: 0; padding: 0; }
 .toc p { margin: 0; }
 .toc a { display: flex; align-items: center; min-height: 44px; padding: 0 10px; color: var(--ink); font-size: .9375rem; line-height: 1.4; text-decoration: none; }
@@ -535,11 +551,14 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
   .page-body .wrap { max-width: none; }
   .toc { display: block; position: sticky; inset: 0 auto auto 0; align-self: start; width: auto; height: 100vh; margin: 0; padding: 8px 0 24px 16px; border: 0; background: var(--shell); color: #fff; overflow-y: auto; scrollbar-width: thin; scrollbar-color: #3d7462 transparent; }
   .page { background: linear-gradient(90deg, var(--shell) 216px, transparent 216px); }
-  .toc a { color: #fff; } .toc h2 { color: #a9cbbd; }
+  .toc a { color: #fff; } .toc summary small { color: #a9cbbd; }
+  .toc details { border-color: #1f5c4a; }
+  .toc details ul { margin-bottom: 10px; border-color: var(--best); }
+  .toc summary { padding: 9px 30px 9px 10px; } .toc summary:hover { background: #1a5a46; }
+  .toc summary b { font-size: .9375rem; }
   .toc a[aria-current] { background: #fff; color: var(--ink); }
-  .toc a { min-height: 28px; padding: 3px 8px; font-size: .8125rem; }
+  .toc a { min-height: 34px; padding: 5px 10px; font-size: .875rem; }
   .toc a:not([aria-current]):hover { background: #1a5a46; }
-  .toc h2 { margin: 10px 0 2px; padding: 0 8px; font-size: .75rem; }
 }
 /* 広告コードは変えられないので、外側の囲みから見た目だけ整える */
 .sv-ad { margin-top: auto; }

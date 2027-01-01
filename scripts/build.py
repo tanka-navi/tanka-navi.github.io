@@ -13,6 +13,7 @@ from collections import Counter
 from pathlib import Path
 
 import server_page
+from claims import GROUPS as CLAIM_GROUPS
 from unitparse import pack_label
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,9 +21,10 @@ OUT = ROOT / "site"
 JST = dt.timezone(dt.timedelta(hours=9))
 # 単価はどれも「内部の数 1000 あたり」。長さは100m、組は100組、枚は10枚がちょうど1000になる（unitparse.PIECES）
 UNIT_LABEL = {"weight": ("kg", "1kgあたり"), "volume": ("L", "1Lあたり"), "length": ("100m", "100mあたり"),
-              "pair": ("100組", "100組あたり"), "sheet": ("10枚", "10枚あたり")}
+              "pair": ("100組", "100組あたり"), "sheet": ("10枚", "10枚あたり"), "ml100": ("100ml", "100mlあたり")}
 # 「その値段、安い？」の入力欄。(1つ分の呼び方, 個数の呼び方, [(単位, 内部の数への倍率)], 個数につける言葉)
 CHECK_UNITS = {"weight": ("1個の量", "個数", [("kg", 1000), ("g", 1)], ""), "volume": ("1個の量", "個数", [("L", 1000), ("ml", 1)], ""),
+               "ml100": ("1個の量", "個数", [("L", 10000), ("ml", 10)], ""),
                "length": ("1ロールの長さ", "ロール数", [("m", 10)], "ロール"), "pair": ("1箱・1個の組数", "箱・個数", [("組", 10)], "個"),
                "sheet": ("1袋・1箱の枚数", "袋・箱数", [("枚", 100)], "個")}
 MIN_ITEMS_FOR_PAGE = 3
@@ -63,7 +65,7 @@ def one(unit: str) -> str:
 
 
 def amount(unit: str) -> str:
-    return "容量" if unit in ("weight", "volume") else "量"
+    return "容量" if unit in ("weight", "volume", "ml100") else "量"
 
 
 def size_of(it: dict, unit: str) -> str:
@@ -79,6 +81,8 @@ def pack_of(it: dict, unit: str) -> str:
 def fmt_total(total: float, unit: str) -> str:
     if unit in ("length", "pair", "sheet"):
         return f"{total / {'length': 10, 'pair': 10, 'sheet': 100}[unit]:,.0f}{ {'length': 'm', 'pair': '組', 'sheet': '枚'}[unit]}"
+    if unit == "ml100":
+        total, unit = total / 10, "volume"
     if unit == "weight":
         return f"{total / 1000:g}kg" if total >= 1000 else f"{total:g}g"
     return f"{total / 1000:g}L" if total >= 1000 else f"{total:g}ml"
@@ -173,7 +177,10 @@ def toc(rel: str, path: str) -> str:
         cls = f' class="cat-{slug}"' if slug else ""
         return f'<li><a href="{rel}{to.strip("/")}/"{cls}{cur}>{e(name)}</a></li>'
 
-    parts = "".join(f"<h2>{e(name)}</h2><ul>{''.join(link(*x) for x in links)}</ul>" for name, links in TOC)
+    # 売り場ごとに開く。name が同じ details は、1つ開くとほかが閉じる。いま見ている売り場は最初から開けておく
+    parts = "".join(
+        f'<details name="toc"{" open" if any(path.startswith(to) for _, to, _ in links) else ""}><summary><b>{e(name)}</b>'
+        f'<small>{e("・".join(n for n, *_ in links))}</small></summary><ul>{"".join(link(*x) for x in links)}</ul></details>' for name, links in TOC if links)
     return (f'<nav id="toc" class="toc" aria-label="目次" popover><div class="toc-head"><b>目次</b>'
             f'<button type="button" popovertarget="toc" popovertargetaction="hide">閉じる</button></div>'
             f'<p><a href="{rel or "./"}"{" aria-current=page" if path == "/" else ""}>トップ</a></p>{parts}</nav>')
@@ -645,6 +652,7 @@ def budget_cards(cat: dict, data: dict) -> str:
             f'<ul style="--cards:{len(cards)}">{"".join(cards)}</ul></section>')
 
 
+CLAIM_NOTE = "<p>商品名に入っている効き目の言葉は、当サイトで確かめられないため省いています。効能や使い方は、リンク先の商品ページと商品の表示で確かめてください。</p>"
 SORT = ('<div class="sort" hidden role="group" aria-label="並べ替え"><button type="button" aria-pressed="true">単価の安い順</button>'
         '<button type="button" data-by="pay" aria-pressed="false">支払いの少ない順</button></div><script src="{up}sort.js" defer></script>')
 
@@ -839,7 +847,7 @@ def main() -> None:
             mixed_note = (f"{e(cat['name'])}は種類によって値段が大きく違うため、同じ種類どうしで比べてください。" if cat.get("mixed")
                           else f"「中央値より○%安い」は、{among or e(cat['name']) + "全体"}で比較した商品の単価の中央値との比較です。")
             return f"""<section class="trend"><h2>最安単価の推移</h2>{f'<p>{trend}</p>' if trend else ''}{sparkline(hist)}</section>
-<details class="fold"><summary>{e(cat['name'])}の選び方</summary><p>{e(cat['guide'])}</p></details>
+<details class="fold"><summary>{e(cat['name'])}の選び方</summary><p>{e(cat['guide'])}</p>{CLAIM_NOTE if cat.get("group") in CLAIM_GROUPS else ""}</details>
 <details class="fold"><summary>このランキングについて</summary>{summary}{extra}
 <p>{M['name']}で販売中の送料無料の商品だけを対象に、商品名から量を読み取って{per}の価格を計算しています。量が読み取れない商品や「選べる」商品は除外しています。商品名・値段・量がすべて同じ商品は、レビュー件数の多い1店だけを載せています。{mixed_note}</p></details>"""
 
@@ -989,7 +997,7 @@ def main() -> None:
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"],
            **({"url": base + "/", "alternateName": base.split("://")[-1]} if base else {})}
     newest = max((x["updated"] for x in all_data if x["updated"]), default=None)
-    write("/", layout(site, f"{site['name']}｜食品・日用品を1kg・1Lあたりの値段で比較【毎日更新】", index_body, "/",
+    write("/", layout(site, f"{site['name']}｜食品・日用品・化粧品を1kg・1Lあたりの値段で比較【毎日更新】", index_body, "/",
                       f"{M['name']}の送料無料の商品を、同じ量あたりの値段で比べて安い順に並べています。お米・水・洗剤・トイレットペーパーなど{len(config['categories'])}種類を毎日更新。", [web]), newest)
 
     if charts:

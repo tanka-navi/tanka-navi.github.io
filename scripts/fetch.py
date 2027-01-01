@@ -15,7 +15,8 @@ import time
 from pathlib import Path
 
 import providers
-from unitparse import normalize, parse_total, piece_label
+from claims import GROUPS, strip_claims
+from unitparse import normalize, parse_single_pack, parse_total, piece_label
 
 ROOT = Path(__file__).resolve().parents[1]
 JST = dt.timezone(dt.timedelta(hours=9))
@@ -64,6 +65,8 @@ def build_ranking(cat: dict, items: list[dict]) -> tuple[list[dict], dict]:
             stats["postage"] += 1
             continue
         total = parse_total(name, cat["unit"])
+        if cat.get("single"):
+            total = parse_single_pack(name) or total
         if total is None:
             stats["unparsed"] += 1
             stats.setdefault("unparsed_samples", [])
@@ -79,7 +82,7 @@ def build_ranking(cat: dict, items: list[dict]) -> tuple[list[dict], dict]:
         ranked.append(
             {
                 "code": code,
-                "name": name,
+                "name": strip_claims(name) if cat.get("group") in GROUPS else name,  # 量と種類を読み取った後で外す
                 "shop": it.get("shop", ""),
                 "price": price,
                 "total": total,
