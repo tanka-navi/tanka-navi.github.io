@@ -78,11 +78,18 @@ def skit_text(meta: dict) -> str:
     if len(sides) != 2 or not (art and credit and when) or "PR" not in title:
         raise RuntimeError("寸劇の説明文が、いつもの形ではありません")
     (a, per), (b, _) = sides
-    text = (f"{title}\n\nA {a}\nB {b}\n{per}で安いのはどっち？\n\n"
-            f"（{when[1]}・Yahoo!ショッピング。絵は{art[1]}）\n{credit[0]}")
-    if weight(text) > LIMIT:
-        raise RuntimeError("寸劇の文章が X の文字数を超えます")
-    return text
+    titles = [title]
+    if m := re.match(r"([\d,]+円)の(.+)、本当に安い？", title):  # いつもの寸劇。裁判の回は元の1行目のまま
+        pay, name = m.groups()
+        new = [f"【自白】{pay}の{name}、ついに口を割る｜PR", f"{pay}の{name}を「安い」と思った人、取り調べ室へ｜PR", f"「安いです」と言い張る{pay}の{name}。だまされる？｜PR"]
+        k = sum(map(int, re.findall(r"\d+", when[1]))) % 3
+        titles = new[k:] + new[:k] + titles  # 長すぎる日は次の言い方にする
+    for title in titles:
+        text = (f"{title}\n\nA {a}\nB {b}\n{per}で安いのはどっち？\n\n"
+                f"（{when[1]}・Yahoo!ショッピング。絵は{art[1]}）\n{credit[0]}")
+        if weight(text) <= LIMIT:
+            return text
+    raise RuntimeError("寸劇の文章が X の文字数を超えます")
 
 
 def tonight(day: dt.date, org: str) -> tuple[str, str, str] | None:

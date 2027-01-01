@@ -66,3 +66,17 @@ def test_posts_without_topic_when_it_is_refused(monkeypatch):
     monkeypatch.setattr(t.time, "sleep", lambda s: None)
     assert t.publish("本文", "https://e.com/rice/") == "m"
     assert len(sent) == 2 and "topic_tag" not in sent[1] and sent[1]["link_attachment"]
+
+
+def test_wording_changes_every_day():
+    """同じ言い方が2日続かず、どの型も分析で見分けられる（実データ）。"""
+    import measure
+    cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
+    kinds = []
+    for i in range(60):
+        day = dt.date(2027, 1, 2) + dt.timedelta(days=i)
+        cat = t.pick(cats, day)
+        text = t.make_text(cat, json.loads((ROOT / f"data/items/{cat['slug']}.json").read_text(encoding="utf-8")), day)
+        assert text and any(w in text for w in ("？", "教えて", "聞きたい"))
+        kinds.append(measure.kind(text.split("\n")[0]))
+    assert all(a != b for a, b in zip(kinds, kinds[1:])) and "その他" not in kinds and len(set(kinds)) == 6

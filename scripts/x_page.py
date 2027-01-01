@@ -38,13 +38,18 @@ def pick(cats: list[dict], day: dt.date, slot: int = 0) -> dict:
     return usable[(day.toordinal() + slot * 4) % len(usable)]
 
 
-def chart_text(cat: dict, data: dict, src: str) -> str | None:
+def chart_text(cat: dict, data: dict, src: str, day: dt.date) -> str | None:
     c = price_chart(cat, data)
     if not c:
         return None
-    rows = "\n".join(f"{r['total']} {r['low']:,}円" for r in c["rows"])
-    return (f"{cat['name'].replace('豆・粉', '')}{c['rows'][0]['total']}、いくらなら安い？\n\n{rows}\n\n"
-            f"これ以下なら、送料無料の{len(data['all_unit_prices'])}商品の中で安いほうの4分の1。\n買い物を頼むときの目安に。\n{src}")
+    name, n = cat["name"].replace("豆・粉", ""), len(data["all_unit_prices"])
+    rows = "\n".join(f"{r['total']} → {r['low']:,}円" for r in c["rows"])
+    heads = [f"その{name}、ほんとに安いと思ってカゴに入れた？", f"「安い」の文字だけで{name}を選ぶの、もうやめません？", f"{name}、なんとなくで買ってる人へ。"]
+    k = day.toordinal() % 3
+    body = f"{rows}\n\nこの値段以下なら、送料無料の{n}商品の中で安いほうの4分の1。"
+    # 名前が長い商品は、保存のひとことを外すか、短い書き出しにする
+    tries = [f"{h}\n\n{body}{tail}\n{src}" for h in heads[k:] + heads[:k] for tail in ("\nスクショして、お店で見くらべてください。", "")]
+    return next((t for t in tries if weight(with_pr(t)) + 1 + URL_WEIGHT <= LIMIT), None)
 
 
 def make_texts(cat: dict, data: dict, day: dt.date, slot: int = 0) -> list[str]:
@@ -62,12 +67,16 @@ def make_texts(cat: dict, data: dict, day: dt.date, slot: int = 0) -> list[str]:
     src = f"（{up.month}/{up.day}時点・Yahoo!ショッピング）"
     mid, n = f"{statistics.median(prices):,.0f}円", len(prices)
     low = f"{top[0]:,}円{wakeari(best[top[0]])}"
-    ranks = "\n".join(f"{k}位 {p:,}円（{size_of(best[p], cat['unit'])}入り）{wakeari(best[p])}" for k, p in enumerate(top, 1))
+    gap = f"{statistics.median(prices) - top[0]:,.0f}円"
+    # 朝の型。数字の報告で終わらせず、読む人が自分の買い物と比べられる言い方にする（D99）
     texts = [
-        f"{name}、{w}いくらで買ってますか？\n\n送料無料の{n}商品を比べたら\n最安 {low}\n中央値 {mid}\nでした。\n{src}",
-        f"{name}の{per}、安い順。\n\n{ranks}\n\n中央値は{mid}です。\n{src}",
-        f"{name}の値段の目安は、{w}{mid}。\n\nこれより安ければ、送料無料の{n}商品の中で安いほうの半分に入ります。\n最安は{low}でした。\n{src}",
+        f"{name}{w}に{mid}より多く払ってる人、ちょっと集合。\n\nそれ、送料無料の{n}商品の中では、高いほうの半分です。\n\nいちばん安いのは、{low}でした。\n{src}",
+        f"その{name}、{w}で{gap}多く払ってるかも。\n\n中央値と最安を、くらべてみてください。\n\n中央値 {mid}\n最安 {low}\n\n送料無料の{n}商品をくらべた結果です。\n{src}",
+        f"{name}{w}の値段、言えないのに「安かった」って言ってない？\n\n{mid}より安ければ、送料無料の{n}商品の中で安いほうの半分。\n最安は{low}でした。\n\nいつものは、いくら？\n{src}",
     ]
+    if q := quiz(data, day, cat.get("kinds")):
+        ng, ok = q[q["tag"]], q[q["answer"]]
+        texts.append(f"{name}、まだ値札だけで選んでるの？\n\n{ng['price']:,}円より、{ok['price']:,}円のほうが安いのに。\n{per}の話です。\n\n{size_of(ng, cat['unit'])} → {w} {ng['unit_price']:,.0f}円\n{size_of(ok, cat['unit'])} → {w} {ok['unit_price']:,.0f}円\n\n見るのは、値札より量。\n{src}")
     talk = []
     if top[0] < statistics.median(prices) * 0.95:  # 差が小さい日は使わない
         talk.append(f"{name}{w}、{low}と{mid}。\n\n前が最安、後ろが送料無料の{n}商品の中央値。\n\nいつもの{name}はどちらに近いですか？\n{src}")
@@ -85,8 +94,8 @@ def make_texts(cat: dict, data: dict, day: dt.date, slot: int = 0) -> list[str]:
         k = day.toordinal() % len(pool) if pool else 0
         return pool[k:] + pool[:k]
 
-    chart = [t for t in [chart_text(cat, data, src)] if t] if slot == 1 else []
-    order = turn(talk) + turn(texts) if slot == 2 else chart + turn(texts) + turn(talk)
+    chart = [t for t in [chart_text(cat, data, src, day)] if t] if slot == 1 else []
+    order = turn(talk) + turn(texts) if slot == 2 else chart + turn(texts[slot:] + texts[:slot]) + turn(talk)
     # 夜はリンクも特定の商品のすすめもないため「｜PR」を付けない。リンク付きの朝・昼には必ず付ける（D51）
     order = order if slot == 2 else [with_pr(t) for t in order]
     return [t for t in order if weight(t) + 1 + URL_WEIGHT <= LIMIT]

@@ -45,7 +45,7 @@ def test_clearance_items_are_labeled(cat):
     assert "訳あり品" in r["top"][0]["shop"] and "訳あり品" in reel.make_caption({**r, "day": "x"})
     texts = [threads_publish.make_text(cat, data, DAY + dt.timedelta(days=i)) for i in range(7)] + x_page.make_texts(cat, data, DAY)
     for t in filter(None, texts):
-        assert low not in t or f"{low}（訳あり品）" in t or "どっち" in t or f"{low}（" in t and "訳あり品" in t or "割ると高い" in t, t
+        assert low not in t or f"{low}（訳あり品）" in t or "どっち" in t or f"{low}（" in t and "訳あり品" in t or any(w in t for w in ("のほうが安い", "節約だと思って")), t
 
 
 def test_different_kinds_are_not_compared():
