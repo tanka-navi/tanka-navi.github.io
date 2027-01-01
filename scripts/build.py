@@ -176,7 +176,10 @@ def toc(rel: str, path: str) -> str:
         cls = f' class="cat-{slug}"' if slug else ""
         return f'<li><a href="{rel}{to.strip("/")}/"{cls}{cur}>{e(name)}</a></li>'
 
-    parts = "".join(f"<h2>{e(name)}</h2><ul>{''.join(link(*x) for x in links)}</ul>" for name, links in TOC)
+    # 売り場ごとに開く。name が同じ details は、1つ開くとほかが閉じる。いま見ている売り場は最初から開けておく
+    parts = "".join(
+        f'<details name="toc"{" open" if any(path.startswith(to) for _, to, _ in links) else ""}><summary><b>{e(name)}</b>'
+        f'<small>{e("・".join(n for n, *_ in links))}</small></summary><ul>{"".join(link(*x) for x in links)}</ul></details>' for name, links in TOC if links)
     return (f'<nav id="toc" class="toc" aria-label="目次" popover><div class="toc-head"><b>目次</b>'
             f'<button type="button" popovertarget="toc" popovertargetaction="hide">閉じる</button></div>'
             f'<p><a href="{rel or "./"}"{" aria-current=page" if path == "/" else ""}>トップ</a></p>{parts}</nav>')

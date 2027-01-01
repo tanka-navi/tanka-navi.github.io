@@ -29,27 +29,8 @@
       }
     ],
     "groups": [
-      {
-        "slug": "drink",
-        "name": "飲み物"
-      },
-      {
-        "slug": "food",
-        "name": "食品"
-      },
-      {
-        "slug": "daily",
-        "name": "日用品"
-      },
-      {
-        "slug": "pet",
-        "name": "ペット用品"
-      },
-      {
-        "slug": "care",
-        "name": "介護用品"
-      }
-    ]
+   {"slug": "drink", "name": "飲み物"}, {"slug": "food", "name": "食品"}, {"slug": "wash", "name": "洗剤・柔軟剤"}, {"slug": "paper", "name": "紙もの・ごみ袋"},
+   {"slug": "beauty", "name": "化粧品"}, {"slug": "soap", "name": "石けん・シャンプー"}, {"slug": "pet", "name": "ペット用品"}, {"slug": "care", "name": "介護用品"}]
   },
   "categories": [
     {
@@ -1118,7 +1099,7 @@
       ],
       "name": "洗濯洗剤",
       "unit": "weight",
-      "group": "daily",
+      "group": "wash",
       "keywords": [
         "洗濯洗剤 詰め替え 大容量 送料無料",
         "液体洗剤 詰め替え 業務用 送料無料"
@@ -1197,7 +1178,7 @@
       "slug": "toilet-double",
       "name": "トイレットペーパー ダブル",
       "unit": "length",
-      "group": "daily",
+      "group": "paper",
       "keywords": [
         "トイレットペーパー ダブル 送料無料",
         "トイレットペーパー ダブル 長持ち まとめ買い 送料無料"
@@ -1291,7 +1272,7 @@
       "slug": "toilet-single",
       "name": "トイレットペーパー シングル",
       "unit": "length",
-      "group": "daily",
+      "group": "paper",
       "keywords": [
         "トイレットペーパー シングル 送料無料",
         "トイレットペーパー シングル 業務用 送料無料"
@@ -1387,7 +1368,7 @@
       "slug": "tissue",
       "name": "ティッシュペーパー",
       "unit": "pair",
-      "group": "daily",
+      "group": "paper",
       "keywords": [
         "ティッシュペーパー 箱 まとめ買い 送料無料",
         "ボックスティッシュ 5箱 送料無料"
@@ -1484,7 +1465,7 @@
       "slug": "dish-soap",
       "name": "食器用洗剤",
       "unit": "volume",
-      "group": "daily",
+      "group": "wash",
       "keywords": [
         "食器用洗剤 詰め替え 大容量 送料無料",
         "台所用洗剤 業務用 送料無料"
@@ -1568,7 +1549,7 @@
       "slug": "hand-soap",
       "name": "ハンドソープ",
       "unit": "volume",
-      "group": "daily",
+      "group": "soap",
       "keywords": [
         "ハンドソープ 詰め替え 大容量 送料無料",
         "泡ハンドソープ 詰め替え 送料無料"
@@ -1638,7 +1619,7 @@
       "slug": "body-soap",
       "name": "ボディソープ",
       "unit": "volume",
-      "group": "daily",
+      "group": "soap",
       "keywords": [
         "ボディソープ 詰め替え 大容量 送料無料",
         "ボディーソープ 詰替 送料無料"
@@ -1725,7 +1706,7 @@
       "slug": "softener",
       "name": "柔軟剤",
       "unit": "volume",
-      "group": "daily",
+      "group": "wash",
       "keywords": [
         "柔軟剤 詰め替え 大容量 送料無料",
         "柔軟剤 超特大 送料無料"
@@ -1807,7 +1788,7 @@
       "slug": "garbage-bag",
       "name": "ごみ袋 45L",
       "unit": "sheet",
-      "group": "daily",
+      "group": "paper",
       "keywords": [
         "ゴミ袋 45L 送料無料",
         "ゴミ袋 45L 業務用 まとめ買い 送料無料"
