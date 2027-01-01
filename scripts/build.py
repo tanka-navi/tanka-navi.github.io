@@ -13,6 +13,7 @@ from collections import Counter
 from pathlib import Path
 
 import server_page
+from claims import GROUPS as CLAIM_GROUPS
 from unitparse import pack_label
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -651,6 +652,7 @@ def budget_cards(cat: dict, data: dict) -> str:
             f'<ul style="--cards:{len(cards)}">{"".join(cards)}</ul></section>')
 
 
+CLAIM_NOTE = "<p>商品名に入っている効き目の言葉は、当サイトで確かめられないため省いています。効能や使い方は、リンク先の商品ページと商品の表示で確かめてください。</p>"
 SORT = ('<div class="sort" hidden role="group" aria-label="並べ替え"><button type="button" aria-pressed="true">単価の安い順</button>'
         '<button type="button" data-by="pay" aria-pressed="false">支払いの少ない順</button></div><script src="{up}sort.js" defer></script>')
 
@@ -845,7 +847,7 @@ def main() -> None:
             mixed_note = (f"{e(cat['name'])}は種類によって値段が大きく違うため、同じ種類どうしで比べてください。" if cat.get("mixed")
                           else f"「中央値より○%安い」は、{among or e(cat['name']) + "全体"}で比較した商品の単価の中央値との比較です。")
             return f"""<section class="trend"><h2>最安単価の推移</h2>{f'<p>{trend}</p>' if trend else ''}{sparkline(hist)}</section>
-<details class="fold"><summary>{e(cat['name'])}の選び方</summary><p>{e(cat['guide'])}</p></details>
+<details class="fold"><summary>{e(cat['name'])}の選び方</summary><p>{e(cat['guide'])}</p>{CLAIM_NOTE if cat.get("group") in CLAIM_GROUPS else ""}</details>
 <details class="fold"><summary>このランキングについて</summary>{summary}{extra}
 <p>{M['name']}で販売中の送料無料の商品だけを対象に、商品名から量を読み取って{per}の価格を計算しています。量が読み取れない商品や「選べる」商品は除外しています。商品名・値段・量がすべて同じ商品は、レビュー件数の多い1店だけを載せています。{mixed_note}</p></details>"""
 
@@ -995,7 +997,7 @@ def main() -> None:
     web = {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"],
            **({"url": base + "/", "alternateName": base.split("://")[-1]} if base else {})}
     newest = max((x["updated"] for x in all_data if x["updated"]), default=None)
-    write("/", layout(site, f"{site['name']}｜食品・日用品を1kg・1Lあたりの値段で比較【毎日更新】", index_body, "/",
+    write("/", layout(site, f"{site['name']}｜食品・日用品・化粧品を1kg・1Lあたりの値段で比較【毎日更新】", index_body, "/",
                       f"{M['name']}の送料無料の商品を、同じ量あたりの値段で比べて安い順に並べています。お米・水・洗剤・トイレットペーパーなど{len(config['categories'])}種類を毎日更新。", [web]), newest)
 
     if charts:
