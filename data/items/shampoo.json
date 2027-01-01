@@ -1,8 +1,60 @@
 {
- "updated": "2027-01-02T08:30:31.613807+09:00",
+ "updated": "2027-01-02T08:35:42.845573+09:00",
  "marketplace": "Yahoo!ショッピング",
- "pool_size": 77,
+ "pool_size": 80,
  "items": [
+  {
+   "code": "sudareyosizu_10042200",
+   "name": "同梱不可 ライオン レオナイス シャンプー18L 大容量 詰め替え 業務用 コック付き 注ぎ口付き",
+   "shop": "リビングプラザたく屋 Yahoo!店",
+   "price": 4917,
+   "total": 18000.0,
+   "unit_price": 273.2,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10042200.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_10042200",
+   "review_avg": 5.0,
+   "review_count": 5,
+   "point_rate": 1
+  },
+  {
+   "code": "potch7_kracie004",
+   "name": "クラシエ ボタニカル シャンプー 15L 業務用 詰替え",
+   "shop": "potch7",
+   "price": 8536,
+   "total": 15000.0,
+   "unit_price": 569.1,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpotch7%2Fkracie004.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/potch7_kracie004",
+   "review_avg": 4.65,
+   "review_count": 17,
+   "point_rate": 1
+  },
+  {
+   "code": "ipstyle_10100205",
+   "name": "クラシエ ボタニカル シャンプー 15L 業務用 詰め替え",
+   "shop": "アイピースタイル",
+   "price": 8536,
+   "total": 15000.0,
+   "unit_price": 569.1,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fipstyle%2F10100205.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/ipstyle_10100205",
+   "review_avg": 4.6,
+   "review_count": 5,
+   "point_rate": 6
+  },
+  {
+   "code": "k-relight_003-4901301044471cs",
+   "name": "花王 フィエスタ モイストシャンプー 10Ｌ 業務用【沖縄・離島は要別途送料120サイズ】",
+   "shop": "Re-light Yahoo!ショップ",
+   "price": 5720,
+   "total": 10000.0,
+   "unit_price": 572.0,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fk-relight%2F003-4901301044471cs.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/k-relight_003-4901301044471cs",
+   "review_avg": 4.69,
+   "review_count": 16,
+   "point_rate": 1
+  },
   {
    "code": "k-relight_003-4901301323460cs",
    "name": "花王 フィエスタピュアシャイン シャンプー 10L 業務用【沖縄・離島は要別途送料120サイズ】",
@@ -447,7 +499,7 @@
   },
   {
    "code": "rd-lohaco_x420477",
-   "name": "LUCIDO（ルシード）薬用 スカルプデオシャンプー 詰め替え 大容量 760ml 2個 加齢臭対策 メンズ 男性用 シャンプー マンダム",
+   "name": "LUCIDO（ルシード）薬用 スカルプデオシャンプー 詰め替え 大容量 760ml 2個 メンズ 男性用 シャンプー マンダム",
    "shop": "LOHACO by アスクル",
    "price": 4160,
    "total": 1520.0,
@@ -525,7 +577,7 @@
   },
   {
    "code": "dlcosmetics_dl-s07-1000r",
-   "name": "【公式】ikue 幾重 シャンプー 業務用 詰め替え 1000ml フレッシュシトラスの香り ヘマチン配合 美容師監修",
+   "name": "【公式】ikue 幾重 シャンプー 業務用 詰め替え 1000ml フレッシュシトラスの香り ヘマチン配合",
    "shop": "DEARLOGUECOSMETICS",
    "price": 3630,
    "total": 1000.0,
@@ -603,7 +655,7 @@
   },
   {
    "code": "soukai_639121",
-   "name": "THE ANSWER スーパーラメラシャンプー つめかえ用 ( 960ml×2セット )/ THE ANSWER(ジアンサー) ( 詰め替え つめかえ 大容量 アンサー ジアンサー )",
+   "name": "THE ANSWER スーパーラメラシャンプー つめかえ用 (960ml×2セット)/ THE ANSWER(ジアンサー) (詰め替え つめかえ 大容量 アンサー ジアンサー)",
    "shop": "爽快ドラッグ",
    "price": 7939,
    "total": 1920.0,
@@ -655,7 +707,7 @@
   },
   {
    "code": "gomoshanpoo_4",
-   "name": "シャンプー 詰め替え もごシャンプー1000ml 女性 業務用 美容室専売 ノンシリコン 詰め替え用パウチ アミノ酸 エイジングケア※年齢に応じたお手入れのこと お得",
+   "name": "シャンプー 詰め替え もごシャンプー1000ml 女性 業務用 美容室専売 ノンシリコン 詰め替え用パウチ アミノ酸 ※年齢に応じたお手入れのこと お得",
    "shop": "もごシャンプーヤフー店",
    "price": 4490,
    "total": 1000.0,
@@ -798,7 +850,7 @@
   },
   {
    "code": "tsuhan-okusuri_5521-2-d",
-   "name": "フケ 市販 シャンプー コラージュフルフル プレミアムシャンプー 340mL 詰め替え用 約2本分 キャップ付き 2個セット",
+   "name": "市販 シャンプー コラージュフルフル プレミアムシャンプー 340mL 詰め替え用 約2本分 キャップ付き 2個セット",
    "shop": "通販できるみんなのお薬(みんなのお薬)",
    "price": 5062,
    "total": 680.0,
@@ -954,7 +1006,7 @@
   },
   {
    "code": "ysmd_ka-ds1-si",
-   "name": "【脂漏性 頭皮 かゆみ ふけ】詰め替え用 カダソン薬用スカルプシャンプー 敏感肌の方にも アミノ酸 低刺激 オイルフリー ノンシリコン 950mL 敏感肌 サリチル酸",
+   "name": "【脂漏性 頭皮】詰め替え用 カダソン薬用スカルプシャンプー 敏感肌の方にも アミノ酸 低刺激 オイルフリー ノンシリコン 950mL 敏感肌 サリチル酸",
    "shop": "ワイズ製薬オンラインYahoo!店",
    "price": 10560,
    "total": 950.0,
@@ -990,22 +1042,13 @@
    "review_avg": 4.52,
    "review_count": 374,
    "point_rate": 1
-  },
-  {
-   "code": "hairmake-earth-store_aqua-pauti",
-   "name": "詰め替え 単品 アースハート アクアゼロ ヘアクレンジング シャンプー (1000ml) / ヘアパック (960g) 大容量 サロン専売 業務用",
-   "shop": "HAIR&MAKE EARTH Yahoo!店",
-   "price": 16610,
-   "total": 1000.0,
-   "unit_price": 16610.0,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhairmake-earth-store%2Faqua-pauti.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/hairmake-earth-store_aqua-pauti",
-   "review_avg": 0.0,
-   "review_count": 1,
-   "point_rate": 1
   }
  ],
  "all_unit_prices": [
+  273.2,
+  569.1,
+  569.1,
+  572.0,
   618.0,
   670.3,
   670.3,
@@ -1081,11 +1124,49 @@
   10663.3,
   11115.8,
   11276.7,
-  13266.7,
-  16610.0
+  13266.7
  ],
  "sub": {
   "refill": [
+   {
+    "code": "sudareyosizu_10042200",
+    "name": "同梱不可 ライオン レオナイス シャンプー18L 大容量 詰め替え 業務用 コック付き 注ぎ口付き",
+    "shop": "リビングプラザたく屋 Yahoo!店",
+    "price": 4917,
+    "total": 18000.0,
+    "unit_price": 273.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10042200.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_10042200",
+    "review_avg": 5.0,
+    "review_count": 5,
+    "point_rate": 1
+   },
+   {
+    "code": "potch7_kracie004",
+    "name": "クラシエ ボタニカル シャンプー 15L 業務用 詰替え",
+    "shop": "potch7",
+    "price": 8536,
+    "total": 15000.0,
+    "unit_price": 569.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpotch7%2Fkracie004.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/potch7_kracie004",
+    "review_avg": 4.65,
+    "review_count": 17,
+    "point_rate": 1
+   },
+   {
+    "code": "ipstyle_10100205",
+    "name": "クラシエ ボタニカル シャンプー 15L 業務用 詰め替え",
+    "shop": "アイピースタイル",
+    "price": 8536,
+    "total": 15000.0,
+    "unit_price": 569.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fipstyle%2F10100205.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/ipstyle_10100205",
+    "review_avg": 4.6,
+    "review_count": 5,
+    "point_rate": 6
+   },
    {
     "code": "ipstyle_10100335",
     "name": "クラシエ ジーラ(ＺＩＲＡ) シャンプー 15L 業務用 詰め替え",
@@ -1413,7 +1494,7 @@
    },
    {
     "code": "rd-lohaco_x420477",
-    "name": "LUCIDO（ルシード）薬用 スカルプデオシャンプー 詰め替え 大容量 760ml 2個 加齢臭対策 メンズ 男性用 シャンプー マンダム",
+    "name": "LUCIDO（ルシード）薬用 スカルプデオシャンプー 詰め替え 大容量 760ml 2個 メンズ 男性用 シャンプー マンダム",
     "shop": "LOHACO by アスクル",
     "price": 4160,
     "total": 1520.0,
@@ -1435,45 +1516,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/shop-beautiful-life_27-110079",
     "review_avg": 4.96,
     "review_count": 27,
-    "point_rate": 1
-   },
-   {
-    "code": "cosme-avenue_4971710487015-mf",
-    "name": "コーセー プレディア ファンゴ シャンプー 詰め替え用 500ml メール便対応 送料無料",
-    "shop": "コスメ アべニュー",
-    "price": 1517,
-    "total": 500.0,
-    "unit_price": 3034.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcosme-avenue%2F4971710487015-mf.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cosme-avenue_4971710487015-mf",
-    "review_avg": 4.69,
-    "review_count": 26,
-    "point_rate": 1
-   },
-   {
-    "code": "stellaseed_moroccanbeauty-13",
-    "name": "シャンプー 詰め替え 大容量3倍 モロッカンビューティ MOROCCAN BEAUTY ディープモイスト アルガンオイル 1110mL",
-    "shop": "公式ステラシード・ボトルワークスYahoo!店",
-    "price": 3399,
-    "total": 1110.0,
-    "unit_price": 3062.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fstellaseed%2Fmoroccanbeauty-13.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/stellaseed_moroccanbeauty-13",
-    "review_avg": 5.0,
-    "review_count": 5,
-    "point_rate": 1
-   },
-   {
-    "code": "stellaseed_moroccanbeauty-12",
-    "name": "シャンプー 詰め替え 大容量2倍 モロッカンビューティ MOROCCAN BEAUTY ディープモイスト アルガンオイル 740mL",
-    "shop": "公式ステラシード・ボトルワークスYahoo!店",
-    "price": 2310,
-    "total": 740.0,
-    "unit_price": 3121.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fstellaseed%2Fmoroccanbeauty-12.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/stellaseed_moroccanbeauty-12",
-    "review_avg": 0.0,
-    "review_count": 1,
     "point_rate": 1
    }
   ],
@@ -1558,7 +1600,7 @@
    },
    {
     "code": "gomoshanpoo_4",
-    "name": "シャンプー 詰め替え もごシャンプー1000ml 女性 業務用 美容室専売 ノンシリコン 詰め替え用パウチ アミノ酸 エイジングケア※年齢に応じたお手入れのこと お得",
+    "name": "シャンプー 詰め替え もごシャンプー1000ml 女性 業務用 美容室専売 ノンシリコン 詰め替え用パウチ アミノ酸 ※年齢に応じたお手入れのこと お得",
     "shop": "もごシャンプーヤフー店",
     "price": 4490,
     "total": 1000.0,
@@ -1610,7 +1652,7 @@
    },
    {
     "code": "ysmd_ka-ds1-si",
-    "name": "【脂漏性 頭皮 かゆみ ふけ】詰め替え用 カダソン薬用スカルプシャンプー 敏感肌の方にも アミノ酸 低刺激 オイルフリー ノンシリコン 950mL 敏感肌 サリチル酸",
+    "name": "【脂漏性 頭皮】詰め替え用 カダソン薬用スカルプシャンプー 敏感肌の方にも アミノ酸 低刺激 オイルフリー ノンシリコン 950mL 敏感肌 サリチル酸",
     "shop": "ワイズ製薬オンラインYahoo!店",
     "price": 10560,
     "total": 950.0,
@@ -1792,7 +1834,7 @@
    },
    {
     "code": "tsuhan-okusuri_5521-2-d",
-    "name": "フケ 市販 シャンプー コラージュフルフル プレミアムシャンプー 340mL 詰め替え用 約2本分 キャップ付き 2個セット",
+    "name": "市販 シャンプー コラージュフルフル プレミアムシャンプー 340mL 詰め替え用 約2本分 キャップ付き 2個セット",
     "shop": "通販できるみんなのお薬(みんなのお薬)",
     "price": 5062,
     "total": 680.0,
@@ -1830,6 +1872,19 @@
     "point_rate": 1
    },
    {
+    "code": "potch7_kracie004",
+    "name": "クラシエ ボタニカル シャンプー 15L 業務用 詰替え",
+    "shop": "potch7",
+    "price": 8536,
+    "total": 15000.0,
+    "unit_price": 569.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpotch7%2Fkracie004.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/potch7_kracie004",
+    "review_avg": 4.65,
+    "review_count": 17,
+    "point_rate": 1
+   },
+   {
     "code": "abg-mart_2695-001144",
     "name": "ミルボン オージュア イミュライズ シャンプー 1000ml 詰め替え用 レフィル milbon aujua LSC",
     "shop": "B.F SHOP Yahoo!店",
@@ -1843,29 +1898,16 @@
     "point_rate": 1
    },
    {
-    "code": "beautypromagica_01-004-36167s1np",
-    "name": "ネコポス配送 ビューティーエクスペリエンス ディープレイヤー シャンプー Exg 750ml 詰替え用 土日祝日出荷",
-    "shop": "BeautyPro Magica",
-    "price": 2800,
-    "total": 750.0,
-    "unit_price": 3733.3,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeautypromagica%2F01-004-36167s1np.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/beautypromagica_01-004-36167s1np",
-    "review_avg": 4.83,
-    "review_count": 12,
-    "point_rate": 1
-   },
-   {
-    "code": "abg-mart_2695-002036",
-    "name": "ミルボン リストラティブ シャンプー 2500ml グローバル ミルボン リペア 詰め替え用 レフィル milbon LSC",
-    "shop": "B.F SHOP Yahoo!店",
-    "price": 9780,
-    "total": 2500.0,
-    "unit_price": 3912.0,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fabg-mart%2F2695-002036.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/abg-mart_2695-002036",
-    "review_avg": 4.73,
-    "review_count": 11,
+    "code": "k-relight_003-4901301044471cs",
+    "name": "花王 フィエスタ モイストシャンプー 10Ｌ 業務用【沖縄・離島は要別途送料120サイズ】",
+    "shop": "Re-light Yahoo!ショップ",
+    "price": 5720,
+    "total": 10000.0,
+    "unit_price": 572.0,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fk-relight%2F003-4901301044471cs.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/k-relight_003-4901301044471cs",
+    "review_avg": 4.69,
+    "review_count": 16,
     "point_rate": 1
    }
   ],
@@ -2041,7 +2083,7 @@
    },
    {
     "code": "gomoshanpoo_4",
-    "name": "シャンプー 詰め替え もごシャンプー1000ml 女性 業務用 美容室専売 ノンシリコン 詰め替え用パウチ アミノ酸 エイジングケア※年齢に応じたお手入れのこと お得",
+    "name": "シャンプー 詰め替え もごシャンプー1000ml 女性 業務用 美容室専売 ノンシリコン 詰め替え用パウチ アミノ酸 ※年齢に応じたお手入れのこと お得",
     "shop": "もごシャンプーヤフー店",
     "price": 4490,
     "total": 1000.0,
@@ -2132,7 +2174,7 @@
    },
    {
     "code": "ysmd_ka-ds1-si",
-    "name": "【脂漏性 頭皮 かゆみ ふけ】詰め替え用 カダソン薬用スカルプシャンプー 敏感肌の方にも アミノ酸 低刺激 オイルフリー ノンシリコン 950mL 敏感肌 サリチル酸",
+    "name": "【脂漏性 頭皮】詰め替え用 カダソン薬用スカルプシャンプー 敏感肌の方にも アミノ酸 低刺激 オイルフリー ノンシリコン 950mL 敏感肌 サリチル酸",
     "shop": "ワイズ製薬オンラインYahoo!店",
     "price": 10560,
     "total": 950.0,
