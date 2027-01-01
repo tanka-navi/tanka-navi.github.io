@@ -3,6 +3,7 @@
     "name": "単価ナビ",
     "tagline": "Yahoo!ショッピングの食品・日用品を「1kg」「1L」「100m」など同じ量あたりの価格で毎日比較",
     "base_url": "",
+    "ga4_id": "G-ZCW8LSK1KW",
     "google_site_verification": "NVkOPSEfptmM5i5sn8lkV26JwYdefnwv5EXisSyJ84A",
     "marketplace": "yahoo",
     "valuecommerce": {
