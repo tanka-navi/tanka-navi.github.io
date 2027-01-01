@@ -3,7 +3,7 @@
 X の公式APIは有料、ブラウザの自動操作は X の規約違反のため、どちらも使わない（D28）。
 環境変数: BUFFER_API_KEY（GitHub Secrets。値は表示しない）, SITE_URL
 未設定なら何もしない。同じ日の同じ時間帯は二度投稿しない（data/x_posted.json に記録）。
-  --slot morning|noon|evening  時間帯（省略時は朝）。夜は問いかけだけでリンクを付けない
+  --slot morning|noon|evening  時間帯（省略時は朝）。夜はその日の夜の寸劇の動画（D96）。動画を用意できない日は、リンクなしの問いかけ
   --preview  投稿せず文章だけ表示
   --check    投稿せず、つながっている X アカウント名だけ確認
 仕様: https://developers.buffer.com/guides/your-first-post.html（2026-12-22 確認）
@@ -13,6 +13,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -21,7 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build import JST, ROOT  # noqa: E402
-from x_page import SLOTS, make_texts, pick  # noqa: E402
+from x_page import LIMIT, SLOTS, make_texts, pick, weight  # noqa: E402
 
 POSTED = ROOT / "data/x_posted.json"
 API = "https://api.buffer.com"
@@ -67,6 +68,38 @@ def today_text(day: dt.date, slot: int = 0) -> tuple[str, str | None]:
     return cat["slug"], texts[0] if slot == 2 else f"{texts[0]}\n{url}"
 
 
+def skit_text(meta: dict) -> str:
+    """Instagram の説明文から、X の長さに合う文を作る。答え（単価）は書かず、動画で見てもらう。PRと声のクレジットは必ず残す。"""
+    cap = meta["caption"]
+    title = cap.split("\n")[0]
+    sides = re.findall(r"^(\S+ [\d,]+円) → (1\S*?あたり|\d+\S*?あたり)", cap, re.M)
+    art, credit = re.search(r"^人と商品は(イラスト|CG)です", cap, re.M), re.search(r"^音声：.+$", cap, re.M)
+    when = re.search(r"（(\d+月\d+日)時点", cap)
+    if len(sides) != 2 or not (art and credit and when) or "PR" not in title:
+        raise RuntimeError("寸劇の説明文が、いつもの形ではありません")
+    (a, per), (b, _) = sides
+    text = (f"{title}\n\nA {a}\nB {b}\n{per}で安いのはどっち？\n\n"
+            f"（{when[1]}・Yahoo!ショッピング。絵は{art[1]}）\n{credit[0]}")
+    if weight(text) > LIMIT:
+        raise RuntimeError("寸劇の文章が X の文字数を超えます")
+    return text
+
+
+def tonight(day: dt.date, org: str) -> tuple[str, str, str] | None:
+    """今夜の寸劇の（商品、文章、Buffer に送った動画の番号）。用意できなければ None（いつもの文章を投稿する）。ここではまだ投稿しない。"""
+    import ig_publish
+    import tiktok_publish  # こちらも x_publish を読み込むため、使うときに読む
+    try:
+        meta = json.loads(ig_publish._fetch(f"{os.environ['SITE_URL'].rstrip('/')}/ig/reel.json"))
+        if meta["date"] != day.isoformat() or meta.get("format") not in ("skit", "court"):
+            raise RuntimeError(f"今夜の寸劇がありません（最後は {meta['date']} {meta.get('format')}）")
+        text = skit_text(meta)
+        return meta["category"], text, tiktok_publish.upload(ig_publish._fetch(meta["video"]), org)
+    except (RuntimeError, OSError, KeyError, ValueError) as err:
+        print(f"::warning::寸劇の動画を用意できないため、文章を投稿します: {str(err)[:200]}")
+        return None
+
+
 def main() -> int:
     day = dt.datetime.now(JST).date()
     name = sys.argv[sys.argv.index("--slot") + 1] if "--slot" in sys.argv else SLOTS[0]
@@ -90,18 +123,22 @@ def main() -> int:
     if not text or not os.environ.get("SITE_URL", "").startswith("https://"):
         print("::warning::X用のデータかサイトのURLが足りないため投稿しませんでした")
         return 0
+    film = tonight(day, channel["org"]) if name == "evening" else None
+    if film:
+        slug, text = film[:2]
     res = _gql("""mutation($input: CreatePostInput!) { createPost(input: $input) {
         ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""",
-               {"input": {"text": text, "channelId": channel["id"], "schedulingType": "automatic", "mode": "shareNow"}})
+               {"input": {"text": text, "channelId": channel["id"], "schedulingType": "automatic", "mode": "shareNow",
+                          **({"assets": [{"video": {"id": film[2]}}]} if film else {})}})
     post = res["createPost"].get("post")
     if not post:
         raise RuntimeError(f"Buffer が投稿を受け付けませんでした: {res['createPost'].get('message')}")
     # 受け付けられた時点で記録する（この後の確認に失敗しても、二重に投稿しないため）
-    posted[key] = {"category": slug, "buffer_post_id": post["id"], "format": text.split("\n")[0][:40], "at": dt.datetime.now(JST).isoformat(timespec="minutes")}
+    posted[key] = {"category": slug, "buffer_post_id": post["id"], "format": "動画：寸劇" if film else text.split("\n")[0][:40], "at": dt.datetime.now(JST).isoformat(timespec="minutes")}
     POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"x: {key} {slug} を {channel['name']} あてに受け付けました")
     state: dict = {}
-    for _ in range(12):
+    for _ in range(60 if film else 12):  # 動画は処理に時間がかかる
         time.sleep(5)
         state = _gql("query($id: PostId!) { post(input: { id: $id }) { status externalLink } }", {"id": post["id"]})["post"]
         if state["status"] == "sent":

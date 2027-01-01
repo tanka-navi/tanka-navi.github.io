@@ -32,6 +32,7 @@ def env(monkeypatch, tmp_path):
     monkeypatch.setattr(x.time, "sleep", lambda s: None)
     monkeypatch.setattr(x, "today_text", lambda day, slot=0: ("rice", "【PR】本文\nhttps://example.com/rice/"))
     monkeypatch.setattr(sys, "argv", ["x_publish.py"])
+    monkeypatch.setattr(x, "tonight", lambda day, org: None)
     return monkeypatch
 
 
@@ -73,3 +74,42 @@ def test_masked_key_is_explained(monkeypatch):
     monkeypatch.setenv("BUFFER_API_KEY", "•" * 39)
     with pytest.raises(RuntimeError, match="キーの形ではありません"):
         x._gql("query { account { id } }")
+
+
+def test_evening_posts_the_skit_video(env):
+    calls = []
+    env.setattr(x, "_gql", fake([X], calls))
+    env.setattr(x, "tonight", lambda day, org: ("rice", "お米、本当に安い？｜PR", "asset1"))
+    for name in ("noon", "evening", "evening"):
+        env.setattr(sys, "argv", ["x_publish.py", "--slot", name])
+        assert x.main() == 0
+    noon, night = [v["input"] for q, v in calls if "createPost" in q]
+    assert "assets" not in noon and night["assets"] == [{"video": {"id": "asset1"}}]
+    assert [v["format"] for k, v in json.loads(x.POSTED.read_text()).items() if k.endswith("evening")] == ["動画：寸劇"]
+
+
+def test_skit_text_fits_for_every_product():
+    """全部の商品で、PR・2つの値段・声のクレジットが X の長さに入る。答えは先に言わない。"""
+    import datetime as dt
+    sys.path.insert(0, str(ROOT / "scripts/reel"))
+    import court
+    sk, n = court.sk, 0
+    cats = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]
+    for cat in cats:
+        data = sk.load(cat)
+        r = data and sk.make_skit(cat, data, dt.date(2027, 12, 28))
+        if r:
+            text, n = x.skit_text({"caption": sk.caption(r, "instagram")}), n + 1
+            assert text.split("\n")[0].endswith("｜PR") and text.endswith(r["credit"]) and "→" not in text
+            assert f"{r['side']['big']['pay']:,}円" in text and x.weight(text) <= x.LIMIT
+    assert n >= 10
+    special = json.loads((ROOT / "data/special/2027-01-03.json").read_text(encoding="utf-8"))
+    assert "絵はCG" in x.skit_text(special)
+
+
+def test_falls_back_to_text_when_video_is_not_ready(monkeypatch):
+    import datetime as dt
+    import ig_publish
+    monkeypatch.setenv("SITE_URL", "https://example.com")
+    monkeypatch.setattr(ig_publish, "_fetch", lambda url: json.dumps({"date": "2026-12-31", "format": "skit"}).encode())
+    assert x.tonight(dt.date(2027, 1, 2), "o1") is None
