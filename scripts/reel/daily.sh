@@ -2,6 +2,8 @@
 # 毎日、その日のリール動画を作って site/ig/ に置く。GitHub Actions の update.yml から呼ぶ。
 set -euo pipefail
 export VV_DIR="${VV_DIR:-$HOME/voicevox}"
+# 目で確認ずみの特別回（data/special/<今日>）があれば、それを夜の動画にする
+if [ "${1:-build}" = build ] && python3 scripts/reel/court.py --ready; then exit 0; fi
 work="$(mktemp -d)"
 get() { # URL 保存先 sha256（中身が違えば止める）
   [ -f "$2" ] || { mkdir -p "$(dirname "$2")"; curl -sSLf --retry 3 --max-time 180 -o "$2.part" "$1"; mv "$2.part" "$2"; }

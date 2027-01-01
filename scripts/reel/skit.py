@@ -67,7 +67,8 @@ FAMILY = {"toilet-double": "paper", "toilet-single": "paper", "tissue": "paper",
           "water": "drink", "sparkling": "drink", "tea": "drink", "vegetable-juice": "drink", "rice": "grain", "oatmeal": "grain", "pasta": "grain"}  # 似た商品。直近3本と同じ仲間は、なるべく続けない
 ROOMS = ("board", "mirror", "night")  # 部屋。証拠の貼り紙の壁・マジックミラー・夜の窓。回ごとに変える（D87）
 KEEP = 16  # 直近のこの本数（約8日ぶん）と同じ商品は出さない
-FIXED = {(dt.date(2026, 12, 31), False): "dish-soap", (dt.date(2026, 12, 31), True): "sparkling", (dt.date(2027, 1, 1), False): "oatmeal"}  # 予告ずみの商品
+FIXED = {(dt.date(2026, 12, 31), False): "dish-soap", (dt.date(2026, 12, 31), True): "sparkling", (dt.date(2027, 1, 1), False): "oatmeal",
+         (dt.date(2027, 1, 3), True): "rice"}  # 予告ずみの商品
 VARIANT = {(dt.date(2026, 12, 31), True): 225}
 
 

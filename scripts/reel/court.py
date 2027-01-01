@@ -1,6 +1,8 @@
 """週に1回の特別回「値札の裁判」（D89）。値札が高い商品が被告になり、単価で無罪になる逆転劇。数字の選び方と声は skit.py、絵は world/court.js（立体）。
 
 使い方: python scripts/reel/court.py <カテゴリslug> <作業フォルダ> [声のフォルダ]  → node scripts/reel/render.mjs <作業フォルダ>
+        python scripts/reel/court.py --pack <作業フォルダ> <日付>  目で確認した動画を data/special/ に置く（その日の夜の動画になる）
+        python scripts/reel/court.py --ready  今日の分が data/special/ にあり、値段も変わっていなければ公開用に置く（daily.sh から呼ぶ）
 声のフォルダには act.py が作った <場面>_<番号>.wav を置く。ないときは VOICEVOX で話す。
 """
 from __future__ import annotations
@@ -8,6 +10,8 @@ from __future__ import annotations
 import datetime as dt
 import importlib.util
 import json
+import os
+import shutil
 import struct
 import sys
 import wave
@@ -16,6 +20,7 @@ from pathlib import Path
 _spec = importlib.util.spec_from_file_location("reel_skit", Path(__file__).with_name("skit.py"))
 sk = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(sk)
+SPECIAL = sk.rb.ROOT / "data/special"
 FACE = .06  # 「被告！」のあと、被告の顔に切り替わるまで
 
 
@@ -113,7 +118,54 @@ def trim(x, pad: float = .04, rest: float = .3) -> list[int]:
     return y
 
 
+def caption(r: dict, sns: str) -> str:
+    s, b, tag = r["side"]["small"], r["side"]["big"], r["name"].split()[0].replace("・", "")
+    return sk.with_pr(
+        f"{b['pay']:,}円の{r['name']}、高すぎて有罪？\n\n値札の取り調べ 特別編「値札の裁判」\n\n"
+        f"{s['total']} {s['pay']:,}円 → {r['per']}{s['price']:,}円\n{b['total']} {b['pay']:,}円 → {r['per']}{b['price']:,}円\n\n"
+        f"値札が高いほうが、{r['per']}では安い組み合わせでした（{r['date']}時点・Yahoo!ショッピングの送料無料商品）。量が多いので、置き場所と使い切れるかも確かめてください。\n\n"
+        "次に裁判にかけてほしい商品を、コメントで教えてください。\n\n"
+        f"{sk.rb.ASK}{sk.rb.WHERE[sns]}\n価格は変わるので、購入前に販売ページで確認してください。\n\n"
+        f"人と商品はCGです。\n音声：{r['credit']}\n\n#{tag} #節約 #買い物")
+
+
+def pack(work: Path, day: str) -> int:
+    r = json.loads((work / "reel.json").read_text(encoding="utf-8"))
+    dt.date.fromisoformat(day)
+    SPECIAL.mkdir(parents=True, exist_ok=True)
+    shutil.copy(work / "reel.mp4", SPECIAL / f"{day}.mp4")
+    meta = {"date": day, "category": r["category"], "format": "court", "season": "", "ask": "", "next": "", "side": r["side"],
+            "caption": caption(r, "instagram"), "caption_tiktok": caption(r, "tiktok")}
+    (SPECIAL / f"{day}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return 0
+
+
+def ready(day: dt.date) -> int:
+    """今日の特別回を公開用に置けたら 0。ない日や、値段が動画と変わった日は 1（daily.sh がいつもの寸劇を作る）。"""
+    f = SPECIAL / f"{day}.json"
+    if not f.exists():
+        return 1
+    meta = json.loads(f.read_text(encoding="utf-8"))
+    cat = next(c for c in json.loads((sk.rb.ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"] if c["slug"] == meta["category"])
+    now = make_court(cat, sk.load(cat), day)
+    if not now or now["side"] != meta.pop("side"):
+        print("::warning::特別回は、動画の値段が今日の値段と違うため出しません")
+        return 1
+    base, d = os.environ["SITE_URL"].rstrip("/"), sk.rb.OUT / "ig" / str(day)
+    if not base.startswith("https://"):
+        raise SystemExit("court: SITE_URL が正しくありません")
+    d.mkdir(parents=True, exist_ok=True)
+    shutil.copy(f.with_suffix(".mp4"), d / "reel.mp4")
+    (sk.rb.OUT / "ig/reel.json").write_text(json.dumps({**meta, "video": f"{base}/ig/{day}/reel.mp4"}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"court: {day} の特別回を公開用に置きました")
+    return 0
+
+
 def main() -> int:
+    if sys.argv[1] == "--pack":
+        return pack(Path(sys.argv[2]), sys.argv[3])
+    if sys.argv[1] == "--ready":
+        return ready(dt.datetime.now(sk.rb.JST).date())
     slug, out = sys.argv[1], Path(sys.argv[2])
     cats = {c["slug"]: c for c in json.loads((sk.rb.ROOT / "config/categories.json").read_text(encoding="utf-8"))["categories"]}
     reel = make_court(cats[slug], sk.load(cats[slug]), dt.datetime.now(sk.rb.JST).date())
