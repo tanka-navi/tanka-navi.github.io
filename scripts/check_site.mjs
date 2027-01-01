@@ -101,6 +101,7 @@ for (const vp of [{ name: "pc", width: 1280, height: 900 }, { name: "mobile", wi
     if (info.overflow) problems.push(`[${vp.name}] ${path}: 横にはみ出しています`);
     for (const x of info.external) {
       // A8.net の広告コードは変更できないので、付いている nofollow のままでよい
+      if (/^https:\/\/(policies|tools)\.google\.com\//.test(x.href)) continue;  // プライバシーポリシーの Google の案内（広告ではない）
       if (!x.rel.includes("sponsored") && !(x.href.startsWith("https://px.a8.net/") && x.rel.includes("nofollow"))) problems.push(`${path}: 広告リンクに rel=sponsored がありません: ${x.href}`);
     }
     if (vp.name === "pc") {

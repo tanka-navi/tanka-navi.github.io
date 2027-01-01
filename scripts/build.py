@@ -179,6 +179,22 @@ def toc(rel: str, path: str) -> str:
             f'<p><a href="{rel or "./"}"{" aria-current=page" if path == "/" else ""}>トップ</a></p>{parts}</nav>')
 
 
+GA_NOTE = ("<p>当サイトは、アクセスの状況を知るためにGoogle LLCの「Googleアナリティクス」を使っています。Googleアナリティクスは"
+           "Cookieを使ってアクセスの情報を集めますが、個人を特定する情報は含まれません。集め方や使い方は"
+           '<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener">Googleのポリシーと規約</a>をご覧ください。'
+           "集められたくない場合は、ブラウザの設定でCookieを無効にするか、"
+           '<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" rel="noopener">Googleアナリティクス オプトアウト アドオン</a>をお使いください。</p>\n')
+
+
+def analytics_tag(site: dict) -> str:
+    """Google アナリティクス（GA4）の計測タグ。設定に測定ID（G-で始まる）があるときだけ入れる。"""
+    gid = site.get("ga4_id", "")
+    if not re.fullmatch(r"G-[A-Z0-9]{4,20}", gid):
+        return ""
+    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>\n'
+            f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{gid}');</script>\n")
+
+
 def layout(site: dict, title: str, body: str, path: str, description: str, jsonld: list | None = None,
            theme: str = "", canonical_path: str | None = None, noindex: bool = False) -> str:
     base = site["base_url"].rstrip("/")
@@ -197,6 +213,7 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
     )
     gsv = site.get("google_site_verification", "")
     verify = f'<meta name="google-site-verification" content="{e(gsv)}">' if gsv else ""
+    ga = analytics_tag(site)
     # トップは見出しが同じ内容なので、帯では繰り返さない
     tagline = "" if path == "/" else '  <span class="tagline">送料無料の商品を、同じ量あたりの値段で毎日比較</span>\n'
     ld = "".join(ld_script(x) for x in (jsonld or []))
@@ -209,7 +226,7 @@ def layout(site: dict, title: str, body: str, path: str, description: str, jsonl
 <meta name="description" content="{e(description)}">
 {canonical}
 {verify}
-{og}
+{ga}{og}
 <link rel="preload" href="{rel}fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{rel}fonts/dela-gothic-one-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="{rel}icon.png" type="image/png"><link rel="apple-touch-icon" href="{rel}icon.png">
@@ -975,7 +992,7 @@ def main() -> None:
             "プライバシーポリシー",
             f"""<h1>プライバシーポリシー</h1>
 <p>当サイトは{M['affiliate']}{a8}を利用しています。{M['cookie_note']}{"A8.netの広告でも、株式会社ファンコミュニケーションズによってCookieなどが使用され、申し込みの計測が行われることがあります。" if a8 else ""}</p>
-<p>当サイト自体は、お問い合わせなどで個人情報を収集していません。「その値段、安い？」に入れた値段は、お使いの画面の中だけで計算し、どこにも送りません。</p>""",
+{GA_NOTE if analytics_tag(site) else ""}<p>当サイト自体は、お問い合わせなどで個人情報を収集していません。「その値段、安い？」に入れた値段は、お使いの画面の中だけで計算し、どこにも送りません。</p>""",
         ),
     }
     static_pages["sitemap"] = (
