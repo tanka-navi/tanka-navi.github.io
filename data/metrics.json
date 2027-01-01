@@ -2947,7 +2947,7 @@
  },
  "2027-01-01": {
   "instagram": {
-   "followers": 38,
+   "followers": 41,
    "posts": {
     "2026-12-22": {
      "ask": null,
@@ -3033,12 +3033,12 @@
      "comments": 0,
      "format": "ranking",
      "likes": 0,
-     "reach": 60,
-     "reels_skip_rate": 82.8,
+     "reach": 61,
+     "reels_skip_rate": 83.1,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 59,
+     "views": 60,
      "watch_sec": 3.2
     },
     "2026-12-27-reel": {
@@ -3047,12 +3047,12 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "reach": 104,
-     "reels_skip_rate": 64.1,
+     "reach": 105,
+     "reels_skip_rate": 64.4,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 114,
+     "views": 115,
      "watch_sec": 6.7
     },
     "2026-12-28-reel": {
@@ -3061,13 +3061,13 @@
      "comments": 0,
      "format": "chart",
      "likes": 0,
-     "reach": 49,
-     "reels_skip_rate": 75.5,
+     "reach": 53,
+     "reels_skip_rate": 77.4,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 49,
-     "watch_sec": 2.7
+     "views": 54,
+     "watch_sec": 2.6
     },
     "2026-12-29-reel": {
      "ask": "b",
@@ -3075,13 +3075,13 @@
      "comments": 0,
      "format": "ranking",
      "likes": 0,
-     "reach": 61,
-     "reels_skip_rate": 86.9,
+     "reach": 66,
+     "reels_skip_rate": 87.9,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 61,
-     "watch_sec": 1.9
+     "views": 67,
+     "watch_sec": 1.8
     },
     "2026-12-30-reel": {
      "ask": "",
@@ -3089,13 +3089,13 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "reach": 120,
-     "reels_skip_rate": 69.7,
+     "reach": 128,
+     "reels_skip_rate": 66.9,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 123,
-     "watch_sec": 5.0
+     "views": 132,
+     "watch_sec": 5.3
     },
     "2026-12-30-skit-reel": {
      "ask": "",
@@ -3103,12 +3103,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 6,
-     "reach": 1196,
+     "reach": 1203,
      "reels_skip_rate": 40.8,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1309,
+     "views": 1317,
      "watch_sec": 16.5
     },
     "2026-12-31-reel": {
@@ -3116,14 +3116,14 @@
      "category": "sparkling",
      "comments": 0,
      "format": "skit",
-     "likes": 2,
-     "reach": 401,
-     "reels_skip_rate": 34,
+     "likes": 5,
+     "reach": 1071,
+     "reels_skip_rate": 39.7,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 514,
-     "watch_sec": 11.6
+     "views": 1166,
+     "watch_sec": 12.2
     },
     "2026-12-31-skit-reel": {
      "ask": "",
@@ -3131,13 +3131,27 @@
      "comments": 0,
      "format": "skit",
      "likes": 7,
-     "reach": 800,
-     "reels_skip_rate": 47,
+     "reach": 810,
+     "reels_skip_rate": 46.6,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 889,
-     "watch_sec": 10.8
+     "views": 898,
+     "watch_sec": 10.9
+    },
+    "2027-01-01-skit-reel": {
+     "ask": "",
+     "category": "oatmeal",
+     "comments": 1,
+     "format": "skit",
+     "likes": 0,
+     "reach": 327,
+     "reels_skip_rate": 38.3,
+     "saved": 0,
+     "season": "",
+     "shares": 0,
+     "views": 364,
+     "watch_sec": 12.6
     }
    }
   },
@@ -3273,10 +3287,10 @@
      "replies": 0,
      "reposts": 0,
      "shares": 0,
-     "views": 4
+     "views": 5
     }
    },
-   "profile_views_7d": 104
+   "profile_views_7d": 105
   },
   "tiktok": {
    "posts": {
@@ -3301,7 +3315,7 @@
      "comments": 2,
      "engagementRate": 2.31,
      "format": "quiz",
-     "reach": 128,
+     "reach": 129,
      "reactions": 1,
      "season": null,
      "shares": 0,
@@ -3315,7 +3329,7 @@
      "comments": 0,
      "engagementRate": 1.52,
      "format": "chart",
-     "reach": 64,
+     "reach": 65,
      "reactions": 1,
      "season": null,
      "shares": 0,
@@ -3324,12 +3338,12 @@
     },
     "2026-12-26": {
      "ask": null,
-     "averageTimeWatched": 2.07,
+     "averageTimeWatched": 2.06,
      "category": "water",
      "comments": 0,
      "engagementRate": 1.16,
      "format": "ranking",
-     "reach": 84,
+     "reach": 85,
      "reactions": 1,
      "season": "年末年始の買い出しに",
      "shares": 0,
@@ -3338,91 +3352,91 @@
     },
     "2026-12-27": {
      "ask": "",
-     "averageTimeWatched": 3.81,
+     "averageTimeWatched": 3.76,
      "category": "rice",
      "comments": 0,
      "engagementRate": 1.04,
      "format": "quiz",
-     "reach": 95,
+     "reach": 96,
      "reactions": 1,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "totalTimeWatched": 8.43,
+     "totalTimeWatched": 8.45,
      "views": 96
     },
     "2026-12-28": {
      "ask": "",
-     "averageTimeWatched": 2.22,
+     "averageTimeWatched": 2.18,
      "category": "detergent",
      "comments": 0,
      "engagementRate": 1.16,
      "format": "chart",
-     "reach": 81,
+     "reach": 86,
      "reactions": 1,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "totalTimeWatched": 4.9,
+     "totalTimeWatched": 4.93,
      "views": 86
     },
     "2026-12-29": {
      "ask": "b",
-     "averageTimeWatched": 1.27,
+     "averageTimeWatched": 1.65,
      "category": "coffee",
      "comments": 0,
      "engagementRate": 0,
      "format": "ranking",
-     "reach": 67,
+     "reach": 81,
      "reactions": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "totalTimeWatched": 2.43,
-     "views": 82
+     "totalTimeWatched": 3.22,
+     "views": 83
     },
     "2026-12-30": {
      "ask": "",
-     "averageTimeWatched": 2.39,
+     "averageTimeWatched": 2.38,
      "category": "tea",
      "comments": 0,
      "engagementRate": 0,
      "format": "quiz",
-     "reach": 0,
+     "reach": 70,
      "reactions": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "totalTimeWatched": 4.02,
-     "views": 78
+     "totalTimeWatched": 4.07,
+     "views": 79
     },
     "2026-12-30-skit": {
      "ask": "",
-     "averageTimeWatched": 3.41,
+     "averageTimeWatched": 3.9,
      "category": "chicken",
      "comments": 0,
-     "engagementRate": 1.2,
+     "engagementRate": 1.16,
+     "format": "skit",
+     "reach": 82,
+     "reactions": 1,
+     "season": "",
+     "shares": 0,
+     "totalTimeWatched": 6.82,
+     "views": 86
+    },
+    "2026-12-31": {
+     "ask": "",
+     "averageTimeWatched": 4.12,
+     "category": "sparkling",
+     "comments": 0,
+     "engagementRate": 2.04,
      "format": "skit",
      "reach": 0,
      "reactions": 1,
      "season": "",
-     "shares": 0,
-     "totalTimeWatched": 5.72,
-     "views": 83
-    },
-    "2026-12-31": {
-     "ask": "",
-     "averageTimeWatched": 0,
-     "category": "sparkling",
-     "comments": 0,
-     "engagementRate": 0,
-     "format": "skit",
-     "reach": 0,
-     "reactions": 0,
-     "season": "",
-     "shares": 0,
-     "totalTimeWatched": 0,
-     "views": 0
+     "shares": 1,
+     "totalTimeWatched": 8.5,
+     "views": 98
     },
     "2026-12-31-skit": {
      "ask": "",
-     "averageTimeWatched": 1.64,
+     "averageTimeWatched": 2.03,
      "category": "dish-soap",
      "comments": 0,
      "engagementRate": 0,
@@ -3431,12 +3445,12 @@
      "reactions": 0,
      "season": "",
      "shares": 0,
-     "totalTimeWatched": 2.53,
-     "views": 79
+     "totalTimeWatched": 3.63,
+     "views": 88
     },
     "2027-01-01-skit": {
      "ask": "",
-     "averageTimeWatched": 0,
+     "averageTimeWatched": 2.65,
      "category": "oatmeal",
      "comments": 0,
      "engagementRate": 0,
@@ -3445,8 +3459,8 @@
      "reactions": 0,
      "season": "",
      "shares": 0,
-     "totalTimeWatched": 0,
-     "views": 0
+     "totalTimeWatched": 3.17,
+     "views": 68
     }
    }
   },
