@@ -48,24 +48,27 @@ def make_text(cat: dict, data: dict, day: dt.date) -> str | None:
     when = f"{up.month}/{up.day}時点・Yahoo!ショッピング"
     med, top = statistics.median(prices), items[0]
     low, mid, n = f"{top['unit_price']:,.0f}円{wakeari(top)}", f"{med:,.0f}円", len(prices)
-    size = f"{size_of(top, cat['unit'])}で{top['price']:,}円"
+    gap, over = f"{med - top['unit_price']:,.0f}円", sum(p >= min(prices) * 2 for p in prices)
+    # Threads は返信と会話で広がる（Meta の公式記事）。数字の一覧ではなく、ひとつの話と、答えやすい質問ひとつにする（D99）
     bodies = [
-        f"{name}、{w}いくらで買ってますか？\n\n送料無料の{n}商品を{per}で比べたら\n・いちばん安い：{low}\n・中央値：{mid}\nでした。\n\nみなさんの家はどのくらい？",
-        f"{name}は量がバラバラで、値札だけ見てもどれが安いか分かりにくい。\n\nなので{per}に直して{n}商品を並べてみました。\n\nいちばん安かったのは{low}（{size}）。\n中央値は{mid}でした。",
-        f"{name}を買うときの目安メモ。\n\n{per}で{mid}が、送料無料の{n}商品の中央値。\nこれより安ければ、安いほうの半分に入ります。\n\nちなみに最安は{low}でした。",
+        f"いつもの{name}、{w}いくらか言えますか？\n\n意外と、すぐには出てこない数字だと思います。\n\n送料無料の{n}商品を並べると、中央値は{mid}。いちばん安いのは{low}でした。\n\n計算は「値段÷{amt}」だけ。おうちのは、いくらでしたか？",
+        f"値段だけじゃなく、量も見て買う人に届いてほしい。\n\n今回くらべたのは{name}です。{w}にそろえると、中央値は{mid}、いちばん安い商品は{low}。同じ{w}で{gap}ちがいました。\n\n次にくらべてほしいもの、ありますか？",
+        f"{name}、{w} {mid}なら「ふつう」です。\n\n送料無料の{n}商品の中央値が、この値段。いちばん安いのは{low}でした。\n\n「うちはもっと安い」という人、どこで買っているか教えてほしいです。",
     ]
-    bodies += [
-        f"{low}と{mid}。\n\nどちらも{name}{w}の値段です。前がいちばん安い商品、後ろが送料無料の{n}商品の中央値。\n\nいつもの{name}がどちらに近いか、値段を{amt}で割ると分かります。",
-        f"{name}を{w}{mid}より安く買えていたら、送料無料の{n}商品の中で安いほうの半分です。\n\nいちばん安い商品は{low}（{size}）でした。\n\nふだんどのサイズを買っていますか？",
-    ]
+    more = [None] * 3  # 使えない日がある型
+    if 0.25 <= over / n < 0.95:  # 割合が小さい日は使わない（D64 と同じ基準）
+        more[0] = (f"{name}を{n}商品ならべたら、{over}商品が、いちばん安いものの2倍以上の値段でした。\n\n{w}にそろえて、送料無料どうしでくらべた結果です。最安は{low}、中央値は{mid}。\n\n{name}を選ぶとき、値段のほかに何を見ていますか？")
     if q := quiz(data, day, cat.get("kinds")):  # 意外性・共感・問いかけの型（team/rules/sns-principles.md）
-        a, b, ok, ng = q["A"], q["B"], q[q["answer"]], q[q["tag"]]
+        ok, ng = q[q["answer"]], q[q["tag"]]
         priced = lambda x: f"{size_of(x, cat['unit'])} {x['price']:,}円"  # noqa: E731
-        bodies += [
-            f"{name}、{per}で安いのはどっち？\n\nA　{priced(a)}\nB　{priced(b)}\n\n値札だけ見ると{q['tag']}。\nでも答えは{q['answer']}でした。\n\n{per}にすると、{q['tag']}は{ng['unit_price']:,.0f}円、{q['answer']}は{ok['unit_price']:,.0f}円です。\n\n少しずつ買う派ですか？まとめ買い派ですか？",
-            f"安いと思って選んだ{name}、{w}で割ると高いほうだった。そういうこと、ありませんか？\n\n・{priced(ng)} → {w} {ng['unit_price']:,.0f}円\n・{priced(ok)} → {w} {ok['unit_price']:,.0f}円\n\n値札が安いのは上、{per}で安いのは下です。\n\n買う前に「値段÷{amt}」。これだけで比べられます。",
+        each = lambda x: f"{w} {x['unit_price']:,.0f}円"  # noqa: E731
+        more[1:] = [
+            f"「安いほうを買ったのに、割高だった」が起きる理由。\n\n{name}で見つけた例です。\n\n{priced(ng)}\n→ {each(ng)}\n\n{priced(ok)}\n→ {each(ok)}\n\n値札は上が安い。でも{per}は下が安い。量がちがうと、値札だけではくらべられないんですよね。\n\n買うとき、量まで見ていますか？",
+            f"{name}は、少ないほうを買う派？ 多いほうを買う派？\n\nいまの値段だと、\n少ないほう　{priced(ng)}（{each(ng)}）\n多いほう　{priced(ok)}（{each(ok)}）\n\n{per}なら、多いほうが安い。でも、置き場所や使い切れるかもありますよね。\n\nどっち派か、理由も聞きたいです。",
         ]
-    text = with_pr(f"{bodies[day.toordinal() % len(bodies)]}\n\n（{when}。価格は変わります）")
+    k = day.toordinal() % 6  # いつもの型と交互に出す。使えない日は、前後の日と重ならない別の型にする
+    body = (more[k // 2] or bodies[(k // 2 + 2) % 3]) if k % 2 else bodies[k // 2]
+    text = with_pr(f"{body}\n\n（{when}。価格は変わります）")
     return text if len(text) <= LIMIT else None
 
 
