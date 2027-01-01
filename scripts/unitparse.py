@@ -136,6 +136,20 @@ def piece_label(name: str, kind: str) -> str:
     return f"{got[0]:g}{'m' if kind == 'length' else '組'}×{got[1]}{'ロール' if kind == 'length' else '個'}" if got else ""
 
 
+def pack_label(name: str, kind: str, total: float) -> str:
+    """「2L×6本」「500g×2袋」のように、1つの量と個数での書き方。商品名の数から総量ちょうどになる組が1つに決まるときだけ返す。"""
+    t = normalize(name)
+    sizes = {v for m in _SIZE_RE.finditer(t) for k, v in [_to_base(m.group(1), m.group(2))] if k == kind}
+    counts = {int(n): word for n, word in re.findall(r"[×x\*]\s*(\d+)()", t)}
+    counts.update({int(n): word for n, word in re.findall(r"(\d+)\s*(本|袋|缶|個|箱)", t)})
+    found = [(v, n) for v in sizes for n in counts if n > 1 and abs(v * n - total) < 1e-6]
+    if len(found) != 1:
+        return ""
+    v, n = found[0]
+    big, small = ("kg", "g") if kind == "weight" else ("L", "ml")
+    return f"{v / 1000:g}{big}×{n}{counts[n]}" if v >= 1000 else f"{v:g}{small}×{n}{counts[n]}"
+
+
 # 「本体900ml+詰替800ml×4」「1kg×4袋+5L容器」のように、違う量や容器を足した商品は総量を決められない
 _MIXED_SET_RE = re.compile(r"\d\s*(?:ml|l|kg|g)(?![a-wyz])[^+]*\+[^+]{0,8}?\d\s*(?:ml|l|kg|g)(?![a-wyz])", re.I)
 

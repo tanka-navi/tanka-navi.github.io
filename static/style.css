@@ -572,6 +572,8 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
 .pay-first .total b { font-size: .9375rem; }
 .pay-first .total .meter { width: 100%; max-width: 160px; margin: 3px 0; }
 .pay-first .item .deal { grid-template-columns: 156px minmax(0, 1fr); }
+.pay-first .total b { white-space: nowrap; }
+.pay-first .item:first-child .free { padding-bottom: 4px; }
 .pay-first .item:first-child .deal { grid-template-columns: max-content minmax(0, 1fr); }
 .budget ul { list-style: none; margin: 0 -16px; padding: 0 16px 4px; display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 0 16px; scrollbar-width: none; }
 .budget ul::-webkit-scrollbar { display: none; }
@@ -604,3 +606,5 @@ main > section > h2 a::before { content: ""; width: 12px; height: 12px; backgrou
   .budget ul { margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cards), minmax(0, 360px)); }
   .small-index ul { margin: 0; }
 }
+@media (max-width: 759px) { .pay-first .item:first-child .slot-num { font-size: 3rem; } }
+@media (min-width: 900px) { .pay-first .item:nth-child(n+2) { grid-template-columns: 48px 96px minmax(0, 1fr) 316px 216px; } }

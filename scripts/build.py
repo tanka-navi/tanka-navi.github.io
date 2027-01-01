@@ -13,6 +13,7 @@ from collections import Counter
 from pathlib import Path
 
 import server_page
+from unitparse import pack_label
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "site"
@@ -68,6 +69,11 @@ def amount(unit: str) -> str:
 def size_of(it: dict, unit: str) -> str:
     """商品の量。ロールや箱は「75m×48ロール」のほうが分かりやすいので、そちらを使う。"""
     return it.get("label") or fmt_total(it["total"], unit)
+
+
+def pack_of(it: dict, unit: str) -> str:
+    """少量買いページでの量。本数や袋数が分かるものは「2L×6本」のように書く。"""
+    return it.get("label") or pack_label(it["name"], unit, it["total"]) or fmt_total(it["total"], unit)
 
 
 def fmt_total(total: float, unit: str) -> str:
@@ -259,7 +265,7 @@ def item_rows(items: list[dict], unit: str, median: float | None = None, pay_fir
         meter = f'<span class="meter" style="--w:{it["unit_price"] / highest:.3f}" aria-hidden="true"></span>'
         if pay_first:
             deal = (f'<p class="slot"><span class="slot-label">1回の支払い</span><span class="slot-num">{it["price"]:,}<small>円</small></span><span class="free">送料無料</span></p>\n'
-                    f'    <p class="total"><span>{size_of(it, unit)}<b>{per} {it["unit_price"]:,.0f}円</b></span>{meter}{badge(it["unit_price"], median)}</p>')
+                    f'    <p class="total"><span>{pack_of(it, unit)}<b>{per} {it["unit_price"]:,.0f}円</b></span>{meter}{badge(it["unit_price"], median)}</p>')
         else:
             deal = (f'<p class="slot"><span class="slot-label">{per}</span><span class="slot-num">{it["unit_price"]:,.0f}<small>円</small></span>{meter}</p>\n'
                     f'    <p class="total"><span>{size_of(it, unit)}　<b>{it["price"]:,}円<small>送料無料</small></b></span>{badge(it["unit_price"], median)}</p>')
@@ -573,7 +579,7 @@ def bulk_compare(cat: dict, data: dict) -> str:
     more, less = round(a["unit_price"]) - round(b["unit_price"]), b["price"] - a["price"]
     if more <= 0 or less <= 0:
         return ""
-    return (f'<p class="bulk">まとめ買いの最安{wakeari(b)}（{size_of(b, cat["unit"])} {b["price"]:,}円、{per}{b["unit_price"]:,.0f}円）と比べると、'
+    return (f'<p class="bulk">まとめ買いの最安（{"訳あり品、" if wakeari(b) else ""}{size_of(b, cat["unit"])} {b["price"]:,}円、{per}{b["unit_price"]:,.0f}円）と比べると、'
             f'{per}<b>{more:,}円高く</b>、1回の支払いは<b>{less:,}円少なく</b>なります。</p>')
 
 
@@ -597,7 +603,7 @@ def budget_cards(cat: dict, data: dict) -> str:
   <h3>{"・".join(f"{int(b):,}円" for b in limits)}以内</h3>
   <span class="thumb">{img}</span>
   <p class="bud-pay"><b>{it['price']:,}<small>円</small></b><span class="free">送料無料</span></p>
-  <p class="bud-size">{size_of(it, unit)}<span>{per} {it['unit_price']:,.0f}円</span></p>
+  <p class="bud-size">{pack_of(it, unit)}<span>{per} {it['unit_price']:,.0f}円</span></p>
   <p class="bud-name">{wake}{e(calm_name(it['name'])[:60])}</p>
   <a class="btn" href="{url}" target="_blank" rel="nofollow sponsored noopener">{M['button']}</a>
 </li>""")
@@ -612,7 +618,7 @@ def small_index(groups: list[dict], found: list[tuple[dict, dict]]) -> str:
         lines = "".join(
             f'<li class="cat-{c["slug"]}"><a href="../{c["slug"]}/shoryo/"><span class="si-name">{e(c["name"])}<small>{e(c["small"]["label"])}</small></span>'
             f'<span class="si-pay"><b>{t["price"]:,}</b>円<small>送料無料</small></span>'
-            f'<span class="si-size">{size_of(t, c["unit"])}・{UNIT_LABEL[c["unit"]][1]} {t["unit_price"]:,.0f}円{wakeari(t)}</span></a></li>'
+            f'<span class="si-size">{pack_of(t, c["unit"])}・{UNIT_LABEL[c["unit"]][1]} {t["unit_price"]:,.0f}円{wakeari(t)}</span></a></li>'
             for c, d in found if c.get("group") == g["slug"] for t in [small_rows(c, d)[0]])
         if lines:
             parts.append(f'<section class="small-index"><h2>{e(g["name"])}</h2><ul>{lines}</ul></section>')

@@ -97,3 +97,11 @@ def test_built_pages(tmp_path, monkeypatch, n, page, robots):
         assert "<title>お米5kg以下の安い順ランキング｜1回の支払い額と1kgあたりで比較【毎日更新】｜単価ナビ</title>" in html
         assert "ItemList" not in html and html.count('"@type": "BreadcrumbList"') == 1
     assert "<title>お米の安い順ランキング｜1kgあたりの値段で比較【毎日更新】｜単価ナビ</title>" in cat
+
+
+def test_pack_label_only_when_the_name_settles_it():
+    from unitparse import pack_label
+    assert pack_label("水 ミネラルウォーター 2リットル 6本 ラベルレス 2l", "volume", 12000) == "2L×6本"
+    assert pack_label("炭酸水 500ml×48本 (24本×2ケース)", "volume", 24000) == "500ml×48本"
+    assert pack_label("オートミール 500g×2", "weight", 1000) == "500g×2"
+    assert pack_label("お米 5kg", "weight", 5000) == "" and pack_label("お米 5kg×1袋", "weight", 5000) == ""

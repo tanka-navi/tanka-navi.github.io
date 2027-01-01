@@ -25,7 +25,8 @@ def config_chars() -> set[str]:
     seasons = json.loads((ROOT / "config/seasons.json").read_text(encoding="utf-8"))["seasons"]
     words = [g["name"] for g in c["site"]["groups"]] + [s["label"] for s in seasons]
     for x in c["categories"] + c.get("drafts", []):
-        words.append(x["name"])
+        words += [x["name"], x.get("small", {}).get("label", "")]
+    words.append("少量で安い食品・飲み物")  # build.SMALL_TITLE
     return set("".join(words)) - {" "}
 
 
