@@ -150,7 +150,7 @@ def post_reel() -> int:
     # 動画はURLで渡さず直接送る（URL渡しは 2207076 で失敗した。公開サイト側の一時保存の影響も受けない）
     video = redo[1] if redo else _fetch(meta["video"])
     print(f"instagram: 動画 {len(video):,} バイト")
-    for wait in (30, 90, 180, 300, None):  # 受け取りに失敗したら、入れ物から作り直す。公開（media_publish）の前なので二重投稿にはならない
+    for wait in (30, 90, 180, 300, 600, 900, 1200, None):  # 受け取りに失敗したら、入れ物から作り直す。公開（media_publish）の前なので二重投稿にはならない
         try:
             made = _call("POST", f"{user}/media", {"media_type": "REELS", "upload_type": "resumable",
                                                    "caption": meta["caption"], "share_to_feed": "true"})

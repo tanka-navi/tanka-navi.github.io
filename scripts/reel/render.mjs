@@ -13,7 +13,7 @@ const reel = process.argv.includes('--check') ? null : JSON.parse(fs.readFileSyn
 const FPS = 30;
 const total = reel && Math.ceil(reel.duration * FPS);
 const frames = reel && fs.mkdtempSync(path.join(os.tmpdir(), 'reel-'));
-const htmlOf = (r) => 'file://' + fileURLToPath(new URL(`./${['skit.html', 'world/pile.html', 'world/cam.html'].includes(r.template) ? r.template : 'template.html'}`, import.meta.url));
+const htmlOf = (r) => 'file://' + fileURLToPath(new URL(`./${['skit.html', 'world/court.html', 'world/pile.html', 'world/cam.html'].includes(r.template) ? r.template : 'template.html'}`, import.meta.url));
 
 // 各場面で、見えるべき文字が本当に見えているかを確かめる。隠れていたら動画を作らず止める（12/24に別の枠が全場面を覆ったまま投稿したため）
 const MUST = {
@@ -22,6 +22,7 @@ const MUST = {
   chart: { hook: ['#cn1', '#ct', '#cv', '#ch .q'], sheet: ['#sn', '#sh h1', '#sb td .n', '#sv'], save: ['#sn', '#sb td .n', '#sv'], site: ['#stn', '#st .card b', '#st .card span', '#st .go', '#sts'], cta: ['#sn', '#sb td .n', '#sv'] },
   pile: { hook: ['#ttl', '#foot'], a: ['#num', '#sub', '#foot'], a2: ['#num', '#foot'], b: ['#num', '#sub', '#foot'], b2: ['#num', '#foot'], cmp: ['#n1', '#n2', '#diff', '#foot'], site: ['#site .box b', '#site .box span', '#site .go', '#ssm'], cta: ['#cta h1', '#cta .ask div', '#csm'] },
   cam: { hook: ['#ttl', '#clk', '#foot'], a: ['#sub', '#foot'], a2: ['#sub', '#foot'], b: ['#sub', '#foot'], b2: ['#sub', '#foot'], end: ['#sub', '#foot'], site: ['#site .box b', '#site .box span', '#site .go', '#ssm'], cta: ['#cta h1', '#cta .ask div', '#csm'] },
+  court: { hook: ['#foot'], charge: ['#sin', '#foot'], accuse: ['#sub', '#foot'], object: ['#sub', '#foot'], confess: ['#per', '#foot'], reply: ['#per', '#foot'], verdict: ['#foot'], gag: ['#sub', '#cmp .n', '#foot'], site: ['#site .box b', '#site .box span', '#site .go', '#ssm'], cta: ['#cta h1', '#cta .ask div', '#csm'] },
   skit: { hook: ['#title', '#sub', '#small text'], deny: ['#sub'], press: ['#sub'], confess: ['#sub', '#cper', '#cnum'], next: ['#sub', '#big text'], reply: ['#sub', '#cper', '#cnum'], twist: ['#sub'], tease: ['#tl', '#tn', '#sub'], site: ['#site .box b', '#site .box span', '#site .go', '#ssm'], cta: ['#cta h1', '#cta .ask div', '#csm'] },
 };
 async function verify(page, reel) {
@@ -99,7 +100,7 @@ await Promise.all(Array.from({ length: workers }, async (_, n) => {
 }));
 fs.copyFileSync(path.join(frames, '00000.jpg'), path.join(dir, 'cover.jpg'));
 const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(frames, '%05d.jpg'),
-  '-i', path.join(dir, 'voice.wav'), '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', ...(world ? ['-crf', '22', '-maxrate', '10M', '-bufsize', '10M'] : []),
+  '-i', path.join(dir, 'voice.wav'), '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', ...(world ? ['-crf', '24', '-maxrate', '6M', '-bufsize', '6M'] : []),
   // Instagram の処理エラー(2207076)対策: キーフレーム2秒ごと・閉じたGOP・Bフレームなし・編集リストなし・ステレオ
   '-g', String(FPS * 2), '-keyint_min', String(FPS * 2), '-sc_threshold', '0', '-flags', '+cgop', '-bf', '0', '-use_editlist', '0',
   '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-af', 'loudnorm=I=-15:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '128k', '-ar', '48000', '-ac', '2',

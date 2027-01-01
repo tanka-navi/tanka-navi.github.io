@@ -31,7 +31,8 @@ _pop, _samples, _spoken_size, fix_accent = rb._pop, rb._samples, rb._spoken_size
 # 声はどれも 15.vvm の中。青山龍星は「個人」の利用なら、クレジットを書けば商用でも使える（音声モデル利用規約）
 # (声の番号, 名前, 速さ, 抑揚)。刑事は棒読みに聞こえないよう、せりふごとに 不機嫌・熱血・しっとり を使い分ける（D85）
 VOICES = {"det": (82, "青山龍星", 1.42, 1.55), "det!": (81, "青山龍星", 1.3, 1.35), "det-": (84, "青山龍星", 1.22, 1.45), "small": (76, "ずんだもん", 1.5, 1.2),
-          "big": (6, "四国めたん", 1.32, 1.35), "nar": (46, "小夜/SAYO", 1.6, 1.0), "night": (46, "小夜/SAYO", 1.3, 1.0)}
+          "big": (6, "四国めたん", 1.32, 1.35), "big!": (6, "四国めたん", 1.2, 1.35), "small-": (76, "ずんだもん", 1.1, 1.2), "nar": (46, "小夜/SAYO", 1.6, 1.0), "night": (46, "小夜/SAYO", 1.3, 1.0),
+          "judge": (13, "青山龍星", 1.22, 1.35, -.05), "judge!": (81, "青山龍星", 1.2, 1.4, -.05)}  # 裁判長は低く、ゆっくり
 CREDIT = "VOICEVOX:青山龍星・VOICEVOX:ずんだもん・VOICEVOX:四国めたん・VOICEVOX:小夜/SAYO"
 GAP = {"hook": .15, "deny": .15, "press": .3, "confess": .55, "next": .15, "reply": .7, "twist": 1.5, "tease": .55, "site": .2, "cta": .6}
 PAUSE = .55  # せりふの中の「、」の間を縮める（白状の「うう…」は縮めない）
@@ -66,7 +67,8 @@ FAMILY = {"toilet-double": "paper", "toilet-single": "paper", "tissue": "paper",
           "water": "drink", "sparkling": "drink", "tea": "drink", "vegetable-juice": "drink", "rice": "grain", "oatmeal": "grain", "pasta": "grain"}  # 似た商品。直近3本と同じ仲間は、なるべく続けない
 ROOMS = ("board", "mirror", "night")  # 部屋。証拠の貼り紙の壁・マジックミラー・夜の窓。回ごとに変える（D87）
 KEEP = 16  # 直近のこの本数（約8日ぶん）と同じ商品は出さない
-FIXED = {(dt.date(2026, 12, 31), False): "dish-soap", (dt.date(2026, 12, 31), True): "sparkling", (dt.date(2027, 1, 1), False): "oatmeal"}  # 予告ずみの商品
+FIXED = {(dt.date(2026, 12, 31), False): "dish-soap", (dt.date(2026, 12, 31), True): "sparkling", (dt.date(2027, 1, 1), False): "oatmeal",
+         (dt.date(2027, 1, 3), True): "rice"}  # 予告ずみの商品
 VARIANT = {(dt.date(2026, 12, 31), True): 225}
 
 
@@ -222,8 +224,8 @@ def sounds(at: dict) -> list[tuple[float, list[int]]]:
     return out
 
 
-def voice(reel: dict, out: Path, fx=None) -> None:
-    """せりふと効果音を合わせる。行の hold は「この行の始まりから次の行までの最短の秒数」、fx は効果音の作り方。"""
+def voicevox():
+    """VOICEVOX で1せりふを話す関数を返す。"""
     from voicevox_core.blocking import Onnxruntime, OpenJtalk, Synthesizer, VoiceModelFile
 
     vv = Path(os.environ["VV_DIR"])
@@ -231,27 +233,38 @@ def voice(reel: dict, out: Path, fx=None) -> None:
     for f in (rb.VVM, "0.vvm"):  # 0.vvm は四国めたん
         with VoiceModelFile.open(str(vv / "vvm" / f)) as m:
             syn.load_voice_model(m)
+
+    def say(scene: str, k: int, who: str, text: str) -> list[int]:
+        style, _, speed, tone, *pitch = VOICES[who]
+        q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(text, style).kana), style)
+        q.pitch_scale = pitch[0] if pitch else 0.0
+        q.speed_scale, q.intonation_scale, q.output_sampling_rate, q.output_stereo = speed, tone, RATE, False
+        if scene != "confess":
+            for ph in q.accent_phrases:
+                m = ph.pause_mora
+                p = .9 if who == "det-" else PAUSE  # しみじみ言うせりふは、間を残す
+                if isinstance(m, dict):  # 音声ソフトの版によって、辞書のときと部品のときがある
+                    m["vowel_length"] *= p
+                elif m:
+                    m.vowel_length *= p
+        q.pre_phoneme_length = q.post_phoneme_length = .05
+        print(scene, q.kana)
+        return _samples(syn.synthesis(q, style))
+    return say
+
+
+def voice(reel: dict, out: Path, fx=None, say=None) -> None:
+    """せりふと効果音を合わせる。行の hold は「この行の始まりから次の行までの最短の秒数」、fx は効果音の作り方、say は声の作り方（ないときは VOICEVOX）。"""
+    say = say or voicevox()
     track = [0] * int(RATE * .15)
     for ln in reel["lines"]:
         ln["start"] = round(len(track) / RATE, 3)
+        track += [0] * int(RATE * ln.get("lead", 0))  # 先に絵を見せてから話す
         for k, (who, text) in enumerate(ln.get("segs") or [(ln["voice"], ln["say"])]):
             if k:
-                track += [0] * int(RATE * BEAT)
+                track += [0] * int(RATE * ln.get("beat", BEAT))
                 ln["cut"] = round(len(track) / RATE, 3)
-            style, _, speed, tone = VOICES[who]
-            q = syn.create_audio_query_from_kana(fix_accent(syn.create_audio_query(text, style).kana), style)
-            q.speed_scale, q.intonation_scale, q.output_sampling_rate, q.output_stereo = speed, tone, RATE, False
-            if ln["scene"] != "confess":
-                for ph in q.accent_phrases:
-                    m = ph.pause_mora
-                    p = .9 if who == "det-" else PAUSE  # しみじみ言うせりふは、間を残す
-                    if isinstance(m, dict):  # 音声ソフトの版によって、辞書のときと部品のときがある
-                        m["vowel_length"] *= p
-                    elif m:
-                        m.vowel_length *= p
-            q.pre_phoneme_length = q.post_phoneme_length = .05
-            print(ln["scene"], q.kana)
-            wav = _samples(syn.synthesis(q, style))
+            wav = say(ln["scene"], k, who, text)
             peak = max(map(abs, wav)) or 1  # 声ごとの大きさの差をそろえる
             track += [int(v * 22000 / peak) for v in wav]
         ln["voice_end"] = round(len(track) / RATE, 3)

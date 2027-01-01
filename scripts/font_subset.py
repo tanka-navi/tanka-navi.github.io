@@ -31,7 +31,7 @@ def config_chars() -> set[str]:
 
 def sns_chars() -> set[str]:
     """動画・投稿画像・アイコンのひな形に書いてある文字と、量の書き方（75m×48ロールなど）に使う文字。"""
-    files = ("scripts/reel/template.html", "scripts/reel/build.py", "scripts/ig_build.py", "scripts/brand.mjs")
+    files = ("scripts/reel/template.html", "scripts/reel/build.py", "scripts/reel/world/court.html", "scripts/ig_build.py", "scripts/brand.mjs")
     return {c for f in files for c in (ROOT / f).read_text(encoding="utf-8") if ord(c) > 32} | set("×kgmLl")
 
 
