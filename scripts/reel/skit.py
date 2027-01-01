@@ -40,13 +40,26 @@ ENV_FPS = 30
 
 
 START = dt.date(2026, 12, 30)  # 第1回
-# 毎回同じに聞こえないよう、言い方を日ごとに変える（組み合わせで420通り）。{pay} {name} {say} {p} は実データが入る
+# 毎回同じに聞こえないよう、言い方を日ごとに変える。{pay} {name} {say} {p} は実データが入る
 HOOK = ("{pay}円の{name}。お前、本当に安いのか？", "{pay}円の{name}。なぜ呼ばれたか、わかるな？", "{pay}円の{name}。安いふりを、してないか？",
         "{pay}円の{name}。その値札、誰に書かせた？", "{pay}円の{name}。目を見て、もう一度、安いと言え。")
-DENY = ("安いですよ！値札を見て！", "え、値札、安いでしょ？", "ぼ、ぼくは、安いです！", "そんな！値札どおりですよ！")
+# 小さいほうの言い返し。刑事の問いかけ（HOOK の同じ順番）にかみ合う言い方を3つずつ（D97）
+DENY = (("安いですよ！値札を見て！", "も、もちろん！自信、あります！", "疑うなら、値札に聞いて！"),
+        ("え、安すぎたからですか？", "わかりません！安いだけです！", "ぼく、何も、してません！"),
+        ("ふりじゃ、ないです！", "ぎくっ。し、してません！", "この値札が、証拠です！"),
+        ("お、お店の人です！", "生まれつき、この値段です！", "そ、それは、言えません！"),
+        ("や、安い、です。たぶん。", "安い！安い！ほら、安い！", "目は、そらしてません！"))
 PRESS = ("値札はいい。{say}、いくらだ。", "ごまかすな。{say}、いくらだ。")
-CONFESS = ("うう…、{p}円、です。", "{p}円、です。ごめんなさい！")
+CONFESS = ("うう…、{p}円、です。", "{p}円、です。ごめんなさい！", "ば、ばれたか…、{p}円、です。", "もう、だめだ…、{p}円、です。", "い、言います…、{p}円、です。")
 REPLY = ("見くびらないで。", "あら、中身を見て？", "計算が、あまいわね。", "見せかけの安さには、負けないわ。", "大きいだけじゃ、ないのよ。")
+# 大きいほうの、その商品らしいひとこと（D97）。効き目や品質の良さは言わない。介護用品には冗談を付けず、REPLY を使う
+OWN = {"water": "頭を、冷やして？", "tea": "お茶でも飲んで、落ち着いて？", "sparkling": "はじける話、聞かせてあげる。", "vegetable-juice": "顔が、赤いわよ？",
+       "coffee": "そんな苦い顔、しないで？", "rice": "かんでから、話して？", "pasta": "話が、からまってるわ。", "chicken": "胸を張って、言うわ。", "oatmeal": "朝まで、話す？",
+       "nuts": "頭が、かたいわね。", "honey": "考えが、甘いわね。", "olive-oil": "口が、すべったわね。", "protein": "話が、軽いわね。", "detergent": "その疑い、洗い流すわ。",
+       "toilet-double": "水に、流してあげる。", "toilet-single": "話は、長くなるわよ？", "tissue": "涙は、これで拭いて？", "dish-soap": "その疑い、きれいにするわ。",
+       "hand-soap": "手を洗って、出直して？", "body-soap": "その疑い、泡と消えるわ。", "softener": "頭を、やわらかくして？", "garbage-bag": "その推理、捨てたら？",
+       "dog-food": "ほえても、むだよ？", "cat-food": "猫なで声は、通じないわ。", "cat-litter": "猫の手でも、借りたら？", "gloves": "指紋は、出ないわよ？"}
+SAID = ("円よ！", "円なの！", "円。どう？")  # 単価の言い方
 # 驚いたあと、急に態度が変わるオチ。1つめを言い、一拍おいて2つめを言う（D85）
 TWIST = ((("det!", "なにっ！？"), ("det-", "お前、見た目で、損してるな。")),
          (("det!", "なにっ！？"), ("det!", "逮捕だ。俺の、買い物かごにな！")),
@@ -132,13 +145,14 @@ def make_skit(cat: dict, data: dict, day: dt.date, nxt: dict | None = None, nigh
         lines.append({"scene": scene, "who": who.rstrip("!"), "voice": who, "say": spoken, "sub": sub})
 
     last = lambda t: re.findall(r"[^。！？]+[。！？]", t)[-1]  # noqa: E731  せりふの最後の一文
-    hook, deny, press, confess, twist = use(HOOK), use(DENY), use(PRESS), CONFESS[n // 2 % 2], use(TWIST)
+    hook, deny, press, confess, twist = use(HOOK), use(DENY)[n // len(HOOK) % 3], use(PRESS), CONFESS[(n + n // len(HOOK)) % len(CONFESS)], use(TWIST)
+    own = OWN.get(cat["slug"]) or use(REPLY)
     add("hook", "det", hook, last(hook).removeprefix("お前、"))
-    add("deny", "small", deny, "安いですよ！" if deny.startswith("安い") else last(deny))
+    add("deny", "small", deny, deny if len(deny) <= 14 else last(deny))
     add("press", "det", press, last(press).format(say=per))
-    add("confess", "small", confess, "うう…" if confess.startswith("うう") else last(confess))  # 金額は黄色いカードで見せる
+    add("confess", "small", confess, confess.split("、{p}")[0] if "…" in confess else last(confess))  # 金額は黄色いカードで見せる
     add("next", "det", "次。{pay}円？お前は高いな。", "お前は高いな。")
-    add("reply", "big", f"{use(REPLY)}{_spoken_size(b['total'])}で、{say}、{b['price']}円よ！", use(REPLY))
+    add("reply", "big", f"{own}{_spoken_size(b['total'])}で、{say}、{b['price']}{SAID[n // 2 % 3]}", own)
     add("twist", "det!", "".join(x for _, x in twist), last(twist[1][1]) if len(twist[1][1]) > 14 else twist[1][1])
     lines[-1] |= {"segs": [list(x) for x in twist], "sub0": twist[0][1]}
     if "カツ丼" in twist[1][1]:

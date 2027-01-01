@@ -165,3 +165,17 @@ def test_followers_survive_the_next_record():
     day = measure.merge(day, {"x": {"posts": {"2026-12-24": {"format": "クイズ", "impressions": 20}}}})
     assert day["x"]["followers"] == 5 and day["x"]["posts"] and day["tiktok"]["followers"] == 45
     assert "フォロワー 5人" in analyze.report({"2026-12-31": day})
+
+
+def test_skit_lines_vary_and_answer_the_detective():
+    import json
+    import sys
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1]
+    sys.path.insert(0, str(root / "scripts/reel"))
+    import court
+    sk = court.sk
+    assert len(sk.DENY) == len(sk.HOOK) and all(len(set(d)) == 3 for d in sk.DENY)  # 問いかけごとに、かみ合う返事がある
+    slugs = {c["slug"] for c in json.loads((root / "config/categories.json").read_text(encoding="utf-8"))["categories"]}
+    assert set(sk.OWN) <= slugs and not set(sk.OWN) & {"adult-pants", "adult-tape", "urine-pad", "wipes"}  # 介護用品に冗談は付けない
+    assert len(set(sk.OWN.values())) == len(sk.OWN)  # 同じひとことを使い回さない
