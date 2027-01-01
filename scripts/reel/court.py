@@ -1,4 +1,4 @@
-"""週に1回の特別回「値札の裁判」（D88）。値札が高い商品が被告になり、単価で無罪になる逆転劇。数字の選び方と声は skit.py、絵は world/court.js（立体）。
+"""週に1回の特別回「値札の裁判」（D89）。値札が高い商品が被告になり、単価で無罪になる逆転劇。数字の選び方と声は skit.py、絵は world/court.js（立体）。
 
 使い方: python scripts/reel/court.py <カテゴリslug> <作業フォルダ> [声のフォルダ]  → node scripts/reel/render.mjs <作業フォルダ>
 声のフォルダには act.py が作った <場面>_<番号>.wav を置く。ないときは VOICEVOX で話す。

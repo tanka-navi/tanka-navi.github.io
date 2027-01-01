@@ -1,4 +1,4 @@
-// 「値札の裁判」（D88）。質感と光は本物らしく、顔は人形劇のように大きく動かす。商品も人も自作の形で、実在のものに似せない。
+// 「値札の裁判」（D89）。質感と光は本物らしく、顔は人形劇のように大きく動かす。商品も人も自作の形で、実在のものに似せない。
 import { THREE, stage, tex, yen, $, ease, out, c01, rng } from './common.js';
 import { SVGLoader } from 'three/addons/loaders/SVGLoader.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';

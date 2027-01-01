@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:57:58.461896+09:00",
+ "updated": "2027-01-01T05:55:34.626434+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 201,
  "items": [
@@ -52,7 +52,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2Fs05627.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/kilat_s05627",
    "review_avg": 4.66,
-   "review_count": 201,
+   "review_count": 202,
    "point_rate": 1
   },
   {
@@ -355,15 +355,15 @@
    "point_rate": 1
   },
   {
-   "code": "cliqle_pure500water48-t",
-   "name": "東京都のみ送料無料 国産 ミネラルウォーター ピュアの森 500ml 24本×2箱 (計48本) 天然水 軟水 ペットボトル ファスティング 断食 水断食",
+   "code": "cliqle_cq2-4965346256022-t",
+   "name": "東京都のみ送料無料 ラベルレス THE PURE 500ml 24本×2箱 計48本 天然水 ザピュア ザ ピュア お水 ミネラルウォーター 軟水 国産 ペットボトル",
    "shop": "クリックル",
    "price": 2130,
    "total": 24000.0,
    "unit_price": 88.8,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fpure500water48-t.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_pure500water48-t",
-   "review_avg": 4.08,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fcq2-4965346256022-t.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_cq2-4965346256022-t",
+   "review_avg": 4.5,
    "review_count": 12,
    "point_rate": 1
   },
@@ -377,7 +377,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310789.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310789",
    "review_avg": 4.66,
-   "review_count": 479,
+   "review_count": 480,
    "point_rate": 1
   },
   {
@@ -390,7 +390,7 @@
    "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9160/",
    "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9160",
    "review_avg": 4.32,
-   "review_count": 241,
+   "review_count": 242,
    "point_rate": 1
   }
  ],
@@ -434,6 +434,7 @@
   94.0,
   95.0,
   96.7,
+  98.1,
   98.2,
   98.3,
   98.8,
@@ -451,6 +452,7 @@
   103.8,
   104.0,
   107.5,
+  107.5,
   108.3,
   108.3,
   109.6,
@@ -465,9 +467,7 @@
   115.0,
   115.8,
   116.5,
-  116.6,
   117.1,
-  118.2,
   118.3,
   118.8,
   119.5,
@@ -510,7 +510,6 @@
   148.0,
   148.5,
   148.7,
-  154.4,
   155.4,
   156.6,
   157.2,
@@ -531,7 +530,6 @@
   177.4,
   179.1,
   179.3,
-  181.7,
   185.3,
   186.7,
   186.7,
@@ -542,7 +540,6 @@
   192.3,
   192.5,
   193.8,
-  199.0,
   199.2,
   199.5,
   203.2,
@@ -550,18 +547,19 @@
   207.5,
   207.5,
   207.8,
-  208.2,
   214.2,
   214.2,
   216.7,
   217.5,
   220.0,
   220.0,
+  223.9,
   224.0,
   233.3,
   233.8,
   233.8,
   233.8,
+  236.7,
   239.0,
   240.0,
   241.8,
@@ -586,6 +584,7 @@
   377.7,
   378.0,
   378.5,
+  378.5,
   381.7,
   399.2,
   400.0,
@@ -594,6 +593,7 @@
   432.0,
   493.0,
   540.0,
+  574.2,
   582.2,
   1080.0
  ],
@@ -648,7 +648,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2Fs05627.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kilat_s05627",
     "review_avg": 4.66,
-    "review_count": 201,
+    "review_count": 202,
     "point_rate": 1
    },
    {
@@ -934,7 +934,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310789.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310789",
     "review_avg": 4.66,
-    "review_count": 479,
+    "review_count": 480,
     "point_rate": 1
    },
    {
@@ -1018,15 +1018,15 @@
     "point_rate": 1
    },
    {
-    "code": "cliqle_pure500water48-t",
-    "name": "東京都のみ送料無料 国産 ミネラルウォーター ピュアの森 500ml 24本×2箱 (計48本) 天然水 軟水 ペットボトル ファスティング 断食 水断食",
+    "code": "cliqle_cq2-4965346256022-t",
+    "name": "東京都のみ送料無料 ラベルレス THE PURE 500ml 24本×2箱 計48本 天然水 ザピュア ザ ピュア お水 ミネラルウォーター 軟水 国産 ペットボトル",
     "shop": "クリックル",
     "price": 2130,
     "total": 24000.0,
     "unit_price": 88.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fpure500water48-t.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_pure500water48-t",
-    "review_avg": 4.08,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fcq2-4965346256022-t.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_cq2-4965346256022-t",
+    "review_avg": 4.5,
     "review_count": 12,
     "point_rate": 1
    },
@@ -1040,7 +1040,7 @@
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9160/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9160",
     "review_avg": 4.32,
-    "review_count": 241,
+    "review_count": 242,
     "point_rate": 1
    },
    {
@@ -1067,6 +1067,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9161",
     "review_avg": 4.86,
     "review_count": 7,
+    "point_rate": 1
+   },
+   {
+    "code": "cocodecow_y75314",
+    "name": "国産 ミネラルウォーター 自然の恵み 天然水 500ml×48本",
+    "shop": "ココデカウ",
+    "price": 2354,
+    "total": 24000.0,
+    "unit_price": 98.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy75314.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_y75314",
+    "review_avg": 4.88,
+    "review_count": 114,
     "point_rate": 1
    },
    {
@@ -1105,7 +1118,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fpure-labelless50048.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_pure-labelless50048",
     "review_avg": 4.8,
-    "review_count": 4557,
+    "review_count": 4558,
     "point_rate": 1
    },
    {
@@ -1131,7 +1144,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6740,
+    "review_count": 6743,
     "point_rate": 1
    },
    {
@@ -1145,6 +1158,19 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/kilat_s05645",
     "review_avg": 4.53,
     "review_count": 470,
+    "point_rate": 1
+   },
+   {
+    "code": "alude_s05645",
+    "name": "水 ミネラルウォーター 500ml 48本 霧島 天然水 『送料無料（一部地域除く）』",
+    "shop": "ドラッグスーパー alude",
+    "price": 2580,
+    "total": 24000.0,
+    "unit_price": 107.5,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falude%2Fs05645.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/alude_s05645",
+    "review_avg": 4.8,
+    "review_count": 5,
     "point_rate": 1
    },
    {
@@ -1261,7 +1287,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6835,
+    "review_count": 6837,
     "point_rate": 1
    },
    {
@@ -1300,7 +1326,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
     "review_avg": 4.65,
-    "review_count": 8031,
+    "review_count": 8033,
     "point_rate": 1
    },
    {
@@ -1354,32 +1380,6 @@
     "review_avg": 4.79,
     "review_count": 207,
     "point_rate": 10
-   },
-   {
-    "code": "irisplaza_h310787",
-    "name": "水 500ml 24本 天然水 アイリスオーヤマ 送料無料 ラベルレス 富士山の天然水 水 ミネラルウォーター ペットボトル",
-    "shop": "アイリスプラザ Yahoo!店",
-    "price": 1499,
-    "total": 12000.0,
-    "unit_price": 124.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310787.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310787",
-    "review_avg": 4.69,
-    "review_count": 1530,
-    "point_rate": 1
-   },
-   {
-    "code": "petkan_310787",
-    "name": "水 500ml 24本 天然水 ミネラルウォーター 軟水 ペットボトル ラベルレス アイリスオーヤマ 富士山の天然水 ラべルなし おすすめ 備蓄",
-    "shop": "メガストア Yahoo!店",
-    "price": 1499,
-    "total": 12000.0,
-    "unit_price": 124.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310787.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310787",
-    "review_avg": 4.62,
-    "review_count": 1172,
-    "point_rate": 1
    }
   ],
   "labelless": [
@@ -1488,6 +1488,19 @@
     "point_rate": 1
    },
    {
+    "code": "cliqle_cq2-4965346256022-t",
+    "name": "東京都のみ送料無料 ラベルレス THE PURE 500ml 24本×2箱 計48本 天然水 ザピュア ザ ピュア お水 ミネラルウォーター 軟水 国産 ペットボトル",
+    "shop": "クリックル",
+    "price": 2130,
+    "total": 24000.0,
+    "unit_price": 88.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fcq2-4965346256022-t.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_cq2-4965346256022-t",
+    "review_avg": 4.5,
+    "review_count": 12,
+    "point_rate": 1
+   },
+   {
     "code": "irisplaza_h310789",
     "name": "水 2リットル 2l 12本 最安値 備蓄水 防災 天然水 アイリスオーヤマ 送料無料 富士山の天然水 ミネラルウォーター バナジウム入り ラベルレス",
     "shop": "アイリスプラザ Yahoo!店",
@@ -1497,7 +1510,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310789.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310789",
     "review_avg": 4.66,
-    "review_count": 479,
+    "review_count": 480,
     "point_rate": 1
    },
    {
@@ -1510,7 +1523,7 @@
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9160/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9160",
     "review_avg": 4.32,
-    "review_count": 241,
+    "review_count": 242,
     "point_rate": 1
    },
    {
@@ -1588,7 +1601,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fpure-labelless50048.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_pure-labelless50048",
     "review_avg": 4.8,
-    "review_count": 4557,
+    "review_count": 4558,
     "point_rate": 1
    },
    {
@@ -1601,7 +1614,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6740,
+    "review_count": 6743,
     "point_rate": 1
    },
    {
@@ -1631,19 +1644,6 @@
     "point_rate": 1
    },
    {
-    "code": "softdrink_4909411090692",
-    "name": "キリン 自然が磨いた天然水 ラベルレス 2L ペットボトル 9本入 ミネラルウォーター 水 国産天然水 軟水 長期保存可能 防災 備蓄",
-    "shop": "いわゆるソフトドリンクのお店",
-    "price": 2128,
-    "total": 18000.0,
-    "unit_price": 118.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoftdrink%2F4909411090692.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/softdrink_4909411090692",
-    "review_avg": 5.0,
-    "review_count": 3,
-    "point_rate": 1
-   },
-   {
     "code": "lifedrinkcompany_ayamizu-500-48",
     "name": "水 500ml×48本 ミネラルウォーター【 彩水 -あやみず- 】軟水 天然水 ペットボトル ラベルレス お水 最短翌日お届け 国産",
     "shop": "LIFEDRINKオンラインストア",
@@ -1653,7 +1653,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6835,
+    "review_count": 6837,
     "point_rate": 1
    },
    {
@@ -1679,7 +1679,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
     "review_avg": 4.65,
-    "review_count": 8031,
+    "review_count": 8033,
     "point_rate": 1
    },
    {
@@ -1757,7 +1757,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310787.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310787",
     "review_avg": 4.62,
-    "review_count": 1172,
+    "review_count": 1173,
     "point_rate": 1
    },
    {
@@ -1919,15 +1919,15 @@
     "point_rate": 1
    },
    {
-    "code": "cliqle_pure500water48-t",
-    "name": "東京都のみ送料無料 国産 ミネラルウォーター ピュアの森 500ml 24本×2箱 (計48本) 天然水 軟水 ペットボトル ファスティング 断食 水断食",
+    "code": "cliqle_cq2-4965346256022-t",
+    "name": "東京都のみ送料無料 ラベルレス THE PURE 500ml 24本×2箱 計48本 天然水 ザピュア ザ ピュア お水 ミネラルウォーター 軟水 国産 ペットボトル",
     "shop": "クリックル",
     "price": 2130,
     "total": 24000.0,
     "unit_price": 88.8,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fpure500water48-t.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_pure500water48-t",
-    "review_avg": 4.08,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fcq2-4965346256022-t.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_cq2-4965346256022-t",
+    "review_avg": 4.5,
     "review_count": 12,
     "point_rate": 1
    },
@@ -1941,7 +1941,7 @@
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9160/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9160",
     "review_avg": 4.32,
-    "review_count": 241,
+    "review_count": 242,
     "point_rate": 1
    },
    {
@@ -2031,8 +2031,8 @@
     "unit_price": 99.2,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F14021140003.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_14021140003",
-    "review_avg": 4.73,
-    "review_count": 142,
+    "review_avg": 4.72,
+    "review_count": 143,
     "point_rate": 1
    },
    {
@@ -2045,7 +2045,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fpure-labelless50048.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_pure-labelless50048",
     "review_avg": 4.8,
-    "review_count": 4557,
+    "review_count": 4558,
     "point_rate": 1
    },
    {
@@ -2084,7 +2084,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6740,
+    "review_count": 6743,
     "point_rate": 1
    },
    {
@@ -2140,29 +2140,29 @@
     "point_rate": 1
    },
    {
-    "code": "drink-cvs_4909411089016-9hon",
-    "name": "送料無料 通販限定9本入 キリン 自然が磨いた天然水 2Lペットボトル 9本入 ミネラルウォーター 軟水 2000ml 北海道800円・東北400円の別途送料加算 39ショ…",
-    "shop": "ドリンクコンビニ ヤフー店",
-    "price": 2098,
-    "total": 18000.0,
-    "unit_price": 116.6,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdrink-cvs%2F4909411089016-9hon.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/drink-cvs_4909411089016-9hon",
-    "review_avg": 0.0,
-    "review_count": 0,
+    "code": "lifedrinkcompany_ayamizu-500-48",
+    "name": "水 500ml×48本 ミネラルウォーター【 彩水 -あやみず- 】軟水 天然水 ペットボトル ラベルレス お水 最短翌日お届け 国産",
+    "shop": "LIFEDRINKオンラインストア",
+    "price": 2850,
+    "total": 24000.0,
+    "unit_price": 118.8,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
+    "review_avg": 4.73,
+    "review_count": 6837,
     "point_rate": 1
    },
    {
-    "code": "softdrink_4909411090692",
-    "name": "キリン 自然が磨いた天然水 ラベルレス 2L ペットボトル 9本入 ミネラルウォーター 水 国産天然水 軟水 長期保存可能 防災 備蓄",
-    "shop": "いわゆるソフトドリンクのお店",
-    "price": 2128,
-    "total": 18000.0,
-    "unit_price": 118.2,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoftdrink%2F4909411090692.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/softdrink_4909411090692",
-    "review_avg": 5.0,
-    "review_count": 3,
+    "code": "akol2_r-1140",
+    "name": "ミネラルウォーター 天海の水 軟水 2L 36本 まとめ買い 送料無料 赤穂化成 室戸海洋深層水 高知 料理 赤ちゃん 備蓄 防災飲料 ローリングストック 放射能検査済",
+    "shop": "海洋深層水のアコール",
+    "price": 8790,
+    "total": 72000.0,
+    "unit_price": 122.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakol2%2Fr-1140.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/akol2_r-1140",
+    "review_avg": 4.71,
+    "review_count": 7,
     "point_rate": 1
    }
   ],
@@ -2190,7 +2190,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F310999.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_310999",
     "review_avg": 4.65,
-    "review_count": 8031,
+    "review_count": 8033,
     "point_rate": 1
    },
    {
@@ -2203,7 +2203,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flifedrinkcompany%2Fayamizu-500-48.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/lifedrinkcompany_ayamizu-500-48",
     "review_avg": 4.73,
-    "review_count": 6835,
+    "review_count": 6837,
     "point_rate": 1
    },
    {
@@ -2216,7 +2216,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmizuomoi%2F4571461293004.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/mizuomoi_4571461293004",
     "review_avg": 4.73,
-    "review_count": 6740,
+    "review_count": 6743,
     "point_rate": 1
    },
    {
@@ -2255,7 +2255,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fpure-labelless50048.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_pure-labelless50048",
     "review_avg": 4.8,
-    "review_count": 4557,
+    "review_count": 4558,
     "point_rate": 1
    },
    {
@@ -2281,7 +2281,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fkumamon50042.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_kumamon50042",
     "review_avg": 4.75,
-    "review_count": 2206,
+    "review_count": 2207,
     "point_rate": 1
    },
    {
@@ -2476,7 +2476,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F310787.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/petkan_310787",
     "review_avg": 4.62,
-    "review_count": 1172,
+    "review_count": 1173,
     "point_rate": 1
    },
    {
@@ -2608,7 +2608,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2Fs05627.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/kilat_s05627",
     "review_avg": 4.66,
-    "review_count": 201,
+    "review_count": 202,
     "point_rate": 1
    },
    {
@@ -2803,7 +2803,7 @@
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fh310789.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_h310789",
     "review_avg": 4.66,
-    "review_count": 479,
+    "review_count": 480,
     "point_rate": 1
    },
    {
@@ -2816,7 +2816,7 @@
     "url": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkr9160/",
     "image": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_wkr9160",
     "review_avg": 4.32,
-    "review_count": 241,
+    "review_count": 242,
     "point_rate": 1
    },
    {
@@ -2898,6 +2898,19 @@
     "point_rate": 1
    },
    {
+    "code": "cocodecow_y75314",
+    "name": "国産 ミネラルウォーター 自然の恵み 天然水 500ml×48本",
+    "shop": "ココデカウ",
+    "price": 2354,
+    "total": 24000.0,
+    "unit_price": 98.1,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy75314.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_y75314",
+    "review_avg": 4.88,
+    "review_count": 114,
+    "point_rate": 1
+   },
+   {
     "code": "yytakuhaibin-2_83004165",
     "name": "友桝飲料 蛍の郷の天然水 ミネラルウォーター 500ml ペットボトル×24本 (1ケース) 送料無料 (一部地域除く)",
     "shop": "YY卓杯便Z",
@@ -2934,19 +2947,6 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/superkid_ysirika-2case-4582480300246",
     "review_avg": 4.75,
     "review_count": 887,
-    "point_rate": 1
-   },
-   {
-    "code": "cliqle_km-4582480300444",
-    "name": "送料無料 1ケース シリカ水 くまモン 天然水 阿蘇外輪山 2l 9本 水 国産 お水 ミネラルウォーター シリカ シリカウォーター軟水 2000ml",
-    "shop": "クリックル",
-    "price": 1780,
-    "total": 18000.0,
-    "unit_price": 98.9,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcliqle%2Fkm-4582480300444.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cliqle_km-4582480300444",
-    "review_avg": 4.8,
-    "review_count": 61,
     "point_rate": 1
    }
   ]

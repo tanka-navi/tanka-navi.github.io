@@ -72,5 +72,14 @@
   "category": "dish-soap",
   "format": "skit",
   "season": ""
+ },
+ "2027-01-01-skit": {
+  "ask": "",
+  "at": "2027-01-01T13:17+09:00",
+  "buffer_post_id": "6b3728c65871fb99d539726a",
+  "category": "oatmeal",
+  "format": "skit",
+  "next": "olive-oil",
+  "season": ""
  }
 }

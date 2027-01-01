@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:57:58.461896+09:00",
+ "updated": "2027-01-01T05:55:34.626434+09:00",
  "marketplace": "Yahoo!ショッピング",
  "pool_size": 110,
  "items": [
@@ -85,7 +85,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250011",
    "review_avg": 4.73,
    "review_count": 107,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "petkan_7345961",
@@ -113,20 +113,6 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/bestexcel_7270428",
    "review_avg": 0.0,
    "review_count": 0,
-   "point_rate": 1
-  },
-  {
-   "code": "cocodecow_833860",
-   "name": "トイレットペーパー 60m シングル 12ロール×8パック Forestway",
-   "shop": "ココデカウ",
-   "price": 3809,
-   "total": 57600.0,
-   "label": "60m×96ロール",
-   "unit_price": 66.1,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F833860.html",
-   "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_833860",
-   "review_avg": 4.57,
-   "review_count": 101,
    "point_rate": 1
   },
   {
@@ -169,7 +155,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250008",
    "review_avg": 4.7,
    "review_count": 27,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "corelex_sineicoaless130ms",
@@ -267,7 +253,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10180003",
    "review_avg": 4.79,
    "review_count": 24,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "kilat_9q0279",
@@ -337,7 +323,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150003",
    "review_avg": 4.59,
    "review_count": 58,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "petkan_7282057",
@@ -363,8 +349,8 @@
    "unit_price": 70.8,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
    "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
-   "review_avg": 4.34,
-   "review_count": 132,
+   "review_avg": 4.35,
+   "review_count": 133,
    "point_rate": 1
   },
   {
@@ -379,7 +365,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10180015",
    "review_avg": 5.0,
    "review_count": 3,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "yuo_9863",
@@ -407,7 +393,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150008",
    "review_avg": 4.63,
    "review_count": 1752,
-   "point_rate": 1
+   "point_rate": 5
   },
   {
    "code": "cocodecow_y297eb",
@@ -422,6 +408,20 @@
    "review_avg": 4.42,
    "review_count": 69,
    "point_rate": 1
+  },
+  {
+   "code": "irisplaza_7096355",
+   "name": "トイレットペーパー シングル 3倍 芯なし 6ロール 8個パック 170m 48ロール コアレス ホワイト トイレットロール 春日製紙工業 備蓄 まとめ買い",
+   "shop": "アイリスプラザ Yahoo!店",
+   "price": 5980,
+   "total": 81600.0,
+   "label": "170m×48ロール",
+   "unit_price": 73.3,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7096355.html",
+   "image": "https://item-shopping.c.yimg.jp/i/g/irisplaza_7096355",
+   "review_avg": 4.64,
+   "review_count": 89,
+   "point_rate": 1
   }
  ],
  "all_unit_prices": [
@@ -433,7 +433,6 @@
   63.3,
   63.6,
   64.7,
-  66.1,
   67.2,
   67.4,
   67.7,
@@ -477,6 +476,7 @@
   79.3,
   79.5,
   79.8,
+  79.9,
   80.3,
   81.4,
   81.5,
@@ -514,7 +514,6 @@
   99.5,
   99.5,
   99.5,
-  99.7,
   101.1,
   102.7,
   104.2,
@@ -534,6 +533,7 @@
   141.5,
   141.6,
   144.0,
+  144.4,
   161.3
  ],
  "sub": {
@@ -578,7 +578,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250011",
     "review_avg": 4.73,
     "review_count": 107,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "bestexcel_7270428",
@@ -606,7 +606,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250008",
     "review_avg": 4.7,
     "review_count": 27,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "corelex_sineicoaless130ms",
@@ -746,7 +746,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150003",
     "review_avg": 4.59,
     "review_count": 58,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "petkan_7282057",
@@ -772,8 +772,8 @@
     "unit_price": 70.8,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
-    "review_avg": 4.34,
-    "review_count": 132,
+    "review_avg": 4.35,
+    "review_count": 133,
     "point_rate": 1
    },
    {
@@ -802,7 +802,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150008",
     "review_avg": 4.63,
     "review_count": 1752,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "cocodecow_y297eb",
@@ -844,7 +844,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150005",
     "review_avg": 4.78,
     "review_count": 50,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "irisplaza_7253225",
@@ -872,7 +872,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250014",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "yuo_9865",
@@ -914,7 +914,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150033",
     "review_avg": 4.49,
     "review_count": 91,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "yuo_9866",
@@ -956,7 +956,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250003",
     "review_avg": 5.0,
     "review_count": 7,
-    "point_rate": 1
+    "point_rate": 5
    }
   ],
   "coreless": [
@@ -1000,7 +1000,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250011",
     "review_avg": 4.73,
     "review_count": 107,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "bestexcel_7270428",
@@ -1042,7 +1042,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250008",
     "review_avg": 4.7,
     "review_count": 27,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "corelex_sineicoaless130ms",
@@ -1140,7 +1140,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10180003",
     "review_avg": 4.79,
     "review_count": 24,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "kilat_9q0279",
@@ -1210,7 +1210,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150003",
     "review_avg": 4.59,
     "review_count": 58,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "petkan_7282057",
@@ -1236,8 +1236,8 @@
     "unit_price": 70.8,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
-    "review_avg": 4.34,
-    "review_count": 132,
+    "review_avg": 4.35,
+    "review_count": 133,
     "point_rate": 1
    },
    {
@@ -1252,7 +1252,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10180015",
     "review_avg": 5.0,
     "review_count": 3,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "yuo_9863",
@@ -1280,7 +1280,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150008",
     "review_avg": 4.63,
     "review_count": 1752,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "irisplaza_7096355",
@@ -1350,7 +1350,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250014",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "ec-try_4902727005237",
@@ -1450,7 +1450,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250011",
     "review_avg": 4.73,
     "review_count": 107,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "petkan_7345961",
@@ -1520,7 +1520,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250008",
     "review_avg": 4.7,
     "review_count": 27,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "corelex_sineicoaless130ms",
@@ -1590,7 +1590,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10180003",
     "review_avg": 4.79,
     "review_count": 24,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "kilat_9q0279",
@@ -1660,7 +1660,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150003",
     "review_avg": 4.59,
     "review_count": 58,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "petkan_7282057",
@@ -1686,8 +1686,8 @@
     "unit_price": 70.8,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
-    "review_avg": 4.34,
-    "review_count": 132,
+    "review_avg": 4.35,
+    "review_count": 133,
     "point_rate": 1
    },
    {
@@ -1702,7 +1702,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10180015",
     "review_avg": 5.0,
     "review_count": 3,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "yuo_9863",
@@ -1730,7 +1730,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150008",
     "review_avg": 4.63,
     "review_count": 1752,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "itoman_10150005",
@@ -1744,7 +1744,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150005",
     "review_avg": 4.78,
     "review_count": 50,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "irisplaza_7253225",
@@ -1786,7 +1786,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250014",
     "review_avg": 0.0,
     "review_count": 1,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "ec-try_4902727005237",
@@ -1816,7 +1816,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150008",
     "review_avg": 4.63,
     "review_count": 1752,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "morika_3",
@@ -1886,7 +1886,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150019",
     "review_avg": 4.61,
     "review_count": 766,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "petkan_7270428",
@@ -2052,8 +2052,8 @@
     "unit_price": 70.8,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
-    "review_avg": 4.34,
-    "review_count": 132,
+    "review_avg": 4.35,
+    "review_count": 133,
     "point_rate": 1
    },
    {
@@ -2082,7 +2082,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250011",
     "review_avg": 4.73,
     "review_count": 107,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "hanico_1225561",
@@ -2127,20 +2127,6 @@
     "point_rate": 1
    },
    {
-    "code": "cocodecow_833860",
-    "name": "トイレットペーパー 60m シングル 12ロール×8パック Forestway",
-    "shop": "ココデカウ",
-    "price": 3809,
-    "total": 57600.0,
-    "label": "60m×96ロール",
-    "unit_price": 66.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F833860.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_833860",
-    "review_avg": 4.57,
-    "review_count": 101,
-    "point_rate": 1
-   },
-   {
     "code": "niono_4972165010063",
     "name": "トイレットペーパー シングル 業務用 100m (×100巻) ブルーネット（ケース販売100個入）個包装",
     "shop": "niono.",
@@ -2166,7 +2152,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150033",
     "review_avg": 4.49,
     "review_count": 91,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "irisplaza_7096355",
@@ -2223,6 +2209,20 @@
     "review_avg": 4.42,
     "review_count": 69,
     "point_rate": 1
+   },
+   {
+    "code": "tanomail_5677986",
+    "name": "ＴＡＮＯＳＥＥ トイレットペーパー 個包装 シングル 芯なし １３０ｍ １ケース（４８ロール）",
+    "shop": "ぱーそなるたのめーる",
+    "price": 5875,
+    "total": 62400.0,
+    "label": "130m×48ロール",
+    "unit_price": 94.2,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F5677986.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/tanomail_5677986",
+    "review_avg": 4.37,
+    "review_count": 68,
+    "point_rate": 5
    }
   ],
   "toprated": [
@@ -2252,21 +2252,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10250011",
     "review_avg": 4.73,
     "review_count": 107,
-    "point_rate": 1
-   },
-   {
-    "code": "cocodecow_833860",
-    "name": "トイレットペーパー 60m シングル 12ロール×8パック Forestway",
-    "shop": "ココデカウ",
-    "price": 3809,
-    "total": 57600.0,
-    "label": "60m×96ロール",
-    "unit_price": 66.1,
-    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F833860.html",
-    "image": "https://item-shopping.c.yimg.jp/i/g/cocodecow_833860",
-    "review_avg": 4.57,
-    "review_count": 101,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "takuhaibin_7096355",
@@ -2378,7 +2364,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150003",
     "review_avg": 4.59,
     "review_count": 58,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "green-consumer-shop_tyoulong300m-re-16rs",
@@ -2390,8 +2376,8 @@
     "unit_price": 70.8,
     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgreen-consumer-shop%2Ftyoulong300m-re-16rs.html",
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_tyoulong300m-re-16rs",
-    "review_avg": 4.34,
-    "review_count": 132,
+    "review_avg": 4.35,
+    "review_count": 133,
     "point_rate": 1
    },
    {
@@ -2406,7 +2392,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150008",
     "review_avg": 4.63,
     "review_count": 1752,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "cocodecow_y297eb",
@@ -2462,7 +2448,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150005",
     "review_avg": 4.78,
     "review_count": 50,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "irisplaza_7253225",
@@ -2560,7 +2546,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150033",
     "review_avg": 4.49,
     "review_count": 91,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "niono_4972165010063",
@@ -2588,7 +2574,7 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/itoman_10150019",
     "review_avg": 4.61,
     "review_count": 766,
-    "point_rate": 1
+    "point_rate": 5
    },
    {
     "code": "officeland_0417007",
@@ -2644,6 +2630,20 @@
     "image": "https://item-shopping.c.yimg.jp/i/g/green-consumer-shop_100308",
     "review_avg": 4.46,
     "review_count": 59,
+    "point_rate": 1
+   },
+   {
+    "code": "kilat_9a0503",
+    "name": "トイレットペーパー シングル 業務用 50m 96ロール 12ロール 8パック 再生紙『送料無料（一部地域除く）』",
+    "shop": "よろずやマルシェYahoo!ショッピング店",
+    "price": 4206,
+    "total": 48000.0,
+    "label": "50m×96ロール",
+    "unit_price": 87.6,
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3792763&pid=892780458&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2F9a0503.html",
+    "image": "https://item-shopping.c.yimg.jp/i/g/kilat_9a0503",
+    "review_avg": 4.5,
+    "review_count": 179,
     "point_rate": 1
    }
   ]
