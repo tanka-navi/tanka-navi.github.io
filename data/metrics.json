@@ -3785,7 +3785,7 @@
  },
  "2027-01-02": {
   "instagram": {
-   "followers": 42,
+   "followers": 44,
    "posts": {
     "2026-12-22": {
      "ask": null,
@@ -3805,13 +3805,13 @@
      "comments": 0,
      "format": "ranking",
      "likes": 1,
-     "reach": 105,
-     "reels_skip_rate": 76.2,
+     "reach": 107,
+     "reels_skip_rate": 75.5,
      "saved": 0,
      "season": null,
      "shares": 0,
-     "views": 110,
-     "watch_sec": 4.8
+     "views": 111,
+     "watch_sec": 4.9
     },
     "2026-12-23": {
      "ask": null,
@@ -3843,13 +3843,13 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "reach": 135,
-     "reels_skip_rate": 44.9,
+     "reach": 137,
+     "reels_skip_rate": 45.3,
      "saved": 0,
      "season": null,
      "shares": 0,
-     "views": 149,
-     "watch_sec": 23.4
+     "views": 150,
+     "watch_sec": 23.1
     },
     "2026-12-25-reel": {
      "ask": null,
@@ -3857,13 +3857,13 @@
      "comments": 0,
      "format": "chart",
      "likes": 0,
-     "reach": 15,
-     "reels_skip_rate": 87.5,
+     "reach": 17,
+     "reels_skip_rate": 94.1,
      "saved": 0,
      "season": null,
      "shares": 0,
-     "views": 17,
-     "watch_sec": 3.3
+     "views": 18,
+     "watch_sec": 3.1
     },
     "2026-12-26-reel": {
      "ask": null,
@@ -3871,7 +3871,7 @@
      "comments": 0,
      "format": "ranking",
      "likes": 0,
-     "reach": 62,
+     "reach": 63,
      "reels_skip_rate": 83.6,
      "saved": 0,
      "season": "年末年始の買い出しに",
@@ -3899,8 +3899,8 @@
      "comments": 0,
      "format": "chart",
      "likes": 0,
-     "reach": 54,
-     "reels_skip_rate": 76.4,
+     "reach": 55,
+     "reels_skip_rate": 78.2,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
@@ -3913,12 +3913,12 @@
      "comments": 0,
      "format": "ranking",
      "likes": 0,
-     "reach": 67,
-     "reels_skip_rate": 86.8,
+     "reach": 69,
+     "reels_skip_rate": 88.4,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 69,
+     "views": 70,
      "watch_sec": 1.8
     },
     "2026-12-30-reel": {
@@ -3927,12 +3927,12 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "reach": 133,
+     "reach": 135,
      "reels_skip_rate": 67.4,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 139,
+     "views": 143,
      "watch_sec": 5.3
     },
     "2026-12-30-skit-reel": {
@@ -3941,12 +3941,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 6,
-     "reach": 1207,
-     "reels_skip_rate": 40.7,
+     "reach": 1212,
+     "reels_skip_rate": 40.8,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1323,
+     "views": 1328,
      "watch_sec": 16.4
     },
     "2026-12-31-reel": {
@@ -3955,12 +3955,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 5,
-     "reach": 1104,
+     "reach": 1111,
      "reels_skip_rate": 39,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1195,
+     "views": 1203,
      "watch_sec": 12.2
     },
     "2026-12-31-skit-reel": {
@@ -3969,41 +3969,41 @@
      "comments": 0,
      "format": "skit",
      "likes": 7,
-     "reach": 815,
-     "reels_skip_rate": 46.8,
+     "reach": 822,
+     "reels_skip_rate": 47,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 903,
-     "watch_sec": 10.9
+     "views": 910,
+     "watch_sec": 10.8
     },
     "2027-01-01-reel": {
      "ask": "",
      "category": "olive-oil",
      "comments": 0,
      "format": "skit",
-     "likes": 0,
-     "reach": 183,
-     "reels_skip_rate": 44.8,
+     "likes": 3,
+     "reach": 597,
+     "reels_skip_rate": 37.3,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 191,
-     "watch_sec": 9.7
+     "views": 681,
+     "watch_sec": 11.8
     },
     "2027-01-01-skit-reel": {
      "ask": "",
      "category": "oatmeal",
      "comments": 2,
      "format": "skit",
-     "likes": 1,
-     "reach": 508,
-     "reels_skip_rate": 36.4,
+     "likes": 6,
+     "reach": 1087,
+     "reels_skip_rate": 42.4,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 646,
-     "watch_sec": 12.3
+     "views": 1195,
+     "watch_sec": 12.0
     }
    }
   },
