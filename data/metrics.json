@@ -2947,7 +2947,7 @@
  },
  "2027-01-01": {
   "instagram": {
-   "followers": 34,
+   "followers": 38,
    "posts": {
     "2026-12-22": {
      "ask": null,
@@ -3116,14 +3116,14 @@
      "category": "sparkling",
      "comments": 0,
      "format": "skit",
-     "likes": 0,
-     "reach": 127,
-     "reels_skip_rate": 47.7,
+     "likes": 2,
+     "reach": 401,
+     "reels_skip_rate": 34,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 134,
-     "watch_sec": 10.1
+     "views": 514,
+     "watch_sec": 11.6
     },
     "2026-12-31-skit-reel": {
      "ask": "",
@@ -3131,18 +3131,18 @@
      "comments": 0,
      "format": "skit",
      "likes": 7,
-     "reach": 761,
-     "reels_skip_rate": 46.2,
+     "reach": 800,
+     "reels_skip_rate": 47,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 855,
-     "watch_sec": 10.9
+     "views": 889,
+     "watch_sec": 10.8
     }
    }
   },
   "threads": {
-   "followers": 30,
+   "followers": 32,
    "link_clicks_7d": 2,
    "posts": {
     "2026-12-22": {
@@ -3264,9 +3264,19 @@
      "reposts": 0,
      "shares": 0,
      "views": 7
+    },
+    "2027-01-01": {
+     "category": "honey",
+     "format": "クイズ",
+     "likes": 0,
+     "quotes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "shares": 0,
+     "views": 4
     }
    },
-   "profile_views_7d": 100
+   "profile_views_7d": 104
   },
   "tiktok": {
    "posts": {
@@ -3423,6 +3433,20 @@
      "shares": 0,
      "totalTimeWatched": 2.53,
      "views": 79
+    },
+    "2027-01-01-skit": {
+     "ask": "",
+     "averageTimeWatched": 0,
+     "category": "oatmeal",
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "skit",
+     "reach": 0,
+     "reactions": 0,
+     "season": "",
+     "shares": 0,
+     "totalTimeWatched": 0,
+     "views": 0
     }
    }
   },
@@ -3723,6 +3747,18 @@
      "comments": 0,
      "engagementRate": 0,
      "format": "目安メモ",
+     "impressions": 0,
+     "reactions": 0,
+     "reposts": 0,
+     "season": null
+    },
+    "2027-01-01-noon": {
+     "ask": null,
+     "category": "chicken",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "早見表",
      "impressions": 0,
      "reactions": 0,
      "reposts": 0,
