@@ -158,6 +158,12 @@
   "category": "coffee",
   "format": "コーヒー、まだ値札だけで選んでるの？｜PR"
  },
+ "2027-01-02-evening": {
+  "at": "2027-01-02T20:12+09:00",
+  "buffer_post_id": "6b38db925491fab350ac81c6",
+  "category": "body-soap",
+  "format": "動画：寸劇"
+ },
  "2027-01-02-noon": {
   "at": "2027-01-02T13:27+09:00",
   "buffer_post_id": "6b387cbf7dc5efb2739b6e6d",
