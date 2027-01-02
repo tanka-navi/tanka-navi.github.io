@@ -3785,7 +3785,7 @@
  },
  "2027-01-02": {
   "instagram": {
-   "followers": 45,
+   "followers": 51,
    "posts": {
     "2026-12-22": {
      "ask": null,
@@ -3797,7 +3797,7 @@
      "saved": 0,
      "season": null,
      "shares": 0,
-     "views": 5
+     "views": 6
     },
     "2026-12-22-reel": {
      "ask": null,
@@ -3805,13 +3805,13 @@
      "comments": 0,
      "format": "ranking",
      "likes": 1,
-     "reach": 107,
-     "reels_skip_rate": 75.5,
+     "reach": 108,
+     "reels_skip_rate": 74.8,
      "saved": 0,
      "season": null,
      "shares": 0,
-     "views": 111,
-     "watch_sec": 4.9
+     "views": 112,
+     "watch_sec": 5.0
     },
     "2026-12-23": {
      "ask": null,
@@ -3819,11 +3819,11 @@
      "comments": 0,
      "format": "image",
      "likes": 1,
-     "reach": 3,
+     "reach": 4,
      "saved": 0,
      "season": null,
      "shares": 0,
-     "views": 5
+     "views": 6
     },
     "2026-12-24": {
      "ask": null,
@@ -3831,11 +3831,11 @@
      "comments": 0,
      "format": "image",
      "likes": 0,
-     "reach": 3,
+     "reach": 4,
      "saved": 0,
      "season": null,
      "shares": 0,
-     "views": 9
+     "views": 10
     },
     "2026-12-24-reel-redo": {
      "ask": null,
@@ -3843,13 +3843,13 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "reach": 137,
-     "reels_skip_rate": 45.3,
+     "reach": 138,
+     "reels_skip_rate": 45.7,
      "saved": 0,
      "season": null,
      "shares": 0,
-     "views": 150,
-     "watch_sec": 23.1
+     "views": 151,
+     "watch_sec": 23.0
     },
     "2026-12-25-reel": {
      "ask": null,
@@ -3857,12 +3857,12 @@
      "comments": 0,
      "format": "chart",
      "likes": 0,
-     "reach": 17,
-     "reels_skip_rate": 94.1,
+     "reach": 18,
+     "reels_skip_rate": 88.9,
      "saved": 0,
      "season": null,
      "shares": 0,
-     "views": 18,
+     "views": 19,
      "watch_sec": 3.1
     },
     "2026-12-26-reel": {
@@ -3871,13 +3871,13 @@
      "comments": 0,
      "format": "ranking",
      "likes": 0,
-     "reach": 64,
-     "reels_skip_rate": 83.9,
+     "reach": 65,
+     "reels_skip_rate": 84.1,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 63,
-     "watch_sec": 3.1
+     "views": 64,
+     "watch_sec": 3.0
     },
     "2026-12-27-reel": {
      "ask": "",
@@ -3885,13 +3885,13 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "reach": 108,
-     "reels_skip_rate": 65.4,
+     "reach": 110,
+     "reels_skip_rate": 66.1,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 118,
-     "watch_sec": 6.6
+     "views": 120,
+     "watch_sec": 6.5
     },
     "2026-12-28-reel": {
      "ask": "",
@@ -3899,12 +3899,12 @@
      "comments": 0,
      "format": "chart",
      "likes": 0,
-     "reach": 57,
-     "reels_skip_rate": 77.2,
+     "reach": 60,
+     "reels_skip_rate": 76.7,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 58,
+     "views": 61,
      "watch_sec": 2.6
     },
     "2026-12-29-reel": {
@@ -3913,13 +3913,13 @@
      "comments": 0,
      "format": "ranking",
      "likes": 0,
-     "reach": 71,
-     "reels_skip_rate": 87.3,
+     "reach": 74,
+     "reels_skip_rate": 87.8,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 73,
-     "watch_sec": 2.0
+     "views": 76,
+     "watch_sec": 1.9
     },
     "2026-12-30-reel": {
      "ask": "",
@@ -3927,12 +3927,12 @@
      "comments": 0,
      "format": "quiz",
      "likes": 0,
-     "reach": 139,
-     "reels_skip_rate": 66.7,
+     "reach": 143,
+     "reels_skip_rate": 65.5,
      "saved": 0,
      "season": "年末年始の買い出しに",
      "shares": 0,
-     "views": 147,
+     "views": 151,
      "watch_sec": 5.4
     },
     "2026-12-30-skit-reel": {
@@ -3941,12 +3941,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 6,
-     "reach": 1214,
+     "reach": 1218,
      "reels_skip_rate": 40.7,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1331,
+     "views": 1335,
      "watch_sec": 16.4
     },
     "2026-12-31-reel": {
@@ -3955,12 +3955,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 5,
-     "reach": 1118,
+     "reach": 1123,
      "reels_skip_rate": 38.9,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1210,
+     "views": 1216,
      "watch_sec": 12.2
     },
     "2026-12-31-skit-reel": {
@@ -3969,12 +3969,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 7,
-     "reach": 827,
-     "reels_skip_rate": 47.2,
+     "reach": 832,
+     "reels_skip_rate": 47.3,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 915,
+     "views": 920,
      "watch_sec": 10.8
     },
     "2027-01-01-reel": {
@@ -3982,14 +3982,14 @@
      "category": "olive-oil",
      "comments": 0,
      "format": "skit",
-     "likes": 5,
-     "reach": 1142,
-     "reels_skip_rate": 35.6,
+     "likes": 8,
+     "reach": 1343,
+     "reels_skip_rate": 36.6,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1314,
-     "watch_sec": 13.3
+     "views": 1474,
+     "watch_sec": 13.2
     },
     "2027-01-01-skit-reel": {
      "ask": "",
@@ -3997,13 +3997,13 @@
      "comments": 2,
      "format": "skit",
      "likes": 8,
-     "reach": 1185,
-     "reels_skip_rate": 40.9,
+     "reach": 1309,
+     "reels_skip_rate": 41.1,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1318,
-     "watch_sec": 12.6
+     "views": 1447,
+     "watch_sec": 12.7
     }
    }
   },
@@ -4612,6 +4612,18 @@
      "engagementRate": 0,
      "format": "早見表",
      "impressions": 11,
+     "reactions": 0,
+     "reposts": 0,
+     "season": null
+    },
+    "2027-01-02": {
+     "ask": null,
+     "category": "coffee",
+     "clicks": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "format": "値札の逆転",
+     "impressions": 0,
      "reactions": 0,
      "reposts": 0,
      "season": null
