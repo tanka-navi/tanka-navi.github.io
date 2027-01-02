@@ -91,6 +91,15 @@
   "next": "olive-oil",
   "season": ""
  },
+ "2027-01-02": {
+  "ask": "",
+  "at": "2027-01-02T21:16+09:00",
+  "buffer_post_id": "6b38eaaa57624d7ef74ed449",
+  "category": "body-soap",
+  "format": "skit",
+  "next": "softener",
+  "season": ""
+ },
  "2027-01-02-skit": {
   "ask": "",
   "at": "2027-01-02T13:06+09:00",
