@@ -76,8 +76,8 @@ def _fetch(url: str) -> bytes:
             time.sleep(wait)
 
 
-def _wait_finished(container_id: str) -> None:
-    for _ in range(30):
+def _wait_finished(container_id: str, tries: int = 30) -> None:
+    for _ in range(tries):
         info = _call("GET", container_id, {"fields": "status_code,status"})
         status = info.get("status_code")
         if status == "FINISHED":
@@ -155,13 +155,19 @@ def post_reel() -> int:
             made = _call("POST", f"{user}/media", {"media_type": "REELS", "upload_type": "resumable",
                                                    "caption": meta["caption"], "share_to_feed": "true"})
             box = made["id"]
-            _upload(made.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{box}", video)
-            _wait_finished(box)
+            try:
+                _upload(made.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{box}", video)
+            except RuntimeError as e:  # 400 と返っても、受け取れていることがある（Metaの開発者フォーラムの報告）。入れ物の状態で決める
+                print(f"::warning::アップロードの返事はエラーでした。受け取れているか入れ物の状態を確かめます（{str(e)[:200]}）", flush=True)
+                _wait_finished(box, 9)
+                print("instagram: エラーの返事でしたが、動画は受け取られていました")
+            else:
+                _wait_finished(box)
             break
         except RuntimeError as e:
             if wait is None:
                 raise
-            print(f"::warning::動画の受け取りに失敗したため、{wait}秒後に作り直します（{str(e)[:200]}）")
+            print(f"::warning::動画の受け取りに失敗したため、{wait}秒後に作り直します（{str(e)[:200]}）", flush=True)
             time.sleep(wait)
     media_id = _call("POST", f"{user}/media_publish", {"creation_id": box})["id"]
     posted[key] = {"category": meta["category"], "format": meta.get("format", "ranking"), "season": meta.get("season", ""), "ask": meta.get("ask", ""), **({"next": meta["next"]} if meta.get("next") else {}), "media_id": media_id, "at": dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="minutes")}

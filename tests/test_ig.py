@@ -116,7 +116,12 @@ def test_reel_upload_is_retried_but_published_once(monkeypatch, tmp_path):
             raise RuntimeError("動画のアップロード 400")
     monkeypatch.setattr(ig, "_call", lambda m, path, a: calls.append(path) or {"id": "1", "permalink": ""})
     monkeypatch.setattr(ig, "_upload", upload)
-    monkeypatch.setattr(ig, "_wait_finished", lambda b: None)
+    took = [False]
+
+    def wait(box, tries=30):  # エラーの返事のあと（tries が小さい）は、受け取れていたときだけ通る
+        if tries < 30 and not took[0]:
+            raise RuntimeError("コンテナの処理に失敗しました: ERROR")
+    monkeypatch.setattr(ig, "_wait_finished", wait)
     monkeypatch.setattr(ig.time, "sleep", lambda s: None)
     monkeypatch.setattr(ig, "_fetch", lambda u: json.dumps({"date": today, "category": "rice", "format": "skit", "caption": "c", "video": "v"}).encode() if u.endswith("skit.json") else b"mp4")
     monkeypatch.setattr(ig, "POSTED", tmp_path / "p.json")
@@ -132,3 +137,8 @@ def test_reel_upload_is_retried_but_published_once(monkeypatch, tmp_path):
     with pytest.raises(RuntimeError):
         ig.post_reel()
     assert "9/media_publish" not in calls and not ig.POSTED.exists()
+    # 400 と返っても入れ物が FINISHED なら、作り直さずにそのまま1回だけ公開する
+    calls.clear()
+    took[0] = True
+    assert ig.post_reel() == 0
+    assert calls.count("9/media") == 1 and calls.count("9/media_publish") == 1
