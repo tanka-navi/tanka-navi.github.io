@@ -3785,7 +3785,7 @@
  },
  "2027-01-02": {
   "instagram": {
-   "followers": 54,
+   "followers": 57,
    "posts": {
     "2026-12-22": {
      "ask": null,
@@ -3983,12 +3983,12 @@
      "comments": 0,
      "format": "skit",
      "likes": 8,
-     "reach": 1352,
+     "reach": 1362,
      "reels_skip_rate": 36.7,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1484,
+     "views": 1495,
      "watch_sec": 13.2
     },
     "2027-01-01-skit-reel": {
@@ -3997,12 +3997,12 @@
      "comments": 2,
      "format": "skit",
      "likes": 9,
-     "reach": 1325,
-     "reels_skip_rate": 41.2,
+     "reach": 1332,
+     "reels_skip_rate": 41.1,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 1464,
+     "views": 1473,
      "watch_sec": 12.7
     },
     "2027-01-02-skit-reel": {
@@ -4010,14 +4010,14 @@
      "category": "toilet-double",
      "comments": 0,
      "format": "skit",
-     "likes": 0,
-     "reach": 194,
-     "reels_skip_rate": 48.5,
+     "likes": 2,
+     "reach": 212,
+     "reels_skip_rate": 48.4,
      "saved": 0,
      "season": "",
      "shares": 0,
-     "views": 204,
-     "watch_sec": 9.2
+     "views": 223,
+     "watch_sec": 9.3
     }
    }
   },
